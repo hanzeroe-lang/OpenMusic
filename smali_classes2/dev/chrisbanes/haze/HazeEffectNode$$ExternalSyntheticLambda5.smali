@@ -40,7 +40,7 @@
 
     .line 12
     :pswitch_0
-    sget p2, Lcom/meth/music/ui/components/TopFadeBlurKt;->FADE_RUN:F
+    sget p2, Lcom/openmusic/app/ui/components/TopFadeBlurKt;->FADE_RUN:F
 
     .line 13
     .line 14
@@ -68,7 +68,7 @@
     .line 4
     .line 5
     .line 6
-    sget v0, Lcom/meth/music/ui/components/TopFadeBlurKt;->BLUR_MAX:F
+    sget v0, Lcom/openmusic/app/ui/components/TopFadeBlurKt;->BLUR_MAX:F
 
     .line 7
     .line 8

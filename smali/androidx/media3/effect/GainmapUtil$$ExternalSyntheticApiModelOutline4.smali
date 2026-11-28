@@ -189,7 +189,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic m(Landroid/media/AudioManager;Landroidx/arch/core/executor/ArchTaskExecutor$$ExternalSyntheticLambda0;Lcom/meth/music/playback/audio/bitperfect/MixerTransport$$ExternalSyntheticLambda5;)V
+.method public static bridge synthetic m(Landroid/media/AudioManager;Landroidx/arch/core/executor/ArchTaskExecutor$$ExternalSyntheticLambda0;Lcom/openmusic/app/playback/audio/bitperfect/MixerTransport$$ExternalSyntheticLambda5;)V
     .locals 0
 
     .line 18
@@ -198,7 +198,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic m(Landroid/media/AudioManager;Lcom/meth/music/playback/audio/bitperfect/MixerTransport$$ExternalSyntheticLambda5;)V
+.method public static bridge synthetic m(Landroid/media/AudioManager;Lcom/openmusic/app/playback/audio/bitperfect/MixerTransport$$ExternalSyntheticLambda5;)V
     .locals 0
 
     .line 19

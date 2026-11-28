@@ -53,14 +53,14 @@
     move-result p3
 
     .line 9
-    new-instance p4, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda30;
+    new-instance p4, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda30;
 
     .line 10
     .line 11
     const/4 v0, 0x3
 
     .line 12
-    invoke-direct {p4, v0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda30;-><init>(I)V
+    invoke-direct {p4, v0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda30;-><init>(I)V
 
     .line 13
     .line 14

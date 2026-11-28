@@ -62,7 +62,7 @@
 
 
 # virtual methods
-.method public abstract execute(Landroidx/compose/ui/text/input/GapBuffer;Landroidx/compose/runtime/Applier;Landroidx/compose/runtime/SlotWriter;Lcom/meth/music/ui/player/SongStoryActions;Landroidx/compose/runtime/changelist/OperationErrorContext;)V
+.method public abstract execute(Landroidx/compose/ui/text/input/GapBuffer;Landroidx/compose/runtime/Applier;Landroidx/compose/runtime/SlotWriter;Lcom/openmusic/app/ui/player/SongStoryActions;Landroidx/compose/runtime/changelist/OperationErrorContext;)V
 .end method
 
 .method public getGroupAnchor(Landroidx/compose/ui/text/input/GapBuffer;)Landroidx/compose/runtime/Anchor;

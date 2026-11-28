@@ -292,7 +292,7 @@
     .line 4
     .line 5
     .line 6
-    new-instance p1, Lcom/meth/music/data/YtMusicRepository$rate$2;
+    new-instance p1, Lcom/openmusic/app/data/YtMusicRepository$rate$2;
 
     .line 7
     .line 8
@@ -302,7 +302,7 @@
     const/4 v2, 0x0
 
     .line 10
-    invoke-direct {p1, p0, v0, v2, v1}, Lcom/meth/music/data/YtMusicRepository$rate$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, p0, v0, v2, v1}, Lcom/openmusic/app/data/YtMusicRepository$rate$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 11
     .line 12

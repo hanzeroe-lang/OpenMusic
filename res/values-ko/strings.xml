@@ -141,7 +141,7 @@
     <string name="bit_perfect_confirm_title">비트 퍼펙트 출력을 켤까요?</string>
     <string name="bit_perfect_mode_dap_exclusive">내장 DAC(AAudio 독점)</string>
     <string name="bit_perfect_mode_dap_exclusive_subtitle">자체 DAC가 있는 음악 플레이어용입니다. 헤드폰 또는 라인 출력을 각 트랙의 샘플레이트로 독점해서 엽니다. 모든 기기가 독점 모드를 허용하는 것은 아닙니다.</string>
-    <string name="bit_perfect_mode_off_subtitle">오디오가 Android 믹서와 METH 효과를 거칩니다.</string>
+    <string name="bit_perfect_mode_off_subtitle">오디오가 Android 믹서와 OpenMusic 효과를 거칩니다.</string>
     <string name="bit_perfect_mode_usb_android">USB DAC</string>
     <string name="bit_perfect_mode_usb_android_subtitle">Android 14가 믹싱이나 리샘플링 없이 각 트랙의 샘플레이트와 비트 심도로 DAC를 엽니다.</string>
     <string name="bit_perfect_mode_usb_direct">USB DAC(직접 드라이버)</string>
@@ -149,7 +149,7 @@
     <string name="bit_perfect_output">비트 퍼펙트 출력</string>
     <string name="bit_perfect_requires_android_14">Android 14 이상 필요</string>
     <string name="bit_perfect_requires_android_8_1">Android 8.1 이상 필요</string>
-    <string name="bit_perfect_sheet_warning">트랙을 변경 없이 DAC로 보냅니다. 이퀄라이저, 체감 음량 평준화, 크로스페이드, 자동 믹스, 재생 속도, METH 음량은 우회됩니다.</string>
+    <string name="bit_perfect_sheet_warning">트랙을 변경 없이 DAC로 보냅니다. 이퀄라이저, 체감 음량 평준화, 크로스페이드, 자동 믹스, 재생 속도, OpenMusic 음량은 우회됩니다.</string>
     <string name="bit_perfect_status_active">%1$s · %2$s kHz · %3$d비트</string>
     <string name="bit_perfect_status_dac_limited">%1$s · %2$s kHz · %3$d비트 · DAC 최대치, 이 트랙의 포맷에서 변환됨</string>
     <string name="bit_perfect_status_inexact">%1$s · 정확하지 않음: 이 소스는 무손실 PCM이 아닙니다</string>
@@ -298,7 +298,7 @@
     <string name="default_error_message">입력이 잘못됨</string>
     <string name="default_notification_channel_name">지금 재생 중</string>
     <string name="default_popup_window_title">팝업 창</string>
-    <string name="default_replay_holder">METH 감상자</string>
+    <string name="default_replay_holder">OpenMusic 감상자</string>
     <string name="default_youtube_profile">YouTube Music 기본 프로필</string>
     <string name="delete">삭제</string>
     <string name="delete_download">다운로드 삭제</string>
@@ -663,7 +663,7 @@
     <string name="listen_together_not_now">나중에</string>
     <string name="listen_together_nothing_playing">아직 재생하지 않음</string>
     <string name="listen_together_now_playing">지금 재생 중</string>
-    <string name="listen_together_official_server_dialog_message">"이 파티는 공식 METH 서버에서 호스팅합니다.
+    <string name="listen_together_official_server_dialog_message">"이 파티는 공식 OpenMusic 서버에서 호스팅합니다.
 
 공식 서버로 되돌아가고 %1$s 파티에 참여하시겠습니까?"</string>
     <string name="listen_together_official_server_dialog_title">공식 서버로 전환하시겠습니까?</string>
@@ -733,7 +733,7 @@
     <string name="lyrics_share_gradient">그라데이션</string>
     <string name="lyrics_share_image">이미지</string>
     <string name="lyrics_share_saving">저장 중…</string>
-    <string name="lyrics_share_show_logo">METH 로고 표시</string>
+    <string name="lyrics_share_show_logo">OpenMusic 로고 표시</string>
     <string name="lyrics_share_story">스토리로 변환</string>
     <string name="lyrics_share_story_revert">카드로 변환</string>
     <string name="lyrics_share_title">가사 공유</string>
@@ -1331,7 +1331,7 @@
     <string name="synced_lyrics_subtitle">지금 불리는 가사를 밝게 표시합니다</string>
     <string name="system">시스템</string>
     <string name="system_equalizer">시스템 이퀄라이저</string>
-    <string name="system_equalizer_footer">METH 설정 이후, 전체 오디오 세션에 적용됩니다. 두 설정 모두 쓰면 동시에 적용됩니다.</string>
+    <string name="system_equalizer_footer">OpenMusic 설정 이후, 전체 오디오 세션에 적용됩니다. 두 설정 모두 쓰면 동시에 적용됩니다.</string>
     <string name="system_equalizer_subtitle">기기 자체 설정</string>
     <string name="tab">탭</string>
     <string name="tap_share_for_picture">공유를 눌러 사진을 생성하세요.</string>
@@ -1370,10 +1370,10 @@
     <string name="unpin">고정 해제</string>
     <string name="unsubscribe">구독 취소</string>
     <string name="update_available">업데이트 가능: v%1$s</string>
-    <string name="update_available_body">METH %1$s 버전을 다운로드할 수 있습니다.</string>
-    <string name="update_downloading_body">METH %1$s 다운로드 중…</string>
-    <string name="update_failed_body">METH %1$s 버전을 다운로드할 수 없습니다.</string>
-    <string name="update_ready_body">METH %1$s 버전을 설치할 준비가 되었습니다.</string>
+    <string name="update_available_body">OpenMusic %1$s 버전을 다운로드할 수 있습니다.</string>
+    <string name="update_downloading_body">OpenMusic %1$s 다운로드 중…</string>
+    <string name="update_failed_body">OpenMusic %1$s 버전을 다운로드할 수 없습니다.</string>
+    <string name="update_ready_body">OpenMusic %1$s 버전을 설치할 준비가 되었습니다.</string>
     <string name="upgrade_length_slack">음악 길이 허용오차</string>
     <string name="upgrade_length_slack_footer">허용오차가 클수록 더 많은 소스를 찾습니다. 허용오차가 작을수록 더 엄격합니다. 기본값은 5초입니다.</string>
     <string name="upgrade_length_slack_subtitle">대체 스트림에서 허용할 최대 길이 차이</string>
@@ -1411,7 +1411,7 @@
     <string name="wear_os_install">설치</string>
     <string name="wear_os_install_title">내 워치에 설치</string>
     <string name="wear_os_installed">설치됨. 무선 디버깅을 다시 끄셔도 됩니다.</string>
-    <string name="wear_os_installing">워치에서 METH 설치 중…</string>
+    <string name="wear_os_installing">워치에서 OpenMusic 설치 중…</string>
     <string name="wear_os_looking">워치 찾는 중…</string>
     <string name="wear_os_no_watch">연결된 워치 없음</string>
     <string name="wear_os_no_watch_subtitle">먼저 컴패니언 앱에서 이 폰과 Wear OS 워치를 페어링하세요.</string>
@@ -1419,7 +1419,7 @@
     <string name="wear_os_page_title">Wear OS</string>
     <string name="wear_os_pairing">페어링…</string>
     <string name="wear_os_searching">Wi-Fi에서 워치 찾는 중…</string>
-    <string name="wear_os_section">Wear OS용 METH</string>
+    <string name="wear_os_section">Wear OS용 OpenMusic</string>
     <string name="wear_os_send_failed">업데이트 전송 불가 (%1$s)</string>
     <string name="wear_os_sending">워치로 전송 중…</string>
     <string name="wear_os_sent">전송됨 — 필요한 경우 워치에서 마무리하세요</string>

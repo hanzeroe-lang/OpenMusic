@@ -93,7 +93,7 @@
 
 
 # virtual methods
-.method public final animateToZero(Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda10;Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda148;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+.method public final animateToZero(Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda10;Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda148;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
     .locals 12
 
     .line 1
@@ -396,14 +396,14 @@
 
     .line 135
     :cond_7
-    new-instance v2, Lcom/meth/music/ui/graphics/FadingEdgesKt$$ExternalSyntheticLambda1;
+    new-instance v2, Lcom/openmusic/app/ui/graphics/FadingEdgesKt$$ExternalSyntheticLambda1;
 
     .line 136
     .line 137
     const/4 v10, 0x1
 
     .line 138
-    invoke-direct {v2, p0, p1, p2, v10}, Lcom/meth/music/ui/graphics/FadingEdgesKt$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;FLjava/lang/Object;I)V
+    invoke-direct {v2, p0, p1, p2, v10}, Lcom/openmusic/app/ui/graphics/FadingEdgesKt$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;FLjava/lang/Object;I)V
 
     .line 139
     .line 140

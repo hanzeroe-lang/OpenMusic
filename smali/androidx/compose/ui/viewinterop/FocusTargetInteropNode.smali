@@ -27,7 +27,7 @@
 
     .line 5
     .line 6
-    new-instance v1, Lcom/meth/music/playback/PlaybackService$castPlayback$2;
+    new-instance v1, Lcom/openmusic/app/playback/PlaybackService$castPlayback$2;
 
     .line 7
     .line 8
@@ -55,7 +55,7 @@
     move-object v3, p0
 
     .line 18
-    invoke-direct/range {v1 .. v8}, Lcom/meth/music/playback/PlaybackService$castPlayback$2;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
+    invoke-direct/range {v1 .. v8}, Lcom/openmusic/app/playback/PlaybackService$castPlayback$2;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
 
     .line 19
     .line 20

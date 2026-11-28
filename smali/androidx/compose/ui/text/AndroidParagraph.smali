@@ -2391,7 +2391,7 @@
 
     .line 15
     :goto_1
-    new-instance v6, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+    new-instance v6, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
     .line 16
     .line 17
@@ -2399,7 +2399,7 @@
 
     .line 18
     .line 19
-    invoke-direct {v6, p3, v0}, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v6, p3, v0}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;I)V
 
     .line 20
     .line 21
@@ -2444,7 +2444,7 @@
     move-result-object p3
 
     .line 42
-    invoke-virtual {v0}, Landroidx/compose/ui/text/android/TextLayout;->getWordIterator()Lcom/meth/music/ui/player/CardLayout;
+    invoke-virtual {v0}, Landroidx/compose/ui/text/android/TextLayout;->getWordIterator()Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 43
     .line 44
@@ -2507,7 +2507,7 @@
 
     .line 72
     .line 73
-    invoke-direct {p2, v6}, Landroidx/compose/ui/text/android/AndroidLayoutApi34$$ExternalSyntheticLambda4;-><init>(Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;)V
+    invoke-direct {p2, v6}, Landroidx/compose/ui/text/android/AndroidLayoutApi34$$ExternalSyntheticLambda4;-><init>(Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;)V
 
     .line 74
     .line 75
@@ -2552,7 +2552,7 @@
     move-result-object p3
 
     .line 95
-    invoke-virtual {v0}, Landroidx/compose/ui/text/android/TextLayout;->getWordIterator()Lcom/meth/music/ui/player/CardLayout;
+    invoke-virtual {v0}, Landroidx/compose/ui/text/android/TextLayout;->getWordIterator()Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 96
     .line 97
@@ -2724,7 +2724,7 @@
     const/4 v7, 0x1
 
     .line 173
-    invoke-static/range {v0 .. v7}, Landroidx/compose/ui/text/android/StaticLayoutFactory;->getStartOrEndOffsetForRectWithinLine(Landroidx/compose/ui/text/android/TextLayout;Landroid/text/Layout;Lcoil3/ComponentRegistry$Builder;ILandroid/graphics/RectF;Landroidx/compose/ui/text/android/selection/SegmentFinder;Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;Z)I
+    invoke-static/range {v0 .. v7}, Landroidx/compose/ui/text/android/StaticLayoutFactory;->getStartOrEndOffsetForRectWithinLine(Landroidx/compose/ui/text/android/TextLayout;Landroid/text/Layout;Lcoil3/ComponentRegistry$Builder;ILandroid/graphics/RectF;Landroidx/compose/ui/text/android/selection/SegmentFinder;Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;Z)I
 
     .line 174
     .line 175
@@ -2754,7 +2754,7 @@
     const/4 v7, 0x1
 
     .line 186
-    invoke-static/range {v0 .. v7}, Landroidx/compose/ui/text/android/StaticLayoutFactory;->getStartOrEndOffsetForRectWithinLine(Landroidx/compose/ui/text/android/TextLayout;Landroid/text/Layout;Lcoil3/ComponentRegistry$Builder;ILandroid/graphics/RectF;Landroidx/compose/ui/text/android/selection/SegmentFinder;Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;Z)I
+    invoke-static/range {v0 .. v7}, Landroidx/compose/ui/text/android/StaticLayoutFactory;->getStartOrEndOffsetForRectWithinLine(Landroidx/compose/ui/text/android/TextLayout;Landroid/text/Layout;Lcoil3/ComponentRegistry$Builder;ILandroid/graphics/RectF;Landroidx/compose/ui/text/android/selection/SegmentFinder;Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;Z)I
 
     .line 187
     .line 188
@@ -2780,7 +2780,7 @@
     move v3, p2
 
     .line 196
-    invoke-static/range {v0 .. v7}, Landroidx/compose/ui/text/android/StaticLayoutFactory;->getStartOrEndOffsetForRectWithinLine(Landroidx/compose/ui/text/android/TextLayout;Landroid/text/Layout;Lcoil3/ComponentRegistry$Builder;ILandroid/graphics/RectF;Landroidx/compose/ui/text/android/selection/SegmentFinder;Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;Z)I
+    invoke-static/range {v0 .. v7}, Landroidx/compose/ui/text/android/StaticLayoutFactory;->getStartOrEndOffsetForRectWithinLine(Landroidx/compose/ui/text/android/TextLayout;Landroid/text/Layout;Lcoil3/ComponentRegistry$Builder;ILandroid/graphics/RectF;Landroidx/compose/ui/text/android/selection/SegmentFinder;Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;Z)I
 
     .line 197
     .line 198
@@ -2804,7 +2804,7 @@
     const/4 v7, 0x0
 
     .line 207
-    invoke-static/range {v0 .. v7}, Landroidx/compose/ui/text/android/StaticLayoutFactory;->getStartOrEndOffsetForRectWithinLine(Landroidx/compose/ui/text/android/TextLayout;Landroid/text/Layout;Lcoil3/ComponentRegistry$Builder;ILandroid/graphics/RectF;Landroidx/compose/ui/text/android/selection/SegmentFinder;Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;Z)I
+    invoke-static/range {v0 .. v7}, Landroidx/compose/ui/text/android/StaticLayoutFactory;->getStartOrEndOffsetForRectWithinLine(Landroidx/compose/ui/text/android/TextLayout;Landroid/text/Layout;Lcoil3/ComponentRegistry$Builder;ILandroid/graphics/RectF;Landroidx/compose/ui/text/android/selection/SegmentFinder;Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;Z)I
 
     .line 208
     .line 209

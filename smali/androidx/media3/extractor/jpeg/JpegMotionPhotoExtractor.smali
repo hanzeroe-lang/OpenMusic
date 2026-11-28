@@ -17,7 +17,7 @@
 
 .field public mp4Extractor:Landroidx/media3/extractor/mp4/Mp4Extractor;
 
-.field public mp4ExtractorStartOffsetExtractorInput:Lcom/meth/music/ui/player/Camelot;
+.field public mp4ExtractorStartOffsetExtractorInput:Lcom/openmusic/app/ui/player/Camelot;
 
 .field public mp4StartPosition:J
 
@@ -221,7 +221,7 @@
 
     .line 39
     :cond_1
-    iget-object v3, v0, Landroidx/media3/extractor/jpeg/JpegMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/meth/music/ui/player/Camelot;
+    iget-object v3, v0, Landroidx/media3/extractor/jpeg/JpegMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 40
     .line 41
@@ -242,7 +242,7 @@
 
     .line 48
     .line 49
-    new-instance v3, Lcom/meth/music/ui/player/Camelot;
+    new-instance v3, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 50
     .line 51
@@ -250,12 +250,12 @@
 
     .line 52
     .line 53
-    invoke-direct {v3, v1, v4, v5}, Lcom/meth/music/ui/player/Camelot;-><init>(Landroidx/media3/extractor/ExtractorInput;J)V
+    invoke-direct {v3, v1, v4, v5}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Landroidx/media3/extractor/ExtractorInput;J)V
 
     .line 54
     .line 55
     .line 56
-    iput-object v3, v0, Landroidx/media3/extractor/jpeg/JpegMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/meth/music/ui/player/Camelot;
+    iput-object v3, v0, Landroidx/media3/extractor/jpeg/JpegMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 57
     .line 58
@@ -269,7 +269,7 @@
     .line 61
     .line 62
     .line 63
-    iget-object v3, v0, Landroidx/media3/extractor/jpeg/JpegMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/meth/music/ui/player/Camelot;
+    iget-object v3, v0, Landroidx/media3/extractor/jpeg/JpegMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 64
     .line 65
@@ -393,7 +393,7 @@
     .line 121
     .line 122
     :cond_8
-    new-instance v2, Lcom/meth/music/ui/player/Camelot;
+    new-instance v2, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 123
     .line 124
@@ -401,12 +401,12 @@
 
     .line 125
     .line 126
-    invoke-direct {v2, v1, v5, v6}, Lcom/meth/music/ui/player/Camelot;-><init>(Landroidx/media3/extractor/ExtractorInput;J)V
+    invoke-direct {v2, v1, v5, v6}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Landroidx/media3/extractor/ExtractorInput;J)V
 
     .line 127
     .line 128
     .line 129
-    iput-object v2, v0, Landroidx/media3/extractor/jpeg/JpegMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/meth/music/ui/player/Camelot;
+    iput-object v2, v0, Landroidx/media3/extractor/jpeg/JpegMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 130
     .line 131
@@ -430,7 +430,7 @@
 
     .line 140
     .line 141
-    new-instance v2, Lcom/meth/music/ui/player/Camelot;
+    new-instance v2, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 142
     .line 143
@@ -447,7 +447,7 @@
     .line 148
     .line 149
     .line 150
-    invoke-direct {v2, v5, v6, v3, v4}, Lcom/meth/music/ui/player/Camelot;-><init>(JLjava/lang/Object;I)V
+    invoke-direct {v2, v5, v6, v3, v4}, Lcom/openmusic/app/ui/player/Camelot;-><init>(JLjava/lang/Object;I)V
 
     .line 151
     .line 152
@@ -665,7 +665,7 @@
     .line 260
     :cond_c
     :try_start_0
-    invoke-static {v2}, Landroidx/media3/extractor/jpeg/XmpMotionPhotoDescriptionParser;->parseInternal(Ljava/lang/String;)Lcom/meth/music/ui/player/Camelot;
+    invoke-static {v2}, Landroidx/media3/extractor/jpeg/XmpMotionPhotoDescriptionParser;->parseInternal(Ljava/lang/String;)Lcom/openmusic/app/ui/player/Camelot;
 
     .line 261
     .line 262
@@ -702,7 +702,7 @@
 
     .line 274
     :cond_d
-    iget-object v2, v1, Lcom/meth/music/ui/player/Camelot;->code:Ljava/lang/Object;
+    iget-object v2, v1, Lcom/openmusic/app/ui/player/Camelot;->code:Ljava/lang/Object;
 
     .line 275
     .line 276
@@ -949,7 +949,7 @@
 
     .line 383
     .line 384
-    iget-wide v1, v1, Lcom/meth/music/ui/player/Camelot;->color:J
+    iget-wide v1, v1, Lcom/openmusic/app/ui/player/Camelot;->color:J
 
     .line 385
     .line 386

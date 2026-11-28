@@ -2697,7 +2697,7 @@
     move-result-object v0
 
     .line 56
-    invoke-static {}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m()Ljava/util/stream/Collector;
+    invoke-static {}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m()Ljava/util/stream/Collector;
 
     .line 57
     .line 58

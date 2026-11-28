@@ -96,7 +96,7 @@
 
     .line 21
     .line 22
-    invoke-static {v0, v1, v2, p1, p2}, Lcom/meth/music/ui/components/floatingtabbar/GlassSelectionPillKt;->FlatSelectionPill-Iv8Zu3U(JLandroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v0, v1, v2, p1, p2}, Lcom/openmusic/app/ui/components/floatingtabbar/GlassSelectionPillKt;->FlatSelectionPill-Iv8Zu3U(JLandroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
 
     .line 23
     .line 24

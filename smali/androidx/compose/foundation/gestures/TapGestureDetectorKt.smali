@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static final NoPressGesture:Lcom/meth/music/ui/MainViewModel$1$1;
+.field public static final NoPressGesture:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
 
 # direct methods
@@ -12,7 +12,7 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lcom/meth/music/ui/MainViewModel$1$1;
+    new-instance v0, Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 2
     .line 3
@@ -25,12 +25,12 @@
     const/4 v3, 0x0
 
     .line 6
-    invoke-direct {v0, v1, v3, v2}, Lcom/meth/music/ui/MainViewModel$1$1;-><init>(ILkotlin/coroutines/Continuation;I)V
+    invoke-direct {v0, v1, v3, v2}, Lcom/openmusic/app/ui/MainViewModel$1$1;-><init>(ILkotlin/coroutines/Continuation;I)V
 
     .line 7
     .line 8
     .line 9
-    sput-object v0, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/meth/music/ui/MainViewModel$1$1;
+    sput-object v0, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 10
     .line 11
@@ -550,7 +550,7 @@
     return-object p0
 .end method
 
-.method public static detectTapGestures$default(Landroidx/compose/ui/input/pointer/PointerInputScope;Lcom/meth/music/ui/player/IncomingMask$$ExternalSyntheticLambda3;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;I)Ljava/lang/Object;
+.method public static detectTapGestures$default(Landroidx/compose/ui/input/pointer/PointerInputScope;Lcom/openmusic/app/ui/player/IncomingMask$$ExternalSyntheticLambda3;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;I)Ljava/lang/Object;
     .locals 10
 
     .line 1
@@ -603,7 +603,7 @@
 
     .line 19
     .line 20
-    sget-object p3, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object p3, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 21
     .line 22
@@ -611,7 +611,7 @@
     move-object v4, p3
 
     .line 23
-    new-instance v2, Lcom/meth/music/data/stats/Backup$exportTo$2;
+    new-instance v2, Lcom/openmusic/app/data/stats/Backup$exportTo$2;
 
     .line 24
     .line 25
@@ -627,7 +627,7 @@
     move-object v7, p4
 
     .line 29
-    invoke-direct/range {v2 .. v9}, Lcom/meth/music/data/stats/Backup$exportTo$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v2 .. v9}, Lcom/openmusic/app/data/stats/Backup$exportTo$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 30
     .line 31

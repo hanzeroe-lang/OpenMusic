@@ -135,7 +135,7 @@
 
 .field public videoSize:Landroidx/media3/common/VideoSize;
 
-.field public final virtualDeviceIdChangeListener:Lcom/meth/music/ui/replay/Fonts;
+.field public final virtualDeviceIdChangeListener:Lcom/openmusic/app/ui/replay/Fonts;
 
 .field public volume:F
 
@@ -1652,11 +1652,11 @@
 
     .line 741
     .line 742
-    new-instance v5, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v5, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 743
     .line 744
-    invoke-direct {v5, v1, v0}, Lcom/meth/music/ui/replay/Fonts;-><init>(Landroidx/media3/exoplayer/ExoPlayerImpl;Landroid/content/Context;)V
+    invoke-direct {v5, v1, v0}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(Landroidx/media3/exoplayer/ExoPlayerImpl;Landroid/content/Context;)V
 
     .line 745
     .line 746
@@ -1670,7 +1670,7 @@
     .line 749
     .line 750
     :goto_8
-    iput-object v5, v1, Landroidx/media3/exoplayer/ExoPlayerImpl;->virtualDeviceIdChangeListener:Lcom/meth/music/ui/replay/Fonts;
+    iput-object v5, v1, Landroidx/media3/exoplayer/ExoPlayerImpl;->virtualDeviceIdChangeListener:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 751
     .line 752
@@ -6734,7 +6734,7 @@
     .line 70
     .line 71
     .line 72
-    iget-object v0, p0, Landroidx/media3/exoplayer/ExoPlayerImpl;->virtualDeviceIdChangeListener:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/media3/exoplayer/ExoPlayerImpl;->virtualDeviceIdChangeListener:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 73
     .line 74
@@ -6754,7 +6754,7 @@
 
     .line 81
     .line 82
-    iget-object v2, v0, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object v2, v0, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 83
     .line 84
@@ -6782,7 +6782,7 @@
 
     .line 95
     :cond_0
-    iget-object v0, v0, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 96
     .line 97

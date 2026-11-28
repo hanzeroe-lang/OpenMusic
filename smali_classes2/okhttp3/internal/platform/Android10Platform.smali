@@ -714,7 +714,7 @@
 
     .line 11
     .line 12
-    invoke-static {}, Lcom/meth/music/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m()Landroid/util/CloseGuard;
+    invoke-static {}, Lcom/openmusic/app/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m()Landroid/util/CloseGuard;
 
     .line 13
     .line 14
@@ -722,7 +722,7 @@
     move-result-object v0
 
     .line 16
-    invoke-static {v0, p1}, Lcom/meth/music/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Landroid/util/CloseGuard;Ljava/lang/String;)V
+    invoke-static {v0, p1}, Lcom/openmusic/app/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Landroid/util/CloseGuard;Ljava/lang/String;)V
 
     .line 17
     .line 18
@@ -858,7 +858,7 @@
     .line 15
     .line 16
     .line 17
-    invoke-static {p2}, Lcom/meth/music/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/Object;)Landroid/util/CloseGuard;
+    invoke-static {p2}, Lcom/openmusic/app/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/Object;)Landroid/util/CloseGuard;
 
     .line 18
     .line 19
@@ -866,7 +866,7 @@
     move-result-object p1
 
     .line 21
-    invoke-static {p1}, Lcom/meth/music/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Landroid/util/CloseGuard;)V
+    invoke-static {p1}, Lcom/openmusic/app/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Landroid/util/CloseGuard;)V
 
     .line 22
     .line 23

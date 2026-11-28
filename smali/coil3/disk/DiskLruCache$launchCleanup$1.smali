@@ -84,7 +84,7 @@
 
     .line 21
     .line 22
-    check-cast v0, Lcom/meth/music/ui/player/PlayerScrub;
+    check-cast v0, Lcom/openmusic/app/ui/player/PlayerScrub;
 
     .line 23
     .line 24
@@ -109,7 +109,7 @@
 
     .line 33
     .line 34
-    check-cast v0, Lcom/meth/music/ui/player/AutoMixCanvasPair;
+    check-cast v0, Lcom/openmusic/app/ui/player/AutoMixCanvasPair;
 
     .line 35
     .line 36
@@ -134,7 +134,7 @@
 
     .line 45
     .line 46
-    check-cast v0, Lcom/meth/music/ui/player/LyricsCardPainter;
+    check-cast v0, Lcom/openmusic/app/ui/player/LyricsCardPainter;
 
     .line 47
     .line 48
@@ -184,7 +184,7 @@
 
     .line 69
     .line 70
-    check-cast v0, Lcom/meth/music/playback/loopmix/LoopMixSession;
+    check-cast v0, Lcom/openmusic/app/playback/loopmix/LoopMixSession;
 
     .line 71
     .line 72
@@ -208,7 +208,7 @@
 
     .line 80
     .line 81
-    check-cast v0, Lcom/meth/music/BitChordApplication$$ExternalSyntheticLambda6;
+    check-cast v0, Lcom/openmusic/app/BitChordApplication$$ExternalSyntheticLambda6;
 
     .line 82
     .line 83
@@ -256,7 +256,7 @@
 
     .line 102
     .line 103
-    check-cast v0, Lcom/meth/music/data/sources/MonochromeSource;
+    check-cast v0, Lcom/openmusic/app/data/sources/MonochromeSource;
 
     .line 104
     .line 105
@@ -280,7 +280,7 @@
 
     .line 113
     .line 114
-    check-cast v0, Lcom/meth/music/data/model/Song;
+    check-cast v0, Lcom/openmusic/app/data/model/Song;
 
     .line 115
     .line 116
@@ -920,7 +920,7 @@
     .line 15
     .line 16
     .line 17
-    sget-object v0, Lcom/meth/music/ui/player/NowTalk;->shown$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    sget-object v0, Lcom/openmusic/app/ui/player/NowTalk;->shown$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 18
     .line 19
@@ -932,7 +932,7 @@
 
     .line 22
     .line 23
-    sget-object v2, Lcom/meth/music/ui/player/PlayerTalkKt;->BUBBLE_SHAPE:Landroidx/compose/foundation/shape/RoundedCornerShape;
+    sget-object v2, Lcom/openmusic/app/ui/player/PlayerTalkKt;->BUBBLE_SHAPE:Landroidx/compose/foundation/shape/RoundedCornerShape;
 
     .line 24
     .line 25
@@ -944,11 +944,11 @@
     move-result-object v0
 
     .line 29
-    check-cast v0, Lcom/meth/music/ui/player/TalkComment;
+    check-cast v0, Lcom/openmusic/app/ui/player/TalkComment;
 
     .line 30
     .line 31
-    sget-object v2, Lcom/meth/music/ui/player/NowTalk;->active$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    sget-object v2, Lcom/openmusic/app/ui/player/NowTalk;->active$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 32
     .line 33
@@ -979,11 +979,11 @@
 
     .line 46
     .line 47
-    check-cast v0, Lcom/meth/music/ui/player/PlayerScrub;
+    check-cast v0, Lcom/openmusic/app/ui/player/PlayerScrub;
 
     .line 48
     .line 49
-    iget-object v0, v0, Lcom/meth/music/ui/player/PlayerScrub;->pendingSeek$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    iget-object v0, v0, Lcom/openmusic/app/ui/player/PlayerScrub;->pendingSeek$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 50
     .line 51
@@ -1014,11 +1014,11 @@
 
     .line 64
     .line 65
-    check-cast v0, Lcom/meth/music/ui/player/AutoMixCanvasPair;
+    check-cast v0, Lcom/openmusic/app/ui/player/AutoMixCanvasPair;
 
     .line 66
     .line 67
-    iget-object v0, v0, Lcom/meth/music/ui/player/AutoMixCanvasPair;->promoted$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    iget-object v0, v0, Lcom/openmusic/app/ui/player/AutoMixCanvasPair;->promoted$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 68
     .line 69
@@ -1049,11 +1049,11 @@
 
     .line 82
     .line 83
-    check-cast v0, Lcom/meth/music/ui/player/LyricsCardPainter;
+    check-cast v0, Lcom/openmusic/app/ui/player/LyricsCardPainter;
 
     .line 84
     .line 85
-    invoke-virtual {v0, v4, v4}, Lcom/meth/music/ui/player/LyricsCardPainter;->render(Ljava/lang/Long;Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
+    invoke-virtual {v0, v4, v4}, Lcom/openmusic/app/ui/player/LyricsCardPainter;->render(Ljava/lang/Long;Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
 
     .line 86
     .line 87
@@ -1114,11 +1114,11 @@
 
     .line 115
     .line 116
-    check-cast v5, Lcom/meth/music/playback/loopmix/LoopMixSession;
+    check-cast v5, Lcom/openmusic/app/playback/loopmix/LoopMixSession;
 
     .line 117
     .line 118
-    invoke-virtual {v5}, Lcom/meth/music/playback/loopmix/LoopMixSession;->getOutPort()Lcom/meth/music/playback/loopmix/LoopMixPort;
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->getOutPort()Lcom/openmusic/app/playback/loopmix/LoopMixPort;
 
     .line 119
     .line 120
@@ -1126,7 +1126,7 @@
     move-result-object v5
 
     .line 122
-    iget-boolean v6, v5, Lcom/meth/music/playback/loopmix/LoopMixPort;->spliceCaptured:Z
+    iget-boolean v6, v5, Lcom/openmusic/app/playback/loopmix/LoopMixPort;->spliceCaptured:Z
 
     .line 123
     .line 124
@@ -1199,7 +1199,7 @@
 
     .line 155
     .line 156
-    iget-object v15, v5, Lcom/meth/music/playback/loopmix/LoopMixPort;->spliceSong:[F
+    iget-object v15, v5, Lcom/openmusic/app/playback/loopmix/LoopMixPort;->spliceSong:[F
 
     .line 157
     .line 158
@@ -1214,7 +1214,7 @@
     float-to-double v6, v15
 
     .line 163
-    iget-object v15, v5, Lcom/meth/music/playback/loopmix/LoopMixPort;->spliceDeck:[F
+    iget-object v15, v5, Lcom/openmusic/app/playback/loopmix/LoopMixPort;->spliceDeck:[F
 
     .line 164
     .line 165
@@ -1396,7 +1396,7 @@
 
     .line 244
     .line 245
-    check-cast v2, Lcom/meth/music/playback/loopmix/LoopMixSession;
+    check-cast v2, Lcom/openmusic/app/playback/loopmix/LoopMixSession;
 
     .line 246
     .line 247
@@ -1461,7 +1461,7 @@
     mul-double/2addr v9, v11
 
     .line 278
-    iget v2, v2, Lcom/meth/music/playback/loopmix/LoopMixSession;->sampleRate:I
+    iget v2, v2, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->sampleRate:I
 
     .line 279
     .line 280
@@ -1540,11 +1540,11 @@
 
     .line 316
     .line 317
-    check-cast v0, Lcom/meth/music/BitChordApplication$$ExternalSyntheticLambda6;
+    check-cast v0, Lcom/openmusic/app/BitChordApplication$$ExternalSyntheticLambda6;
 
     .line 318
     .line 319
-    invoke-virtual {v0}, Lcom/meth/music/BitChordApplication$$ExternalSyntheticLambda6;->invoke()Ljava/lang/Object;
+    invoke-virtual {v0}, Lcom/openmusic/app/BitChordApplication$$ExternalSyntheticLambda6;->invoke()Ljava/lang/Object;
 
     .line 320
     .line 321
@@ -1593,15 +1593,15 @@
 
     .line 343
     .line 344
-    check-cast v0, Lcom/meth/music/data/sources/MonochromeSource;
+    check-cast v0, Lcom/openmusic/app/data/sources/MonochromeSource;
 
     .line 345
     .line 346
-    sget-object v2, Lcom/meth/music/data/sources/MonochromeSource;->failures:Ljava/util/concurrent/atomic/AtomicLong;
+    sget-object v2, Lcom/openmusic/app/data/sources/MonochromeSource;->failures:Ljava/util/concurrent/atomic/AtomicLong;
 
     .line 347
     .line 348
-    invoke-virtual {v0}, Lcom/meth/music/data/sources/MonochromeSource;->getServer()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/sources/MonochromeSource;->getServer()Ljava/lang/String;
 
     .line 349
     .line 350
@@ -1621,11 +1621,11 @@
     move-result-object v2
 
     .line 358
-    sget-object v3, Lcom/meth/music/data/sources/MonochromeSource;->JSON_HEADERS:Ljava/util/Map;
+    sget-object v3, Lcom/openmusic/app/data/sources/MonochromeSource;->JSON_HEADERS:Ljava/util/Map;
 
     .line 359
     .line 360
-    invoke-static {v2, v3}, Lcom/meth/music/data/sources/MonochromeSource$Companion;->access$rawGet(Ljava/lang/String;Ljava/util/Map;)Lkotlin/Pair;
+    invoke-static {v2, v3}, Lcom/openmusic/app/data/sources/MonochromeSource$Companion;->access$rawGet(Ljava/lang/String;Ljava/util/Map;)Lkotlin/Pair;
 
     .line 361
     .line 362
@@ -1637,11 +1637,11 @@
 
     .line 365
     .line 366
-    new-instance v2, Lcom/meth/music/data/sources/SourceHealth$Unreachable;
+    new-instance v2, Lcom/openmusic/app/data/sources/SourceHealth$Unreachable;
 
     .line 367
     .line 368
-    invoke-virtual {v0}, Lcom/meth/music/data/sources/MonochromeSource;->getHost()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/sources/MonochromeSource;->getHost()Ljava/lang/String;
 
     .line 369
     .line 370
@@ -1661,7 +1661,7 @@
     move-result-object v0
 
     .line 378
-    invoke-direct {v2, v0}, Lcom/meth/music/data/sources/SourceHealth$Unreachable;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v0}, Lcom/openmusic/app/data/sources/SourceHealth$Unreachable;-><init>(Ljava/lang/String;)V
 
     .line 379
     .line 380
@@ -1707,7 +1707,7 @@
 
     .line 400
     .line 401
-    sget-object v3, Lcom/meth/music/data/sources/MonochromeSource;->failures:Ljava/util/concurrent/atomic/AtomicLong;
+    sget-object v3, Lcom/openmusic/app/data/sources/MonochromeSource;->failures:Ljava/util/concurrent/atomic/AtomicLong;
 
     .line 402
     .line 403
@@ -1723,7 +1723,7 @@
 
     .line 408
     .line 409
-    invoke-static {v3}, Lcom/meth/music/data/sources/MonochromeSource$Companion;->tracksIn$app_prodRelease(Ljava/lang/String;)Ljava/util/List;
+    invoke-static {v3}, Lcom/openmusic/app/data/sources/MonochromeSource$Companion;->tracksIn$app_prodRelease(Ljava/lang/String;)Ljava/util/List;
 
     .line 410
     .line 411
@@ -1771,11 +1771,11 @@
 
     .line 432
     .line 433
-    new-instance v2, Lcom/meth/music/data/sources/SourceHealth$Unreachable;
+    new-instance v2, Lcom/openmusic/app/data/sources/SourceHealth$Unreachable;
 
     .line 434
     .line 435
-    invoke-virtual {v0}, Lcom/meth/music/data/sources/MonochromeSource;->getHost()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/sources/MonochromeSource;->getHost()Ljava/lang/String;
 
     .line 436
     .line 437
@@ -1795,7 +1795,7 @@
     move-result-object v0
 
     .line 445
-    invoke-direct {v2, v0}, Lcom/meth/music/data/sources/SourceHealth$Unreachable;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v0}, Lcom/openmusic/app/data/sources/SourceHealth$Unreachable;-><init>(Ljava/lang/String;)V
 
     .line 446
     .line 447
@@ -1804,7 +1804,7 @@
 
     .line 449
     :cond_7
-    invoke-virtual {v0}, Lcom/meth/music/data/sources/MonochromeSource;->getServer()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/sources/MonochromeSource;->getServer()Ljava/lang/String;
 
     .line 450
     .line 451
@@ -1812,12 +1812,12 @@
     move-result-object v0
 
     .line 453
-    invoke-static {v0}, Lcom/meth/music/data/sources/MonochromeSource$Companion;->access$cleared(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/openmusic/app/data/sources/MonochromeSource$Companion;->access$cleared(Ljava/lang/String;)V
 
     .line 454
     .line 455
     .line 456
-    new-instance v2, Lcom/meth/music/data/sources/SourceHealth$Ok;
+    new-instance v2, Lcom/openmusic/app/data/sources/SourceHealth$Ok;
 
     .line 457
     .line 458
@@ -1825,7 +1825,7 @@
 
     .line 459
     .line 460
-    invoke-direct {v2, v0}, Lcom/meth/music/data/sources/SourceHealth$Ok;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v0}, Lcom/openmusic/app/data/sources/SourceHealth$Ok;-><init>(Ljava/lang/String;)V
 
     .line 461
     .line 462
@@ -1834,11 +1834,11 @@
 
     .line 464
     :cond_8
-    new-instance v3, Lcom/meth/music/data/sources/SourceHealth$Unreachable;
+    new-instance v3, Lcom/openmusic/app/data/sources/SourceHealth$Unreachable;
 
     .line 465
     .line 466
-    invoke-virtual {v0}, Lcom/meth/music/data/sources/MonochromeSource;->getHost()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/sources/MonochromeSource;->getHost()Ljava/lang/String;
 
     .line 467
     .line 468
@@ -1890,7 +1890,7 @@
     move-result-object v0
 
     .line 494
-    invoke-direct {v3, v0}, Lcom/meth/music/data/sources/SourceHealth$Unreachable;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v0}, Lcom/openmusic/app/data/sources/SourceHealth$Unreachable;-><init>(Ljava/lang/String;)V
 
     .line 495
     .line 496
@@ -1913,7 +1913,7 @@
     .line 503
     .line 504
     .line 505
-    sget-object v0, Lcom/meth/music/playback/AudioCache;->INSTANCE:Lcom/meth/music/playback/AudioCache;
+    sget-object v0, Lcom/openmusic/app/playback/AudioCache;->INSTANCE:Lcom/openmusic/app/playback/AudioCache;
 
     .line 506
     .line 507
@@ -1921,11 +1921,11 @@
 
     .line 508
     .line 509
-    check-cast v0, Lcom/meth/music/data/model/Song;
+    check-cast v0, Lcom/openmusic/app/data/model/Song;
 
     .line 510
     .line 511
-    iget-object v0, v0, Lcom/meth/music/data/model/Song;->videoId:Ljava/lang/String;
+    iget-object v0, v0, Lcom/openmusic/app/data/model/Song;->videoId:Ljava/lang/String;
 
     .line 512
     .line 513
@@ -1938,7 +1938,7 @@
     .line 516
     .line 517
     .line 518
-    sget-object v2, Lcom/meth/music/playback/AudioCache;->cache:Landroidx/media3/datasource/cache/SimpleCache;
+    sget-object v2, Lcom/openmusic/app/playback/AudioCache;->cache:Landroidx/media3/datasource/cache/SimpleCache;
 
     .line 519
     .line 520
@@ -1962,7 +1962,7 @@
 
     .line 529
     :cond_9
-    invoke-static {v0}, Lcom/meth/music/playback/AudioCache;->keysOf(Ljava/lang/String;)Ljava/util/ArrayList;
+    invoke-static {v0}, Lcom/openmusic/app/playback/AudioCache;->keysOf(Ljava/lang/String;)Ljava/util/ArrayList;
 
     .line 530
     .line 531
@@ -2025,7 +2025,7 @@
 
     .line 556
     .line 557
-    sget-object v4, Lcom/meth/music/playback/AudioCache;->cache:Landroidx/media3/datasource/cache/SimpleCache;
+    sget-object v4, Lcom/openmusic/app/playback/AudioCache;->cache:Landroidx/media3/datasource/cache/SimpleCache;
 
     .line 558
     .line 559

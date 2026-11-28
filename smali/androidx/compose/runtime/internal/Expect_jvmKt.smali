@@ -76,7 +76,7 @@
     return p0
 .end method
 
-.method public static final composableLambdaInstance(Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda7;)Landroidx/compose/runtime/internal/ComposableLambdaImpl;
+.method public static final composableLambdaInstance(Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda7;)Landroidx/compose/runtime/internal/ComposableLambdaImpl;
     .locals 3
 
     .line 1

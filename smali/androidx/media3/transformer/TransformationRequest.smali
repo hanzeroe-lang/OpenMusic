@@ -44,11 +44,11 @@
 
 
 # virtual methods
-.method public final buildUpon()Lcom/meth/music/ui/player/CardLayout;
+.method public final buildUpon()Lcom/openmusic/app/ui/player/CardLayout;
     .locals 3
 
     .line 1
-    new-instance v0, Lcom/meth/music/ui/player/CardLayout;
+    new-instance v0, Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 2
     .line 3
@@ -58,7 +58,7 @@
     const/4 v2, 0x0
 
     .line 5
-    invoke-direct {v0, v1, v2}, Lcom/meth/music/ui/player/CardLayout;-><init>(IB)V
+    invoke-direct {v0, v1, v2}, Lcom/openmusic/app/ui/player/CardLayout;-><init>(IB)V
 
     .line 6
     .line 7
@@ -67,7 +67,7 @@
 
     .line 9
     .line 10
-    iput v1, v0, Lcom/meth/music/ui/player/CardLayout;->width:I
+    iput v1, v0, Lcom/openmusic/app/ui/player/CardLayout;->width:I
 
     .line 11
     .line 12
@@ -75,7 +75,7 @@
 
     .line 13
     .line 14
-    iput-object v1, v0, Lcom/meth/music/ui/player/CardLayout;->base:Ljava/lang/Object;
+    iput-object v1, v0, Lcom/openmusic/app/ui/player/CardLayout;->base:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -83,7 +83,7 @@
 
     .line 17
     .line 18
-    iput-object v1, v0, Lcom/meth/music/ui/player/CardLayout;->rows:Ljava/lang/Object;
+    iput-object v1, v0, Lcom/openmusic/app/ui/player/CardLayout;->rows:Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -91,7 +91,7 @@
 
     .line 21
     .line 22
-    iput v1, v0, Lcom/meth/music/ui/player/CardLayout;->height:I
+    iput v1, v0, Lcom/openmusic/app/ui/player/CardLayout;->height:I
 
     .line 23
     .line 24

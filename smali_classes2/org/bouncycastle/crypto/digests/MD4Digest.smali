@@ -108,7 +108,7 @@
 
     .line 13
     .line 14
-    invoke-static {v0}, Lcom/meth/music/download/Mp4Sidx;->getDefaultProperties(Lorg/bouncycastle/crypto/Digest;)Landroidx/media3/session/MediaNotificationManager$1;
+    invoke-static {v0}, Lcom/openmusic/app/download/Mp4Sidx;->getDefaultProperties(Lorg/bouncycastle/crypto/Digest;)Landroidx/media3/session/MediaNotificationManager$1;
 
     .line 15
     .line 16

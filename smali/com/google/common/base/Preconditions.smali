@@ -2905,7 +2905,7 @@
 
     .line 707
     .line 708
-    invoke-static {v6, v0}, Lcom/meth/music/download/Mp4Sidx;->bytesToXBigEndian(I[B)J
+    invoke-static {v6, v0}, Lcom/openmusic/app/download/Mp4Sidx;->bytesToXBigEndian(I[B)J
 
     .line 709
     .line 710
@@ -2919,7 +2919,7 @@
     int-to-long v10, v13
 
     .line 714
-    invoke-static {v5, v10, v11}, Lcom/meth/music/download/Mp4Sidx;->isIndexValid(IJ)Z
+    invoke-static {v5, v10, v11}, Lcom/openmusic/app/download/Mp4Sidx;->isIndexValid(IJ)Z
 
     .line 715
     .line 716
@@ -2931,7 +2931,7 @@
 
     .line 719
     .line 720
-    invoke-static {v6, v2, v0}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v6, v2, v0}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 721
     .line 722
@@ -2942,7 +2942,7 @@
     add-int/2addr v6, v2
 
     .line 725
-    invoke-static {v6, v2, v0}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v6, v2, v0}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 726
     .line 727
@@ -2953,7 +2953,7 @@
     add-int/2addr v6, v2
 
     .line 730
-    invoke-static {v6, v2, v0}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v6, v2, v0}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 731
     .line 732
@@ -2964,7 +2964,7 @@
     add-int/2addr v6, v2
 
     .line 735
-    invoke-static {v6, v2, v0}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v6, v2, v0}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 736
     .line 737
@@ -2981,7 +2981,7 @@
     sub-int/2addr v2, v6
 
     .line 742
-    invoke-static {v6, v2, v0}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v6, v2, v0}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 743
     .line 744
@@ -2994,7 +2994,7 @@
 
     .line 747
     .line 748
-    invoke-static {v0, v2}, Lcom/meth/music/download/Mp4Sidx;->deserialize([BLjava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v0, v2}, Lcom/openmusic/app/download/Mp4Sidx;->deserialize([BLjava/lang/Class;)Ljava/lang/Object;
 
     .line 749
     .line 750
@@ -3315,7 +3315,7 @@
 
     .line 902
     .line 903
-    invoke-static {v7, v0}, Lcom/meth/music/download/Mp4Sidx;->bytesToXBigEndian(I[B)J
+    invoke-static {v7, v0}, Lcom/openmusic/app/download/Mp4Sidx;->bytesToXBigEndian(I[B)J
 
     .line 904
     .line 905
@@ -3329,7 +3329,7 @@
     int-to-long v11, v9
 
     .line 909
-    invoke-static {v4, v11, v12}, Lcom/meth/music/download/Mp4Sidx;->isIndexValid(IJ)Z
+    invoke-static {v4, v11, v12}, Lcom/openmusic/app/download/Mp4Sidx;->isIndexValid(IJ)Z
 
     .line 910
     .line 911
@@ -3341,7 +3341,7 @@
 
     .line 914
     .line 915
-    invoke-static {v7, v2, v0}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v7, v2, v0}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 916
     .line 917
@@ -3352,7 +3352,7 @@
     add-int/2addr v7, v2
 
     .line 920
-    invoke-static {v7, v2, v0}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v7, v2, v0}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 921
     .line 922
@@ -3363,7 +3363,7 @@
     add-int/2addr v7, v2
 
     .line 925
-    invoke-static {v7, v2, v0}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v7, v2, v0}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 926
     .line 927
@@ -3374,7 +3374,7 @@
     add-int/2addr v7, v2
 
     .line 930
-    invoke-static {v7, v2, v0}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v7, v2, v0}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 931
     .line 932
@@ -3391,7 +3391,7 @@
     sub-int/2addr v2, v7
 
     .line 937
-    invoke-static {v7, v2, v0}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v7, v2, v0}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 938
     .line 939
@@ -3404,7 +3404,7 @@
 
     .line 942
     .line 943
-    invoke-static {v0, v2}, Lcom/meth/music/download/Mp4Sidx;->deserialize([BLjava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v0, v2}, Lcom/openmusic/app/download/Mp4Sidx;->deserialize([BLjava/lang/Class;)Ljava/lang/Object;
 
     .line 944
     .line 945
@@ -6269,7 +6269,7 @@
     throw v0
 .end method
 
-.method public static final getHealth(Lcom/meth/music/data/listentogether/ServerConnectionState;)Lcom/meth/music/data/listentogether/ListenTogether$Health;
+.method public static final getHealth(Lcom/openmusic/app/data/listentogether/ServerConnectionState;)Lcom/openmusic/app/data/listentogether/ListenTogether$Health;
     .locals 1
 
     .line 1
@@ -6282,7 +6282,7 @@
     .line 4
     .line 5
     .line 6
-    sget-object v0, Lcom/meth/music/data/listentogether/ServerConnectionState$Checking;->INSTANCE:Lcom/meth/music/data/listentogether/ServerConnectionState$Checking;
+    sget-object v0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$Checking;->INSTANCE:Lcom/openmusic/app/data/listentogether/ServerConnectionState$Checking;
 
     .line 7
     .line 8
@@ -6298,7 +6298,7 @@
 
     .line 13
     .line 14
-    sget-object p0, Lcom/meth/music/data/listentogether/ListenTogether$Health;->CHECKING:Lcom/meth/music/data/listentogether/ListenTogether$Health;
+    sget-object p0, Lcom/openmusic/app/data/listentogether/ListenTogether$Health;->CHECKING:Lcom/openmusic/app/data/listentogether/ListenTogether$Health;
 
     .line 15
     .line 16
@@ -6306,7 +6306,7 @@
 
     .line 17
     :cond_0
-    instance-of v0, p0, Lcom/meth/music/data/listentogether/ServerConnectionState$DefaultOnline;
+    instance-of v0, p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$DefaultOnline;
 
     .line 18
     .line 19
@@ -6314,7 +6314,7 @@
 
     .line 20
     .line 21
-    instance-of v0, p0, Lcom/meth/music/data/listentogether/ServerConnectionState$CustomOnline;
+    instance-of v0, p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$CustomOnline;
 
     .line 22
     .line 23
@@ -6322,7 +6322,7 @@
 
     .line 24
     .line 25
-    instance-of v0, p0, Lcom/meth/music/data/listentogether/ServerConnectionState$CustomFallback;
+    instance-of v0, p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$CustomFallback;
 
     .line 26
     .line 27
@@ -6334,7 +6334,7 @@
 
     .line 30
     :cond_1
-    sget-object v0, Lcom/meth/music/data/listentogether/ServerConnectionState$Offline;->INSTANCE:Lcom/meth/music/data/listentogether/ServerConnectionState$Offline;
+    sget-object v0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$Offline;->INSTANCE:Lcom/openmusic/app/data/listentogether/ServerConnectionState$Offline;
 
     .line 31
     .line 32
@@ -6350,7 +6350,7 @@
 
     .line 37
     .line 38
-    sget-object p0, Lcom/meth/music/data/listentogether/ListenTogether$Health;->OFFLINE:Lcom/meth/music/data/listentogether/ListenTogether$Health;
+    sget-object p0, Lcom/openmusic/app/data/listentogether/ListenTogether$Health;->OFFLINE:Lcom/openmusic/app/data/listentogether/ListenTogether$Health;
 
     .line 39
     .line 40
@@ -6372,14 +6372,14 @@
     .line 47
     :cond_3
     :goto_0
-    sget-object p0, Lcom/meth/music/data/listentogether/ListenTogether$Health;->ONLINE:Lcom/meth/music/data/listentogether/ListenTogether$Health;
+    sget-object p0, Lcom/openmusic/app/data/listentogether/ListenTogether$Health;->ONLINE:Lcom/openmusic/app/data/listentogether/ListenTogether$Health;
 
     .line 48
     .line 49
     return-object p0
 .end method
 
-.method public static final getLatencyMs(Lcom/meth/music/data/listentogether/ServerConnectionState;)Ljava/lang/Long;
+.method public static final getLatencyMs(Lcom/openmusic/app/data/listentogether/ServerConnectionState;)Ljava/lang/Long;
     .locals 2
 
     .line 1
@@ -6392,7 +6392,7 @@
     .line 4
     .line 5
     .line 6
-    instance-of v0, p0, Lcom/meth/music/data/listentogether/ServerConnectionState$DefaultOnline;
+    instance-of v0, p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$DefaultOnline;
 
     .line 7
     .line 8
@@ -6400,11 +6400,11 @@
 
     .line 9
     .line 10
-    check-cast p0, Lcom/meth/music/data/listentogether/ServerConnectionState$DefaultOnline;
+    check-cast p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$DefaultOnline;
 
     .line 11
     .line 12
-    iget-wide v0, p0, Lcom/meth/music/data/listentogether/ServerConnectionState$DefaultOnline;->latencyMs:J
+    iget-wide v0, p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$DefaultOnline;->latencyMs:J
 
     .line 13
     .line 14
@@ -6420,7 +6420,7 @@
 
     .line 19
     :cond_0
-    instance-of v0, p0, Lcom/meth/music/data/listentogether/ServerConnectionState$CustomOnline;
+    instance-of v0, p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$CustomOnline;
 
     .line 20
     .line 21
@@ -6428,11 +6428,11 @@
 
     .line 22
     .line 23
-    check-cast p0, Lcom/meth/music/data/listentogether/ServerConnectionState$CustomOnline;
+    check-cast p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$CustomOnline;
 
     .line 24
     .line 25
-    iget-wide v0, p0, Lcom/meth/music/data/listentogether/ServerConnectionState$CustomOnline;->latencyMs:J
+    iget-wide v0, p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$CustomOnline;->latencyMs:J
 
     .line 26
     .line 27
@@ -6448,7 +6448,7 @@
 
     .line 32
     :cond_1
-    instance-of v0, p0, Lcom/meth/music/data/listentogether/ServerConnectionState$CustomFallback;
+    instance-of v0, p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$CustomFallback;
 
     .line 33
     .line 34
@@ -6456,11 +6456,11 @@
 
     .line 35
     .line 36
-    check-cast p0, Lcom/meth/music/data/listentogether/ServerConnectionState$CustomFallback;
+    check-cast p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$CustomFallback;
 
     .line 37
     .line 38
-    iget-wide v0, p0, Lcom/meth/music/data/listentogether/ServerConnectionState$CustomFallback;->latencyMs:J
+    iget-wide v0, p0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$CustomFallback;->latencyMs:J
 
     .line 39
     .line 40
@@ -6476,7 +6476,7 @@
 
     .line 45
     :cond_2
-    sget-object v0, Lcom/meth/music/data/listentogether/ServerConnectionState$Checking;->INSTANCE:Lcom/meth/music/data/listentogether/ServerConnectionState$Checking;
+    sget-object v0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$Checking;->INSTANCE:Lcom/openmusic/app/data/listentogether/ServerConnectionState$Checking;
 
     .line 46
     .line 47
@@ -6492,7 +6492,7 @@
 
     .line 52
     .line 53
-    sget-object v0, Lcom/meth/music/data/listentogether/ServerConnectionState$Offline;->INSTANCE:Lcom/meth/music/data/listentogether/ServerConnectionState$Offline;
+    sget-object v0, Lcom/openmusic/app/data/listentogether/ServerConnectionState$Offline;->INSTANCE:Lcom/openmusic/app/data/listentogether/ServerConnectionState$Offline;
 
     .line 54
     .line 55
@@ -6748,7 +6748,7 @@
     return v1
 .end method
 
-.method public static open(Landroid/media/AudioManager;IIIZ)Lcom/meth/music/playback/audio/bitperfect/ExclusiveTransport;
+.method public static open(Landroid/media/AudioManager;IIIZ)Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveTransport;
     .locals 20
 
     .line 1
@@ -6887,7 +6887,7 @@
     .line 60
     .line 61
     :cond_4
-    sget-object v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectPcm;->STANDARD_RATES:Ljava/util/List;
+    sget-object v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectPcm;->STANDARD_RATES:Ljava/util/List;
 
     .line 62
     .line 63
@@ -6896,7 +6896,7 @@
 
     .line 64
     .line 65
-    sget-object v4, Lcom/meth/music/playback/audio/bitperfect/BitPerfectPcm;->INTEGER_BITS:Ljava/util/List;
+    sget-object v4, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectPcm;->INTEGER_BITS:Ljava/util/List;
 
     .line 66
     .line 67
@@ -6920,7 +6920,7 @@
 
     .line 76
     .line 77
-    invoke-static {v4, v0}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectPcm;->rankRates(ILjava/util/List;)Ljava/util/List;
+    invoke-static {v4, v0}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectPcm;->rankRates(ILjava/util/List;)Ljava/util/List;
 
     .line 78
     .line 79
@@ -7207,7 +7207,7 @@
 
     .line 215
     :try_start_0
-    sget-object v3, Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;->INSTANCE:Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;
+    sget-object v3, Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;->INSTANCE:Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;
 
     .line 216
     .line 217
@@ -7273,7 +7273,7 @@
     .line 240
     :goto_7
     :try_start_1
-    invoke-virtual {v3, v9, v5, v15, v6}, Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;->open(IIII)J
+    invoke-virtual {v3, v9, v5, v15, v6}, Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;->open(IIII)J
 
     .line 241
     .line 242
@@ -7301,7 +7301,7 @@
 
     .line 249
     :goto_8
-    new-instance v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;
+    new-instance v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;
 
     .line 250
     .line 251
@@ -7360,11 +7360,11 @@
     .line 274
     .line 275
     :try_start_2
-    sget-object v0, Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;->INSTANCE:Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;
+    sget-object v0, Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;->INSTANCE:Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;
 
     .line 276
     .line 277
-    invoke-virtual {v0, v6, v7}, Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;->device(J)I
+    invoke-virtual {v0, v6, v7}, Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;->device(J)I
 
     .line 278
     .line 279
@@ -7486,15 +7486,15 @@
     .line 327
     .line 328
     :goto_e
-    new-instance v2, Lcom/meth/music/playback/audio/bitperfect/ExclusiveTransport;
+    new-instance v2, Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveTransport;
 
     .line 329
     .line 330
-    sget-object v3, Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;->INSTANCE:Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;
+    sget-object v3, Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;->INSTANCE:Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;
 
     .line 331
     .line 332
-    invoke-virtual {v3, v6, v7}, Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;->bits(J)I
+    invoke-virtual {v3, v6, v7}, Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;->bits(J)I
 
     .line 333
     .line 334
@@ -7522,7 +7522,7 @@
     .line 342
     .line 343
     :try_start_3
-    invoke-direct/range {v0 .. v8}, Lcom/meth/music/playback/audio/bitperfect/ExclusiveTransport;-><init>(Landroid/media/AudioManager;JIIILjava/lang/String;I)V
+    invoke-direct/range {v0 .. v8}, Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveTransport;-><init>(Landroid/media/AudioManager;JIIILjava/lang/String;I)V
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_4
 
@@ -7537,16 +7537,16 @@
 
     .line 348
     :goto_f
-    sget-object v1, Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;->INSTANCE:Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;
+    sget-object v1, Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;->INSTANCE:Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;
 
     .line 349
     .line 350
-    invoke-virtual {v1, v2, v3}, Lcom/meth/music/playback/audio/bitperfect/ExclusiveNative;->close(J)V
+    invoke-virtual {v1, v2, v3}, Lcom/openmusic/app/playback/audio/bitperfect/ExclusiveNative;->close(J)V
 
     .line 351
     .line 352
     .line 353
-    new-instance v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;
+    new-instance v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;
 
     .line 354
     .line 355
@@ -7564,7 +7564,7 @@
 
     .line 362
     :cond_11
-    new-instance v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;
+    new-instance v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;
 
     .line 363
     .line 364
@@ -11056,7 +11056,7 @@
     return-void
 .end method
 
-.method public static postProgress(Landroid/content/Context;Lcom/meth/music/data/model/Song;IILjava/lang/Float;)V
+.method public static postProgress(Landroid/content/Context;Lcom/openmusic/app/data/model/Song;IILjava/lang/Float;)V
     .locals 8
 
     .line 1
@@ -11157,7 +11157,7 @@
 
     .line 44
     .line 45
-    iget-object v4, p1, Lcom/meth/music/data/model/Song;->title:Ljava/lang/String;
+    iget-object v4, p1, Lcom/openmusic/app/data/model/Song;->title:Ljava/lang/String;
 
     .line 46
     .line 47
@@ -11219,7 +11219,7 @@
 
     .line 75
     .line 76
-    iget-object v6, p1, Lcom/meth/music/data/model/Song;->title:Ljava/lang/String;
+    iget-object v6, p1, Lcom/openmusic/app/data/model/Song;->title:Ljava/lang/String;
 
     .line 77
     .line 78
@@ -11272,7 +11272,7 @@
 
     .line 98
     .line 99
-    iget-object v6, p1, Lcom/meth/music/data/model/Song;->title:Ljava/lang/String;
+    iget-object v6, p1, Lcom/openmusic/app/data/model/Song;->title:Ljava/lang/String;
 
     .line 100
     .line 101
@@ -11313,7 +11313,7 @@
 
     .line 116
     :cond_a
-    iget-object v5, p1, Lcom/meth/music/data/model/Song;->artist:Ljava/lang/String;
+    iget-object v5, p1, Lcom/openmusic/app/data/model/Song;->artist:Ljava/lang/String;
 
     .line 117
     .line 118
@@ -11862,7 +11862,7 @@
     .line 25
     .line 26
     .line 27
-    new-instance v7, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda30;
+    new-instance v7, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda30;
 
     .line 28
     .line 29
@@ -11870,7 +11870,7 @@
 
     .line 30
     .line 31
-    invoke-direct {v7, p0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda30;-><init>(I)V
+    invoke-direct {v7, p0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda30;-><init>(I)V
 
     .line 32
     .line 33

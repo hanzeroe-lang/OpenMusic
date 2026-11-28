@@ -133,7 +133,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/meth/music/ui/replay/Fonts;IIILjava/lang/String;)V
+.method public constructor <init>(Lcom/openmusic/app/ui/replay/Fonts;IIILjava/lang/String;)V
     .locals 0
 
     .line 1

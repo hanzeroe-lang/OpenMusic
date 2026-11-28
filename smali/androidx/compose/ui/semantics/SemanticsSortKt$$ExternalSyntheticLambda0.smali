@@ -52,11 +52,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/PlaybackService$castPlayback$2;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService$castPlayback$2;
 
     .line 9
     .line 10
-    invoke-virtual {v0, p1, p2}, Lcom/meth/music/playback/PlaybackService$castPlayback$2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1, p2}, Lcom/openmusic/app/playback/PlaybackService$castPlayback$2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 11
     .line 12
@@ -84,11 +84,11 @@
 
     .line 22
     .line 23
-    check-cast v0, Lcom/meth/music/playback/PlaybackService$castPlayback$2;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService$castPlayback$2;
 
     .line 24
     .line 25
-    invoke-virtual {v0, p1, p2}, Lcom/meth/music/playback/PlaybackService$castPlayback$2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1, p2}, Lcom/openmusic/app/playback/PlaybackService$castPlayback$2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 26
     .line 27

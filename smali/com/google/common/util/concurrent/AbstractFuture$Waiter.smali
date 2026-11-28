@@ -43,7 +43,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lcom/google/common/util/concurrent/AbstractFuture;->ATOMIC_HELPER:Lcom/meth/music/data/smb/SmbAuth;
+    sget-object v0, Lcom/google/common/util/concurrent/AbstractFuture;->ATOMIC_HELPER:Lcom/openmusic/app/data/smb/SmbAuth;
 
     .line 5
     .line 6
@@ -55,7 +55,7 @@
     move-result-object v1
 
     .line 10
-    invoke-virtual {v0, p0, v1}, Lcom/meth/music/data/smb/SmbAuth;->putThread(Lcom/google/common/util/concurrent/AbstractFuture$Waiter;Ljava/lang/Thread;)V
+    invoke-virtual {v0, p0, v1}, Lcom/openmusic/app/data/smb/SmbAuth;->putThread(Lcom/google/common/util/concurrent/AbstractFuture$Waiter;Ljava/lang/Thread;)V
 
     .line 11
     .line 12

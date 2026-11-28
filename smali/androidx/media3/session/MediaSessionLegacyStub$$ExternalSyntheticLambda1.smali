@@ -79,7 +79,7 @@
     .line 17
     .line 18
     .line 19
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 20
     .line 21
@@ -124,7 +124,7 @@
     .line 39
     .line 40
     :goto_0
-    invoke-virtual {v0, v1}, Lcom/meth/music/ui/navigation/AppNavigator;->updateQueue(Landroidx/media3/common/Timeline;)V
+    invoke-virtual {v0, v1}, Lcom/openmusic/app/ui/navigation/AppNavigator;->updateQueue(Landroidx/media3/common/Timeline;)V
 
     .line 41
     .line 42

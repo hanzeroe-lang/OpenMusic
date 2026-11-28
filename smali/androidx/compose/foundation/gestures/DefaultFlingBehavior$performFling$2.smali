@@ -260,11 +260,11 @@
 
     .line 67
     .line 68
-    new-instance v7, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda10;
+    new-instance v7, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda10;
 
     .line 69
     .line 70
-    invoke-direct {v7, v3, v6, v1, v4}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda10;-><init>(Lkotlin/jvm/internal/Ref$FloatRef;Landroidx/compose/foundation/gestures/ScrollScope;Lkotlin/jvm/internal/Ref$FloatRef;Landroidx/compose/foundation/gestures/DefaultFlingBehavior;)V
+    invoke-direct {v7, v3, v6, v1, v4}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda10;-><init>(Lkotlin/jvm/internal/Ref$FloatRef;Landroidx/compose/foundation/gestures/ScrollScope;Lkotlin/jvm/internal/Ref$FloatRef;Landroidx/compose/foundation/gestures/DefaultFlingBehavior;)V
 
     .line 71
     .line 72

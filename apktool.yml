@@ -1,5 +1,5 @@
 version: 2.11.0
-apkFileName: METH-0.0.1.apk
+apkFileName: OpenMusic-0.0.1.apk
 isFrameworkApk: false
 usesFramework:
   ids:

@@ -935,7 +935,7 @@
 
     .line 425
     .line 426
-    new-instance v12, Lcom/meth/music/ui/player/PlayerVolume$drag$1;
+    new-instance v12, Lcom/openmusic/app/ui/player/PlayerVolume$drag$1;
 
     .line 427
     .line 428
@@ -943,7 +943,7 @@
 
     .line 429
     .line 430
-    invoke-direct {v12, v7, v0, v3, v4}, Lcom/meth/music/ui/player/PlayerVolume$drag$1;-><init>(Ljava/lang/Object;FLkotlin/coroutines/Continuation;I)V
+    invoke-direct {v12, v7, v0, v3, v4}, Lcom/openmusic/app/ui/player/PlayerVolume$drag$1;-><init>(Ljava/lang/Object;FLkotlin/coroutines/Continuation;I)V
 
     .line 431
     .line 432
@@ -1720,11 +1720,11 @@
 
     .line 800
     .line 801
-    new-instance v0, Lcom/meth/music/ui/components/DacVolumeHudKt$DacVolumeKeys$lambda$1$0$$inlined$onDispose$1;
+    new-instance v0, Lcom/openmusic/app/ui/components/DacVolumeHudKt$DacVolumeKeys$lambda$1$0$$inlined$onDispose$1;
 
     .line 802
     .line 803
-    invoke-direct {v0, v4, v8, v7, v6}, Lcom/meth/music/ui/components/DacVolumeHudKt$DacVolumeKeys$lambda$1$0$$inlined$onDispose$1;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v4, v8, v7, v6}, Lcom/openmusic/app/ui/components/DacVolumeHudKt$DacVolumeKeys$lambda$1$0$$inlined$onDispose$1;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 804
     .line 805

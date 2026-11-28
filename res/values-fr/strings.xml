@@ -35,7 +35,7 @@
     <string name="activity_watching">Visionnage</string>
     <string name="add_account">Ajouter un compte</string>
     <string name="add_addon">Ajouter une extension</string>
-    <string name="add_addon_detail">"Pointez METH vers un serveur d'extension hébergé ou partagé"</string>
+    <string name="add_addon_detail">"Pointez OpenMusic vers un serveur d'extension hébergé ou partagé"</string>
     <string name="add_module_source">Ajouter une source de module</string>
     <string name="add_to_library">Ajouter à la bibliothèque</string>
     <string name="add_to_playlist">Ajouter à la playlist</string>
@@ -43,7 +43,7 @@
     <string name="addon_blocked_quality">"La qualité audio en %1$s est réglée sur %2$s. Les titres de %3$s ne sont lus qu'en Sans perte : modifiez-la dans Paramètres → Qualité audio pour lire celui-ci."</string>
     <string name="addon_blocked_title">Impossible de lire ce titre</string>
     <string name="addon_blocked_watch">"La musique passe par votre montre, qui limite l'audio en dessous de Sans perte. Les titres de %1$s seront de nouveau lus quand votre téléphone reprendra la musique."</string>
-    <string name="addon_url_description">"Collez l'URL de l'extension — racine ou manifest.json. METH lira ce qu'il peut rechercher et diffuser."</string>
+    <string name="addon_url_description">"Collez l'URL de l'extension — racine ou manifest.json. OpenMusic lira ce qu'il peut rechercher et diffuser."</string>
     <string name="advanced_automix">Automix avancé</string>
     <string name="advanced_automix_subtitle">Mixe comme un DJ : garde les temps calés, place chaque changement sur le temps et coupe entre les morceaux qui ne se mélangent pas. Aucun traitement supplémentaire.</string>
     <string name="after_this_song">Après cette chanson</string>
@@ -62,7 +62,7 @@
     <string name="app_icon">"Icône de l'app"</string>
     <string name="app_icon_default">Par défaut</string>
     <string name="app_language">"Langue de l'application"</string>
-    <string name="app_language_description">Choisissez la langue utilisée par METH.</string>
+    <string name="app_language_description">Choisissez la langue utilisée par OpenMusic.</string>
     <string name="app_name">OpenMusic</string>
     <string name="appearance">Apparence</string>
     <string name="artist">artiste</string>
@@ -89,7 +89,7 @@
     <string name="auto_empty_recents_subtitle">Les chansons que vous écoutez apparaîtront ici</string>
     <string name="auto_empty_recents_title">Aucune chanson récente</string>
     <string name="auto_liked">Chansons aimées</string>
-    <string name="auto_login_subtitle">Ouvrez METH sur votre téléphone pour vous connecter</string>
+    <string name="auto_login_subtitle">Ouvrez OpenMusic sur votre téléphone pour vous connecter</string>
     <string name="auto_login_title">Se connecter à YouTube sur votre téléphone</string>
     <string name="auto_quick_picks">Sélection rapide</string>
     <string name="auto_recents">Récents</string>
@@ -129,15 +129,15 @@
     <string name="bit_perfect_confirm_title">Activer la sortie bit-perfect ?</string>
     <string name="bit_perfect_mode_dap_exclusive">DAC intégré (AAudio exclusif)</string>
     <string name="bit_perfect_mode_dap_exclusive_subtitle">"Pour les lecteurs de musique dotés de leur propre DAC. Ouvre la sortie casque ou ligne en exclusivité à la fréquence de chaque morceau. Tous les appareils n'accordent pas le mode exclusif."</string>
-    <string name="bit_perfect_mode_off_subtitle">"Le son passe par le mixeur d'Android et les effets de METH."</string>
+    <string name="bit_perfect_mode_off_subtitle">"Le son passe par le mixeur d'Android et les effets de OpenMusic."</string>
     <string name="bit_perfect_mode_usb_android">DAC USB</string>
     <string name="bit_perfect_mode_usb_android_subtitle">Android 14 ouvre le DAC à la fréquence et à la profondeur de bits de chaque morceau, sans mixage ni rééchantillonnage.</string>
     <string name="bit_perfect_mode_usb_direct">DAC USB (pilote direct)</string>
-    <string name="bit_perfect_mode_usb_direct_subtitle">"METH pilote lui-même le DAC, sur toute version d'Android, et règle le volume sur le DAC. Demande l'autorisation USB. Le son peut être bien plus fort qu'avec la sortie normale."</string>
+    <string name="bit_perfect_mode_usb_direct_subtitle">"OpenMusic pilote lui-même le DAC, sur toute version d'Android, et règle le volume sur le DAC. Demande l'autorisation USB. Le son peut être bien plus fort qu'avec la sortie normale."</string>
     <string name="bit_perfect_output">Sortie bit-perfect</string>
     <string name="bit_perfect_requires_android_14">Nécessite Android 14 ou version ultérieure</string>
     <string name="bit_perfect_requires_android_8_1">Nécessite Android 8.1 ou version ultérieure</string>
-    <string name="bit_perfect_sheet_warning">"Envoie le morceau au DAC sans modification. L'égaliseur, la normalisation du volume, le fondu enchaîné, Automix, la vitesse de lecture et le volume de METH sont contournés."</string>
+    <string name="bit_perfect_sheet_warning">"Envoie le morceau au DAC sans modification. L'égaliseur, la normalisation du volume, le fondu enchaîné, Automix, la vitesse de lecture et le volume de OpenMusic sont contournés."</string>
     <string name="bit_perfect_status_active">%1$s · %2$s kHz · %3$d bits</string>
     <string name="bit_perfect_status_dac_limited">%1$s · %2$s kHz · %3$d bits · maximum du DAC, converti depuis le format de ce morceau</string>
     <string name="bit_perfect_status_inexact">"%1$s · inexact : cette source n'est pas du PCM sans perte"</string>
@@ -272,7 +272,7 @@
     <string name="couldnt_find">Impossible de trouver %1$s</string>
     <string name="couldnt_load_tracks">Impossible de charger ces titres</string>
     <string name="couldnt_open_link">"Impossible d'ouvrir ce lien"</string>
-    <string name="counted_on_device_with_bitchord">Calculé sur cet appareil avec METH</string>
+    <string name="counted_on_device_with_bitchord">Calculé sur cet appareil avec OpenMusic</string>
     <string name="create_playlist">Créer une playlist</string>
     <string name="crossfade">Fondu enchaîné</string>
     <string name="crossfade_subtitle">Fait fondre une piste dans la suivante</string>
@@ -286,7 +286,7 @@
     <string name="default_error_message">Données incorrectes</string>
     <string name="default_notification_channel_name">En cours de lecture</string>
     <string name="default_popup_window_title">Fenêtre pop-up</string>
-    <string name="default_replay_holder">Auditeur METH</string>
+    <string name="default_replay_holder">Auditeur OpenMusic</string>
     <string name="default_youtube_profile">Profil par défaut de YouTube Music</string>
     <string name="delete">Supprimer</string>
     <string name="delete_download">Supprimer le téléchargement</string>
@@ -308,7 +308,7 @@
     <string name="discord_presence_footer">"La carte se met à jour lorsque la piste, la position ou l'état de lecture change. Elle s'efface à l'arrêt de la lecture."</string>
     <string name="discord_show_audio_quality">Afficher la qualité audio</string>
     <string name="discord_show_audio_quality_subtitle">Caractéristiques Hi-Res, sans perte et Dolby sur la carte de statut</string>
-    <string name="discord_sign_in_footer">"La connexion ouvre la page de connexion de Discord. Rien n'est saisi dans METH."</string>
+    <string name="discord_sign_in_footer">"La connexion ouvre la page de connexion de Discord. Rien n'est saisi dans OpenMusic."</string>
     <string name="discord_token">Jeton Discord</string>
     <string name="discord_token_description">"Collez le jeton de votre compte Discord. Il reste chiffré sur cet appareil et n'est envoyé qu'à Discord."</string>
     <string name="discord_token_rejected">Discord a rejeté ce jeton.</string>
@@ -412,7 +412,7 @@
     <string name="drive_this_phone_subtitle">"L'appareil sous lequel ce téléphone sauvegarde"</string>
     <string name="dropdown_menu">Menu déroulant</string>
     <string name="enable">Activer</string>
-    <string name="enable_high_performance_confirmation">"Activez-le seulement si l'utilisation de la batterie de METH est réglée sur Illimitée. Android peut tout de même limiter le taux de rafraîchissement lorsque l'appareil est chaud ou en manque d'énergie."</string>
+    <string name="enable_high_performance_confirmation">"Activez-le seulement si l'utilisation de la batterie de OpenMusic est réglée sur Illimitée. Android peut tout de même limiter le taux de rafraîchissement lorsque l'appareil est chaud ou en manque d'énergie."</string>
     <string name="enable_high_performance_title">Activer le mode haute performance ?</string>
     <string name="enabled">Activé</string>
     <string name="english">Anglais</string>
@@ -452,7 +452,7 @@
     <string name="equalizer_dynamic">Dynamique</string>
     <string name="equalizer_focused">Ciblé</string>
     <string name="equalizer_focused_footer">Faites glisser vers la gauche pour un son plus chaud et vers la droite pour un son plus brillant ; vers le bas creuse les médiums, vers le haut les met en avant. Le mode Ciblé agit sur des plages plus étroites, modifiant moins le reste du spectre autour.</string>
-    <string name="equalizer_footer">"Moule le son dans METH avant qu'il n'atteigne le système."</string>
+    <string name="equalizer_footer">"Moule le son dans OpenMusic avant qu'il n'atteigne le système."</string>
     <string name="equalizer_manual">Manuel</string>
     <string name="equalizer_preset">Préréglage</string>
     <string name="equalizer_reset">Réinitialiser toutes les bandes</string>
@@ -530,7 +530,7 @@
     <string name="hide_volume_bar_subtitle">Retire le curseur de volume du lecteur principal</string>
     <string name="high">Élevée</string>
     <string name="high_performance_active">%1$d Hz demandés. Android peut le réduire si nécessaire.</string>
-    <string name="high_performance_battery_warning">"Réglez d'abord l'utilisation de la batterie de METH sur Illimitée. Des taux de rafraîchissement plus élevés consomment plus de batterie, de CPU et de GPU, et peuvent faire chauffer votre appareil."</string>
+    <string name="high_performance_battery_warning">"Réglez d'abord l'utilisation de la batterie de OpenMusic sur Illimitée. Des taux de rafraîchissement plus élevés consomment plus de batterie, de CPU et de GPU, et peuvent faire chauffer votre appareil."</string>
     <string name="high_performance_before_enabling">"Avant d'activer"</string>
     <string name="high_performance_mode">Mode haute performance</string>
     <string name="high_performance_subtitle">Utilise toutes les animations et le flou, et demande un taux de rafraîchissement plus élevé</string>
@@ -651,7 +651,7 @@ Voulez-vous changer de serveur de session et rejoindre la session %2$s ?"</strin
     <string name="listen_together_not_now">Pas maintenant</string>
     <string name="listen_together_nothing_playing">"Rien en lecture pour l'instant"</string>
     <string name="listen_together_now_playing">Lecture en cours</string>
-    <string name="listen_together_official_server_dialog_message">"Cette session est hébergée sur le serveur officiel de METH.
+    <string name="listen_together_official_server_dialog_message">"Cette session est hébergée sur le serveur officiel de OpenMusic.
 
 Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="listen_together_official_server_dialog_title">Passer au serveur officiel ?</string>
@@ -673,7 +673,7 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="listen_together_server_online_fallback">En ligne (secours par défaut) · %1$d ms</string>
     <string name="listen_together_server_unknown">Appuyez pour vérifier</string>
     <string name="listen_together_share_link">Partager le lien</string>
-    <string name="listen_together_share_text">Écoutez avec moi sur METH — code de session %1$s</string>
+    <string name="listen_together_share_text">Écoutez avec moi sur OpenMusic — code de session %1$s</string>
     <string name="listen_together_sign_in_footer">"L'écoute commune nécessite un compte, pour que chacun puisse voir qui d'autre participe."</string>
     <string name="listen_together_status_all_offline">Le serveur personnalisé et le serveur par défaut sont tous deux hors ligne</string>
     <string name="listen_together_status_custom_fallback">Serveur personnalisé injoignable · Secours par défaut (%1$d ms)</string>
@@ -721,7 +721,7 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="lyrics_share_gradient">Dégradé</string>
     <string name="lyrics_share_image">Image</string>
     <string name="lyrics_share_saving">Enregistrement…</string>
-    <string name="lyrics_share_show_logo">Afficher le logo METH</string>
+    <string name="lyrics_share_show_logo">Afficher le logo OpenMusic</string>
     <string name="lyrics_share_story">Convertir en story</string>
     <string name="lyrics_share_story_revert">Convertir en carte</string>
     <string name="lyrics_share_title">Partager les paroles</string>
@@ -845,7 +845,7 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="onboarding_next">Suivant</string>
     <string name="onboarding_sign_in_google">Se connecter avec Google</string>
     <string name="onboarding_skip_sign_in">Passer la connexion</string>
-    <string name="onboarding_title">Des millions de titres à écouter sur METH</string>
+    <string name="onboarding_title">Des millions de titres à écouter sur OpenMusic</string>
     <string name="one_hour">1 heure</string>
     <string name="open">Ouvrir</string>
     <string name="open_album">"Ouvrir l'album"</string>
@@ -983,7 +983,7 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="replay_artist_focus">Un artiste</string>
     <string name="replay_artist_start">Tout au long du mois,</string>
     <string name="replay_artist_start_week">Toute la semaine,</string>
-    <string name="replay_empty_description">Écoutez encore un peu et METH transformera votre historique en Replay.</string>
+    <string name="replay_empty_description">Écoutez encore un peu et OpenMusic transformera votre historique en Replay.</string>
     <string name="replay_genre_end">ont façonné votre style.</string>
     <string name="replay_genre_focus">Vos genres</string>
     <string name="replay_genre_start">Ensemble,</string>
@@ -1041,7 +1041,7 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="replay_year_night_owl_detail">Une grande partie de ton écoute avait lieu après 22 h.</string>
     <string name="replay_year_open">Ouvrir ton Replay %1$s</string>
     <string name="replay_year_opener_detail">Revenons sur ce que tu as écouté.</string>
-    <string name="replay_year_opener_end">dans METH</string>
+    <string name="replay_year_opener_end">dans OpenMusic</string>
     <string name="replay_year_opener_start">Ton</string>
     <string name="replay_year_song_start">Et ta chanson de l’année…</string>
     <string name="replay_year_summary_artists">Meilleurs artistes</string>
@@ -1064,7 +1064,7 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="saved">Enregistré</string>
     <string name="saved_bang">Enregistré !</string>
     <string name="saved_on_this_device">Enregistrée sur cet appareil</string>
-    <string name="saved_to_bitchord_folder">Enregistrée dans Musique/Meth</string>
+    <string name="saved_to_bitchord_folder">Enregistrée dans Musique/OpenMusic</string>
     <string name="saved_to_downloads">Enregistrée dans Téléchargements</string>
     <string name="saved_to_youtube_music">Enregistrée sur YouTube Music</string>
     <string name="saved_to_youtube_music_account">Enregistrée sur votre compte YouTube Music</string>
@@ -1175,7 +1175,7 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="smart_version_alignment">Alignement audio intelligent</string>
     <string name="smart_version_alignment_subtitle">"Analyse les formes d'onde pour retrouver le moment de lecture exactement correspondant"</string>
     <string name="smb">SMB</string>
-    <string name="smb_description">Reliez METH à un dossier de musique partagé : un NAS ou un partage Windows via SMB.</string>
+    <string name="smb_description">Reliez OpenMusic à un dossier de musique partagé : un NAS ou un partage Windows via SMB.</string>
     <string name="smb_disconnect">Déconnecter</string>
     <string name="smb_empty">Aucun fichier audio trouvé sur le partage SMB. Vérifiez le serveur dans Sources.</string>
     <string name="smb_folder_hint">Dossier (facultatif)</string>
@@ -1233,10 +1233,10 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="source_setup_required">Appuyez pour terminer la configuration</string>
     <string name="source_skipped_by_quality">Non utilisé sur %1$s · qualité réglée sur %2$s</string>
     <string name="source_unreachable">Inaccessible pour le moment · %1$s</string>
-    <string name="source_unrecognised">"METH n'a pas reconnu ce lien"</string>
+    <string name="source_unrecognised">"OpenMusic n'a pas reconnu ce lien"</string>
     <string name="sources">Sources</string>
     <string name="sources_no_lossless">"Aucune source activée ne peut fournir de l'audio sans perte. Ajoutez un module personnalisé pour lire les fichiers sans perte disponibles sans transcodage."</string>
-    <string name="sources_order_footer">"Si une source n'a pas un titre ou est inaccessible, METH essaie la suivante. Les sources situées au-dessus de YouTube peuvent remplacer son enregistrement lorsqu'elles renvoient une meilleure version."</string>
+    <string name="sources_order_footer">"Si une source n'a pas un titre ou est inaccessible, OpenMusic essaie la suivante. Les sources situées au-dessus de YouTube peuvent remplacer son enregistrement lorsqu'elles renvoient une meilleure version."</string>
     <string name="sources_order_header">Sources, testées dans cet ordre</string>
     <string name="sources_quality_capped">Cette connexion est réglée en dessous de la qualité Élevée, les flux sont donc transcodés pour respecter cette limite. Les téléchargements ne sont pas concernés.</string>
     <string name="sources_subtitle">"D'où vient l'audio et l'ordre utilisé"</string>
@@ -1317,7 +1317,7 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="synced_lyrics_subtitle">Met en surbrillance les mots au fil de la chanson</string>
     <string name="system">Système</string>
     <string name="system_equalizer">Égaliseur système</string>
-    <string name="system_equalizer_footer">"S'applique après celui de METH, sur toute la session audio. Activer les deux applique les deux réglages."</string>
+    <string name="system_equalizer_footer">"S'applique après celui de OpenMusic, sur toute la session audio. Activer les deux applique les deux réglages."</string>
     <string name="system_equalizer_subtitle">Le panneau propre à votre appareil</string>
     <string name="tab">Onglet</string>
     <string name="tap_share_for_picture">Appuyez sur Partager pour créer une image</string>
@@ -1356,10 +1356,10 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="unpin">Désépingler</string>
     <string name="unsubscribe">Se désabonner</string>
     <string name="update_available">Mise à jour disponible : v%1$s</string>
-    <string name="update_available_body">METH %1$s est disponible au téléchargement.</string>
-    <string name="update_downloading_body">Téléchargement de METH %1$s…</string>
-    <string name="update_failed_body">Impossible de télécharger METH %1$s.</string>
-    <string name="update_ready_body">METH %1$s est prêt à être installé.</string>
+    <string name="update_available_body">OpenMusic %1$s est disponible au téléchargement.</string>
+    <string name="update_downloading_body">Téléchargement de OpenMusic %1$s…</string>
+    <string name="update_failed_body">Impossible de télécharger OpenMusic %1$s.</string>
+    <string name="update_ready_body">OpenMusic %1$s est prêt à être installé.</string>
     <string name="upgrade_length_slack">Tolérance de durée</string>
     <string name="upgrade_length_slack_footer">Une tolérance plus large accepte plus de correspondances ; une tolérance plus faible est plus stricte. La valeur par défaut est de 5 secondes.</string>
     <string name="upgrade_length_slack_subtitle">Écart de durée maximal autorisé pour un flux de remplacement</string>
@@ -1370,7 +1370,7 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="upload_notification_title">Envoi en cours</string>
     <string name="upload_to_webdav">Envoyer vers WebDAV</string>
     <string name="usb_allow_fixed_volume">Autoriser les DAC sans contrôle du volume</string>
-    <string name="usb_allow_fixed_volume_confirm_message">"METH ne peut pas régler le volume de ce type de DAC : il joue donc à pleine échelle et seul son propre bouton, s'il en a un, contrôle le niveau. Cela peut être dangereusement fort avec un casque sensible."</string>
+    <string name="usb_allow_fixed_volume_confirm_message">"OpenMusic ne peut pas régler le volume de ce type de DAC : il joue donc à pleine échelle et seul son propre bouton, s'il en a un, contrôle le niveau. Cela peut être dangereusement fort avec un casque sensible."</string>
     <string name="usb_allow_fixed_volume_confirm_title">Lire à pleine échelle ?</string>
     <string name="usb_allow_fixed_volume_subtitle">Sinon, ce DAC passe par la sortie normale</string>
     <string name="use_all_audio_folders">Utiliser tous les dossiers audio</string>
@@ -1397,15 +1397,15 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="wear_os_install">Installer</string>
     <string name="wear_os_install_title">Installer sur votre montre</string>
     <string name="wear_os_installed">Installé. Vous pouvez désactiver à nouveau le débogage sans fil.</string>
-    <string name="wear_os_installing">Installation de METH sur votre montre…</string>
+    <string name="wear_os_installing">Installation de OpenMusic sur votre montre…</string>
     <string name="wear_os_looking">Recherche de montres…</string>
     <string name="wear_os_no_watch">Aucune montre connectée</string>
     <string name="wear_os_no_watch_subtitle">"Associez d'abord une montre Wear OS à ce téléphone dans son application compagnon."</string>
-    <string name="wear_os_not_installed">"METH n'est pas sur cette montre"</string>
+    <string name="wear_os_not_installed">"OpenMusic n'est pas sur cette montre"</string>
     <string name="wear_os_page_title">Wear OS</string>
     <string name="wear_os_pairing">Association…</string>
     <string name="wear_os_searching">Recherche de votre montre sur le Wi-Fi…</string>
-    <string name="wear_os_section">METH pour Wear OS</string>
+    <string name="wear_os_section">OpenMusic pour Wear OS</string>
     <string name="wear_os_send_failed">"Impossible d'envoyer la mise à jour (%1$s)"</string>
     <string name="wear_os_sending">Envoi vers votre montre…</string>
     <string name="wear_os_sent">Envoyé — terminez sur votre montre si elle le demande</string>
@@ -1426,7 +1426,7 @@ Voulez-vous revenir au serveur officiel et rejoindre la session %1$s ?"</string>
     <string name="webdav_apply_to_all">Appliquer à tous</string>
     <string name="webdav_conflict_message">"L'écraser, ou garder les deux copies ?"</string>
     <string name="webdav_conflict_title">« %1$s » est déjà sur le serveur</string>
-    <string name="webdav_description">"Reliez METH à un dossier de musique WebDAV : votre dossier Musique Nextcloud ou n'importe quel serveur compatible WebDAV."</string>
+    <string name="webdav_description">"Reliez OpenMusic à un dossier de musique WebDAV : votre dossier Musique Nextcloud ou n'importe quel serveur compatible WebDAV."</string>
     <string name="webdav_disconnect">Déconnecter</string>
     <string name="webdav_empty">"Aucun fichier audio trouvé sur le serveur WebDAV. Vérifiez l'URL dans les Paramètres."</string>
     <string name="webdav_keep_both">Garder les deux</string>

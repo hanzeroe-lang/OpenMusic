@@ -1,5 +1,5 @@
 .class public final Lcom/google/common/util/concurrent/AbstractFuture$SafeAtomicHelper;
-.super Lcom/meth/music/data/smb/SmbAuth;
+.super Lcom/openmusic/app/data/smb/SmbAuth;
 .source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
 
 
@@ -23,7 +23,7 @@
     const/4 v0, 0x6
 
     .line 2
-    invoke-direct {p0, v0}, Lcom/meth/music/data/smb/SmbAuth;-><init>(I)V
+    invoke-direct {p0, v0}, Lcom/openmusic/app/data/smb/SmbAuth;-><init>(I)V
 
     .line 3
     .line 4

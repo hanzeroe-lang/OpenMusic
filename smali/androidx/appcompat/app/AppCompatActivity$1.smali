@@ -42,7 +42,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/meth/music/MainActivity;)V
+.method public constructor <init>(Lcom/openmusic/app/MainActivity;)V
     .locals 1
 
     const/4 v0, 0x0
@@ -346,7 +346,7 @@
 
     .line 140
     .line 141
-    check-cast v1, Lcom/meth/music/MainActivity;
+    check-cast v1, Lcom/openmusic/app/MainActivity;
 
     .line 142
     .line 143

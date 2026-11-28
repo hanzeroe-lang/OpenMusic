@@ -28,7 +28,7 @@
 
 .field public final handler:Landroid/os/Handler;
 
-.field public final onContentCaptureSession:Lcom/meth/music/ui/MainViewModel$navigator$2;
+.field public final onContentCaptureSession:Lcom/openmusic/app/ui/MainViewModel$navigator$2;
 
 .field public final previousSemanticsNodes:Landroidx/collection/MutableIntObjectMap;
 
@@ -40,7 +40,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/compose/ui/platform/AndroidComposeView;Lcom/meth/music/ui/MainViewModel$navigator$2;)V
+.method public constructor <init>(Landroidx/compose/ui/platform/AndroidComposeView;Lcom/openmusic/app/ui/MainViewModel$navigator$2;)V
     .locals 2
 
     .line 1
@@ -53,7 +53,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Landroidx/compose/ui/contentcapture/AndroidContentCaptureManager;->onContentCaptureSession:Lcom/meth/music/ui/MainViewModel$navigator$2;
+    iput-object p2, p0, Landroidx/compose/ui/contentcapture/AndroidContentCaptureManager;->onContentCaptureSession:Lcom/openmusic/app/ui/MainViewModel$navigator$2;
 
     .line 7
     .line 8
@@ -1936,11 +1936,11 @@
     .locals 1
 
     .line 1
-    iget-object p1, p0, Landroidx/compose/ui/contentcapture/AndroidContentCaptureManager;->onContentCaptureSession:Lcom/meth/music/ui/MainViewModel$navigator$2;
+    iget-object p1, p0, Landroidx/compose/ui/contentcapture/AndroidContentCaptureManager;->onContentCaptureSession:Lcom/openmusic/app/ui/MainViewModel$navigator$2;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Lcom/meth/music/ui/MainViewModel$navigator$2;->invoke()Ljava/lang/Object;
+    invoke-virtual {p1}, Lcom/openmusic/app/ui/MainViewModel$navigator$2;->invoke()Ljava/lang/Object;
 
     .line 4
     .line 5

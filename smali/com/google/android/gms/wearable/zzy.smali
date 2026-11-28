@@ -56,7 +56,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/meth/music/wear/WearCommandService;
+    invoke-virtual {v0, v1}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/openmusic/app/wear/WearCommandService;
 
     .line 11
     .line 12
@@ -73,7 +73,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {v0, v1}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/meth/music/wear/WearCommandService;
+    invoke-virtual {v0, v1}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/openmusic/app/wear/WearCommandService;
 
     .line 19
     .line 20
@@ -90,7 +90,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {v0, v1}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/meth/music/wear/WearCommandService;
+    invoke-virtual {v0, v1}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/openmusic/app/wear/WearCommandService;
 
     .line 27
     .line 28
@@ -107,7 +107,7 @@
 
     .line 33
     .line 34
-    invoke-virtual {v0, v1}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/meth/music/wear/WearCommandService;
+    invoke-virtual {v0, v1}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/openmusic/app/wear/WearCommandService;
 
     .line 35
     .line 36
@@ -124,7 +124,7 @@
 
     .line 41
     .line 42
-    invoke-virtual {v0, v1}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/meth/music/wear/WearCommandService;
+    invoke-virtual {v0, v1}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/openmusic/app/wear/WearCommandService;
 
     .line 43
     .line 44

@@ -95,7 +95,7 @@
     return-void
 .end method
 
-.method public static parseInternal(Ljava/lang/String;)Lcom/meth/music/ui/player/Camelot;
+.method public static parseInternal(Ljava/lang/String;)Lcom/openmusic/app/ui/player/Camelot;
     .locals 19
 
     .line 1
@@ -528,14 +528,14 @@
 
     .line 204
     :cond_b
-    new-instance v0, Lcom/meth/music/ui/player/Camelot;
+    new-instance v0, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 205
     .line 206
     const/4 v1, 0x6
 
     .line 207
-    invoke-direct {v0, v6, v7, v2, v1}, Lcom/meth/music/ui/player/Camelot;-><init>(JLjava/lang/Object;I)V
+    invoke-direct {v0, v6, v7, v2, v1}, Lcom/openmusic/app/ui/player/Camelot;-><init>(JLjava/lang/Object;I)V
 
     .line 208
     .line 209

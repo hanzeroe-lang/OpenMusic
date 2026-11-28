@@ -160,7 +160,7 @@
     move-result-object p2
 
     .line 53
-    invoke-static {p2}, Lcom/meth/music/data/smb/SmbAuth;->concat([[B)[B
+    invoke-static {p2}, Lcom/openmusic/app/data/smb/SmbAuth;->concat([[B)[B
 
     .line 54
     .line 55
@@ -426,7 +426,7 @@
     move-result-object p1
 
     .line 70
-    invoke-static {p1}, Lcom/meth/music/data/smb/SmbAuth;->concat([[B)[B
+    invoke-static {p1}, Lcom/openmusic/app/data/smb/SmbAuth;->concat([[B)[B
 
     .line 71
     .line 72
@@ -454,7 +454,7 @@
     move-result-object p1
 
     .line 84
-    invoke-static {p1}, Lcom/meth/music/data/smb/SmbAuth;->concat([[B)[B
+    invoke-static {p1}, Lcom/openmusic/app/data/smb/SmbAuth;->concat([[B)[B
 
     .line 85
     .line 86

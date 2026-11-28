@@ -349,14 +349,14 @@
 
     .line 114
     .line 115
-    new-instance v15, Lcom/meth/music/data/YtMusicRepository$rate$2;
+    new-instance v15, Lcom/openmusic/app/data/YtMusicRepository$rate$2;
 
     .line 116
     .line 117
     const/4 v7, 0x4
 
     .line 118
-    invoke-direct {v15, v1, v12, v5, v7}, Lcom/meth/music/data/YtMusicRepository$rate$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v15, v1, v12, v5, v7}, Lcom/openmusic/app/data/YtMusicRepository$rate$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 119
     .line 120
@@ -381,7 +381,7 @@
 
     .line 130
     .line 131
-    invoke-virtual {v13, v12, v14, v15, v2}, Lcom/caverock/androidsvg/SVG;->runCached(Landroidx/compose/ui/text/font/Font;Lcom/google/android/gms/wearable/internal/zzke;Lcom/meth/music/data/YtMusicRepository$rate$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {v13, v12, v14, v15, v2}, Lcom/caverock/androidsvg/SVG;->runCached(Landroidx/compose/ui/text/font/Font;Lcom/google/android/gms/wearable/internal/zzke;Lcom/openmusic/app/data/YtMusicRepository$rate$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 132
     .line 133

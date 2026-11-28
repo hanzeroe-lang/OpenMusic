@@ -288,14 +288,14 @@
     .line 89
     .line 90
     :goto_2
-    new-instance v9, Lcom/meth/music/data/stats/Backup$writeTo$2;
+    new-instance v9, Lcom/openmusic/app/data/stats/Backup$writeTo$2;
 
     .line 91
     .line 92
     const/4 p1, 0x5
 
     .line 93
-    invoke-direct {v9, p0, v0, p1}, Lcom/meth/music/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v9, p0, v0, p1}, Lcom/openmusic/app/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 94
     .line 95

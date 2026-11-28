@@ -53,7 +53,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->workTagDao()Lcom/meth/music/ui/replay/Fonts;
+    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->workTagDao()Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 6
     .line 7
@@ -65,7 +65,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {v1, v2}, Lcom/meth/music/ui/replay/Fonts;->getTagsForWorkSpecId(Ljava/lang/String;)Ljava/util/ArrayList;
+    invoke-virtual {v1, v2}, Lcom/openmusic/app/ui/replay/Fonts;->getTagsForWorkSpecId(Ljava/lang/String;)Ljava/util/ArrayList;
 
     .line 12
     .line 13

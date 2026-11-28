@@ -100,11 +100,11 @@
 
     .line 29
     .line 30
-    check-cast v0, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda4;
+    check-cast v0, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda4;
 
     .line 31
     .line 32
-    invoke-virtual {v0, p1}, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda4;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda4;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 33
     .line 34
@@ -132,11 +132,11 @@
 
     .line 44
     .line 45
-    check-cast v0, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda9;
+    check-cast v0, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda9;
 
     .line 46
     .line 47
-    invoke-virtual {v0, p1}, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda9;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda9;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 48
     .line 49
@@ -164,11 +164,11 @@
 
     .line 59
     .line 60
-    check-cast v0, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda9;
+    check-cast v0, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda9;
 
     .line 61
     .line 62
-    invoke-virtual {v0, p1}, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda9;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda9;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 63
     .line 64
@@ -196,11 +196,11 @@
 
     .line 74
     .line 75
-    check-cast v0, Lcom/meth/music/playback/QualityUpgrade$$ExternalSyntheticLambda2;
+    check-cast v0, Lcom/openmusic/app/playback/QualityUpgrade$$ExternalSyntheticLambda2;
 
     .line 76
     .line 77
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/QualityUpgrade$$ExternalSyntheticLambda2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/QualityUpgrade$$ExternalSyntheticLambda2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 78
     .line 79
@@ -228,11 +228,11 @@
 
     .line 89
     .line 90
-    check-cast v0, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda5;
+    check-cast v0, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda5;
 
     .line 91
     .line 92
-    invoke-virtual {v0, p1}, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda5;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda5;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 93
     .line 94
@@ -260,11 +260,11 @@
 
     .line 104
     .line 105
-    check-cast v0, Lcom/meth/music/ui/HomeDisk$$ExternalSyntheticLambda0;
+    check-cast v0, Lcom/openmusic/app/ui/HomeDisk$$ExternalSyntheticLambda0;
 
     .line 106
     .line 107
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/HomeDisk$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/HomeDisk$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 108
     .line 109

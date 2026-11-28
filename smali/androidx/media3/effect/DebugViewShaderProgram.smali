@@ -544,7 +544,7 @@
     return-void
 .end method
 
-.method public final setOutputListener(Lcom/meth/music/ui/replay/Fonts;)V
+.method public final setOutputListener(Lcom/openmusic/app/ui/replay/Fonts;)V
     .locals 0
 
     .line 1

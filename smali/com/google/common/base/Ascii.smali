@@ -251,7 +251,7 @@
 
     .line 111
     .line 112
-    new-instance p2, Lcom/meth/music/data/innertube/Innertube$$ExternalSyntheticLambda3;
+    new-instance p2, Lcom/openmusic/app/data/innertube/Innertube$$ExternalSyntheticLambda3;
 
     .line 113
     .line 114
@@ -259,7 +259,7 @@
 
     .line 115
     .line 116
-    invoke-direct {p2, p1, p3}, Lcom/meth/music/data/innertube/Innertube$$ExternalSyntheticLambda3;-><init>(Ljava/util/List;I)V
+    invoke-direct {p2, p1, p3}, Lcom/openmusic/app/data/innertube/Innertube$$ExternalSyntheticLambda3;-><init>(Ljava/util/List;I)V
 
     .line 117
     .line 118
@@ -1353,7 +1353,7 @@
     move-result-object v1
 
     .line 30
-    check-cast v1, Lcom/meth/music/data/model/Provider;
+    check-cast v1, Lcom/openmusic/app/data/model/Provider;
 
     .line 31
     .line 32
@@ -1688,7 +1688,7 @@
     move-result-object v3
 
     .line 187
-    check-cast v3, Lcom/meth/music/data/model/HomeShelf;
+    check-cast v3, Lcom/openmusic/app/data/model/HomeShelf;
 
     .line 188
     .line 189
@@ -1729,7 +1729,7 @@
     throw p0
 .end method
 
-.method public static probeDirectSupport(Landroid/media/AudioManager;II)Lcom/meth/music/playback/audio/DirectAudioProbe$DirectSupport;
+.method public static probeDirectSupport(Landroid/media/AudioManager;II)Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectSupport;
     .locals 2
 
     .line 1
@@ -1745,7 +1745,7 @@
 
     .line 6
     .line 7
-    sget-object p0, Lcom/meth/music/playback/audio/DirectAudioProbe$DirectSupport;->NONE:Lcom/meth/music/playback/audio/DirectAudioProbe$DirectSupport;
+    sget-object p0, Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectSupport;->NONE:Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectSupport;
 
     .line 8
     .line 9
@@ -1754,7 +1754,7 @@
     .line 10
     :cond_0
     :try_start_0
-    invoke-static {p0, p1, p2}, Lcom/google/common/base/Ascii;->probeDirectSupportApi33(Landroid/media/AudioManager;II)Lcom/meth/music/playback/audio/DirectAudioProbe$DirectSupport;
+    invoke-static {p0, p1, p2}, Lcom/google/common/base/Ascii;->probeDirectSupportApi33(Landroid/media/AudioManager;II)Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectSupport;
 
     .line 11
     .line 12
@@ -1768,18 +1768,18 @@
 
     .line 15
     :catchall_0
-    sget-object p0, Lcom/meth/music/playback/audio/DirectAudioProbe$DirectSupport;->NONE:Lcom/meth/music/playback/audio/DirectAudioProbe$DirectSupport;
+    sget-object p0, Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectSupport;->NONE:Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectSupport;
 
     .line 16
     .line 17
-    sget-object p0, Lcom/meth/music/playback/audio/DirectAudioProbe$DirectSupport;->NONE:Lcom/meth/music/playback/audio/DirectAudioProbe$DirectSupport;
+    sget-object p0, Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectSupport;->NONE:Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectSupport;
 
     .line 18
     .line 19
     return-object p0
 .end method
 
-.method public static probeDirectSupportApi33(Landroid/media/AudioManager;II)Lcom/meth/music/playback/audio/DirectAudioProbe$DirectSupport;
+.method public static probeDirectSupportApi33(Landroid/media/AudioManager;II)Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectSupport;
     .locals 19
 
     .line 1
@@ -1917,7 +1917,7 @@
     move-result-object v7
 
     .line 65
-    new-instance v8, Lcom/meth/music/playback/audio/DirectAudioProbe$DirectProfileInfo;
+    new-instance v8, Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectProfileInfo;
 
     .line 66
     .line 67
@@ -1929,7 +1929,7 @@
     move-result v9
 
     .line 71
-    invoke-static {v7}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/AudioProfile;)[I
+    invoke-static {v7}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/AudioProfile;)[I
 
     .line 72
     .line 73
@@ -1979,7 +1979,7 @@
     move-result-object v7
 
     .line 97
-    invoke-direct {v8, v9, v10, v7}, Lcom/meth/music/playback/audio/DirectAudioProbe$DirectProfileInfo;-><init>(ILjava/util/List;Ljava/util/List;)V
+    invoke-direct {v8, v9, v10, v7}, Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectProfileInfo;-><init>(ILjava/util/List;Ljava/util/List;)V
 
     .line 98
     .line 99
@@ -2466,11 +2466,11 @@
     move-result-object v13
 
     .line 327
-    new-instance v6, Lcom/meth/music/playback/audio/DirectAudioProbe$DirectSupport;
+    new-instance v6, Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectSupport;
 
     .line 328
     .line 329
-    invoke-direct/range {v6 .. v13}, Lcom/meth/music/playback/audio/DirectAudioProbe$DirectSupport;-><init>(ZZZZZLjava/util/List;Ljava/lang/String;)V
+    invoke-direct/range {v6 .. v13}, Lcom/openmusic/app/playback/audio/DirectAudioProbe$DirectSupport;-><init>(ZZZZZLjava/util/List;Ljava/lang/String;)V
 
     .line 330
     .line 331
@@ -2530,7 +2530,7 @@
 
     .line 26
     .line 27
-    new-instance v0, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda9;
+    new-instance v0, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda9;
 
     .line 28
     .line 29
@@ -2538,7 +2538,7 @@
 
     .line 30
     .line 31
-    invoke-direct {v0, p1, p5, v1}, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda9;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, p5, v1}, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda9;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 32
     .line 33
@@ -2906,13 +2906,13 @@
     .line 24
     :cond_3
     :goto_1
-    new-instance v1, Lcom/meth/music/widget/MediaWidgetPill$renderAsync$1;
+    new-instance v1, Lcom/openmusic/app/widget/MediaWidgetPill$renderAsync$1;
 
     const/16 v6, 0x14
 
     move-object v2, p0
 
-    invoke-direct/range {v1 .. v6}, Lcom/meth/music/widget/MediaWidgetPill$renderAsync$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v1 .. v6}, Lcom/openmusic/app/widget/MediaWidgetPill$renderAsync$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 25
     invoke-virtual {p2, v1}, Landroidx/compose/runtime/ComposerImpl;->updateRememberedValue(Ljava/lang/Object;)V

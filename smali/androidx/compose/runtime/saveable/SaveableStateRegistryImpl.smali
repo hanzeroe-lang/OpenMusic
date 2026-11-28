@@ -1216,14 +1216,14 @@
     .line 48
     .line 49
     .line 50
-    new-instance v1, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v1, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 51
     .line 52
     const/4 v2, 0x3
 
     .line 53
-    invoke-direct {v1, v2, v0, p1, p2}, Lcom/meth/music/ui/replay/Fonts;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1, p2}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 54
     .line 55

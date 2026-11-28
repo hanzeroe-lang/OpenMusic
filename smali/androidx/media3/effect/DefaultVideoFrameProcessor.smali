@@ -310,16 +310,16 @@
 
     .line 31
     .line 32
-    new-instance v2, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v2, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 33
     .line 34
-    invoke-direct {v2, p0, p2, v1, p3}, Lcom/meth/music/ui/replay/Fonts;-><init>(Landroidx/media3/common/GlObjectsProvider;Landroidx/media3/effect/GlShaderProgram;Landroidx/media3/effect/GlShaderProgram;Landroidx/media3/effect/VideoFrameProcessingTaskExecutor;)V
+    invoke-direct {v2, p0, p2, v1, p3}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(Landroidx/media3/common/GlObjectsProvider;Landroidx/media3/effect/GlShaderProgram;Landroidx/media3/effect/GlShaderProgram;Landroidx/media3/effect/VideoFrameProcessingTaskExecutor;)V
 
     .line 35
     .line 36
     .line 37
-    invoke-interface {p2, v2}, Landroidx/media3/effect/GlShaderProgram;->setOutputListener(Lcom/meth/music/ui/replay/Fonts;)V
+    invoke-interface {p2, v2}, Landroidx/media3/effect/GlShaderProgram;->setOutputListener(Lcom/openmusic/app/ui/replay/Fonts;)V
 
     .line 38
     .line 39

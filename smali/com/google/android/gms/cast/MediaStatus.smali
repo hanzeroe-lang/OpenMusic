@@ -2744,7 +2744,7 @@
     move-result-object v3
 
     .line 600
-    invoke-static {v3}, Lcom/meth/music/download/Mp4Sidx;->mediaRepeatModeFromString(Ljava/lang/String;)Ljava/lang/Integer;
+    invoke-static {v3}, Lcom/openmusic/app/download/Mp4Sidx;->mediaRepeatModeFromString(Ljava/lang/String;)Ljava/lang/Integer;
 
     .line 601
     .line 602
@@ -4570,7 +4570,7 @@
     move-result-object v4
 
     .line 1443
-    invoke-static {v4}, Lcom/meth/music/download/Mp4Sidx;->mediaRepeatModeFromString(Ljava/lang/String;)Ljava/lang/Integer;
+    invoke-static {v4}, Lcom/openmusic/app/download/Mp4Sidx;->mediaRepeatModeFromString(Ljava/lang/String;)Ljava/lang/Integer;
 
     .line 1444
     .line 1445

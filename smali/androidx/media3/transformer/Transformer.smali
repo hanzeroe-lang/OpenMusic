@@ -380,7 +380,7 @@
 
     .line 31
     .line 32
-    invoke-static {v0}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/MediaMetricsManager;)Landroid/media/metrics/EditingSession;
+    invoke-static {v0}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/MediaMetricsManager;)Landroid/media/metrics/EditingSession;
 
     .line 33
     .line 34
@@ -401,7 +401,7 @@
 
     .line 41
     .line 42
-    invoke-static {v0}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingSession;)Landroid/media/metrics/LogSessionId;
+    invoke-static {v0}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingSession;)Landroid/media/metrics/LogSessionId;
 
     .line 43
     .line 44

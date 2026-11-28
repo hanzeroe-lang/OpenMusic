@@ -166,14 +166,14 @@
     move-result-object p1
 
     .line 31
-    new-instance v1, Lcom/meth/music/data/backup/DriveAuthKt$await$2$1;
+    new-instance v1, Lcom/openmusic/app/data/backup/DriveAuthKt$await$2$1;
 
     .line 32
     .line 33
     const/4 v2, 0x2
 
     .line 34
-    invoke-direct {v1, p1, v2}, Lcom/meth/music/data/backup/DriveAuthKt$await$2$1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p1, v2}, Lcom/openmusic/app/data/backup/DriveAuthKt$await$2$1;-><init>(Ljava/lang/Object;I)V
 
     .line 35
     .line 36

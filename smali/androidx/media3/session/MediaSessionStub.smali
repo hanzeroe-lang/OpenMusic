@@ -1158,11 +1158,11 @@
     move-result-object p1
 
     .line 26
-    new-instance v2, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda8;
+    new-instance v2, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda8;
 
     .line 27
     .line 28
-    invoke-direct {v2, p0, p1, p3, p2}, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda8;-><init>(Landroidx/media3/session/MediaSessionStub;Landroid/os/IBinder;Landroidx/media3/session/MediaSessionStub$PlayerCommandTask;I)V
+    invoke-direct {v2, p0, p1, p3, p2}, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda8;-><init>(Landroidx/media3/session/MediaSessionStub;Landroid/os/IBinder;Landroidx/media3/session/MediaSessionStub$PlayerCommandTask;I)V
 
     .line 29
     .line 30
@@ -1853,7 +1853,7 @@
     move-result-object v4
 
     .line 37
-    new-instance v0, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda8;
+    new-instance v0, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda8;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -1869,7 +1869,7 @@
 
     .line 42
     :try_start_2
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda8;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda8;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 43
     .line 44
@@ -2376,11 +2376,11 @@
 
     .line 11
     :cond_3
-    new-instance v1, Lcom/meth/music/playback/AudioCache$$ExternalSyntheticLambda2;
+    new-instance v1, Lcom/openmusic/app/playback/AudioCache$$ExternalSyntheticLambda2;
 
     const/4 v4, 0x1
 
-    invoke-direct {v1, v0, v4}, Lcom/meth/music/playback/AudioCache$$ExternalSyntheticLambda2;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v0, v4}, Lcom/openmusic/app/playback/AudioCache$$ExternalSyntheticLambda2;-><init>(Ljava/lang/String;I)V
 
     .line 12
     new-instance v6, Landroidx/media3/session/MediaSessionStub$$ExternalSyntheticLambda88;
@@ -2901,11 +2901,11 @@
 
     .line 71
     :cond_15
-    new-instance v1, Lcom/meth/music/playback/AudioCache$$ExternalSyntheticLambda2;
+    new-instance v1, Lcom/openmusic/app/playback/AudioCache$$ExternalSyntheticLambda2;
 
     const/4 v4, 0x2
 
-    invoke-direct {v1, v0, v4}, Lcom/meth/music/playback/AudioCache$$ExternalSyntheticLambda2;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v0, v4}, Lcom/openmusic/app/playback/AudioCache$$ExternalSyntheticLambda2;-><init>(Ljava/lang/String;I)V
 
     .line 72
     new-instance v6, Landroidx/media3/session/MediaSessionStub$$ExternalSyntheticLambda88;
@@ -5259,7 +5259,7 @@
 
     .line 69
     :cond_4
-    iget-object v2, v0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v2, v0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 70
     .line 71

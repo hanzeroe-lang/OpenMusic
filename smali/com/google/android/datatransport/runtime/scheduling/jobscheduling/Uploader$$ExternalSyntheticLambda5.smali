@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final synthetic f$0:Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+.field public final synthetic f$0:Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
 .field public final synthetic f$1:Ljava/lang/Iterable;
 
@@ -17,7 +17,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/meth/music/data/stats/ListeningStats$OpenBucket;Ljava/lang/Iterable;Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;J)V
+.method public synthetic constructor <init>(Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;Ljava/lang/Iterable;Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;J)V
     .locals 0
 
     .line 1
@@ -26,7 +26,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader$$ExternalSyntheticLambda5;->f$0:Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    iput-object p1, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader$$ExternalSyntheticLambda5;->f$0:Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 5
     .line 6
@@ -51,11 +51,11 @@
     .locals 9
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader$$ExternalSyntheticLambda5;->f$0:Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    iget-object v0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader$$ExternalSyntheticLambda5;->f$0:Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;->artists:Ljava/lang/Object;
+    iget-object v1, v0, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;->artists:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -268,7 +268,7 @@
     .line 104
     .line 105
     :goto_1
-    iget-object v0, v0, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;->trackDays:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;->trackDays:Ljava/lang/Object;
 
     .line 106
     .line 107

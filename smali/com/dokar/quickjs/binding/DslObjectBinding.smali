@@ -162,7 +162,7 @@
 
     .line 25
     .line 26
-    invoke-static {p2, v0, p1}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(IILjava/util/List;)I
+    invoke-static {p2, v0, p1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(IILjava/util/List;)I
 
     .line 27
     .line 28
@@ -248,7 +248,7 @@
     move-result-object p1
 
     .line 68
-    invoke-static {p2, v0, p1}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(IILjava/util/List;)I
+    invoke-static {p2, v0, p1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(IILjava/util/List;)I
 
     .line 69
     .line 70

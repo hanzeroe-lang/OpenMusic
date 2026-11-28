@@ -560,7 +560,7 @@
 
     .line 227
     .line 228
-    check-cast v0, Lcom/meth/music/ui/replay/Fonts;
+    check-cast v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 229
     .line 230
@@ -572,7 +572,7 @@
 
     .line 233
     .line 234
-    iget-object v0, v0, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 235
     .line 236

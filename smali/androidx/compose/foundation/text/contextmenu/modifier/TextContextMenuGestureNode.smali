@@ -52,14 +52,14 @@
 
     .line 18
     .line 19
-    new-instance p1, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1;
+    new-instance p1, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1;
 
     .line 20
     .line 21
     const/4 v0, 0x5
 
     .line 22
-    invoke-direct {p1, p0, v0}, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v0}, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1;-><init>(Ljava/lang/Object;I)V
 
     .line 23
     .line 24

@@ -1172,14 +1172,14 @@
 
     .line 512
     .line 513
-    new-instance v11, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;
+    new-instance v11, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;
 
     .line 514
     .line 515
     const/4 v15, 0x1
 
     .line 516
-    invoke-direct {v11, v2, v15}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;-><init>(Landroidx/compose/runtime/MutableState;I)V
+    invoke-direct {v11, v2, v15}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;-><init>(Landroidx/compose/runtime/MutableState;I)V
 
     .line 517
     .line 518
@@ -1197,14 +1197,14 @@
     .line 524
     .line 525
     .line 526
-    new-instance v11, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda148;
+    new-instance v11, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda148;
 
     .line 527
     .line 528
     const/4 v15, 0x2
 
     .line 529
-    invoke-direct {v11, v15, v2, v3, v9}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda148;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v11, v15, v2, v3, v9}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda148;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 530
     .line 531

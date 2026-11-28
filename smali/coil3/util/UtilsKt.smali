@@ -933,7 +933,7 @@
     .line 289
     .line 290
     :cond_11
-    new-instance v5, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1;
+    new-instance v5, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1;
 
     .line 291
     .line 292
@@ -941,7 +941,7 @@
 
     .line 293
     .line 294
-    invoke-direct {v5, v9, v4}, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v5, v9, v4}, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1;-><init>(Ljava/lang/Object;I)V
 
     .line 295
     .line 296
@@ -1017,7 +1017,7 @@
 
     .line 330
     .line 331
-    new-instance v0, Lcom/meth/music/ui/player/PlayerTalkKt$$ExternalSyntheticLambda34;
+    new-instance v0, Lcom/openmusic/app/ui/player/PlayerTalkKt$$ExternalSyntheticLambda34;
 
     .line 332
     .line 333
@@ -1038,7 +1038,7 @@
     move v4, v11
 
     .line 340
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/ui/player/PlayerTalkKt$$ExternalSyntheticLambda34;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZII)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/ui/player/PlayerTalkKt$$ExternalSyntheticLambda34;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZII)V
 
     .line 341
     .line 342
@@ -4050,7 +4050,7 @@
     .line 1253
     .line 1254
     .line 1255
-    invoke-static {v1, v11}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/Class;)Ljava/lang/String;
+    invoke-static {v1, v11}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/Class;)Ljava/lang/String;
 
     .line 1256
     .line 1257
@@ -4084,7 +4084,7 @@
     .line 1270
     .line 1271
     .line 1272
-    invoke-static {v1, v11}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/Class;)Ljava/lang/String;
+    invoke-static {v1, v11}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/Class;)Ljava/lang/String;
 
     .line 1273
     .line 1274

@@ -543,7 +543,7 @@
     .line 237
     .line 238
     .line 239
-    sget-object v0, Lcom/meth/music/wear/WatchInstaller;->connectPorts:Ljava/util/concurrent/ConcurrentHashMap;
+    sget-object v0, Lcom/openmusic/app/wear/WatchInstaller;->connectPorts:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 240
     .line 241
@@ -585,15 +585,15 @@
     .line 258
     .line 259
     .line 260
-    sput-object p1, Lcom/meth/music/wear/WatchInstaller;->pairingHost:Ljava/lang/String;
+    sput-object p1, Lcom/openmusic/app/wear/WatchInstaller;->pairingHost:Ljava/lang/String;
 
     .line 261
     .line 262
-    sput p2, Lcom/meth/music/wear/WatchInstaller;->pairingPort:I
+    sput p2, Lcom/openmusic/app/wear/WatchInstaller;->pairingPort:I
 
     .line 263
     .line 264
-    sget-object p2, Lcom/meth/music/wear/WatchInstaller;->_pairing:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object p2, Lcom/openmusic/app/wear/WatchInstaller;->_pairing:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 265
     .line 266
@@ -605,7 +605,7 @@
     move-result-object v0
 
     .line 270
-    instance-of v0, v0, Lcom/meth/music/wear/WatchPairingState$Searching;
+    instance-of v0, v0, Lcom/openmusic/app/wear/WatchPairingState$Searching;
 
     .line 271
     .line 272
@@ -613,11 +613,11 @@
 
     .line 273
     .line 274
-    new-instance v0, Lcom/meth/music/wear/WatchPairingState$Found;
+    new-instance v0, Lcom/openmusic/app/wear/WatchPairingState$Found;
 
     .line 275
     .line 276
-    invoke-direct {v0, p1}, Lcom/meth/music/wear/WatchPairingState$Found;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p1}, Lcom/openmusic/app/wear/WatchPairingState$Found;-><init>(Ljava/lang/String;)V
 
     .line 277
     .line 278

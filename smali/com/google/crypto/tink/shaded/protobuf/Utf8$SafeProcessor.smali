@@ -28,7 +28,7 @@
     return-void
 .end method
 
-.method public static blur-3YTHUZs$default(Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;F)V
+.method public static blur-3YTHUZs$default(Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;F)V
     .locals 3
 
     .line 1
@@ -68,7 +68,7 @@
 
     .line 18
     :cond_0
-    iget-object v0, p0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->renderEffect:Landroidx/compose/ui/graphics/RenderEffect;
+    iget-object v0, p0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->renderEffect:Landroidx/compose/ui/graphics/RenderEffect;
 
     .line 19
     .line 20
@@ -76,7 +76,7 @@
 
     .line 21
     .line 22
-    iget v0, p0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->padding:F
+    iget v0, p0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->padding:F
 
     .line 23
     .line 24
@@ -88,7 +88,7 @@
 
     .line 27
     .line 28
-    iput p1, p0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->padding:F
+    iput p1, p0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->padding:F
 
     .line 29
     .line 30
@@ -97,7 +97,7 @@
 
     .line 31
     .line 32
-    iget-object v1, p0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->renderEffect:Landroidx/compose/ui/graphics/RenderEffect;
+    iget-object v1, p0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->renderEffect:Landroidx/compose/ui/graphics/RenderEffect;
 
     .line 33
     .line 34
@@ -109,7 +109,7 @@
     .line 36
     .line 37
     .line 38
-    iput-object v0, p0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->renderEffect:Landroidx/compose/ui/graphics/RenderEffect;
+    iput-object v0, p0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->renderEffect:Landroidx/compose/ui/graphics/RenderEffect;
 
     .line 39
     .line 40
@@ -117,7 +117,7 @@
     return-void
 .end method
 
-.method public static build(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/meth/music/data/model/Song;
+.method public static build(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/openmusic/app/data/model/Song;
     .locals 34
 
     .line 1
@@ -474,11 +474,11 @@
 
     .line 165
     :goto_6
-    sget-object v28, Lcom/meth/music/data/model/PlaybackSourceType;->BROWSE:Lcom/meth/music/data/model/PlaybackSourceType;
+    sget-object v28, Lcom/openmusic/app/data/model/PlaybackSourceType;->BROWSE:Lcom/openmusic/app/data/model/PlaybackSourceType;
 
     .line 166
     .line 167
-    new-instance v2, Lcom/meth/music/data/model/Song;
+    new-instance v2, Lcom/openmusic/app/data/model/Song;
 
     .line 168
     .line 169
@@ -584,7 +584,7 @@
     move-object v4, v0
 
     .line 215
-    invoke-direct/range {v2 .. v33}, Lcom/meth/music/data/model/Song;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;ZZLjava/lang/String;Lcom/meth/music/data/model/QueueTier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Integer;Ljava/lang/String;ZLjava/lang/Boolean;Ljava/lang/String;Lcom/meth/music/data/model/PlaybackSourceType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/data/model/Provider;I)V
+    invoke-direct/range {v2 .. v33}, Lcom/openmusic/app/data/model/Song;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;ZZLjava/lang/String;Lcom/openmusic/app/data/model/QueueTier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Integer;Ljava/lang/String;ZLjava/lang/Boolean;Ljava/lang/String;Lcom/openmusic/app/data/model/PlaybackSourceType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/data/model/Provider;I)V
 
     .line 216
     .line 217
@@ -1171,7 +1171,7 @@
     return-object p2
 .end method
 
-.method public static final discordAudioQualityLine(Lcom/meth/music/data/NerdStats$Snapshot;)Ljava/lang/String;
+.method public static final discordAudioQualityLine(Lcom/openmusic/app/data/NerdStats$Snapshot;)Ljava/lang/String;
     .locals 10
 
     .line 1
@@ -1187,15 +1187,15 @@
     .line 5
     .line 6
     :cond_0
-    iget-object v1, p0, Lcom/meth/music/data/NerdStats$Snapshot;->mimeType:Ljava/lang/String;
+    iget-object v1, p0, Lcom/openmusic/app/data/NerdStats$Snapshot;->mimeType:Ljava/lang/String;
 
     .line 7
     .line 8
-    sget-object v2, Lcom/meth/music/data/NerdStats;->LOSSLESS_CODEC_SUFFIXES:Ljava/util/List;
+    sget-object v2, Lcom/openmusic/app/data/NerdStats;->LOSSLESS_CODEC_SUFFIXES:Ljava/util/List;
 
     .line 9
     .line 10
-    invoke-static {v1}, Lcom/meth/music/data/NerdStats;->isDolbyAtmosMime(Ljava/lang/String;)Z
+    invoke-static {v1}, Lcom/openmusic/app/data/NerdStats;->isDolbyAtmosMime(Ljava/lang/String;)Z
 
     .line 11
     .line 12
@@ -1215,7 +1215,7 @@
 
     .line 19
     :cond_1
-    invoke-virtual {p0}, Lcom/meth/music/data/NerdStats$Snapshot;->isHiRes()Z
+    invoke-virtual {p0}, Lcom/openmusic/app/data/NerdStats$Snapshot;->isHiRes()Z
 
     .line 20
     .line 21
@@ -1235,7 +1235,7 @@
 
     .line 28
     :cond_2
-    invoke-virtual {p0}, Lcom/meth/music/data/NerdStats$Snapshot;->isLossless()Z
+    invoke-virtual {p0}, Lcom/openmusic/app/data/NerdStats$Snapshot;->isLossless()Z
 
     .line 29
     .line 30
@@ -1265,7 +1265,7 @@
     .line 41
     .line 42
     .line 43
-    invoke-static {v1}, Lcom/meth/music/data/NerdStats;->codecLabel(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/openmusic/app/data/NerdStats;->codecLabel(Ljava/lang/String;)Ljava/lang/String;
 
     .line 44
     .line 45
@@ -1283,7 +1283,7 @@
     .line 51
     .line 52
     :cond_3
-    iget-object v1, p0, Lcom/meth/music/data/NerdStats$Snapshot;->bitrateKbps:Ljava/lang/Integer;
+    iget-object v1, p0, Lcom/openmusic/app/data/NerdStats$Snapshot;->bitrateKbps:Ljava/lang/Integer;
 
     .line 53
     .line 54
@@ -1360,7 +1360,7 @@
     .line 89
     .line 90
     :cond_5
-    iget-object v1, p0, Lcom/meth/music/data/NerdStats$Snapshot;->bitDepth:Ljava/lang/Integer;
+    iget-object v1, p0, Lcom/openmusic/app/data/NerdStats$Snapshot;->bitDepth:Ljava/lang/Integer;
 
     .line 91
     .line 92
@@ -1437,7 +1437,7 @@
     .line 127
     .line 128
     :cond_7
-    iget-object v1, p0, Lcom/meth/music/data/NerdStats$Snapshot;->sampleRateHz:Ljava/lang/Integer;
+    iget-object v1, p0, Lcom/openmusic/app/data/NerdStats$Snapshot;->sampleRateHz:Ljava/lang/Integer;
 
     .line 129
     .line 130
@@ -1522,7 +1522,7 @@
 
     .line 166
     .line 167
-    invoke-static {v5, v2, v4, v7, v6}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v2, v4, v7, v6}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 168
     .line 169
@@ -1542,7 +1542,7 @@
     move-result-object v4
 
     .line 177
-    invoke-static {v1}, Lcom/meth/music/data/NerdStats;->megahertzLabel(I)Ljava/lang/String;
+    invoke-static {v1}, Lcom/openmusic/app/data/NerdStats;->megahertzLabel(I)Ljava/lang/String;
 
     .line 178
     .line 179
@@ -1573,7 +1573,7 @@
     .line 191
     .line 192
     :cond_a
-    iget-object p0, p0, Lcom/meth/music/data/NerdStats$Snapshot;->channels:Ljava/lang/Integer;
+    iget-object p0, p0, Lcom/openmusic/app/data/NerdStats$Snapshot;->channels:Ljava/lang/Integer;
 
     .line 193
     .line 194
@@ -2037,7 +2037,7 @@
     return p0
 .end method
 
-.method public static load(Landroid/content/Context;)Lcom/meth/music/widget/MediaWidgetSnapshot;
+.method public static load(Landroid/content/Context;)Lcom/openmusic/app/widget/MediaWidgetSnapshot;
     .locals 14
 
     .line 1
@@ -2089,7 +2089,7 @@
 
     .line 24
     .line 25
-    new-instance v3, Lcom/meth/music/widget/MediaWidgetSnapshot;
+    new-instance v3, Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
     .line 26
     .line 27
@@ -2225,7 +2225,7 @@
     move-object v5, v0
 
     .line 91
-    invoke-direct/range {v3 .. v13}, Lcom/meth/music/widget/MediaWidgetSnapshot;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZZZZZ)V
+    invoke-direct/range {v3 .. v13}, Lcom/openmusic/app/widget/MediaWidgetSnapshot;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZZZZZ)V
 
     .line 92
     .line 93
@@ -2234,7 +2234,7 @@
 
     .line 95
     :cond_2
-    sget-object p0, Lcom/meth/music/widget/MediaWidgetSnapshot;->EMPTY:Lcom/meth/music/widget/MediaWidgetSnapshot;
+    sget-object p0, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->EMPTY:Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
     .line 96
     .line 97
@@ -2729,7 +2729,7 @@
     return p0
 .end method
 
-.method public static save(Lcom/meth/music/playback/PlaybackService;Lcom/meth/music/widget/MediaWidgetSnapshot;)V
+.method public static save(Lcom/openmusic/app/playback/PlaybackService;Lcom/openmusic/app/widget/MediaWidgetSnapshot;)V
     .locals 2
 
     .line 1
@@ -2783,7 +2783,7 @@
 
     .line 26
     .line 27
-    iget-object v1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->mediaId:Ljava/lang/String;
+    iget-object v1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->mediaId:Ljava/lang/String;
 
     .line 28
     .line 29
@@ -2800,7 +2800,7 @@
     .line 34
     .line 35
     .line 36
-    iget-object v1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->title:Ljava/lang/String;
+    iget-object v1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->title:Ljava/lang/String;
 
     .line 37
     .line 38
@@ -2816,7 +2816,7 @@
 
     .line 43
     .line 44
-    iget-object v1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->artist:Ljava/lang/String;
+    iget-object v1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->artist:Ljava/lang/String;
 
     .line 45
     .line 46
@@ -2832,7 +2832,7 @@
 
     .line 51
     .line 52
-    iget-object v1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->artworkUrl:Ljava/lang/String;
+    iget-object v1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->artworkUrl:Ljava/lang/String;
 
     .line 53
     .line 54
@@ -2848,7 +2848,7 @@
 
     .line 59
     .line 60
-    iget-boolean v1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->isPlaying:Z
+    iget-boolean v1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->isPlaying:Z
 
     .line 61
     .line 62
@@ -2864,7 +2864,7 @@
 
     .line 67
     .line 68
-    iget-boolean v1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->hasPrevious:Z
+    iget-boolean v1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->hasPrevious:Z
 
     .line 69
     .line 70
@@ -2880,7 +2880,7 @@
 
     .line 75
     .line 76
-    iget-boolean v1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->hasNext:Z
+    iget-boolean v1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->hasNext:Z
 
     .line 77
     .line 78
@@ -2896,7 +2896,7 @@
 
     .line 83
     .line 84
-    iget-boolean v1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->isLiked:Z
+    iget-boolean v1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->isLiked:Z
 
     .line 85
     .line 86
@@ -2912,7 +2912,7 @@
 
     .line 91
     .line 92
-    iget-boolean v1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->canLike:Z
+    iget-boolean v1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->canLike:Z
 
     .line 93
     .line 94
@@ -2928,7 +2928,7 @@
 
     .line 99
     .line 100
-    iget-boolean p1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->shuffleEnabled:Z
+    iget-boolean p1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->shuffleEnabled:Z
 
     .line 101
     .line 102

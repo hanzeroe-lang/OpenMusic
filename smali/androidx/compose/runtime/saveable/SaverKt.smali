@@ -406,7 +406,7 @@
     .line 22
     :cond_a
     :goto_4
-    new-instance v0, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda19;
+    new-instance v0, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda19;
 
     const/4 v7, 0x1
 
@@ -422,7 +422,7 @@
 
     move-object v1, p1
 
-    invoke-direct/range {v0 .. v7}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda19;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/io/Serializable;I)V
+    invoke-direct/range {v0 .. v7}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda19;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/io/Serializable;I)V
 
     .line 23
     invoke-virtual {p3, v0}, Landroidx/compose/runtime/ComposerImpl;->updateRememberedValue(Ljava/lang/Object;)V

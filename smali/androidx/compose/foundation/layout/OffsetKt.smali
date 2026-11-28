@@ -368,14 +368,14 @@
     .line 126
     .line 127
     :cond_c
-    new-instance v5, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;
+    new-instance v5, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;
 
     .line 128
     .line 129
     const/4 v3, 0x3
 
     .line 130
-    invoke-direct {v5, v1, p2, v3}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v5, v1, p2, v3}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 131
     .line 132
@@ -431,7 +431,7 @@
 
     .line 155
     .line 156
-    new-instance v0, Lcom/meth/music/ui/screens/HomeScreenKt$$ExternalSyntheticLambda7;
+    new-instance v0, Lcom/openmusic/app/ui/screens/HomeScreenKt$$ExternalSyntheticLambda7;
 
     .line 157
     .line 158
@@ -447,7 +447,7 @@
     move v5, p5
 
     .line 162
-    invoke-direct/range {v0 .. v6}, Lcom/meth/music/ui/screens/HomeScreenKt$$ExternalSyntheticLambda7;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;III)V
+    invoke-direct/range {v0 .. v6}, Lcom/openmusic/app/ui/screens/HomeScreenKt$$ExternalSyntheticLambda7;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;III)V
 
     .line 163
     .line 164

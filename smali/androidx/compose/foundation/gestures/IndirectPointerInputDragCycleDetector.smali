@@ -22,7 +22,7 @@
 
 .field public previousPositionOnScreen:J
 
-.field public touchSlopDetector:Lcom/meth/music/ui/player/Camelot;
+.field public touchSlopDetector:Lcom/openmusic/app/ui/player/Camelot;
 
 .field public final touchSmooth:Landroidx/compose/foundation/gestures/OffsetSmoother;
 
@@ -193,7 +193,7 @@
 
     .line 36
     .line 37
-    iget-object p1, p0, Landroidx/compose/foundation/gestures/IndirectPointerInputDragCycleDetector;->touchSlopDetector:Lcom/meth/music/ui/player/Camelot;
+    iget-object p1, p0, Landroidx/compose/foundation/gestures/IndirectPointerInputDragCycleDetector;->touchSlopDetector:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 38
     .line 39
@@ -201,7 +201,7 @@
 
     .line 40
     .line 41
-    new-instance p1, Lcom/meth/music/ui/player/Camelot;
+    new-instance p1, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 42
     .line 43
@@ -209,12 +209,12 @@
 
     .line 44
     .line 45
-    invoke-direct {p1, p2}, Lcom/meth/music/ui/player/Camelot;-><init>(Landroidx/compose/foundation/gestures/Orientation;)V
+    invoke-direct {p1, p2}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Landroidx/compose/foundation/gestures/Orientation;)V
 
     .line 46
     .line 47
     .line 48
-    iput-object p1, p0, Landroidx/compose/foundation/gestures/IndirectPointerInputDragCycleDetector;->touchSlopDetector:Lcom/meth/music/ui/player/Camelot;
+    iput-object p1, p0, Landroidx/compose/foundation/gestures/IndirectPointerInputDragCycleDetector;->touchSlopDetector:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 49
     .line 50
@@ -226,11 +226,11 @@
 
     .line 52
     .line 53
-    iput-object p2, p1, Lcom/meth/music/ui/player/Camelot;->code:Ljava/lang/Object;
+    iput-object p2, p1, Lcom/openmusic/app/ui/player/Camelot;->code:Ljava/lang/Object;
 
     .line 54
     .line 55
-    iput-wide p4, p1, Lcom/meth/music/ui/player/Camelot;->color:J
+    iput-wide p4, p1, Lcom/openmusic/app/ui/player/Camelot;->color:J
 
     .line 56
     .line 57
@@ -308,7 +308,7 @@
     return-void
 .end method
 
-.method public final moveToAwaitGesturePickupState-rnUCldI(Landroidx/compose/ui/input/indirect/IndirectPointerInputChange;JLcom/meth/music/ui/player/Camelot;)V
+.method public final moveToAwaitGesturePickupState-rnUCldI(Landroidx/compose/ui/input/indirect/IndirectPointerInputChange;JLcom/openmusic/app/ui/player/Camelot;)V
     .locals 3
 
     .line 1
@@ -364,7 +364,7 @@
 
     .line 27
     .line 28
-    iput-wide p1, p4, Lcom/meth/music/ui/player/Camelot;->color:J
+    iput-wide p1, p4, Lcom/openmusic/app/ui/player/Camelot;->color:J
 
     .line 29
     .line 30
@@ -524,7 +524,7 @@
     .line 57
     .line 58
     .line 59
-    sget-object v5, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStarted:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object v5, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStarted:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 60
     .line 61

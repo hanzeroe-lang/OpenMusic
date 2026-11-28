@@ -85,7 +85,7 @@
     move-result-object v2
 
     .line 9
-    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->workTagDao()Lcom/meth/music/ui/replay/Fonts;
+    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->workTagDao()Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 10
     .line 11
@@ -280,7 +280,7 @@
     .line 100
     .line 101
     .line 102
-    iget-object v5, v3, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object v5, v3, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 103
     .line 104
@@ -293,7 +293,7 @@
     .line 107
     .line 108
     .line 109
-    iget-object v6, v3, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iget-object v6, v3, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 110
     .line 111
@@ -356,7 +356,7 @@
 
     .line 138
     .line 139
-    invoke-virtual {v3, v8, v4}, Lcom/meth/music/ui/replay/Fonts;->insertTags(Ljava/lang/String;Ljava/util/Set;)V
+    invoke-virtual {v3, v8, v4}, Lcom/openmusic/app/ui/replay/Fonts;->insertTags(Ljava/lang/String;Ljava/util/Set;)V
 
     .line 140
     .line 141

@@ -24,7 +24,7 @@
 
 .field public volatile connectionTimeoutMs:J
 
-.field public final controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+.field public final controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
 .field public customLayout:Lcom/google/common/collect/ImmutableList;
 
@@ -36,7 +36,7 @@
 
 .field public mediaButtonPreferences:Lcom/google/common/collect/ImmutableList;
 
-.field public pendingBitmapLoadCallback:Lcom/meth/music/ui/navigation/AppNavigator;
+.field public pendingBitmapLoadCallback:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
 .field public final pendingTasks:Landroidx/collection/ArrayMap;
 
@@ -218,16 +218,16 @@
 
     .line 63
     .line 64
-    new-instance v6, Lcom/meth/music/ui/navigation/AppNavigator;
+    new-instance v6, Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 65
     .line 66
-    invoke-direct {v6, v1}, Lcom/meth/music/ui/navigation/AppNavigator;-><init>(Landroidx/media3/session/MediaSessionLegacyStub;)V
+    invoke-direct {v6, v1}, Lcom/openmusic/app/ui/navigation/AppNavigator;-><init>(Landroidx/media3/session/MediaSessionLegacyStub;)V
 
     .line 67
     .line 68
     .line 69
-    iput-object v6, v1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iput-object v6, v1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 70
     .line 71
@@ -3987,11 +3987,11 @@
     .line 163
     .line 164
     .line 165
-    new-instance p2, Lcom/meth/music/ui/replay/Fonts;
+    new-instance p2, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 166
     .line 167
-    invoke-direct {p2, p0, v1, v5, v0}, Lcom/meth/music/ui/replay/Fonts;-><init>(Landroidx/media3/session/MediaSessionLegacyStub;Landroidx/media3/session/legacy/MediaSessionManager$RemoteUserInfo;Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCb;Landroidx/media3/session/MediaSession$ControllerInfo;)V
+    invoke-direct {p2, p0, v1, v5, v0}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(Landroidx/media3/session/MediaSessionLegacyStub;Landroidx/media3/session/legacy/MediaSessionManager$RemoteUserInfo;Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCb;Landroidx/media3/session/MediaSession$ControllerInfo;)V
 
     .line 168
     .line 169

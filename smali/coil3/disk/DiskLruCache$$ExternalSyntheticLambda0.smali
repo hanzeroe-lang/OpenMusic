@@ -847,7 +847,7 @@
 
     .line 377
     .line 378
-    iget-object v3, v2, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextNode;->builder:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;
+    iget-object v3, v2, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextNode;->builder:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;
 
     .line 379
     .line 380
@@ -863,7 +863,7 @@
     move-result-object v2
 
     .line 386
-    invoke-virtual {v3, v0, v2}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v3, v0, v2}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 387
     .line 388

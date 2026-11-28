@@ -17,7 +17,7 @@
 
 .field public final logSessionId:Landroid/media/metrics/LogSessionId;
 
-.field public final mediaClock:Lcom/meth/music/ui/player/Camelot;
+.field public final mediaClock:Lcom/openmusic/app/ui/player/Camelot;
 
 
 # direct methods
@@ -50,19 +50,19 @@
 
     .line 13
     .line 14
-    new-instance p1, Lcom/meth/music/ui/player/Camelot;
+    new-instance p1, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 15
     .line 16
     const/4 p2, 0x7
 
     .line 17
-    invoke-direct {p1, p2}, Lcom/meth/music/ui/player/Camelot;-><init>(I)V
+    invoke-direct {p1, p2}, Lcom/openmusic/app/ui/player/Camelot;-><init>(I)V
 
     .line 18
     .line 19
     .line 20
-    iput-object p1, p0, Landroidx/media3/transformer/ExoPlayerAssetLoader$RenderersFactoryImpl;->mediaClock:Lcom/meth/music/ui/player/Camelot;
+    iput-object p1, p0, Landroidx/media3/transformer/ExoPlayerAssetLoader$RenderersFactoryImpl;->mediaClock:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 21
     .line 22
@@ -108,7 +108,7 @@
 
     .line 17
     .line 18
-    iget-object p4, p0, Landroidx/media3/transformer/ExoPlayerAssetLoader$RenderersFactoryImpl;->mediaClock:Lcom/meth/music/ui/player/Camelot;
+    iget-object p4, p0, Landroidx/media3/transformer/ExoPlayerAssetLoader$RenderersFactoryImpl;->mediaClock:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 19
     .line 20
@@ -116,7 +116,7 @@
 
     .line 21
     .line 22
-    invoke-direct {p3, v1, p4, v4, p5}, Landroidx/media3/transformer/ExoAssetLoaderAudioRenderer;-><init>(Lcom/caverock/androidsvg/SVG;Lcom/meth/music/ui/player/Camelot;Landroidx/media3/transformer/AssetLoader$Listener;Landroid/media/metrics/LogSessionId;)V
+    invoke-direct {p3, v1, p4, v4, p5}, Landroidx/media3/transformer/ExoAssetLoaderAudioRenderer;-><init>(Lcom/caverock/androidsvg/SVG;Lcom/openmusic/app/ui/player/Camelot;Landroidx/media3/transformer/AssetLoader$Listener;Landroid/media/metrics/LogSessionId;)V
 
     .line 23
     .line 24
@@ -151,11 +151,11 @@
 
     .line 39
     .line 40
-    iget-object v3, p0, Landroidx/media3/transformer/ExoPlayerAssetLoader$RenderersFactoryImpl;->mediaClock:Lcom/meth/music/ui/player/Camelot;
+    iget-object v3, p0, Landroidx/media3/transformer/ExoPlayerAssetLoader$RenderersFactoryImpl;->mediaClock:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 41
     .line 42
-    invoke-direct/range {v0 .. v6}, Landroidx/media3/transformer/ExoAssetLoaderVideoRenderer;-><init>(Lcom/caverock/androidsvg/SVG;ILcom/meth/music/ui/player/Camelot;Landroidx/media3/transformer/AssetLoader$Listener;Landroid/media/metrics/LogSessionId;I)V
+    invoke-direct/range {v0 .. v6}, Landroidx/media3/transformer/ExoAssetLoaderVideoRenderer;-><init>(Lcom/caverock/androidsvg/SVG;ILcom/openmusic/app/ui/player/Camelot;Landroidx/media3/transformer/AssetLoader$Listener;Landroid/media/metrics/LogSessionId;I)V
 
     .line 43
     .line 44

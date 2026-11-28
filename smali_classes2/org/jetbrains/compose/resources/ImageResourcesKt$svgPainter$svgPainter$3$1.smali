@@ -400,11 +400,11 @@
     .line 81
     .line 82
     .line 83
-    new-instance v2, Lcom/meth/music/ui/MainViewModel$fetchLibrary$2;
+    new-instance v2, Lcom/openmusic/app/ui/MainViewModel$fetchLibrary$2;
 
     .line 84
     .line 85
-    invoke-direct {v2, v0, p1, v3, v5}, Lcom/meth/music/ui/MainViewModel$fetchLibrary$2;-><init>(Lcoil3/svg/internal/AndroidSvg;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v2, v0, p1, v3, v5}, Lcom/openmusic/app/ui/MainViewModel$fetchLibrary$2;-><init>(Lcoil3/svg/internal/AndroidSvg;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
 
     .line 86
     .line 87
@@ -600,11 +600,11 @@
     .line 179
     .line 180
     .line 181
-    new-instance v2, Lcom/meth/music/ui/MainViewModel$fetchLibrary$2;
+    new-instance v2, Lcom/openmusic/app/ui/MainViewModel$fetchLibrary$2;
 
     .line 182
     .line 183
-    invoke-direct {v2, v0, p1, v3, v5}, Lcom/meth/music/ui/MainViewModel$fetchLibrary$2;-><init>(Lcoil3/svg/internal/AndroidSvg;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v2, v0, p1, v3, v5}, Lcom/openmusic/app/ui/MainViewModel$fetchLibrary$2;-><init>(Lcoil3/svg/internal/AndroidSvg;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
 
     .line 184
     .line 185

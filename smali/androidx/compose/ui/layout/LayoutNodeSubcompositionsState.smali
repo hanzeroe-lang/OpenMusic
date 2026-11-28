@@ -471,11 +471,11 @@
     .line 10
     .line 11
     .line 12
-    iget-object v1, v0, Landroidx/compose/runtime/PausedCompositionImpl;->rememberManager:Lcom/meth/music/ui/player/SongStoryActions;
+    iget-object v1, v0, Landroidx/compose/runtime/PausedCompositionImpl;->rememberManager:Lcom/openmusic/app/ui/player/SongStoryActions;
 
     .line 13
     .line 14
-    iget-object v2, v1, Lcom/meth/music/ui/player/SongStoryActions;->onRetry:Ljava/lang/Object;
+    iget-object v2, v1, Lcom/openmusic/app/ui/player/SongStoryActions;->onRetry:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -498,7 +498,7 @@
 
     .line 24
     .line 25
-    iget-object v2, v1, Lcom/meth/music/ui/player/SongStoryActions;->onRetry:Ljava/lang/Object;
+    iget-object v2, v1, Lcom/openmusic/app/ui/player/SongStoryActions;->onRetry:Ljava/lang/Object;
 
     .line 26
     .line 27
@@ -519,11 +519,11 @@
     .line 34
     .line 35
     .line 36
-    iput-object v4, v1, Lcom/meth/music/ui/player/SongStoryActions;->onRetry:Ljava/lang/Object;
+    iput-object v4, v1, Lcom/openmusic/app/ui/player/SongStoryActions;->onRetry:Ljava/lang/Object;
 
     .line 37
     .line 38
-    iget-object v4, v1, Lcom/meth/music/ui/player/SongStoryActions;->onOpenAlbum:Ljava/lang/Object;
+    iget-object v4, v1, Lcom/openmusic/app/ui/player/SongStoryActions;->onOpenAlbum:Ljava/lang/Object;
 
     .line 39
     .line 40
@@ -544,7 +544,7 @@
 
     .line 47
     :goto_0
-    invoke-virtual {v1}, Lcom/meth/music/ui/player/SongStoryActions;->dispatchAbandons()V
+    invoke-virtual {v1}, Lcom/openmusic/app/ui/player/SongStoryActions;->dispatchAbandons()V
 
     .line 48
     .line 49
@@ -561,11 +561,11 @@
 
     .line 55
     .line 56
-    iget-object v1, v0, Landroidx/compose/runtime/CompositionImpl;->rememberManager:Lcom/meth/music/ui/player/SongStoryActions;
+    iget-object v1, v0, Landroidx/compose/runtime/CompositionImpl;->rememberManager:Lcom/openmusic/app/ui/player/SongStoryActions;
 
     .line 57
     .line 58
-    iput-object v2, v1, Lcom/meth/music/ui/player/SongStoryActions;->onGenius:Ljava/lang/Object;
+    iput-object v2, v1, Lcom/openmusic/app/ui/player/SongStoryActions;->onGenius:Ljava/lang/Object;
 
     .line 59
     .line 60

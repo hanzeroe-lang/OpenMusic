@@ -7,11 +7,11 @@
 
 
 # instance fields
-.field public final synthetic f$0:Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+.field public final synthetic f$0:Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;)V
+.method public synthetic constructor <init>(Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/compose/ui/text/android/AndroidLayoutApi34$$ExternalSyntheticLambda4;->f$0:Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+    iput-object p1, p0, Landroidx/compose/ui/text/android/AndroidLayoutApi34$$ExternalSyntheticLambda4;->f$0:Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
     .line 5
     .line 6
@@ -33,11 +33,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/ui/text/android/AndroidLayoutApi34$$ExternalSyntheticLambda4;->f$0:Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+    iget-object v0, p0, Landroidx/compose/ui/text/android/AndroidLayoutApi34$$ExternalSyntheticLambda4;->f$0:Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1, p2}, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1, p2}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5

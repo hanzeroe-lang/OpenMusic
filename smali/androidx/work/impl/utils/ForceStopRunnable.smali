@@ -1252,7 +1252,7 @@
     move-result-object v8
 
     .line 492
-    invoke-static {v8}, Lcom/meth/music/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
+    invoke-static {v8}, Lcom/openmusic/app/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
 
     .line 493
     .line 494
@@ -1260,7 +1260,7 @@
     move-result-object v8
 
     .line 496
-    invoke-static {v8}, Lcom/meth/music/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Landroid/app/ApplicationExitInfo;)I
+    invoke-static {v8}, Lcom/openmusic/app/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Landroid/app/ApplicationExitInfo;)I
 
     .line 497
     .line 498
@@ -1276,7 +1276,7 @@
 
     .line 503
     .line 504
-    invoke-static {v8}, Lcom/meth/music/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Landroid/app/ApplicationExitInfo;)J
+    invoke-static {v8}, Lcom/openmusic/app/ui/haptics/Primitives$$ExternalSyntheticApiModelOutline0;->m(Landroid/app/ApplicationExitInfo;)J
 
     .line 505
     .line 506

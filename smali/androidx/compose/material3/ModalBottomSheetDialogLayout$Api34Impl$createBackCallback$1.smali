@@ -45,7 +45,7 @@
     .locals 6
 
     .line 1
-    new-instance v3, Lcom/meth/music/ui/player/PlayerTalkKt$HeartBurst$1$1;
+    new-instance v3, Lcom/openmusic/app/ui/player/PlayerTalkKt$HeartBurst$1$1;
 
     .line 2
     .line 3
@@ -59,7 +59,7 @@
 
     .line 6
     .line 7
-    invoke-direct {v3, v1, v2, v0}, Lcom/meth/music/ui/player/PlayerTalkKt$HeartBurst$1$1;-><init>(ILandroidx/compose/animation/core/Animatable;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v3, v1, v2, v0}, Lcom/openmusic/app/ui/player/PlayerTalkKt$HeartBurst$1$1;-><init>(ILandroidx/compose/animation/core/Animatable;Lkotlin/coroutines/Continuation;)V
 
     .line 8
     .line 9

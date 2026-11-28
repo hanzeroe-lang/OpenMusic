@@ -401,7 +401,7 @@
 
     .line 90
     .line 91
-    new-instance v0, Lcom/meth/music/playback/PlaybackService$createCrossfadeController$4;
+    new-instance v0, Lcom/openmusic/app/playback/PlaybackService$createCrossfadeController$4;
 
     .line 92
     .line 93
@@ -429,12 +429,12 @@
     move-object v2, p0
 
     .line 103
-    invoke-direct/range {v0 .. v7}, Lcom/meth/music/playback/PlaybackService$createCrossfadeController$4;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
+    invoke-direct/range {v0 .. v7}, Lcom/openmusic/app/playback/PlaybackService$createCrossfadeController$4;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
 
     .line 104
     .line 105
     .line 106
-    invoke-direct {v14, v0}, Landroidx/compose/ui/draganddrop/AndroidDragAndDropManager;-><init>(Lcom/meth/music/playback/PlaybackService$createCrossfadeController$4;)V
+    invoke-direct {v14, v0}, Landroidx/compose/ui/draganddrop/AndroidDragAndDropManager;-><init>(Lcom/openmusic/app/playback/PlaybackService$createCrossfadeController$4;)V
 
     .line 107
     .line 108
@@ -697,7 +697,7 @@
 
     .line 244
     .line 245
-    new-instance v0, Lcom/meth/music/ui/MainViewModel$navigator$2;
+    new-instance v0, Lcom/openmusic/app/ui/MainViewModel$navigator$2;
 
     .line 246
     .line 247
@@ -722,12 +722,12 @@
 
     .line 255
     .line 256
-    invoke-direct/range {v0 .. v7}, Lcom/meth/music/ui/MainViewModel$navigator$2;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
+    invoke-direct/range {v0 .. v7}, Lcom/openmusic/app/ui/MainViewModel$navigator$2;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
 
     .line 257
     .line 258
     .line 259
-    invoke-direct {v14, p0, v0}, Landroidx/compose/ui/contentcapture/AndroidContentCaptureManager;-><init>(Landroidx/compose/ui/platform/AndroidComposeView;Lcom/meth/music/ui/MainViewModel$navigator$2;)V
+    invoke-direct {v14, p0, v0}, Landroidx/compose/ui/contentcapture/AndroidContentCaptureManager;-><init>(Landroidx/compose/ui/platform/AndroidComposeView;Lcom/openmusic/app/ui/MainViewModel$navigator$2;)V
 
     .line 260
     .line 261
@@ -24109,7 +24109,7 @@
 
     .line 60
     .line 61
-    new-instance v2, Lcom/meth/music/download/Downloads$run$2;
+    new-instance v2, Lcom/openmusic/app/download/Downloads$run$2;
 
     .line 62
     .line 63
@@ -24120,7 +24120,7 @@
 
     .line 65
     .line 66
-    invoke-direct {v2, p2, v4, p1, v3}, Lcom/meth/music/download/Downloads$run$2;-><init>(Lkotlin/jvm/functions/Function1;Ljava/util/concurrent/atomic/AtomicReference;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v2, p2, v4, p1, v3}, Lcom/openmusic/app/download/Downloads$run$2;-><init>(Lkotlin/jvm/functions/Function1;Ljava/util/concurrent/atomic/AtomicReference;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)V
 
     .line 67
     .line 68

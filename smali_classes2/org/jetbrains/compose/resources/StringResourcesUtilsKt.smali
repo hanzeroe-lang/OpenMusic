@@ -117,7 +117,7 @@
     move-result-object v0
 
     .line 35
-    new-instance v1, Lcom/meth/music/data/YtMusicRepository$rate$2;
+    new-instance v1, Lcom/openmusic/app/data/YtMusicRepository$rate$2;
 
     .line 36
     .line 37
@@ -128,7 +128,7 @@
     const/4 v3, 0x0
 
     .line 40
-    invoke-direct {v1, p1, p0, v3, v2}, Lcom/meth/music/data/YtMusicRepository$rate$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v1, p1, p0, v3, v2}, Lcom/openmusic/app/data/YtMusicRepository$rate$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 41
     .line 42
@@ -142,11 +142,11 @@
     .line 46
     .line 47
     .line 48
-    new-instance p1, Lcom/meth/music/ui/MainViewModel$fetchLibrary$2;
+    new-instance p1, Lcom/openmusic/app/ui/MainViewModel$fetchLibrary$2;
 
     .line 49
     .line 50
-    invoke-direct {p1, p0, v0, v1, v3}, Lcom/meth/music/ui/MainViewModel$fetchLibrary$2;-><init>(Lcoil3/svg/internal/AndroidSvg;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {p1, p0, v0, v1, v3}, Lcom/openmusic/app/ui/MainViewModel$fetchLibrary$2;-><init>(Lcoil3/svg/internal/AndroidSvg;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
 
     .line 51
     .line 52

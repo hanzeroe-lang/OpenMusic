@@ -82,7 +82,7 @@
     int-to-long v4, v2
 
     .line 29
-    invoke-static {v0, v4, v5}, Lcom/meth/music/download/Mp4Sidx;->isIndexValid(IJ)Z
+    invoke-static {v0, v4, v5}, Lcom/openmusic/app/download/Mp4Sidx;->isIndexValid(IJ)Z
 
     .line 30
     .line 31
@@ -97,7 +97,7 @@
     const/4 v0, 0x4
 
     .line 36
-    invoke-static {v0, v1, v3}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v0, v1, v3}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 37
     .line 38
@@ -112,7 +112,7 @@
     add-int/2addr v0, v1
 
     .line 43
-    invoke-static {v0, v1, v3}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v0, v1, v3}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 44
     .line 45
@@ -127,7 +127,7 @@
     add-int/2addr v0, v1
 
     .line 50
-    invoke-static {v0, v1, v3}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v0, v1, v3}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 51
     .line 52
@@ -142,7 +142,7 @@
     add-int/2addr v0, v1
 
     .line 57
-    invoke-static {v0, v1, v3}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v0, v1, v3}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 58
     .line 59
@@ -163,7 +163,7 @@
     sub-int/2addr v1, v0
 
     .line 66
-    invoke-static {v0, v1, v3}, Lcom/meth/music/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
+    invoke-static {v0, v1, v3}, Lcom/openmusic/app/download/Mp4Sidx;->extractBytesAtOffset(II[B)[B
 
     .line 67
     .line 68
@@ -176,7 +176,7 @@
 
     .line 71
     .line 72
-    invoke-static {v0, v1}, Lcom/meth/music/download/Mp4Sidx;->deserialize([BLjava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v0, v1}, Lcom/openmusic/app/download/Mp4Sidx;->deserialize([BLjava/lang/Class;)Ljava/lang/Object;
 
     .line 73
     .line 74
@@ -788,7 +788,7 @@
     const/4 v6, 0x4
 
     .line 28
-    invoke-static {v6, v1, v5}, Lcom/meth/music/download/Mp4Sidx;->copyBytesAtOffset(I[B[B)V
+    invoke-static {v6, v1, v5}, Lcom/openmusic/app/download/Mp4Sidx;->copyBytesAtOffset(I[B[B)V
 
     .line 29
     .line 30
@@ -797,7 +797,7 @@
 
     .line 32
     .line 33
-    invoke-static {v2, v1, v5}, Lcom/meth/music/download/Mp4Sidx;->copyBytesAtOffset(I[B[B)V
+    invoke-static {v2, v1, v5}, Lcom/openmusic/app/download/Mp4Sidx;->copyBytesAtOffset(I[B[B)V
 
     .line 34
     .line 35
@@ -806,7 +806,7 @@
 
     .line 37
     .line 38
-    invoke-static {v3, v1, v2}, Lcom/meth/music/download/Mp4Sidx;->copyBytesAtOffset(I[B[B)V
+    invoke-static {v3, v1, v2}, Lcom/openmusic/app/download/Mp4Sidx;->copyBytesAtOffset(I[B[B)V
 
     .line 39
     .line 40
@@ -815,7 +815,7 @@
 
     .line 42
     .line 43
-    invoke-static {v4, v1, v2}, Lcom/meth/music/download/Mp4Sidx;->copyBytesAtOffset(I[B[B)V
+    invoke-static {v4, v1, v2}, Lcom/openmusic/app/download/Mp4Sidx;->copyBytesAtOffset(I[B[B)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

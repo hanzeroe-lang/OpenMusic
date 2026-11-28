@@ -1607,7 +1607,7 @@
 
     .line 291
     .line 292
-    invoke-static {v2}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/app/job/JobInfo$Builder;)V
+    invoke-static {v2}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/app/job/JobInfo$Builder;)V
 
     .line 293
     .line 294
@@ -1629,7 +1629,7 @@
 
     .line 302
     .line 303
-    invoke-static {v2, v0}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/app/job/JobInfo$Builder;Ljava/lang/String;)V
+    invoke-static {v2, v0}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/app/job/JobInfo$Builder;Ljava/lang/String;)V
 
     .line 304
     .line 305

@@ -70,7 +70,7 @@
 
     iput-object v1, v0, Lorg/bouncycastle/crypto/digests/MD4Digest;->X:[I
 
-    invoke-static {v0}, Lcom/meth/music/download/Mp4Sidx;->getDefaultProperties(Lorg/bouncycastle/crypto/Digest;)Landroidx/media3/session/MediaNotificationManager$1;
+    invoke-static {v0}, Lcom/openmusic/app/download/Mp4Sidx;->getDefaultProperties(Lorg/bouncycastle/crypto/Digest;)Landroidx/media3/session/MediaNotificationManager$1;
 
     invoke-static {}, Lorg/bouncycastle/crypto/CryptoServicesRegistrar;->checkConstraints()V
 

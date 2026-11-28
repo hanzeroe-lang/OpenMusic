@@ -204,7 +204,7 @@
     move-result v6
 
     .line 39
-    new-instance v8, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda23;
+    new-instance v8, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda23;
 
     .line 40
     .line 41
@@ -215,7 +215,7 @@
 
     .line 43
     .line 44
-    invoke-direct {v8, v3, v4, v1, p1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda23;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v8, v3, v4, v1, p1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda23;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 45
     .line 46

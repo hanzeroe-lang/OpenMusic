@@ -3,7 +3,7 @@
 .source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
 
 # interfaces
-.implements Lcom/meth/music/ui/components/backdrop/RuntimeShaderCache;
+.implements Lcom/openmusic/app/ui/components/backdrop/RuntimeShaderCache;
 
 
 # instance fields
@@ -295,7 +295,7 @@
     return-object v0
 .end method
 
-.method public obtainRuntimeShader(Ljava/lang/String;Ljava/lang/String;)Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;
+.method public obtainRuntimeShader(Ljava/lang/String;Ljava/lang/String;)Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;
     .locals 2
 
     .line 1
@@ -342,7 +342,7 @@
     .line 22
     .line 23
     .line 24
-    invoke-static {p2}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/String;)Landroid/graphics/RuntimeShader;
+    invoke-static {p2}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/String;)Landroid/graphics/RuntimeShader;
 
     .line 25
     .line 26
@@ -350,11 +350,11 @@
     move-result-object p2
 
     .line 28
-    new-instance v1, Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;
+    new-instance v1, Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;
 
     .line 29
     .line 30
-    invoke-direct {v1, p2}, Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;-><init>(Landroid/graphics/RuntimeShader;)V
+    invoke-direct {v1, p2}, Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;-><init>(Landroid/graphics/RuntimeShader;)V
 
     .line 31
     .line 32
@@ -365,7 +365,7 @@
     .line 35
     .line 36
     :cond_0
-    check-cast v1, Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;
+    check-cast v1, Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;
 
     .line 37
     .line 38

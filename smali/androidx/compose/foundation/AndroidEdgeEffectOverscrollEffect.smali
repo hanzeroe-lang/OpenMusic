@@ -121,11 +121,11 @@
 
     .line 48
     .line 49
-    new-instance p3, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1;
+    new-instance p3, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1;
 
     .line 50
     .line 51
-    invoke-direct {p3, p0, p1}, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p3, p0, p1}, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1;-><init>(Ljava/lang/Object;I)V
 
     .line 52
     .line 53

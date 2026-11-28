@@ -764,11 +764,11 @@
 
     .line 63
     .line 64
-    sget-object v2, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/meth/music/ui/replay/Fonts;
+    sget-object v2, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 65
     .line 66
-    invoke-virtual {v2}, Lcom/meth/music/ui/replay/Fonts;->getCurrent()Landroidx/compose/ui/text/intl/LocaleList;
+    invoke-virtual {v2}, Lcom/openmusic/app/ui/replay/Fonts;->getCurrent()Landroidx/compose/ui/text/intl/LocaleList;
 
     .line 67
     .line 68

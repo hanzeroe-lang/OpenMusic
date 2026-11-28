@@ -383,7 +383,7 @@
 
     .line 37
     .line 38
-    new-instance v3, Lcom/meth/music/ui/player/SongInfoTransition$settle$1;
+    new-instance v3, Lcom/openmusic/app/ui/player/SongInfoTransition$settle$1;
 
     .line 39
     .line 40
@@ -402,7 +402,7 @@
     const/4 v6, 0x0
 
     .line 47
-    invoke-direct {v3, v4, v5, v6}, Lcom/meth/music/ui/player/SongInfoTransition$settle$1;-><init>(Landroidx/compose/foundation/gestures/FlingBehavior;FLkotlin/coroutines/Continuation;)V
+    invoke-direct {v3, v4, v5, v6}, Lcom/openmusic/app/ui/player/SongInfoTransition$settle$1;-><init>(Landroidx/compose/foundation/gestures/FlingBehavior;FLkotlin/coroutines/Continuation;)V
 
     .line 48
     .line 49
@@ -694,14 +694,14 @@
 
     .line 180
     .line 181
-    new-instance v4, Lcom/meth/music/ui/player/PlayerTalkKt$$ExternalSyntheticLambda32;
+    new-instance v4, Lcom/openmusic/app/ui/player/PlayerTalkKt$$ExternalSyntheticLambda32;
 
     .line 182
     .line 183
     const/4 v5, 0x1
 
     .line 184
-    invoke-direct {v4, p1, v1, v5}, Lcom/meth/music/ui/player/PlayerTalkKt$$ExternalSyntheticLambda32;-><init>(Ljava/lang/Object;FI)V
+    invoke-direct {v4, p1, v1, v5}, Lcom/openmusic/app/ui/player/PlayerTalkKt$$ExternalSyntheticLambda32;-><init>(Ljava/lang/Object;FI)V
 
     .line 185
     .line 186

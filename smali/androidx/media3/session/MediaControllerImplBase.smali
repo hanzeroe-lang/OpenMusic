@@ -3139,14 +3139,14 @@
     .line 183
     .line 184
     .line 185
-    new-instance v0, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    new-instance v0, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 186
     .line 187
     const/4 v1, 0x6
 
     .line 188
-    invoke-direct {v0, v3, v1}, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, v3, v1}, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 189
     .line 190
@@ -8221,7 +8221,7 @@
 
     .line 116
     :cond_3
-    new-instance v1, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    new-instance v1, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 117
     .line 118
@@ -8229,7 +8229,7 @@
 
     .line 119
     .line 120
-    invoke-direct {v1, v0, v4}, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v4}, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 121
     .line 122

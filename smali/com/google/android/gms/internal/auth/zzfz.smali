@@ -342,7 +342,7 @@
     .line 148
     .line 149
     .line 150
-    invoke-static {p1}, Lcom/meth/music/download/Mp4Sidx;->zza(Lcom/google/android/gms/internal/auth/zzec;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/openmusic/app/download/Mp4Sidx;->zza(Lcom/google/android/gms/internal/auth/zzec;)Ljava/lang/String;
 
     .line 151
     .line 152
@@ -381,7 +381,7 @@
 
     .line 169
     .line 170
-    invoke-static {p3}, Lcom/meth/music/download/Mp4Sidx;->zza(Lcom/google/android/gms/internal/auth/zzec;)Ljava/lang/String;
+    invoke-static {p3}, Lcom/openmusic/app/download/Mp4Sidx;->zza(Lcom/google/android/gms/internal/auth/zzec;)Ljava/lang/String;
 
     .line 171
     .line 172

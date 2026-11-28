@@ -34,7 +34,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic distinctBy(Lkotlin/sequences/Sequence;Lcom/meth/music/data/hub/Hub$$ExternalSyntheticLambda1;)Lkotlin/sequences/Sequence;
+.method public static bridge synthetic distinctBy(Lkotlin/sequences/Sequence;Lcom/openmusic/app/data/hub/Hub$$ExternalSyntheticLambda1;)Lkotlin/sequences/Sequence;
     .locals 0
 
     .line 1
@@ -106,7 +106,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic mapIndexed(Lkotlin/sequences/Sequence;Lcom/meth/music/download/ManifestFile$write$2$$ExternalSyntheticLambda0;)Lkotlin/sequences/Sequence;
+.method public static bridge synthetic mapIndexed(Lkotlin/sequences/Sequence;Lcom/openmusic/app/download/ManifestFile$write$2$$ExternalSyntheticLambda0;)Lkotlin/sequences/Sequence;
     .locals 0
 
     .line 1
@@ -121,7 +121,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic maxWithOrNull(Lkotlin/sequences/Sequence;Lcom/meth/music/data/LocalGroups$albumsOf$$inlined$thenBy$1;)Ljava/lang/Object;
+.method public static bridge synthetic maxWithOrNull(Lkotlin/sequences/Sequence;Lcom/openmusic/app/data/LocalGroups$albumsOf$$inlined$thenBy$1;)Ljava/lang/Object;
     .locals 0
 
     .line 1
@@ -136,7 +136,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic takeWhile(Lkotlin/sequences/Sequence;Lcom/meth/music/playback/CrossfadeController$$ExternalSyntheticLambda1;)Lkotlin/sequences/Sequence;
+.method public static bridge synthetic takeWhile(Lkotlin/sequences/Sequence;Lcom/openmusic/app/playback/CrossfadeController$$ExternalSyntheticLambda1;)Lkotlin/sequences/Sequence;
     .locals 0
 
     .line 1

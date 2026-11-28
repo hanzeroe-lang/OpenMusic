@@ -637,7 +637,7 @@
 
     .line 187
     .line 188
-    new-instance v2, Lcom/meth/music/MainActivityKt$BitChordApp$6$1;
+    new-instance v2, Lcom/openmusic/app/MainActivityKt$BitChordApp$6$1;
 
     .line 189
     .line 190
@@ -647,7 +647,7 @@
     const/4 v5, 0x2
 
     .line 192
-    invoke-direct {v2, v5, v4, v3}, Lcom/meth/music/MainActivityKt$BitChordApp$6$1;-><init>(ILkotlin/coroutines/Continuation;I)V
+    invoke-direct {v2, v5, v4, v3}, Lcom/openmusic/app/MainActivityKt$BitChordApp$6$1;-><init>(ILkotlin/coroutines/Continuation;I)V
 
     .line 193
     .line 194

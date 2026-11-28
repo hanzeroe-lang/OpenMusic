@@ -33,7 +33,7 @@
 
 .field public final mTaskExecutor:Landroidx/work/impl/utils/taskexecutor/WorkManagerTaskExecutor;
 
-.field public final mTimeLimiter:Lcom/meth/music/ui/navigation/AppNavigator;
+.field public final mTimeLimiter:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
 .field public final mWorkLauncher:Lcoil3/svg/internal/AndroidSvg;
 
@@ -153,16 +153,16 @@
 
     .line 50
     .line 51
-    new-instance v0, Lcom/meth/music/ui/navigation/AppNavigator;
+    new-instance v0, Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 52
     .line 53
-    invoke-direct {v0, p1, p5}, Lcom/meth/music/ui/navigation/AppNavigator;-><init>(Lcoil3/memory/MemoryCache$Builder;Lcoil3/svg/internal/AndroidSvg;)V
+    invoke-direct {v0, p1, p5}, Lcom/openmusic/app/ui/navigation/AppNavigator;-><init>(Lcoil3/memory/MemoryCache$Builder;Lcoil3/svg/internal/AndroidSvg;)V
 
     .line 54
     .line 55
     .line 56
-    iput-object v0, p0, Landroidx/work/impl/background/greedy/GreedyScheduler;->mTimeLimiter:Lcom/meth/music/ui/navigation/AppNavigator;
+    iput-object v0, p0, Landroidx/work/impl/background/greedy/GreedyScheduler;->mTimeLimiter:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 57
     .line 58
@@ -403,11 +403,11 @@
 
     .line 98
     .line 99
-    iget-object v1, p0, Landroidx/work/impl/background/greedy/GreedyScheduler;->mTimeLimiter:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v1, p0, Landroidx/work/impl/background/greedy/GreedyScheduler;->mTimeLimiter:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 100
     .line 101
-    invoke-virtual {v1, v0}, Lcom/meth/music/ui/navigation/AppNavigator;->cancel(Landroidx/work/impl/StartStopToken;)V
+    invoke-virtual {v1, v0}, Lcom/openmusic/app/ui/navigation/AppNavigator;->cancel(Landroidx/work/impl/StartStopToken;)V
 
     .line 102
     .line 103
@@ -482,7 +482,7 @@
 
     .line 11
     .line 12
-    iget-object v3, p0, Landroidx/work/impl/background/greedy/GreedyScheduler;->mTimeLimiter:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v3, p0, Landroidx/work/impl/background/greedy/GreedyScheduler;->mTimeLimiter:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 13
     .line 14
@@ -532,7 +532,7 @@
     move-result-object p1
 
     .line 38
-    invoke-virtual {v3, p1}, Lcom/meth/music/ui/navigation/AppNavigator;->track(Landroidx/work/impl/StartStopToken;)V
+    invoke-virtual {v3, p1}, Lcom/openmusic/app/ui/navigation/AppNavigator;->track(Landroidx/work/impl/StartStopToken;)V
 
     .line 39
     .line 40
@@ -615,7 +615,7 @@
 
     .line 81
     .line 82
-    invoke-virtual {v3, p1}, Lcom/meth/music/ui/navigation/AppNavigator;->cancel(Landroidx/work/impl/StartStopToken;)V
+    invoke-virtual {v3, p1}, Lcom/openmusic/app/ui/navigation/AppNavigator;->cancel(Landroidx/work/impl/StartStopToken;)V
 
     .line 83
     .line 84
@@ -667,11 +667,11 @@
 
     .line 8
     .line 9
-    iget-object v1, p0, Landroidx/work/impl/background/greedy/GreedyScheduler;->mTimeLimiter:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v1, p0, Landroidx/work/impl/background/greedy/GreedyScheduler;->mTimeLimiter:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 10
     .line 11
-    invoke-virtual {v1, v0}, Lcom/meth/music/ui/navigation/AppNavigator;->cancel(Landroidx/work/impl/StartStopToken;)V
+    invoke-virtual {v1, v0}, Lcom/openmusic/app/ui/navigation/AppNavigator;->cancel(Landroidx/work/impl/StartStopToken;)V
 
     .line 12
     .line 13
@@ -1433,11 +1433,11 @@
     move-result-object v5
 
     .line 313
-    iget-object v6, p0, Landroidx/work/impl/background/greedy/GreedyScheduler;->mTimeLimiter:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v6, p0, Landroidx/work/impl/background/greedy/GreedyScheduler;->mTimeLimiter:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 314
     .line 315
-    invoke-virtual {v6, v5}, Lcom/meth/music/ui/navigation/AppNavigator;->track(Landroidx/work/impl/StartStopToken;)V
+    invoke-virtual {v6, v5}, Lcom/openmusic/app/ui/navigation/AppNavigator;->track(Landroidx/work/impl/StartStopToken;)V
 
     .line 316
     .line 317

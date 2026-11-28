@@ -236,7 +236,7 @@
     return-object p0
 .end method
 
-.method public static observe(Lcom/meth/music/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+.method public static observe(Lcom/openmusic/app/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
     .locals 6
 
     .line 1

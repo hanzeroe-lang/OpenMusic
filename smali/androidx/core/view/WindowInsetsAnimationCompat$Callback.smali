@@ -342,7 +342,7 @@
 
     .line 31
     .line 32
-    invoke-static {p2, p3, v4, v5}, Lcom/meth/music/data/smb/SmbAuth;->xor(Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;I)V
+    invoke-static {p2, p3, v4, v5}, Lcom/openmusic/app/data/smb/SmbAuth;->xor(Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;I)V
 
     .line 33
     .line 34
@@ -351,7 +351,7 @@
 
     .line 36
     :cond_0
-    invoke-static {p2, p3, v4, v5}, Lcom/meth/music/data/smb/SmbAuth;->xor(Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;I)V
+    invoke-static {p2, p3, v4, v5}, Lcom/openmusic/app/data/smb/SmbAuth;->xor(Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;I)V
 
     .line 37
     .line 38

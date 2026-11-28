@@ -81,7 +81,7 @@
     return-wide v0
 .end method
 
-.method public static bridge synthetic binarySearch(Ljava/util/List;ILcom/meth/music/data/backup/DriveAuthKt$await$2$1;)I
+.method public static bridge synthetic binarySearch(Ljava/util/List;ILcom/openmusic/app/data/backup/DriveAuthKt$await$2$1;)I
     .locals 1
 
     .line 1
@@ -99,7 +99,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic binarySearch$default(Ljava/util/ArrayList;Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda2;)I
+.method public static bridge synthetic binarySearch$default(Ljava/util/ArrayList;Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda2;)I
     .locals 6
 
     .line 1
@@ -322,7 +322,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic minWithOrNull(Ljava/util/List;Lcom/meth/music/data/LocalGroups$albumsOf$$inlined$thenBy$1;)Ljava/lang/Object;
+.method public static bridge synthetic minWithOrNull(Ljava/util/List;Lcom/openmusic/app/data/LocalGroups$albumsOf$$inlined$thenBy$1;)Ljava/lang/Object;
     .locals 0
 
     .line 1

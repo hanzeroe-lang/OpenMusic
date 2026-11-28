@@ -669,7 +669,7 @@
 
     .line 231
     .line 232
-    new-instance v5, Lcom/meth/music/ui/player/PlayerChromeKt$$ExternalSyntheticLambda7;
+    new-instance v5, Lcom/openmusic/app/ui/player/PlayerChromeKt$$ExternalSyntheticLambda7;
 
     .line 233
     .line 234
@@ -680,7 +680,7 @@
     const/4 v7, 0x3
 
     .line 237
-    invoke-direct {v5, v9, v7}, Lcom/meth/music/ui/player/PlayerChromeKt$$ExternalSyntheticLambda7;-><init>(Landroidx/compose/ui/graphics/layer/GraphicsLayer;I)V
+    invoke-direct {v5, v9, v7}, Lcom/openmusic/app/ui/player/PlayerChromeKt$$ExternalSyntheticLambda7;-><init>(Landroidx/compose/ui/graphics/layer/GraphicsLayer;I)V
 
     .line 238
     .line 239

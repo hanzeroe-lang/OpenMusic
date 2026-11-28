@@ -2025,11 +2025,11 @@
 
     .line 91
     .line 92
-    new-instance v1, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    new-instance v1, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 93
     .line 94
-    invoke-direct/range {v1 .. v10}, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;-><init>(Landroid/content/Context;Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry;Lcom/google/android/datatransport/runtime/scheduling/persistence/EventStore;Lcom/google/android/gms/cast/zzat;Ljava/util/concurrent/Executor;Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/scheduling/persistence/ClientHealthMetricsStore;)V
+    invoke-direct/range {v1 .. v10}, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;-><init>(Landroid/content/Context;Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry;Lcom/google/android/datatransport/runtime/scheduling/persistence/EventStore;Lcom/google/android/gms/cast/zzat;Ljava/util/concurrent/Executor;Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/scheduling/persistence/ClientHealthMetricsStore;)V
 
     .line 95
     .line 96

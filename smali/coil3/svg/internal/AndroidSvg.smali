@@ -455,7 +455,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/Object;Lcom/meth/music/ui/player/ArtworkMesh;)V
+.method public constructor <init>(Ljava/lang/Object;Lcom/openmusic/app/ui/player/ArtworkMesh;)V
     .locals 1
 
     const/16 v0, 0x1a

@@ -106,7 +106,7 @@
 
     .line 30
     .line 31
-    check-cast v0, Lcom/meth/music/playback/FfmpegFallbackRenderersFactory;
+    check-cast v0, Lcom/openmusic/app/playback/FfmpegFallbackRenderersFactory;
 
     .line 32
     .line 33

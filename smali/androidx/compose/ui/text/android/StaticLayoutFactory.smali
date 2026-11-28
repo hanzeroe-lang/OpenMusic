@@ -736,7 +736,7 @@
     return v0
 .end method
 
-.method public static final getStartOrEndOffsetForRectWithinLine(Landroidx/compose/ui/text/android/TextLayout;Landroid/text/Layout;Lcoil3/ComponentRegistry$Builder;ILandroid/graphics/RectF;Landroidx/compose/ui/text/android/selection/SegmentFinder;Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;Z)I
+.method public static final getStartOrEndOffsetForRectWithinLine(Landroidx/compose/ui/text/android/TextLayout;Landroid/text/Layout;Lcoil3/ComponentRegistry$Builder;ILandroid/graphics/RectF;Landroidx/compose/ui/text/android/selection/SegmentFinder;Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;Z)I
     .locals 19
 
     .line 1
@@ -1814,7 +1814,7 @@
 
     .line 490
     .line 491
-    invoke-virtual {v6, v14, v4}, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v6, v14, v4}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 492
     .line 493
@@ -2229,7 +2229,7 @@
 
     .line 676
     .line 677
-    invoke-virtual {v6, v10, v4}, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v6, v10, v4}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 678
     .line 679

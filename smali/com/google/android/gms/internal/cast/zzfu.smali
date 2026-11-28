@@ -154,7 +154,7 @@
     return-object p1
 .end method
 
-.method public registerChannelCallback(Lcom/google/android/gms/wearable/internal/zzcb;Lcom/meth/music/wear/WatchInstaller$sendUpdate$1$result$1$callback$1;)Lcom/google/android/gms/tasks/zzw;
+.method public registerChannelCallback(Lcom/google/android/gms/wearable/internal/zzcb;Lcom/openmusic/app/wear/WatchInstaller$sendUpdate$1$result$1$callback$1;)Lcom/google/android/gms/tasks/zzw;
     .locals 6
 
     .line 1

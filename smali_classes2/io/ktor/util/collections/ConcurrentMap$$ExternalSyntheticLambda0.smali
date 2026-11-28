@@ -106,14 +106,14 @@
 
     .line 34
     :cond_0
-    sget-object p1, Lcom/meth/music/data/settings/AppSettings;->INSTANCE:Lcom/meth/music/data/settings/AppSettings;
+    sget-object p1, Lcom/openmusic/app/data/settings/AppSettings;->INSTANCE:Lcom/openmusic/app/data/settings/AppSettings;
 
     .line 35
     .line 36
     const/4 p1, 0x0
 
     .line 37
-    invoke-static {p1}, Lcom/meth/music/data/settings/AppSettings;->setUsbAllowFixedVolume(Z)V
+    invoke-static {p1}, Lcom/openmusic/app/data/settings/AppSettings;->setUsbAllowFixedVolume(Z)V
 
     .line 38
     .line 39
@@ -127,7 +127,7 @@
 
     .line 43
     :pswitch_1
-    check-cast p1, Lcom/meth/music/data/settings/AutomixPerformanceMode;
+    check-cast p1, Lcom/openmusic/app/data/settings/AutomixPerformanceMode;
 
     .line 44
     .line 45
@@ -140,7 +140,7 @@
     .line 48
     .line 49
     .line 50
-    sget-object v0, Lcom/meth/music/data/settings/AppSettings;->INSTANCE:Lcom/meth/music/data/settings/AppSettings;
+    sget-object v0, Lcom/openmusic/app/data/settings/AppSettings;->INSTANCE:Lcom/openmusic/app/data/settings/AppSettings;
 
     .line 51
     .line 52
@@ -149,7 +149,7 @@
     .line 53
     .line 54
     .line 55
-    sget-object v0, Lcom/meth/music/data/settings/AppSettings;->automixPerformanceMode:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v0, Lcom/openmusic/app/data/settings/AppSettings;->automixPerformanceMode:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 56
     .line 57
@@ -158,7 +158,7 @@
     .line 58
     .line 59
     .line 60
-    sget-object v0, Lcom/meth/music/data/settings/AppSettings;->prefs:Landroid/content/SharedPreferences;
+    sget-object v0, Lcom/openmusic/app/data/settings/AppSettings;->prefs:Landroid/content/SharedPreferences;
 
     .line 61
     .line 62
@@ -225,7 +225,7 @@
 
     .line 92
     :pswitch_2
-    check-cast p1, Lcom/meth/music/data/settings/DownloadQuality;
+    check-cast p1, Lcom/openmusic/app/data/settings/DownloadQuality;
 
     .line 93
     .line 94
@@ -239,11 +239,11 @@
     .line 98
     .line 99
     .line 100
-    sget-object v0, Lcom/meth/music/data/settings/AppSettings;->INSTANCE:Lcom/meth/music/data/settings/AppSettings;
+    sget-object v0, Lcom/openmusic/app/data/settings/AppSettings;->INSTANCE:Lcom/openmusic/app/data/settings/AppSettings;
 
     .line 101
     .line 102
-    invoke-static {p1}, Lcom/meth/music/data/settings/AppSettings;->setDownloadQuality(Lcom/meth/music/data/settings/DownloadQuality;)V
+    invoke-static {p1}, Lcom/openmusic/app/data/settings/AppSettings;->setDownloadQuality(Lcom/openmusic/app/data/settings/DownloadQuality;)V
 
     .line 103
     .line 104
@@ -261,7 +261,7 @@
 
     .line 111
     :pswitch_3
-    check-cast p1, Lcom/meth/music/data/settings/AppFont;
+    check-cast p1, Lcom/openmusic/app/data/settings/AppFont;
 
     .line 112
     .line 113
@@ -274,7 +274,7 @@
     .line 116
     .line 117
     .line 118
-    sget-object v0, Lcom/meth/music/data/settings/AppSettings;->INSTANCE:Lcom/meth/music/data/settings/AppSettings;
+    sget-object v0, Lcom/openmusic/app/data/settings/AppSettings;->INSTANCE:Lcom/openmusic/app/data/settings/AppSettings;
 
     .line 119
     .line 120
@@ -283,7 +283,7 @@
     .line 121
     .line 122
     .line 123
-    sget-object v0, Lcom/meth/music/data/settings/AppSettings;->appFont:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v0, Lcom/openmusic/app/data/settings/AppSettings;->appFont:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 124
     .line 125
@@ -292,7 +292,7 @@
     .line 126
     .line 127
     .line 128
-    sget-object v0, Lcom/meth/music/data/settings/AppSettings;->prefs:Landroid/content/SharedPreferences;
+    sget-object v0, Lcom/openmusic/app/data/settings/AppSettings;->prefs:Landroid/content/SharedPreferences;
 
     .line 129
     .line 130

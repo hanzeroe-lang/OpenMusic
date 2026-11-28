@@ -43,7 +43,7 @@
 
 
 # virtual methods
-.method public final apply(Lcom/meth/music/ui/replay/Fonts;)V
+.method public final apply(Lcom/openmusic/app/ui/replay/Fonts;)V
     .locals 4
 
     .line 1
@@ -56,7 +56,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object p1, p1, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -179,7 +179,7 @@
 
     .line 69
     :pswitch_0
-    iget-object p1, p1, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 70
     .line 71

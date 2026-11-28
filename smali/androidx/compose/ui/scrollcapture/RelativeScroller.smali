@@ -32,7 +32,7 @@
     return-void
 .end method
 
-.method public constructor <init>(ILcom/meth/music/ui/player/PlayerVolume$drag$1;)V
+.method public constructor <init>(ILcom/openmusic/app/ui/player/PlayerVolume$drag$1;)V
     .locals 0
 
     .line 3
@@ -357,7 +357,7 @@
 
     .line 54
     .line 55
-    check-cast p2, Lcom/meth/music/ui/player/PlayerVolume$drag$1;
+    check-cast p2, Lcom/openmusic/app/ui/player/PlayerVolume$drag$1;
 
     .line 56
     .line 57
@@ -373,7 +373,7 @@
 
     .line 62
     .line 63
-    invoke-virtual {p2, p1, v0}, Lcom/meth/music/ui/player/PlayerVolume$drag$1;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p2, p1, v0}, Lcom/openmusic/app/ui/player/PlayerVolume$drag$1;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 64
     .line 65

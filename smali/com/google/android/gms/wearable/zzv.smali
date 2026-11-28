@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final synthetic zza:Lcom/meth/music/wear/WearCommandService;
+.field public final synthetic zza:Lcom/openmusic/app/wear/WearCommandService;
 
 .field public zzb:Z
 
@@ -12,11 +12,11 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/wear/WearCommandService;Landroid/os/Looper;)V
+.method public constructor <init>(Lcom/openmusic/app/wear/WearCommandService;Landroid/os/Looper;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/google/android/gms/wearable/zzv;->zza:Lcom/meth/music/wear/WearCommandService;
+    iput-object p1, p0, Lcom/google/android/gms/wearable/zzv;->zza:Lcom/openmusic/app/wear/WearCommandService;
 
     .line 2
     .line 3
@@ -93,11 +93,11 @@
 
     .line 16
     .line 17
-    iget-object v0, p0, Lcom/google/android/gms/wearable/zzv;->zza:Lcom/meth/music/wear/WearCommandService;
+    iget-object v0, p0, Lcom/google/android/gms/wearable/zzv;->zza:Lcom/openmusic/app/wear/WearCommandService;
 
     .line 18
     .line 19
-    iget-object v0, v0, Lcom/meth/music/wear/WearCommandService;->zza:Landroid/content/ComponentName;
+    iget-object v0, v0, Lcom/openmusic/app/wear/WearCommandService;->zza:Landroid/content/ComponentName;
 
     .line 20
     .line 21
@@ -130,7 +130,7 @@
     .line 33
     :cond_1
     :goto_0
-    iget-object v0, p0, Lcom/google/android/gms/wearable/zzv;->zza:Lcom/meth/music/wear/WearCommandService;
+    iget-object v0, p0, Lcom/google/android/gms/wearable/zzv;->zza:Lcom/openmusic/app/wear/WearCommandService;
 
     .line 34
     .line 35
@@ -138,7 +138,7 @@
 
     .line 36
     .line 37
-    iget-object v2, v0, Lcom/meth/music/wear/WearCommandService;->zzd:Landroid/content/Intent;
+    iget-object v2, v0, Lcom/openmusic/app/wear/WearCommandService;->zzd:Landroid/content/Intent;
 
     .line 38
     .line 39
@@ -284,7 +284,7 @@
 
     .line 16
     .line 17
-    iget-object v0, p0, Lcom/google/android/gms/wearable/zzv;->zza:Lcom/meth/music/wear/WearCommandService;
+    iget-object v0, p0, Lcom/google/android/gms/wearable/zzv;->zza:Lcom/openmusic/app/wear/WearCommandService;
 
     .line 18
     .line 19
@@ -296,7 +296,7 @@
     move-result p1
 
     .line 23
-    iget-object v0, v0, Lcom/meth/music/wear/WearCommandService;->zza:Landroid/content/ComponentName;
+    iget-object v0, v0, Lcom/openmusic/app/wear/WearCommandService;->zza:Landroid/content/ComponentName;
 
     .line 24
     .line 25
@@ -347,7 +347,7 @@
     :cond_1
     :goto_0
     :try_start_2
-    iget-object p1, p0, Lcom/google/android/gms/wearable/zzv;->zza:Lcom/meth/music/wear/WearCommandService;
+    iget-object p1, p0, Lcom/google/android/gms/wearable/zzv;->zza:Lcom/openmusic/app/wear/WearCommandService;
 
     .line 45
     .line 46

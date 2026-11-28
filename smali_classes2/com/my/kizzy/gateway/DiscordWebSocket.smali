@@ -1464,14 +1464,14 @@
     move-result-object v4
 
     .line 240
-    new-instance v14, Lcom/meth/music/playback/PartySync$start$1$2;
+    new-instance v14, Lcom/openmusic/app/playback/PartySync$start$1$2;
 
     .line 241
     .line 242
     const/4 v15, 0x6
 
     .line 243
-    invoke-direct {v14, v1, v15}, Lcom/meth/music/playback/PartySync$start$1$2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v14, v1, v15}, Lcom/openmusic/app/playback/PartySync$start$1$2;-><init>(Ljava/lang/Object;I)V
 
     .line 244
     .line 245
@@ -2617,7 +2617,7 @@
 
     .line 175
     .line 176
-    new-instance v3, Lcom/meth/music/download/LyricsTag$forTrack$found$1;
+    new-instance v3, Lcom/openmusic/app/download/LyricsTag$forTrack$found$1;
 
     .line 177
     .line 178
@@ -2631,7 +2631,7 @@
     move-object v5, v3
 
     .line 182
-    invoke-direct/range {v5 .. v10}, Lcom/meth/music/download/LyricsTag$forTrack$found$1;-><init>(Ljava/lang/Object;JLkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v5 .. v10}, Lcom/openmusic/app/download/LyricsTag$forTrack$found$1;-><init>(Ljava/lang/Object;JLkotlin/coroutines/Continuation;I)V
 
     .line 183
     .line 184
@@ -3014,7 +3014,7 @@
 
     .line 19
     :cond_0
-    new-instance v4, Lcom/meth/music/widget/MediaWidgetPill$renderAsync$1;
+    new-instance v4, Lcom/openmusic/app/widget/MediaWidgetPill$renderAsync$1;
 
     .line 20
     .line 21
@@ -3025,7 +3025,7 @@
 
     .line 23
     .line 24
-    invoke-direct {v4, p0, v0, v1, v2}, Lcom/meth/music/widget/MediaWidgetPill$renderAsync$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v4, p0, v0, v1, v2}, Lcom/openmusic/app/widget/MediaWidgetPill$renderAsync$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 25
     .line 26

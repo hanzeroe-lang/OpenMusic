@@ -625,7 +625,7 @@
     .line 4
     .line 5
     .line 6
-    sget-object v0, Lcom/meth/music/ui/utils/SwallowNestedScroll;->INSTANCE:Lcom/meth/music/ui/utils/SwallowNestedScroll;
+    sget-object v0, Lcom/openmusic/app/ui/utils/SwallowNestedScroll;->INSTANCE:Lcom/openmusic/app/ui/utils/SwallowNestedScroll;
 
     .line 7
     .line 8
@@ -644,7 +644,7 @@
 
     .line 14
     .line 15
-    sget-object v1, Lcom/meth/music/ui/utils/SheetGestureGuardKt$containSheetGestures$1;->INSTANCE:Lcom/meth/music/ui/utils/SheetGestureGuardKt$containSheetGestures$1;
+    sget-object v1, Lcom/openmusic/app/ui/utils/SheetGestureGuardKt$containSheetGestures$1;->INSTANCE:Lcom/openmusic/app/ui/utils/SheetGestureGuardKt$containSheetGestures$1;
 
     .line 16
     .line 17
@@ -1960,7 +1960,7 @@
     return-object p0
 .end method
 
-.method public static of([F[F)Lcom/meth/music/playback/EqCurve;
+.method public static of([F[F)Lcom/openmusic/app/playback/EqCurve;
     .locals 23
 
     .line 1
@@ -1991,7 +1991,7 @@
     .line 14
     .line 15
     .line 16
-    new-instance v2, Lcom/meth/music/playback/EqCurve;
+    new-instance v2, Lcom/openmusic/app/playback/EqCurve;
 
     .line 17
     .line 18
@@ -2063,7 +2063,7 @@
 
     .line 47
     .line 48
-    sget-object v12, Lcom/meth/music/playback/EqLayout;->slots:Ljava/util/List;
+    sget-object v12, Lcom/openmusic/app/playback/EqLayout;->slots:Ljava/util/List;
 
     .line 49
     .line 50
@@ -2075,7 +2075,7 @@
     move-result-object v12
 
     .line 54
-    check-cast v12, Lcom/meth/music/playback/FilterSlot;
+    check-cast v12, Lcom/openmusic/app/playback/FilterSlot;
 
     .line 55
     .line 56
@@ -2160,7 +2160,7 @@
 
     .line 95
     .line 96
-    iget v13, v12, Lcom/meth/music/playback/FilterSlot;->frequencyHz:F
+    iget v13, v12, Lcom/openmusic/app/playback/FilterSlot;->frequencyHz:F
 
     .line 97
     .line 98
@@ -2184,7 +2184,7 @@
     float-to-double v13, v14
 
     .line 106
-    iget-object v12, v12, Lcom/meth/music/playback/FilterSlot;->kind:Lcom/meth/music/playback/FilterKind;
+    iget-object v12, v12, Lcom/openmusic/app/playback/FilterSlot;->kind:Lcom/openmusic/app/playback/FilterKind;
 
     .line 107
     .line 108
@@ -2434,7 +2434,7 @@
     mul-float/2addr v3, v4
 
     .line 213
-    invoke-direct {v2, v3, v0, v1}, Lcom/meth/music/playback/EqCurve;-><init>(F[F[F)V
+    invoke-direct {v2, v3, v0, v1}, Lcom/openmusic/app/playback/EqCurve;-><init>(F[F[F)V
 
     .line 214
     .line 215

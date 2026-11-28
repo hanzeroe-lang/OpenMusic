@@ -131,7 +131,7 @@
 
     .line 38
     .line 39
-    sget-object v2, Lcom/meth/music/ui/screens/SettingsCategory;->$ENTRIES:Lkotlin/enums/EnumEntries;
+    sget-object v2, Lcom/openmusic/app/ui/screens/SettingsCategory;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
     .line 40
     .line 41
@@ -181,7 +181,7 @@
     .line 62
     .line 63
     :cond_1
-    check-cast v4, Lcom/meth/music/ui/screens/SettingsCategory;
+    check-cast v4, Lcom/openmusic/app/ui/screens/SettingsCategory;
 
     .line 64
     .line 65
@@ -199,7 +199,7 @@
     .line 71
     .line 72
     .line 73
-    invoke-static {v1, v6}, Lcom/meth/music/ui/screens/SettingsSheetKt;->RowDivider(Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v6}, Lcom/openmusic/app/ui/screens/SettingsSheetKt;->RowDivider(Landroidx/compose/runtime/Composer;I)V
 
     .line 74
     .line 75
@@ -254,7 +254,7 @@
 
     .line 100
     :pswitch_0
-    sget-object v3, Lcom/meth/music/ui/icons/SfIcons;->Language$delegate:Lkotlin/Lazy;
+    sget-object v3, Lcom/openmusic/app/ui/icons/SfIcons;->Language$delegate:Lkotlin/Lazy;
 
     .line 101
     .line 102
@@ -278,7 +278,7 @@
 
     .line 110
     :pswitch_1
-    sget-object v3, Lcom/meth/music/ui/icons/SfIcons;->Miscellaneous$delegate:Lkotlin/Lazy;
+    sget-object v3, Lcom/openmusic/app/ui/icons/SfIcons;->Miscellaneous$delegate:Lkotlin/Lazy;
 
     .line 111
     .line 112
@@ -298,7 +298,7 @@
 
     .line 119
     :pswitch_2
-    sget-object v3, Lcom/meth/music/ui/icons/SfIcons;->YourData$delegate:Lkotlin/Lazy;
+    sget-object v3, Lcom/openmusic/app/ui/icons/SfIcons;->YourData$delegate:Lkotlin/Lazy;
 
     .line 120
     .line 121
@@ -318,7 +318,7 @@
 
     .line 128
     :pswitch_3
-    sget-object v3, Lcom/meth/music/ui/icons/SfIcons;->Storage$delegate:Lkotlin/Lazy;
+    sget-object v3, Lcom/openmusic/app/ui/icons/SfIcons;->Storage$delegate:Lkotlin/Lazy;
 
     .line 129
     .line 130
@@ -338,7 +338,7 @@
 
     .line 137
     :pswitch_4
-    sget-object v3, Lcom/meth/music/ui/icons/SfIcons;->LibraryMusic$delegate:Lkotlin/Lazy;
+    sget-object v3, Lcom/openmusic/app/ui/icons/SfIcons;->LibraryMusic$delegate:Lkotlin/Lazy;
 
     .line 138
     .line 139
@@ -358,7 +358,7 @@
 
     .line 146
     :pswitch_5
-    sget-object v3, Lcom/meth/music/ui/icons/SfIcons;->Performance$delegate:Lkotlin/Lazy;
+    sget-object v3, Lcom/openmusic/app/ui/icons/SfIcons;->Performance$delegate:Lkotlin/Lazy;
 
     .line 147
     .line 148
@@ -378,7 +378,7 @@
 
     .line 155
     :pswitch_6
-    sget-object v3, Lcom/meth/music/ui/icons/SfIcons;->Appearance$delegate:Lkotlin/Lazy;
+    sget-object v3, Lcom/openmusic/app/ui/icons/SfIcons;->Appearance$delegate:Lkotlin/Lazy;
 
     .line 156
     .line 157
@@ -398,7 +398,7 @@
 
     .line 164
     :pswitch_7
-    sget-object v3, Lcom/meth/music/ui/icons/SfIcons;->Video$delegate:Lkotlin/Lazy;
+    sget-object v3, Lcom/openmusic/app/ui/icons/SfIcons;->Video$delegate:Lkotlin/Lazy;
 
     .line 165
     .line 166
@@ -418,7 +418,7 @@
 
     .line 173
     :pswitch_8
-    sget-object v3, Lcom/meth/music/ui/icons/SfIcons;->AutoAwesome$delegate:Lkotlin/Lazy;
+    sget-object v3, Lcom/openmusic/app/ui/icons/SfIcons;->AutoAwesome$delegate:Lkotlin/Lazy;
 
     .line 174
     .line 175
@@ -438,7 +438,7 @@
 
     .line 182
     :pswitch_9
-    sget-object v3, Lcom/meth/music/ui/icons/SfIcons;->PlayCircle$delegate:Lkotlin/Lazy;
+    sget-object v3, Lcom/openmusic/app/ui/icons/SfIcons;->PlayCircle$delegate:Lkotlin/Lazy;
 
     .line 183
     .line 184
@@ -458,7 +458,7 @@
 
     .line 191
     :pswitch_a
-    invoke-static {}, Lcom/meth/music/ui/icons/SfIcons;->getDownload()Landroidx/compose/ui/graphics/vector/ImageVector;
+    invoke-static {}, Lcom/openmusic/app/ui/icons/SfIcons;->getDownload()Landroidx/compose/ui/graphics/vector/ImageVector;
 
     .line 192
     .line 193
@@ -470,7 +470,7 @@
 
     .line 196
     :goto_5
-    iget v3, v4, Lcom/meth/music/ui/screens/SettingsCategory;->title:I
+    iget v3, v4, Lcom/openmusic/app/ui/screens/SettingsCategory;->title:I
 
     .line 197
     .line 198
@@ -601,7 +601,7 @@
 
     .line 256
     .line 257
-    invoke-static/range {v7 .. v21}, Lcom/meth/music/ui/screens/SettingsSheetKt;->SettingsRow(Landroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Ljava/lang/String;Ljava/lang/String;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V
+    invoke-static/range {v7 .. v21}, Lcom/openmusic/app/ui/screens/SettingsSheetKt;->SettingsRow(Landroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Ljava/lang/String;Ljava/lang/String;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V
 
     .line 258
     .line 259
@@ -699,7 +699,7 @@
 
     .line 299
     .line 300
-    sget-object v1, Lcom/meth/music/ui/icons/SfIcons;->Key$delegate:Lkotlin/Lazy;
+    sget-object v1, Lcom/openmusic/app/ui/icons/SfIcons;->Key$delegate:Lkotlin/Lazy;
 
     .line 301
     .line 302
@@ -777,7 +777,7 @@
     .line 338
     .line 339
     :cond_8
-    new-instance v3, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda12;
+    new-instance v3, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda12;
 
     .line 340
     .line 341
@@ -785,7 +785,7 @@
 
     .line 342
     .line 343
-    invoke-direct {v3, v2, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda12;-><init>(ILkotlin/jvm/functions/Function1;)V
+    invoke-direct {v3, v2, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda12;-><init>(ILkotlin/jvm/functions/Function1;)V
 
     .line 344
     .line 345
@@ -836,7 +836,7 @@
 
     .line 364
     .line 365
-    invoke-static/range {v4 .. v18}, Lcom/meth/music/ui/screens/SettingsSheetKt;->SettingsRow(Landroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Ljava/lang/String;Ljava/lang/String;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V
+    invoke-static/range {v4 .. v18}, Lcom/openmusic/app/ui/screens/SettingsSheetKt;->SettingsRow(Landroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Ljava/lang/String;Ljava/lang/String;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V
 
     .line 366
     .line 367
@@ -967,7 +967,7 @@
 
     .line 429
     .line 430
-    invoke-static {v3, v1, v2}, Lcom/meth/music/ui/dj/KilexDjCardKt;->DjSetupSheet(Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v3, v1, v2}, Lcom/openmusic/app/ui/dj/KilexDjCardKt;->DjSetupSheet(Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;I)V
 
     .line 431
     .line 432

@@ -4,9 +4,9 @@
 
 
 # static fields
-.field public static final NoOpOnDragStarted:Lcom/meth/music/ui/MainViewModel$1$1;
+.field public static final NoOpOnDragStarted:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
-.field public static final NoOpOnDragStopped:Lcom/meth/music/ui/MainViewModel$1$1;
+.field public static final NoOpOnDragStopped:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
 
 # direct methods
@@ -14,7 +14,7 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lcom/meth/music/ui/MainViewModel$1$1;
+    new-instance v0, Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 2
     .line 3
@@ -27,28 +27,28 @@
     const/4 v3, 0x0
 
     .line 6
-    invoke-direct {v0, v2, v3, v1}, Lcom/meth/music/ui/MainViewModel$1$1;-><init>(ILkotlin/coroutines/Continuation;I)V
+    invoke-direct {v0, v2, v3, v1}, Lcom/openmusic/app/ui/MainViewModel$1$1;-><init>(ILkotlin/coroutines/Continuation;I)V
 
     .line 7
     .line 8
     .line 9
-    sput-object v0, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStarted:Lcom/meth/music/ui/MainViewModel$1$1;
+    sput-object v0, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStarted:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 10
     .line 11
-    new-instance v0, Lcom/meth/music/ui/MainViewModel$1$1;
+    new-instance v0, Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 12
     .line 13
     const/4 v1, 0x2
 
     .line 14
-    invoke-direct {v0, v2, v3, v1}, Lcom/meth/music/ui/MainViewModel$1$1;-><init>(ILkotlin/coroutines/Continuation;I)V
+    invoke-direct {v0, v2, v3, v1}, Lcom/openmusic/app/ui/MainViewModel$1$1;-><init>(ILkotlin/coroutines/Continuation;I)V
 
     .line 15
     .line 16
     .line 17
-    sput-object v0, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStopped:Lcom/meth/music/ui/MainViewModel$1$1;
+    sput-object v0, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStopped:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 18
     .line 19
@@ -139,7 +139,7 @@
 
     .line 32
     .line 33
-    sget-object v6, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStarted:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object v6, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStarted:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 34
     .line 35
@@ -152,7 +152,7 @@
     move-object v7, p6
 
     .line 38
-    invoke-direct/range {v0 .. v8}, Landroidx/compose/foundation/gestures/DraggableElement;-><init>(Landroidx/compose/foundation/gestures/DraggableState;Landroidx/compose/foundation/gestures/Orientation;ZLandroidx/compose/foundation/interaction/MutableInteractionSourceImpl;ZLcom/meth/music/ui/MainViewModel$1$1;Lkotlin/jvm/functions/Function3;Z)V
+    invoke-direct/range {v0 .. v8}, Landroidx/compose/foundation/gestures/DraggableElement;-><init>(Landroidx/compose/foundation/gestures/DraggableState;Landroidx/compose/foundation/gestures/Orientation;ZLandroidx/compose/foundation/interaction/MutableInteractionSourceImpl;ZLcom/openmusic/app/ui/MainViewModel$1$1;Lkotlin/jvm/functions/Function3;Z)V
 
     .line 39
     .line 40
@@ -200,14 +200,14 @@
 
     .line 14
     .line 15
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda57;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda57;
 
     .line 16
     .line 17
     const/4 v1, 0x1
 
     .line 18
-    invoke-direct {v0, p1, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda57;-><init>(Landroidx/compose/runtime/MutableState;I)V
+    invoke-direct {v0, p1, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda57;-><init>(Landroidx/compose/runtime/MutableState;I)V
 
     .line 19
     .line 20
@@ -216,7 +216,7 @@
 
     .line 22
     .line 23
-    invoke-direct {p1, v0}, Landroidx/compose/foundation/gestures/DefaultDraggableState;-><init>(Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda57;)V
+    invoke-direct {p1, v0}, Landroidx/compose/foundation/gestures/DefaultDraggableState;-><init>(Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda57;)V
 
     .line 24
     .line 25

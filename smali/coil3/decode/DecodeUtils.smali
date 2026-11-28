@@ -6735,11 +6735,11 @@
 
     .line 49
     .line 50
-    new-instance p2, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda30;
+    new-instance p2, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda30;
 
     .line 51
     .line 52
-    invoke-direct {p2, p0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda30;-><init>(Landroidx/compose/ui/unit/DensityWithConverter;)V
+    invoke-direct {p2, p0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda30;-><init>(Landroidx/compose/ui/unit/DensityWithConverter;)V
 
     .line 53
     .line 54

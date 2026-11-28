@@ -88,14 +88,14 @@
 
     .line 21
     .line 22
-    new-instance v1, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;
+    new-instance v1, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;
 
     .line 23
     .line 24
     const/4 v2, 0x1
 
     .line 25
-    invoke-direct {v1, p2, p1, v2}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v1, p2, p1, v2}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 26
     .line 27

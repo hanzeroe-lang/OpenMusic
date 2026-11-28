@@ -2804,11 +2804,11 @@
 
     .line 138
     .line 139
-    new-instance v5, Lcom/meth/music/ui/MainViewModel$11$invokeSuspend$$inlined$combine$1;
+    new-instance v5, Lcom/openmusic/app/ui/MainViewModel$11$invokeSuspend$$inlined$combine$1;
 
     .line 140
     .line 141
-    invoke-direct {v5, v2, v8}, Lcom/meth/music/ui/MainViewModel$11$invokeSuspend$$inlined$combine$1;-><init>([Lkotlinx/coroutines/flow/Flow;I)V
+    invoke-direct {v5, v2, v8}, Lcom/openmusic/app/ui/MainViewModel$11$invokeSuspend$$inlined$combine$1;-><init>([Lkotlinx/coroutines/flow/Flow;I)V
 
     .line 142
     .line 143
@@ -3031,7 +3031,7 @@
     move-result-object v0
 
     .line 248
-    new-instance v9, Lcom/meth/music/download/Downloads$run$2;
+    new-instance v9, Lcom/openmusic/app/download/Downloads$run$2;
 
     .line 249
     .line 250
@@ -3042,7 +3042,7 @@
 
     .line 252
     .line 253
-    invoke-direct/range {v9 .. v15}, Lcom/meth/music/download/Downloads$run$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v9 .. v15}, Lcom/openmusic/app/download/Downloads$run$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 254
     .line 255
@@ -4180,11 +4180,11 @@
     .line 770
     :cond_28
     :goto_18
-    new-instance v0, Lcom/meth/music/MainActivityKt$BitChordApp$3$1;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$BitChordApp$3$1;
 
     .line 771
     .line 772
-    invoke-direct {v0, v1, v5, v8}, Lcom/meth/music/MainActivityKt$BitChordApp$3$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v0, v1, v5, v8}, Lcom/openmusic/app/MainActivityKt$BitChordApp$3$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 773
     .line 774
@@ -4218,11 +4218,11 @@
 
     .line 787
     :goto_1a
-    new-instance v7, Lcom/meth/music/MainActivityKt$BitChordApp$3$1;
+    new-instance v7, Lcom/openmusic/app/MainActivityKt$BitChordApp$3$1;
 
     .line 788
     .line 789
-    invoke-direct {v7, v1, v5, v8}, Lcom/meth/music/MainActivityKt$BitChordApp$3$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v7, v1, v5, v8}, Lcom/openmusic/app/MainActivityKt$BitChordApp$3$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 790
     .line 791
@@ -4690,7 +4690,7 @@
 
     .line 1010
     .line 1011
-    new-instance v5, Lcom/meth/music/ui/player/AutoMixAmbientKt$rememberAutoMixAmbient$1$1$1;
+    new-instance v5, Lcom/openmusic/app/ui/player/AutoMixAmbientKt$rememberAutoMixAmbient$1$1$1;
 
     .line 1012
     .line 1013
@@ -4702,7 +4702,7 @@
 
     .line 1016
     .line 1017
-    invoke-direct {v5, v7, v2, v1, v6}, Lcom/meth/music/ui/player/AutoMixAmbientKt$rememberAutoMixAmbient$1$1$1;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v5, v7, v2, v1, v6}, Lcom/openmusic/app/ui/player/AutoMixAmbientKt$rememberAutoMixAmbient$1$1$1;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 1018
     .line 1019
@@ -5074,11 +5074,11 @@
 
     .line 1188
     .line 1189
-    new-instance v3, Lcom/meth/music/ui/components/SingSheetKt$$ExternalSyntheticLambda10;
+    new-instance v3, Lcom/openmusic/app/ui/components/SingSheetKt$$ExternalSyntheticLambda10;
 
     .line 1190
     .line 1191
-    invoke-direct {v3, v2, v7}, Lcom/meth/music/ui/components/SingSheetKt$$ExternalSyntheticLambda10;-><init>(Landroidx/compose/runtime/State;I)V
+    invoke-direct {v3, v2, v7}, Lcom/openmusic/app/ui/components/SingSheetKt$$ExternalSyntheticLambda10;-><init>(Landroidx/compose/runtime/State;I)V
 
     .line 1192
     .line 1193
@@ -5258,7 +5258,7 @@
     .line 1272
     .line 1273
     :try_start_a
-    iget-object v0, v2, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuToolbarHandlerNode;->onShow:Lcom/meth/music/data/SongInfoRepository$load$2$credits$1$1;
+    iget-object v0, v2, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuToolbarHandlerNode;->onShow:Lcom/openmusic/app/data/SongInfoRepository$load$2$credits$1$1;
 
     .line 1274
     .line 1275
@@ -5270,7 +5270,7 @@
 
     .line 1278
     .line 1279
-    invoke-virtual {v0, v4}, Lcom/meth/music/data/SongInfoRepository$load$2$credits$1$1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v4}, Lcom/openmusic/app/data/SongInfoRepository$load$2$credits$1$1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 1280
     .line 1281
@@ -6724,7 +6724,7 @@
 
     .line 1960
     .line 1961
-    sget-object v7, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStarted:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object v7, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStarted:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 1962
     .line 1963
@@ -7530,7 +7530,7 @@
     move-result-object v3
 
     .line 2339
-    new-instance v5, Lcom/meth/music/ui/player/AutoMixAmbientKt$rememberAutoMixAmbient$1$1$1;
+    new-instance v5, Lcom/openmusic/app/ui/player/AutoMixAmbientKt$rememberAutoMixAmbient$1$1$1;
 
     .line 2340
     .line 2341
@@ -7542,7 +7542,7 @@
 
     .line 2344
     .line 2345
-    invoke-direct {v5, v2, v0, v6}, Lcom/meth/music/ui/player/AutoMixAmbientKt$rememberAutoMixAmbient$1$1$1;-><init>(Landroidx/compose/runtime/ProduceStateScopeImpl;Landroidx/compose/animation/core/Transition;Landroidx/compose/runtime/MutableState;)V
+    invoke-direct {v5, v2, v0, v6}, Lcom/openmusic/app/ui/player/AutoMixAmbientKt$rememberAutoMixAmbient$1$1$1;-><init>(Landroidx/compose/runtime/ProduceStateScopeImpl;Landroidx/compose/animation/core/Transition;Landroidx/compose/runtime/MutableState;)V
 
     .line 2346
     .line 2347

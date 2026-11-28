@@ -420,7 +420,7 @@
     move-result-object v18
 
     .line 154
-    new-instance v21, Lcom/meth/music/download/LyricsTag$forTrack$found$1;
+    new-instance v21, Lcom/openmusic/app/download/LyricsTag$forTrack$found$1;
 
     .line 155
     .line 156
@@ -443,7 +443,7 @@
 
     .line 162
     .line 163
-    invoke-direct/range {v0 .. v6}, Lcom/meth/music/download/LyricsTag$forTrack$found$1;-><init>(Ljava/lang/Object;JLjava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v0 .. v6}, Lcom/openmusic/app/download/LyricsTag$forTrack$found$1;-><init>(Ljava/lang/Object;JLjava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 164
     .line 165

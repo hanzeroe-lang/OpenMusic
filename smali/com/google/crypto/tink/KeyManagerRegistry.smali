@@ -210,7 +210,7 @@
 
     .line 10
     .line 11
-    invoke-static {v1}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->_isCompatible$1(I)Z
+    invoke-static {v1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->_isCompatible$1(I)Z
 
     .line 12
     .line 13
@@ -222,7 +222,7 @@
 
     .line 16
     :cond_0
-    invoke-static {v1}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->_isCompatible(I)Z
+    invoke-static {v1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->_isCompatible(I)Z
 
     .line 17
     .line 18

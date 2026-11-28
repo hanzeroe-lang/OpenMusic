@@ -872,7 +872,7 @@
 
     .line 324
     .line 325
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda121;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda121;
 
     .line 326
     .line 327
@@ -886,7 +886,7 @@
 
     .line 330
     .line 331
-    invoke-direct/range {v0 .. v7}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda121;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v0 .. v7}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda121;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 332
     .line 333

@@ -145,11 +145,11 @@
 
     if-eqz p2, :cond_5
 
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;
 
     const/16 v1, 0xc
 
-    invoke-direct {v0, p0, p1, p3, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-direct {v0, p0, p1, p3, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;II)V
 
     .line 28
     iput-object v0, p2, Landroidx/compose/runtime/RecomposeScopeImpl;->block:Lkotlin/jvm/functions/Function2;

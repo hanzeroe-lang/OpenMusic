@@ -250,7 +250,7 @@
 
     .line 89
     .line 90
-    new-instance v7, Lcom/meth/music/ui/player/PlayerTalkKt$HeartBurst$1$1;
+    new-instance v7, Lcom/openmusic/app/ui/player/PlayerTalkKt$HeartBurst$1$1;
 
     .line 91
     .line 92
@@ -265,7 +265,7 @@
     const/4 v2, 0x2
 
     .line 97
-    invoke-direct {v7, v2, v1, v3}, Lcom/meth/music/ui/player/PlayerTalkKt$HeartBurst$1$1;-><init>(ILandroidx/compose/animation/core/Animatable;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v7, v2, v1, v3}, Lcom/openmusic/app/ui/player/PlayerTalkKt$HeartBurst$1$1;-><init>(ILandroidx/compose/animation/core/Animatable;Lkotlin/coroutines/Continuation;)V
 
     .line 98
     .line 99

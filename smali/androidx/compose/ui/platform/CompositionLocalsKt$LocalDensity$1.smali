@@ -932,7 +932,7 @@
     move-result-object v1
 
     .line 148
-    new-instance v2, Lcom/meth/music/MainActivityKt$BitChordApp$6$1;
+    new-instance v2, Lcom/openmusic/app/MainActivityKt$BitChordApp$6$1;
 
     .line 149
     .line 150
@@ -945,7 +945,7 @@
     const/4 v5, 0x0
 
     .line 153
-    invoke-direct {v2, v3, v5, v4}, Lcom/meth/music/MainActivityKt$BitChordApp$6$1;-><init>(ILkotlin/coroutines/Continuation;I)V
+    invoke-direct {v2, v3, v5, v4}, Lcom/openmusic/app/MainActivityKt$BitChordApp$6$1;-><init>(ILkotlin/coroutines/Continuation;I)V
 
     .line 154
     .line 155

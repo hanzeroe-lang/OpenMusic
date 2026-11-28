@@ -50,20 +50,20 @@
 
     .line 15
     .line 16
-    new-instance v4, Lcom/meth/music/data/LocalGroupsKt$sortedByTitle$$inlined$compareBy$1;
+    new-instance v4, Lcom/openmusic/app/data/LocalGroupsKt$sortedByTitle$$inlined$compareBy$1;
 
     .line 17
     .line 18
-    invoke-direct {v4, v3}, Lcom/meth/music/data/LocalGroupsKt$sortedByTitle$$inlined$compareBy$1;-><init>(Ljava/util/Comparator;)V
+    invoke-direct {v4, v3}, Lcom/openmusic/app/data/LocalGroupsKt$sortedByTitle$$inlined$compareBy$1;-><init>(Ljava/util/Comparator;)V
 
     .line 19
     .line 20
     .line 21
-    new-instance v3, Lcom/meth/music/data/LocalGroups$albumsOf$$inlined$thenBy$1;
+    new-instance v3, Lcom/openmusic/app/data/LocalGroups$albumsOf$$inlined$thenBy$1;
 
     .line 22
     .line 23
-    invoke-direct {v3, v4, v0}, Lcom/meth/music/data/LocalGroups$albumsOf$$inlined$thenBy$1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, v4, v0}, Lcom/openmusic/app/data/LocalGroups$albumsOf$$inlined$thenBy$1;-><init>(Ljava/lang/Object;I)V
 
     .line 24
     .line 25

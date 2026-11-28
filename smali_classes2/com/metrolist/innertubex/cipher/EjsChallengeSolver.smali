@@ -233,7 +233,7 @@
 
     .line 8
     .line 9
-    new-instance v0, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda7;
+    new-instance v0, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda7;
 
     .line 10
     .line 11
@@ -241,7 +241,7 @@
 
     .line 12
     .line 13
-    invoke-direct {v0, v2}, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda7;-><init>(I)V
+    invoke-direct {v0, v2}, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda7;-><init>(I)V
 
     .line 14
     .line 15
@@ -4998,7 +4998,7 @@
     .line 209
     .line 210
     .line 211
-    new-instance v7, Lcom/meth/music/data/innertube/Innertube$$ExternalSyntheticLambda3;
+    new-instance v7, Lcom/openmusic/app/data/innertube/Innertube$$ExternalSyntheticLambda3;
 
     .line 212
     .line 213
@@ -5006,7 +5006,7 @@
 
     .line 214
     .line 215
-    invoke-direct {v7, v6, v10}, Lcom/meth/music/data/innertube/Innertube$$ExternalSyntheticLambda3;-><init>(Ljava/util/List;I)V
+    invoke-direct {v7, v6, v10}, Lcom/openmusic/app/data/innertube/Innertube$$ExternalSyntheticLambda3;-><init>(Ljava/util/List;I)V
 
     .line 216
     .line 217

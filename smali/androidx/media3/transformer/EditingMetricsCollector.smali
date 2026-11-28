@@ -848,7 +848,7 @@
     move-result v5
 
     .line 132
-    invoke-static {v7, v8, v5}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(III)I
+    invoke-static {v7, v8, v5}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(III)I
 
     .line 133
     .line 134
@@ -1218,7 +1218,7 @@
     move-result p0
 
     .line 133
-    invoke-static {v1, v2, p0}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(III)I
+    invoke-static {v1, v2, p0}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(III)I
 
     .line 134
     .line 135
@@ -1272,7 +1272,7 @@
     sub-long/2addr v0, v2
 
     .line 12
-    invoke-static {p1, v0, v1}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;J)Landroid/media/metrics/EditingEndedEvent$Builder;
+    invoke-static {p1, v0, v1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;J)Landroid/media/metrics/EditingEndedEvent$Builder;
 
     .line 13
     .line 14
@@ -1280,7 +1280,7 @@
     move-result-object p1
 
     .line 16
-    invoke-static {p1}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;)Landroid/media/metrics/EditingEndedEvent$Builder;
+    invoke-static {p1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;)Landroid/media/metrics/EditingEndedEvent$Builder;
 
     .line 17
     .line 18
@@ -1296,7 +1296,7 @@
 
     .line 23
     .line 24
-    invoke-static {p1, v0}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -1364,7 +1364,7 @@
     .line 26
     .line 27
     :cond_2
-    invoke-static {v0}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;)Landroid/media/metrics/EditingEndedEvent;
+    invoke-static {v0}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;)Landroid/media/metrics/EditingEndedEvent;
 
     .line 28
     .line 29
@@ -1392,7 +1392,7 @@
 
     .line 40
     .line 41
-    invoke-static {v1, p1}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingSession;Landroid/media/metrics/EditingEndedEvent;)V
+    invoke-static {v1, p1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingSession;Landroid/media/metrics/EditingEndedEvent;)V
 
     .line 42
     .line 43

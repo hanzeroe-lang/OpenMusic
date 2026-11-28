@@ -36,7 +36,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;)V
+.method public constructor <init>(Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;)V
     .locals 2
 
     .line 1

@@ -993,7 +993,7 @@
 
     .line 80
     .line 81
-    new-instance v5, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda7;
+    new-instance v5, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda7;
 
     .line 82
     .line 83
@@ -1001,7 +1001,7 @@
 
     .line 84
     .line 85
-    invoke-direct {v5, v6}, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda7;-><init>(I)V
+    invoke-direct {v5, v6}, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda7;-><init>(I)V
 
     .line 86
     .line 87

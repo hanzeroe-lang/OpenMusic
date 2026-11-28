@@ -7,13 +7,13 @@
 
 
 # instance fields
-.field public final zza:Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda0;
+.field public final zza:Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda0;
 
 .field public final zzb:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda0;Ljava/lang/String;)V
+.method public constructor <init>(Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda0;Ljava/lang/String;)V
     .locals 0
 
     .line 1
@@ -22,7 +22,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/google/android/gms/wearable/internal/zzai;->zza:Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda0;
+    iput-object p1, p0, Lcom/google/android/gms/wearable/internal/zzai;->zza:Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda0;
 
     .line 5
     .line 6
@@ -78,11 +78,11 @@
 
     .line 17
     .line 18
-    iget-object v0, p0, Lcom/google/android/gms/wearable/internal/zzai;->zza:Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda0;
+    iget-object v0, p0, Lcom/google/android/gms/wearable/internal/zzai;->zza:Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda0;
 
     .line 19
     .line 20
-    iget-object v1, p1, Lcom/google/android/gms/wearable/internal/zzai;->zza:Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda0;
+    iget-object v1, p1, Lcom/google/android/gms/wearable/internal/zzai;->zza:Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda0;
 
     .line 21
     .line 22
@@ -133,7 +133,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/gms/wearable/internal/zzai;->zza:Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda0;
+    iget-object v0, p0, Lcom/google/android/gms/wearable/internal/zzai;->zza:Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda0;
 
     .line 2
     .line 3
@@ -171,11 +171,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/gms/wearable/internal/zzai;->zza:Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda0;
+    iget-object v0, p0, Lcom/google/android/gms/wearable/internal/zzai;->zza:Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda0;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda0;->onCapabilityChanged(Lcom/google/android/gms/wearable/CapabilityInfo;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda0;->onCapabilityChanged(Lcom/google/android/gms/wearable/CapabilityInfo;)V
 
     .line 4
     .line 5

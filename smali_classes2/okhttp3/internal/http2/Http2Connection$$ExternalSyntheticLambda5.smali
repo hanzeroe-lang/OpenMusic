@@ -164,7 +164,7 @@
 
     .line 42
     .line 43
-    check-cast v0, Lcom/meth/music/data/sources/module/ModuleManager$LoadedModule;
+    check-cast v0, Lcom/openmusic/app/data/sources/module/ModuleManager$LoadedModule;
 
     .line 44
     .line 45
@@ -176,11 +176,11 @@
 
     .line 48
     .line 49
-    iget-object v0, v0, Lcom/meth/music/data/sources/module/ModuleManager$LoadedModule;->module:Lcom/meth/music/data/sources/module/SpineModule;
+    iget-object v0, v0, Lcom/openmusic/app/data/sources/module/ModuleManager$LoadedModule;->module:Lcom/openmusic/app/data/sources/module/SpineModule;
 
     .line 50
     .line 51
-    invoke-virtual {v0}, Lcom/meth/music/data/sources/module/SpineModule;->getId()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/sources/module/SpineModule;->getId()Ljava/lang/String;
 
     .line 52
     .line 53

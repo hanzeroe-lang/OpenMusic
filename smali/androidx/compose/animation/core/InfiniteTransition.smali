@@ -375,14 +375,14 @@
 
     .line 133
     .line 134
-    new-instance v0, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+    new-instance v0, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
     .line 135
     .line 136
     const/4 v1, 0x1
 
     .line 137
-    invoke-direct {v0, p0, p2, v1}, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v0, p0, p2, v1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;II)V
 
     .line 138
     .line 139

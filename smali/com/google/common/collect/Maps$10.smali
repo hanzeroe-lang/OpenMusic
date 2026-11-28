@@ -7,7 +7,7 @@
 .implements Lcom/google/android/datatransport/runtime/dagger/internal/Factory;
 .implements Lcom/google/android/gms/common/api/internal/RemoteCall;
 .implements Lcom/google/common/base/Function;
-.implements Lcom/meth/music/data/remote/EmbeddedArt$Reader;
+.implements Lcom/openmusic/app/data/remote/EmbeddedArt$Reader;
 
 
 # instance fields
@@ -443,17 +443,17 @@
     iput-object p1, p0, Lcom/google/common/collect/Maps$10;->val$transformer:Ljava/lang/Object;
 
     .line 30
-    new-instance p1, Lcom/meth/music/playback/smart/LoopMix$Rejections;
+    new-instance p1, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;
 
     const/4 v0, 0x1
 
     .line 31
-    invoke-direct {p1, v0}, Lcom/meth/music/playback/smart/LoopMix$Rejections;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;-><init>(I)V
 
     const/4 v0, 0x0
 
     .line 32
-    iput v0, p1, Lcom/meth/music/playback/smart/LoopMix$Rejections;->loops:I
+    iput v0, p1, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;->loops:I
 
     .line 33
     iput-object p1, p0, Lcom/google/common/collect/Maps$10;->val$key:Ljava/lang/Object;
@@ -1807,7 +1807,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/smart/LoopMix$Rejections;
+    check-cast v0, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;
 
     .line 4
     .line 5
@@ -1882,19 +1882,19 @@
     move-result v8
 
     .line 37
-    iput v2, v0, Lcom/meth/music/playback/smart/LoopMix$Rejections;->quiet:I
+    iput v2, v0, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;->quiet:I
 
     .line 38
     .line 39
-    iput v3, v0, Lcom/meth/music/playback/smart/LoopMix$Rejections;->lyrics:I
+    iput v3, v0, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;->lyrics:I
 
     .line 40
     .line 41
-    iput v7, v0, Lcom/meth/music/playback/smart/LoopMix$Rejections;->unmasked:I
+    iput v7, v0, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;->unmasked:I
 
     .line 42
     .line 43
-    iput v8, v0, Lcom/meth/music/playback/smart/LoopMix$Rejections;->sung:I
+    iput v8, v0, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;->sung:I
 
     .line 44
     .line 45
@@ -1902,11 +1902,11 @@
 
     .line 46
     .line 47
-    iput p3, v0, Lcom/meth/music/playback/smart/LoopMix$Rejections;->loops:I
+    iput p3, v0, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;->loops:I
 
     .line 48
     .line 49
-    invoke-virtual {v0}, Lcom/meth/music/playback/smart/LoopMix$Rejections;->boundsMatch()Z
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;->boundsMatch()Z
 
     .line 50
     .line 51
@@ -1926,11 +1926,11 @@
 
     .line 57
     .line 58
-    iput p4, v0, Lcom/meth/music/playback/smart/LoopMix$Rejections;->loops:I
+    iput p4, v0, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;->loops:I
 
     .line 59
     .line 60
-    invoke-virtual {v0}, Lcom/meth/music/playback/smart/LoopMix$Rejections;->boundsMatch()Z
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/smart/LoopMix$Rejections;->boundsMatch()Z
 
     .line 61
     .line 62
@@ -1996,11 +1996,11 @@
 
     .line 18
     .line 19
-    check-cast v1, Lcom/meth/music/ui/replay/Fonts;
+    check-cast v1, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 20
     .line 21
-    invoke-direct {v2, v0, v1}, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry;-><init>(Landroid/content/Context;Lcom/meth/music/ui/replay/Fonts;)V
+    invoke-direct {v2, v0, v1}, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry;-><init>(Landroid/content/Context;Lcom/openmusic/app/ui/replay/Fonts;)V
 
     .line 22
     .line 23
@@ -2145,7 +2145,7 @@
     throw v0
 .end method
 
-.method public getPlaybackInfo()Lcom/meth/music/playback/smart/LoopMix$Clock;
+.method public getPlaybackInfo()Lcom/openmusic/app/playback/smart/LoopMix$Clock;
     .locals 10
 
     .line 1
@@ -2176,7 +2176,7 @@
 
     .line 13
     .line 14
-    new-instance v2, Lcom/meth/music/playback/smart/LoopMix$Clock;
+    new-instance v2, Lcom/openmusic/app/playback/smart/LoopMix$Clock;
 
     .line 15
     .line 16
@@ -2252,7 +2252,7 @@
     move-object v8, v1
 
     .line 51
-    invoke-direct/range {v2 .. v8}, Lcom/meth/music/playback/smart/LoopMix$Clock;-><init>(ILandroidx/media3/common/AudioAttributes;IIILjava/lang/String;)V
+    invoke-direct/range {v2 .. v8}, Lcom/openmusic/app/playback/smart/LoopMix$Clock;-><init>(ILandroidx/media3/common/AudioAttributes;IIILjava/lang/String;)V
 
     .line 52
     .line 53
@@ -2712,11 +2712,11 @@
 
     .line 19
     :cond_1
-    sget-object v1, Lcom/meth/music/data/smb/SmbAuth;->share:Ljava/lang/String;
+    sget-object v1, Lcom/openmusic/app/data/smb/SmbAuth;->share:Ljava/lang/String;
 
     .line 20
     .line 21
-    sget-object v2, Lcom/meth/music/data/smb/SmbConfig;->audioExtensions:Ljava/util/Set;
+    sget-object v2, Lcom/openmusic/app/data/smb/SmbConfig;->audioExtensions:Ljava/util/Set;
 
     .line 22
     .line 23
@@ -2728,7 +2728,7 @@
 
     .line 26
     .line 27
-    invoke-static {v2, v1}, Lcom/meth/music/data/smb/SmbConfig;->relativePath(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1}, Lcom/openmusic/app/data/smb/SmbConfig;->relativePath(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 28
     .line 29
@@ -2749,23 +2749,23 @@
     .line 36
     .line 37
     .line 38
-    sget-object v2, Lcom/meth/music/data/smb/SmbConnection;->INSTANCE:Lcom/meth/music/data/smb/SmbConnection;
+    sget-object v2, Lcom/openmusic/app/data/smb/SmbConnection;->INSTANCE:Lcom/openmusic/app/data/smb/SmbConnection;
 
     .line 39
     .line 40
-    new-instance v3, Lcom/meth/music/dj/Gemini$ask$2$$ExternalSyntheticLambda0;
+    new-instance v3, Lcom/openmusic/app/dj/Gemini$ask$2$$ExternalSyntheticLambda0;
 
     .line 41
     .line 42
     const/4 v4, 0x3
 
     .line 43
-    invoke-direct {v3, v1, v4}, Lcom/meth/music/dj/Gemini$ask$2$$ExternalSyntheticLambda0;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v3, v1, v4}, Lcom/openmusic/app/dj/Gemini$ask$2$$ExternalSyntheticLambda0;-><init>(Ljava/lang/String;I)V
 
     .line 44
     .line 45
     .line 46
-    invoke-virtual {v2, v3}, Lcom/meth/music/data/smb/SmbConnection;->withShare(Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+    invoke-virtual {v2, v3}, Lcom/openmusic/app/data/smb/SmbConnection;->withShare(Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
 
     .line 47
     .line 48

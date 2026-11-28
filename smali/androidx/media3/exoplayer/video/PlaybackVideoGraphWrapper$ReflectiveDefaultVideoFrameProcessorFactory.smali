@@ -44,7 +44,7 @@
 
 
 # virtual methods
-.method public final create(Landroid/content/Context;Landroidx/media3/common/DebugViewProvider$$ExternalSyntheticLambda0;Landroidx/media3/common/ColorInfo;ZLcom/meth/music/ui/player/Camelot;)Landroidx/media3/common/VideoFrameProcessor;
+.method public final create(Landroid/content/Context;Landroidx/media3/common/DebugViewProvider$$ExternalSyntheticLambda0;Landroidx/media3/common/ColorInfo;ZLcom/openmusic/app/ui/player/Camelot;)Landroidx/media3/common/VideoFrameProcessor;
     .locals 7
 
     .line 1
@@ -172,7 +172,7 @@
     move-object v6, p5
 
     .line 60
-    invoke-interface/range {v1 .. v6}, Landroidx/media3/common/VideoFrameProcessor$Factory;->create(Landroid/content/Context;Landroidx/media3/common/DebugViewProvider$$ExternalSyntheticLambda0;Landroidx/media3/common/ColorInfo;ZLcom/meth/music/ui/player/Camelot;)Landroidx/media3/common/VideoFrameProcessor;
+    invoke-interface/range {v1 .. v6}, Landroidx/media3/common/VideoFrameProcessor$Factory;->create(Landroid/content/Context;Landroidx/media3/common/DebugViewProvider$$ExternalSyntheticLambda0;Landroidx/media3/common/ColorInfo;ZLcom/openmusic/app/ui/player/Camelot;)Landroidx/media3/common/VideoFrameProcessor;
 
     .line 61
     .line 62

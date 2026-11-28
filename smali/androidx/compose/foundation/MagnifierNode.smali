@@ -20,13 +20,13 @@
 
 .field public magnifier:Landroidx/compose/foundation/PlatformMagnifier;
 
-.field public onSizeChanged:Lcom/meth/music/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;
+.field public onSizeChanged:Lcom/openmusic/app/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;
 
 .field public platformMagnifierFactory:Landroidx/compose/foundation/PlatformMagnifierFactory;
 
 .field public previousSize:Landroidx/compose/ui/unit/IntSize;
 
-.field public sourceCenter:Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;
+.field public sourceCenter:Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;
 
 .field public sourceCenterInRoot:J
 
@@ -34,7 +34,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;Lcom/meth/music/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;Landroidx/compose/foundation/PlatformMagnifierFactory;)V
+.method public constructor <init>(Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;Lcom/openmusic/app/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;Landroidx/compose/foundation/PlatformMagnifierFactory;)V
     .locals 0
 
     .line 1
@@ -43,11 +43,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/compose/foundation/MagnifierNode;->sourceCenter:Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;
+    iput-object p1, p0, Landroidx/compose/foundation/MagnifierNode;->sourceCenter:Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;
 
     .line 5
     .line 6
-    iput-object p2, p0, Landroidx/compose/foundation/MagnifierNode;->onSizeChanged:Lcom/meth/music/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;
+    iput-object p2, p0, Landroidx/compose/foundation/MagnifierNode;->onSizeChanged:Lcom/openmusic/app/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;
 
     .line 7
     .line 8
@@ -279,14 +279,14 @@
 
     .line 18
     .line 19
-    new-instance v6, Lcom/meth/music/data/stats/Backup$writeTo$2;
+    new-instance v6, Lcom/openmusic/app/data/stats/Backup$writeTo$2;
 
     .line 20
     .line 21
     const/4 v0, 0x3
 
     .line 22
-    invoke-direct {v6, p0, v2, v0}, Lcom/meth/music/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v6, p0, v2, v0}, Lcom/openmusic/app/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 23
     .line 24
@@ -501,11 +501,11 @@
     .line 12
     .line 13
     :cond_0
-    iget-object v1, p0, Landroidx/compose/foundation/MagnifierNode;->sourceCenter:Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;
+    iget-object v1, p0, Landroidx/compose/foundation/MagnifierNode;->sourceCenter:Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;
 
     .line 14
     .line 15
-    invoke-virtual {v1, v0}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v0}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 16
     .line 17
@@ -708,7 +708,7 @@
 
     .line 24
     .line 25
-    iget-object v2, p0, Landroidx/compose/foundation/MagnifierNode;->onSizeChanged:Lcom/meth/music/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;
+    iget-object v2, p0, Landroidx/compose/foundation/MagnifierNode;->onSizeChanged:Lcom/openmusic/app/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;
 
     .line 26
     .line 27
@@ -745,7 +745,7 @@
     .line 42
     .line 43
     .line 44
-    invoke-virtual {v2, v1}, Lcom/meth/music/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, v1}, Lcom/openmusic/app/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 45
     .line 46

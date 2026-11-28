@@ -89,7 +89,7 @@
     return-void
 .end method
 
-.method private final invokeSuspend$com$meth$music$playback$CrossfadeController$start$1(Ljava/lang/Object;)Ljava/lang/Object;
+.method private final invokeSuspend$com$openmusic$app$playback$CrossfadeController$start$1(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 49
 
     move-object/from16 v0, p0
@@ -144,15 +144,15 @@
 
     move-object v5, v3
 
-    check-cast v5, Lcom/meth/music/playback/CrossfadeController;
+    check-cast v5, Lcom/openmusic/app/playback/CrossfadeController;
 
     .line 4
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
 
     if-eqz v3, :cond_2
 
     .line 5
-    sget-object v3, Lcom/meth/music/data/settings/AppSettings;->smartFadeEnabled:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v3, Lcom/openmusic/app/data/settings/AppSettings;->smartFadeEnabled:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 6
     invoke-interface {v3}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -167,32 +167,32 @@
 
     if-nez v3, :cond_2
 
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->cancelAutoMixVisual()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->cancelAutoMixVisual()V
 
     .line 7
     :cond_2
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->phase:Lcom/meth/music/playback/CrossfadeController$Phase;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->phase:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
-    sget-object v6, Lcom/meth/music/playback/CrossfadeController$Phase;->FADING:Lcom/meth/music/playback/CrossfadeController$Phase;
+    sget-object v6, Lcom/openmusic/app/playback/CrossfadeController$Phase;->FADING:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
     if-eq v3, v6, :cond_3
 
-    sget-object v6, Lcom/meth/music/playback/CrossfadeController$Phase;->BAILING:Lcom/meth/music/playback/CrossfadeController$Phase;
+    sget-object v6, Lcom/openmusic/app/playback/CrossfadeController$Phase;->BAILING:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
     if-ne v3, v6, :cond_6
 
     .line 8
     :cond_3
-    iget-boolean v3, v5, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     if-eqz v3, :cond_5
 
     .line 9
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-eqz v3, :cond_6
 
-    iget-object v6, v5, Lcom/meth/music/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-eqz v6, :cond_4
 
@@ -212,7 +212,7 @@
 
     .line 10
     :cond_5
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-eqz v3, :cond_6
 
@@ -220,7 +220,7 @@
 
     move-result v3
 
-    iget-object v6, v5, Lcom/meth/music/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-eqz v6, :cond_6
 
@@ -229,11 +229,11 @@
     .line 11
     :cond_6
     :goto_2
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->analysisFor:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->analysisFor:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;
 
-    iget-object v6, v5, Lcom/meth/music/playback/CrossfadeController;->active:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;
+    iget-object v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->active:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;
 
-    invoke-virtual {v6}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
+    invoke-virtual {v6}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
 
     move-result-object v6
 
@@ -265,57 +265,57 @@
 
     .line 15
     :goto_3
-    sget-object v8, Lcom/meth/music/data/settings/AppSettings;->smartAnalysis:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v8, Lcom/openmusic/app/data/settings/AppSettings;->smartAnalysis:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     if-eqz v7, :cond_8
 
     .line 16
-    invoke-virtual {v3, v7}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v3, v7}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v11
 
-    check-cast v11, Lcom/meth/music/playback/smart/TrackAnalysis;
+    check-cast v11, Lcom/openmusic/app/playback/smart/TrackAnalysis;
 
-    invoke-virtual {v5, v7, v11}, Lcom/meth/music/playback/CrossfadeController;->stateOf(Landroidx/media3/common/MediaItem;Lcom/meth/music/playback/smart/TrackAnalysis;)Lcom/meth/music/data/settings/TrackAnalysisState;
+    invoke-virtual {v5, v7, v11}, Lcom/openmusic/app/playback/CrossfadeController;->stateOf(Landroidx/media3/common/MediaItem;Lcom/openmusic/app/playback/smart/TrackAnalysis;)Lcom/openmusic/app/data/settings/TrackAnalysisState;
 
     move-result-object v7
 
     goto :goto_4
 
     :cond_8
-    sget-object v7, Lcom/meth/music/data/settings/TrackAnalysisState;->WAITING:Lcom/meth/music/data/settings/TrackAnalysisState;
+    sget-object v7, Lcom/openmusic/app/data/settings/TrackAnalysisState;->WAITING:Lcom/openmusic/app/data/settings/TrackAnalysisState;
 
     :goto_4
     if-eqz v6, :cond_9
 
     .line 17
-    invoke-virtual {v3, v6}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v3, v6}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v3
 
-    check-cast v3, Lcom/meth/music/playback/smart/TrackAnalysis;
+    check-cast v3, Lcom/openmusic/app/playback/smart/TrackAnalysis;
 
-    invoke-virtual {v5, v6, v3}, Lcom/meth/music/playback/CrossfadeController;->stateOf(Landroidx/media3/common/MediaItem;Lcom/meth/music/playback/smart/TrackAnalysis;)Lcom/meth/music/data/settings/TrackAnalysisState;
+    invoke-virtual {v5, v6, v3}, Lcom/openmusic/app/playback/CrossfadeController;->stateOf(Landroidx/media3/common/MediaItem;Lcom/openmusic/app/playback/smart/TrackAnalysis;)Lcom/openmusic/app/data/settings/TrackAnalysisState;
 
     move-result-object v3
 
     goto :goto_5
 
     :cond_9
-    sget-object v3, Lcom/meth/music/data/settings/TrackAnalysisState;->WAITING:Lcom/meth/music/data/settings/TrackAnalysisState;
+    sget-object v3, Lcom/openmusic/app/data/settings/TrackAnalysisState;->WAITING:Lcom/openmusic/app/data/settings/TrackAnalysisState;
 
     .line 18
     :goto_5
-    new-instance v6, Lcom/meth/music/data/settings/SmartAnalysis;
+    new-instance v6, Lcom/openmusic/app/data/settings/SmartAnalysis;
 
-    invoke-direct {v6, v7, v3}, Lcom/meth/music/data/settings/SmartAnalysis;-><init>(Lcom/meth/music/data/settings/TrackAnalysisState;Lcom/meth/music/data/settings/TrackAnalysisState;)V
+    invoke-direct {v6, v7, v3}, Lcom/openmusic/app/data/settings/SmartAnalysis;-><init>(Lcom/openmusic/app/data/settings/TrackAnalysisState;Lcom/openmusic/app/data/settings/TrackAnalysisState;)V
 
     invoke-interface {v8, v6}, Lkotlinx/coroutines/flow/MutableStateFlow;->setValue(Ljava/lang/Object;)V
 
     .line 19
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->active:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->active:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;
 
-    invoke-virtual {v3}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
+    invoke-virtual {v3}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
 
     move-result-object v3
 
@@ -327,7 +327,7 @@
     move-result-object v6
 
     .line 21
-    sget-object v7, Lcom/meth/music/data/settings/AppSettings;->smartFadeEnabled:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v7, Lcom/openmusic/app/data/settings/AppSettings;->smartFadeEnabled:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 22
     invoke-interface {v7}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -351,16 +351,16 @@
     if-eqz v6, :cond_a
 
     .line 23
-    sget-object v8, Lcom/meth/music/data/listentogether/ListenTogether;->state:Lkotlinx/coroutines/flow/StateFlow;
+    sget-object v8, Lcom/openmusic/app/data/listentogether/ListenTogether;->state:Lkotlinx/coroutines/flow/StateFlow;
 
     .line 24
     invoke-interface {v8}, Lkotlinx/coroutines/flow/StateFlow;->getValue()Ljava/lang/Object;
 
     move-result-object v8
 
-    check-cast v8, Lcom/meth/music/data/listentogether/ListenTogether$State;
+    check-cast v8, Lcom/openmusic/app/data/listentogether/ListenTogether$State;
 
-    invoke-virtual {v8}, Lcom/meth/music/data/listentogether/ListenTogether$State;->getInParty()Z
+    invoke-virtual {v8}, Lcom/openmusic/app/data/listentogether/ListenTogether$State;->getInParty()Z
 
     move-result v8
 
@@ -373,7 +373,7 @@
 
     .line 25
     :cond_b
-    iget-object v8, v5, Lcom/meth/music/playback/CrossfadeController;->loopSession:Lcom/meth/music/playback/loopmix/LoopMixSession;
+    iget-object v8, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopSession:Lcom/openmusic/app/playback/loopmix/LoopMixSession;
 
     .line 26
     const-string v9, " s"
@@ -389,7 +389,7 @@
 
     move-result-wide v10
 
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-eqz v3, :cond_c
 
@@ -403,14 +403,14 @@
     const/4 v3, 0x0
 
     :goto_6
-    invoke-virtual {v8, v10, v11, v3}, Lcom/meth/music/playback/loopmix/LoopMixSession;->mixSeconds(JZ)Ljava/lang/Double;
+    invoke-virtual {v8, v10, v11, v3}, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->mixSeconds(JZ)Ljava/lang/Double;
 
     move-result-object v3
 
     .line 28
-    iget-object v6, v5, Lcom/meth/music/playback/CrossfadeController;->phase:Lcom/meth/music/playback/CrossfadeController$Phase;
+    iget-object v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->phase:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
-    sget-object v10, Lcom/meth/music/playback/CrossfadeController$Phase;->LOOP_ARMING:Lcom/meth/music/playback/CrossfadeController$Phase;
+    sget-object v10, Lcom/openmusic/app/playback/CrossfadeController$Phase;->LOOP_ARMING:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
     if-eq v6, v10, :cond_f
 
@@ -433,10 +433,10 @@
     move-result-wide v9
 
     .line 30
-    iget-object v3, v8, Lcom/meth/music/playback/loopmix/LoopMixSession;->clock:Lcom/meth/music/playback/smart/LoopMix$Clock;
+    iget-object v3, v8, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->clock:Lcom/openmusic/app/playback/smart/LoopMix$Clock;
 
     .line 31
-    invoke-virtual {v3}, Lcom/meth/music/playback/smart/LoopMix$Clock;->getReleaseAt()D
+    invoke-virtual {v3}, Lcom/openmusic/app/playback/smart/LoopMix$Clock;->getReleaseAt()D
 
     move-result-wide v23
 
@@ -492,7 +492,7 @@
 
     .line 35
     :goto_9
-    iget-wide v9, v8, Lcom/meth/music/playback/loopmix/LoopMixSession;->alignedErrorMs:D
+    iget-wide v9, v8, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->alignedErrorMs:D
 
     .line 36
     invoke-static {v9, v10}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
@@ -535,7 +535,7 @@
     .line 38
     const-string v10, "%+.1f"
 
-    invoke-static {v9, v4, v6, v10, v14}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v9, v4, v6, v10, v14}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -561,10 +561,10 @@
 
     .line 41
     :cond_13
-    iget-object v8, v8, Lcom/meth/music/playback/loopmix/LoopMixSession;->plan:Lcom/meth/music/playback/smart/LoopMix$Plan;
+    iget-object v8, v8, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->plan:Lcom/openmusic/app/playback/smart/LoopMix$Plan;
 
     .line 42
-    invoke-static {v8}, Lcom/meth/music/playback/CrossfadeController;->describeLoop(Lcom/meth/music/playback/smart/LoopMix$Plan;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/openmusic/app/playback/CrossfadeController;->describeLoop(Lcom/openmusic/app/playback/smart/LoopMix$Plan;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -602,14 +602,14 @@
 
     .line 46
     :goto_d
-    iget-object v10, v5, Lcom/meth/music/playback/CrossfadeController;->loopPlanned:Lcom/meth/music/playback/smart/LoopMix$Plan;
+    iget-object v10, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopPlanned:Lcom/openmusic/app/playback/smart/LoopMix$Plan;
 
     if-eqz v10, :cond_16
 
     if-eqz v8, :cond_16
 
     .line 47
-    iget-object v11, v5, Lcom/meth/music/playback/CrossfadeController;->loopPlanKey:Ljava/lang/String;
+    iget-object v11, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopPlanKey:Ljava/lang/String;
 
     if-eqz v11, :cond_16
 
@@ -648,10 +648,10 @@
     if-ne v3, v4, :cond_17
 
     .line 48
-    iget-object v3, v10, Lcom/meth/music/playback/smart/LoopMix$Plan;->out:Lcom/meth/music/playback/smart/LoopMix$Pick;
+    iget-object v3, v10, Lcom/openmusic/app/playback/smart/LoopMix$Plan;->out:Lcom/openmusic/app/playback/smart/LoopMix$Pick;
 
     .line 49
-    iget-wide v3, v3, Lcom/meth/music/playback/smart/LoopMix$Pick;->loopStart:D
+    iget-wide v3, v3, Lcom/openmusic/app/playback/smart/LoopMix$Pick;->loopStart:D
 
     .line 50
     invoke-interface/range {v25 .. v25}, Landroidx/media3/common/Player;->getCurrentPosition()J
@@ -677,7 +677,7 @@
 
     double-to-int v3, v3
 
-    invoke-static {v10}, Lcom/meth/music/playback/CrossfadeController;->describeLoop(Lcom/meth/music/playback/smart/LoopMix$Plan;)Ljava/lang/String;
+    invoke-static {v10}, Lcom/openmusic/app/playback/CrossfadeController;->describeLoop(Lcom/openmusic/app/playback/smart/LoopMix$Plan;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -706,22 +706,22 @@
 
     .line 52
     :cond_17
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->lastSmartPlan:Lcom/meth/music/playback/smart/TransitionPlan;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->lastSmartPlan:Lcom/openmusic/app/playback/smart/TransitionPlan;
 
     if-eqz v3, :cond_22
 
     .line 53
-    iget-wide v10, v3, Lcom/meth/music/playback/smart/TransitionPlan;->fadeSeconds:D
+    iget-wide v10, v3, Lcom/openmusic/app/playback/smart/TransitionPlan;->fadeSeconds:D
 
     .line 54
-    iget-boolean v4, v3, Lcom/meth/music/playback/smart/TransitionPlan;->blocked:Z
+    iget-boolean v4, v3, Lcom/openmusic/app/playback/smart/TransitionPlan;->blocked:Z
 
     if-nez v4, :cond_22
 
     if-eqz v8, :cond_22
 
     .line 55
-    sget-object v4, Lcom/meth/music/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v4, Lcom/openmusic/app/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 56
     invoke-interface {v4}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -733,7 +733,7 @@
     move-object v4, v7
 
     .line 57
-    iget-wide v6, v5, Lcom/meth/music/playback/CrossfadeController;->lastSmartPlanStartMs:J
+    iget-wide v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->lastSmartPlanStartMs:J
 
     invoke-interface/range {v25 .. v25}, Landroidx/media3/common/Player;->getCurrentPosition()J
 
@@ -779,7 +779,7 @@
 
     .line 61
     :goto_e
-    iget-wide v7, v3, Lcom/meth/music/playback/smart/TransitionPlan;->beatSeconds:D
+    iget-wide v7, v3, Lcom/openmusic/app/playback/smart/TransitionPlan;->beatSeconds:D
 
     cmpl-double v13, v7, v10
 
@@ -835,7 +835,7 @@
 
     const/4 v11, 0x1
 
-    invoke-static {v8, v11, v7, v10, v14}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v11, v7, v10, v14}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -846,7 +846,7 @@
 
     .line 68
     :goto_10
-    iget-object v8, v3, Lcom/meth/music/playback/smart/TransitionPlan;->policyReasons:Ljava/util/List;
+    iget-object v8, v3, Lcom/openmusic/app/playback/smart/TransitionPlan;->policyReasons:Ljava/util/List;
 
     .line 69
     invoke-static {v8}, Lkotlin/collections/CollectionsKt;->firstOrNull(Ljava/util/List;)Ljava/lang/Object;
@@ -873,7 +873,7 @@
 
     .line 70
     :cond_1c
-    iget-object v10, v5, Lcom/meth/music/playback/CrossfadeController;->loopRefusal:Ljava/lang/String;
+    iget-object v10, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopRefusal:Ljava/lang/String;
 
     if-eqz v10, :cond_1d
 
@@ -895,7 +895,7 @@
 
     .line 71
     :cond_1e
-    iget-object v11, v3, Lcom/meth/music/playback/smart/TransitionPlan;->transitionStyle:Lcom/meth/music/playback/smart/TransitionStyle;
+    iget-object v11, v3, Lcom/openmusic/app/playback/smart/TransitionPlan;->transitionStyle:Lcom/openmusic/app/playback/smart/TransitionStyle;
 
     .line 72
     invoke-virtual {v11}, Ljava/lang/Enum;->ordinal()I
@@ -909,7 +909,7 @@
     if-eq v11, v13, :cond_20
 
     .line 73
-    iget-wide v8, v3, Lcom/meth/music/playback/smart/TransitionPlan;->incomingPlaybackRate:D
+    iget-wide v8, v3, Lcom/openmusic/app/playback/smart/TransitionPlan;->incomingPlaybackRate:D
 
     move-object/from16 v27, v4
 
@@ -950,7 +950,7 @@
 
     const/4 v11, 0x1
 
-    invoke-static {v4, v11, v3, v8, v14}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v11, v3, v8, v14}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -1019,7 +1019,7 @@
 
     const/4 v11, 0x1
 
-    invoke-static {v4, v11, v3, v7, v14}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v11, v3, v7, v14}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -1044,13 +1044,13 @@
     const/4 v11, 0x1
 
     .line 89
-    invoke-static {v5, v6, v11}, Lcom/meth/music/playback/CrossfadeController;->describeAutomix$label(Lcom/meth/music/playback/CrossfadeController;Landroidx/media3/common/MediaItem;Z)Ljava/lang/String;
+    invoke-static {v5, v6, v11}, Lcom/openmusic/app/playback/CrossfadeController;->describeAutomix$label(Lcom/openmusic/app/playback/CrossfadeController;Landroidx/media3/common/MediaItem;Z)Ljava/lang/String;
 
     move-result-object v3
 
     const/4 v6, 0x0
 
-    invoke-static {v5, v8, v6}, Lcom/meth/music/playback/CrossfadeController;->describeAutomix$label(Lcom/meth/music/playback/CrossfadeController;Landroidx/media3/common/MediaItem;Z)Ljava/lang/String;
+    invoke-static {v5, v8, v6}, Lcom/openmusic/app/playback/CrossfadeController;->describeAutomix$label(Lcom/openmusic/app/playback/CrossfadeController;Landroidx/media3/common/MediaItem;Z)Ljava/lang/String;
 
     move-result-object v4
 
@@ -1070,7 +1070,7 @@
 
     .line 91
     :goto_15
-    sget-object v4, Lcom/meth/music/data/settings/AppSettings;->automixDetail:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v4, Lcom/openmusic/app/data/settings/AppSettings;->automixDetail:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 92
     invoke-interface {v4}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -1087,7 +1087,7 @@
 
     .line 93
     :cond_23
-    sget-object v3, Lcom/meth/music/data/settings/AppSettings;->smartMixPreview:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v3, Lcom/openmusic/app/data/settings/AppSettings;->smartMixPreview:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 94
     invoke-interface {v3}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -1100,9 +1100,9 @@
 
     .line 95
     :cond_24
-    iget-object v4, v5, Lcom/meth/music/playback/CrossfadeController;->phase:Lcom/meth/music/playback/CrossfadeController$Phase;
+    iget-object v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->phase:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
-    sget-object v6, Lcom/meth/music/playback/CrossfadeController$Phase;->IDLE:Lcom/meth/music/playback/CrossfadeController$Phase;
+    sget-object v6, Lcom/openmusic/app/playback/CrossfadeController$Phase;->IDLE:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
     if-ne v4, v6, :cond_25
 
@@ -1110,7 +1110,7 @@
 
     move-result-wide v6
 
-    iget-wide v8, v5, Lcom/meth/music/playback/CrossfadeController;->mixPreviewAt:J
+    iget-wide v8, v5, Lcom/openmusic/app/playback/CrossfadeController;->mixPreviewAt:J
 
     sub-long/2addr v6, v8
 
@@ -1129,7 +1129,7 @@
 
     .line 96
     :goto_16
-    sget-object v6, Lcom/meth/music/data/settings/AppSettings;->mixViewOpen:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v6, Lcom/openmusic/app/data/settings/AppSettings;->mixViewOpen:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 97
     invoke-interface {v6}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -1145,7 +1145,7 @@
     if-eqz v6, :cond_26
 
     .line 98
-    sget-object v6, Lcom/meth/music/data/settings/AppSettings;->smartMixView:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v6, Lcom/openmusic/app/data/settings/AppSettings;->smartMixView:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 99
     invoke-interface {v6}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -1165,22 +1165,22 @@
     invoke-interface {v3, v4}, Lkotlinx/coroutines/flow/MutableStateFlow;->setValue(Ljava/lang/Object;)V
 
     .line 101
-    iput-object v4, v5, Lcom/meth/music/playback/CrossfadeController;->mixPreviewIds:Lkotlin/Pair;
+    iput-object v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->mixPreviewIds:Lkotlin/Pair;
 
     .line 102
-    iput-object v15, v5, Lcom/meth/music/playback/CrossfadeController;->mixPreviewKey:Ljava/lang/String;
+    iput-object v15, v5, Lcom/openmusic/app/playback/CrossfadeController;->mixPreviewKey:Ljava/lang/String;
 
     .line 103
     :goto_17
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->easing:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->easing:Landroidx/media3/exoplayer/ExoPlayer;
 
     const/4 v4, 0x2
 
     if-eqz v3, :cond_2c
 
-    iget-object v8, v5, Lcom/meth/music/playback/CrossfadeController;->phase:Lcom/meth/music/playback/CrossfadeController$Phase;
+    iget-object v8, v5, Lcom/openmusic/app/playback/CrossfadeController;->phase:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
-    sget-object v9, Lcom/meth/music/playback/CrossfadeController$Phase;->IDLE:Lcom/meth/music/playback/CrossfadeController$Phase;
+    sget-object v9, Lcom/openmusic/app/playback/CrossfadeController$Phase;->IDLE:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
     if-ne v8, v9, :cond_2c
 
@@ -1190,9 +1190,9 @@
     move-result-wide v8
 
     .line 105
-    iget-object v10, v5, Lcom/meth/music/playback/CrossfadeController;->active:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;
+    iget-object v10, v5, Lcom/openmusic/app/playback/CrossfadeController;->active:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;
 
-    invoke-virtual {v10}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
+    invoke-virtual {v10}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
 
     move-result-object v10
 
@@ -1203,18 +1203,18 @@
 
     move-result v10
 
-    iget v11, v5, Lcom/meth/music/playback/CrossfadeController;->easeItemIndex:I
+    iget v11, v5, Lcom/openmusic/app/playback/CrossfadeController;->easeItemIndex:I
 
     if-ne v10, v11, :cond_2b
 
     .line 107
-    iget-wide v10, v5, Lcom/meth/music/playback/CrossfadeController;->easeNextAtMs:J
+    iget-wide v10, v5, Lcom/openmusic/app/playback/CrossfadeController;->easeNextAtMs:J
 
     int-to-long v12, v4
 
     const-wide/high16 v25, 0x3ff0000000000000L    # 1.0
 
-    iget-wide v6, v5, Lcom/meth/music/playback/CrossfadeController;->easeStepMs:J
+    iget-wide v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->easeStepMs:J
 
     mul-long/2addr v12, v6
 
@@ -1225,16 +1225,16 @@
     if-ltz v6, :cond_27
 
     .line 108
-    sget-object v6, Lcom/meth/music/data/listentogether/ListenTogether;->state:Lkotlinx/coroutines/flow/StateFlow;
+    sget-object v6, Lcom/openmusic/app/data/listentogether/ListenTogether;->state:Lkotlinx/coroutines/flow/StateFlow;
 
     .line 109
     invoke-interface {v6}, Lkotlinx/coroutines/flow/StateFlow;->getValue()Ljava/lang/Object;
 
     move-result-object v6
 
-    check-cast v6, Lcom/meth/music/data/listentogether/ListenTogether$State;
+    check-cast v6, Lcom/openmusic/app/data/listentogether/ListenTogether$State;
 
-    invoke-virtual {v6}, Lcom/meth/music/data/listentogether/ListenTogether$State;->getInParty()Z
+    invoke-virtual {v6}, Lcom/openmusic/app/data/listentogether/ListenTogether$State;->getInParty()Z
 
     move-result v6
 
@@ -1248,7 +1248,7 @@
 
     .line 110
     :cond_28
-    iget-wide v6, v5, Lcom/meth/music/playback/CrossfadeController;->easeNextAtMs:J
+    iget-wide v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->easeNextAtMs:J
 
     cmp-long v6, v8, v6
 
@@ -1258,13 +1258,13 @@
 
     .line 111
     :cond_29
-    iget-wide v6, v5, Lcom/meth/music/playback/CrossfadeController;->easeRate:D
+    iget-wide v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->easeRate:D
 
-    iget-wide v8, v5, Lcom/meth/music/playback/CrossfadeController;->easeStep:D
+    iget-wide v8, v5, Lcom/openmusic/app/playback/CrossfadeController;->easeStep:D
 
     sub-double/2addr v6, v8
 
-    iput-wide v6, v5, Lcom/meth/music/playback/CrossfadeController;->easeRate:D
+    iput-wide v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->easeRate:D
 
     sub-double v6, v6, v25
 
@@ -1282,13 +1282,13 @@
     const/4 v6, 0x0
 
     .line 113
-    invoke-virtual {v5, v6}, Lcom/meth/music/playback/CrossfadeController;->endEase(Z)V
+    invoke-virtual {v5, v6}, Lcom/openmusic/app/playback/CrossfadeController;->endEase(Z)V
 
     goto :goto_1a
 
     .line 114
     :cond_2a
-    sget-object v6, Lcom/meth/music/data/settings/AppSettings;->playbackSpeed:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v6, Lcom/openmusic/app/data/settings/AppSettings;->playbackSpeed:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 115
     invoke-interface {v6}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -1301,7 +1301,7 @@
 
     move-result-wide v6
 
-    iget-wide v8, v5, Lcom/meth/music/playback/CrossfadeController;->easeRate:D
+    iget-wide v8, v5, Lcom/openmusic/app/playback/CrossfadeController;->easeRate:D
 
     mul-double/2addr v6, v8
 
@@ -1310,13 +1310,13 @@
     invoke-interface {v3, v6}, Landroidx/media3/common/Player;->setPlaybackSpeed(F)V
 
     .line 116
-    iget-wide v6, v5, Lcom/meth/music/playback/CrossfadeController;->easeNextAtMs:J
+    iget-wide v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->easeNextAtMs:J
 
-    iget-wide v8, v5, Lcom/meth/music/playback/CrossfadeController;->easeStepMs:J
+    iget-wide v8, v5, Lcom/openmusic/app/playback/CrossfadeController;->easeStepMs:J
 
     add-long/2addr v6, v8
 
-    iput-wide v6, v5, Lcom/meth/music/playback/CrossfadeController;->easeNextAtMs:J
+    iput-wide v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->easeNextAtMs:J
 
     goto :goto_1a
 
@@ -1327,7 +1327,7 @@
 
     .line 117
     :goto_19
-    invoke-virtual {v5, v11}, Lcom/meth/music/playback/CrossfadeController;->endEase(Z)V
+    invoke-virtual {v5, v11}, Lcom/openmusic/app/playback/CrossfadeController;->endEase(Z)V
 
     goto :goto_1a
 
@@ -1336,7 +1336,7 @@
 
     .line 118
     :goto_1a
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->phase:Lcom/meth/music/playback/CrossfadeController$Phase;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->phase:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
     invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
 
@@ -1364,11 +1364,11 @@
 
     .line 119
     :pswitch_0
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->loopSession:Lcom/meth/music/playback/loopmix/LoopMixSession;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopSession:Lcom/openmusic/app/playback/loopmix/LoopMixSession;
 
     if-nez v3, :cond_2e
 
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->finish()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->finish()V
 
     :cond_2d
     :goto_1b
@@ -1380,14 +1380,14 @@
 
     .line 120
     :cond_2e
-    iget-object v6, v5, Lcom/meth/music/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-nez v6, :cond_2f
 
     const/4 v13, 0x1
 
     .line 121
-    invoke-virtual {v5, v13}, Lcom/meth/music/playback/CrossfadeController;->loopBail(Z)V
+    invoke-virtual {v5, v13}, Lcom/openmusic/app/playback/CrossfadeController;->loopBail(Z)V
 
     goto :goto_1b
 
@@ -1395,18 +1395,18 @@
     const/4 v13, 0x1
 
     .line 122
-    iget-object v9, v5, Lcom/meth/music/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v9, v5, Lcom/openmusic/app/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-nez v9, :cond_30
 
     .line 123
-    invoke-virtual {v5, v13}, Lcom/meth/music/playback/CrossfadeController;->loopBail(Z)V
+    invoke-virtual {v5, v13}, Lcom/openmusic/app/playback/CrossfadeController;->loopBail(Z)V
 
     goto :goto_1b
 
     .line 124
     :cond_30
-    iget-boolean v10, v5, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v10, v5, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     if-eqz v10, :cond_31
 
@@ -1419,26 +1419,26 @@
 
     .line 125
     :goto_1c
-    invoke-virtual {v3}, Lcom/meth/music/playback/loopmix/LoopMixSession;->getOutPort()Lcom/meth/music/playback/loopmix/LoopMixPort;
+    invoke-virtual {v3}, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->getOutPort()Lcom/openmusic/app/playback/loopmix/LoopMixPort;
 
     move-result-object v13
 
     .line 126
-    iget-boolean v13, v13, Lcom/meth/music/playback/loopmix/LoopMixPort;->interrupted:Z
+    iget-boolean v13, v13, Lcom/openmusic/app/playback/loopmix/LoopMixPort;->interrupted:Z
 
     if-nez v13, :cond_32
 
     .line 127
-    iget-boolean v13, v5, Lcom/meth/music/playback/CrossfadeController;->loopIncomingStarted:Z
+    iget-boolean v13, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopIncomingStarted:Z
 
     if-eqz v13, :cond_33
 
-    invoke-virtual {v3}, Lcom/meth/music/playback/loopmix/LoopMixSession;->getInPort()Lcom/meth/music/playback/loopmix/LoopMixPort;
+    invoke-virtual {v3}, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->getInPort()Lcom/openmusic/app/playback/loopmix/LoopMixPort;
 
     move-result-object v13
 
     .line 128
-    iget-boolean v13, v13, Lcom/meth/music/playback/loopmix/LoopMixPort;->interrupted:Z
+    iget-boolean v13, v13, Lcom/openmusic/app/playback/loopmix/LoopMixPort;->interrupted:Z
 
     if-eqz v13, :cond_33
 
@@ -1461,7 +1461,7 @@
 
     const/4 v13, 0x1
 
-    invoke-virtual {v5, v13}, Lcom/meth/music/playback/CrossfadeController;->loopBail(Z)V
+    invoke-virtual {v5, v13}, Lcom/openmusic/app/playback/CrossfadeController;->loopBail(Z)V
 
     goto :goto_1b
 
@@ -1478,7 +1478,7 @@
 
     move-result v10
 
-    invoke-virtual {v3, v11, v12, v10}, Lcom/meth/music/playback/loopmix/LoopMixSession;->mixSeconds(JZ)Ljava/lang/Double;
+    invoke-virtual {v3, v11, v12, v10}, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->mixSeconds(JZ)Ljava/lang/Double;
 
     move-result-object v10
 
@@ -1491,7 +1491,7 @@
     move-result-wide v7
 
     .line 132
-    iget-boolean v13, v5, Lcom/meth/music/playback/CrossfadeController;->loopIncomingStarted:Z
+    iget-boolean v13, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopIncomingStarted:Z
 
     move/from16 v41, v4
 
@@ -1500,7 +1500,7 @@
     move-object/from16 v40, v5
 
     .line 133
-    iget-wide v4, v3, Lcom/meth/music/playback/loopmix/LoopMixSession;->inStartAt:D
+    iget-wide v4, v3, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->inStartAt:D
 
     cmpl-double v4, v7, v4
 
@@ -1514,7 +1514,7 @@
     move-object/from16 v5, v40
 
     .line 135
-    iput-boolean v13, v5, Lcom/meth/music/playback/CrossfadeController;->loopIncomingStarted:Z
+    iput-boolean v13, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopIncomingStarted:Z
 
     goto :goto_1d
 
@@ -1524,11 +1524,11 @@
     .line 136
     :cond_36
     :goto_1d
-    iget-boolean v4, v5, Lcom/meth/music/playback/CrossfadeController;->loopIncomingStarted:Z
+    iget-boolean v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopIncomingStarted:Z
 
     if-eqz v4, :cond_37
 
-    iget-object v4, v5, Lcom/meth/music/playback/CrossfadeController;->loopAlignJob:Lkotlinx/coroutines/Job;
+    iget-object v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopAlignJob:Lkotlinx/coroutines/Job;
 
     if-nez v4, :cond_37
 
@@ -1539,21 +1539,21 @@
     if-eqz v4, :cond_37
 
     .line 137
-    invoke-virtual {v3}, Lcom/meth/music/playback/loopmix/LoopMixSession;->getInPort()Lcom/meth/music/playback/loopmix/LoopMixPort;
+    invoke-virtual {v3}, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->getInPort()Lcom/openmusic/app/playback/loopmix/LoopMixPort;
 
     move-result-object v4
 
     move-wide/from16 v16, v11
 
     .line 138
-    iget-wide v11, v4, Lcom/meth/music/playback/loopmix/LoopMixPort;->positionUs:J
+    iget-wide v11, v4, Lcom/openmusic/app/playback/loopmix/LoopMixPort;->positionUs:J
 
     cmp-long v4, v11, v30
 
     if-eqz v4, :cond_38
 
     .line 139
-    iget-wide v11, v3, Lcom/meth/music/playback/loopmix/LoopMixSession;->inStartAt:D
+    iget-wide v11, v3, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->inStartAt:D
 
     const-wide v25, 0x3ff3333333333333L    # 1.2
 
@@ -1564,13 +1564,13 @@
     if-ltz v4, :cond_38
 
     .line 140
-    iget-object v4, v5, Lcom/meth/music/playback/CrossfadeController;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->scope:Lkotlinx/coroutines/CoroutineScope;
 
-    new-instance v11, Lcom/meth/music/playback/CrossfadeController$startLoopAlignment$1;
+    new-instance v11, Lcom/openmusic/app/playback/CrossfadeController$startLoopAlignment$1;
 
     const/4 v12, 0x0
 
-    invoke-direct {v11, v3, v12}, Lcom/meth/music/playback/CrossfadeController$startLoopAlignment$1;-><init>(Lcom/meth/music/playback/loopmix/LoopMixSession;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v11, v3, v12}, Lcom/openmusic/app/playback/CrossfadeController$startLoopAlignment$1;-><init>(Lcom/openmusic/app/playback/loopmix/LoopMixSession;Lkotlin/coroutines/Continuation;)V
 
     const/16 v46, 0x3
 
@@ -1588,7 +1588,7 @@
 
     move-result-object v4
 
-    iput-object v4, v5, Lcom/meth/music/playback/CrossfadeController;->loopAlignJob:Lkotlinx/coroutines/Job;
+    iput-object v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopAlignJob:Lkotlinx/coroutines/Job;
 
     goto :goto_1e
 
@@ -1598,10 +1598,10 @@
     .line 141
     :cond_38
     :goto_1e
-    iget-object v4, v3, Lcom/meth/music/playback/loopmix/LoopMixSession;->clock:Lcom/meth/music/playback/smart/LoopMix$Clock;
+    iget-object v4, v3, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->clock:Lcom/openmusic/app/playback/smart/LoopMix$Clock;
 
     .line 142
-    invoke-virtual {v4}, Lcom/meth/music/playback/smart/LoopMix$Clock;->getReleaseAt()D
+    invoke-virtual {v4}, Lcom/openmusic/app/playback/smart/LoopMix$Clock;->getReleaseAt()D
 
     move-result-wide v11
 
@@ -1612,9 +1612,9 @@
     if-ltz v4, :cond_39
 
     .line 143
-    sget-object v13, Lcom/meth/music/playback/AutoMixVisualFeed;->mutableState:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v13, Lcom/openmusic/app/playback/AutoMixVisualFeed;->mutableState:Lkotlinx/coroutines/flow/MutableStateFlow;
 
-    iget-object v13, v5, Lcom/meth/music/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
+    iget-object v13, v5, Lcom/openmusic/app/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
 
     move-object/from16 v40, v1
 
@@ -1624,7 +1624,7 @@
 
     move-result-wide v1
 
-    invoke-static {v13, v1, v2}, Lcom/meth/music/playback/AutoMixVisualFeed;->start(Ljava/lang/Long;D)V
+    invoke-static {v13, v1, v2}, Lcom/openmusic/app/playback/AutoMixVisualFeed;->start(Ljava/lang/Long;D)V
 
     goto :goto_1f
 
@@ -1635,21 +1635,21 @@
 
     .line 144
     :goto_1f
-    iget-boolean v1, v5, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     if-nez v1, :cond_3a
 
     .line 145
-    iget-object v1, v3, Lcom/meth/music/playback/loopmix/LoopMixSession;->clock:Lcom/meth/music/playback/smart/LoopMix$Clock;
+    iget-object v1, v3, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->clock:Lcom/openmusic/app/playback/smart/LoopMix$Clock;
 
     .line 146
-    iget-object v2, v1, Lcom/meth/music/playback/smart/LoopMix$Clock;->beatTimes:Ljava/io/Serializable;
+    iget-object v2, v1, Lcom/openmusic/app/playback/smart/LoopMix$Clock;->beatTimes:Ljava/io/Serializable;
 
     check-cast v2, [D
 
-    iget v13, v1, Lcom/meth/music/playback/smart/LoopMix$Clock;->rampFrom:I
+    iget v13, v1, Lcom/openmusic/app/playback/smart/LoopMix$Clock;->rampFrom:I
 
-    iget v1, v1, Lcom/meth/music/playback/smart/LoopMix$Clock;->rampTo:I
+    iget v1, v1, Lcom/openmusic/app/playback/smart/LoopMix$Clock;->rampTo:I
 
     add-int/2addr v13, v1
 
@@ -1666,30 +1666,30 @@
 
     move-result-object v1
 
-    invoke-virtual {v5, v6, v9, v10, v1}, Lcom/meth/music/playback/CrossfadeController;->handOff(Landroidx/media3/exoplayer/ExoPlayer;Landroidx/media3/exoplayer/ExoPlayer;Ljava/lang/Double;Ljava/lang/Double;)V
+    invoke-virtual {v5, v6, v9, v10, v1}, Lcom/openmusic/app/playback/CrossfadeController;->handOff(Landroidx/media3/exoplayer/ExoPlayer;Landroidx/media3/exoplayer/ExoPlayer;Ljava/lang/Double;Ljava/lang/Double;)V
 
     :cond_3a
     if-ltz v4, :cond_3b
 
     .line 148
-    sget-object v1, Lcom/meth/music/playback/AutoMixVisualFeed;->mutableState:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/playback/AutoMixVisualFeed;->mutableState:Lkotlinx/coroutines/flow/MutableStateFlow;
 
-    iget-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
+    iget-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
 
     invoke-static {v7, v8, v11, v12}, Lkotlin/ranges/RangesKt;->coerceAtMost(DD)D
 
     move-result-wide v9
 
-    invoke-static {v1, v9, v10, v11, v12}, Lcom/meth/music/playback/AutoMixVisualFeed;->advance(Ljava/lang/Long;DD)V
+    invoke-static {v1, v9, v10, v11, v12}, Lcom/openmusic/app/playback/AutoMixVisualFeed;->advance(Ljava/lang/Long;DD)V
 
     cmpl-double v1, v7, v11
 
     if-ltz v1, :cond_3b
 
     .line 149
-    iget-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
+    iget-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
 
-    invoke-static {v1}, Lcom/meth/music/playback/AutoMixVisualFeed;->complete(Ljava/lang/Long;)V
+    invoke-static {v1}, Lcom/openmusic/app/playback/AutoMixVisualFeed;->complete(Ljava/lang/Long;)V
 
     :cond_3b
     const-wide/16 v20, 0x0
@@ -1702,10 +1702,10 @@
 
     .line 150
     :cond_3c
-    iget-object v1, v3, Lcom/meth/music/playback/loopmix/LoopMixSession;->clock:Lcom/meth/music/playback/smart/LoopMix$Clock;
+    iget-object v1, v3, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->clock:Lcom/openmusic/app/playback/smart/LoopMix$Clock;
 
     .line 151
-    invoke-virtual {v1, v7, v8}, Lcom/meth/music/playback/smart/LoopMix$Clock;->beatAt(D)Lkotlin/Pair;
+    invoke-virtual {v1, v7, v8}, Lcom/openmusic/app/playback/smart/LoopMix$Clock;->beatAt(D)Lkotlin/Pair;
 
     move-result-object v1
 
@@ -1720,15 +1720,15 @@
     move-result v1
 
     .line 152
-    iget-object v2, v3, Lcom/meth/music/playback/loopmix/LoopMixSession;->clock:Lcom/meth/music/playback/smart/LoopMix$Clock;
+    iget-object v2, v3, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->clock:Lcom/openmusic/app/playback/smart/LoopMix$Clock;
 
     .line 153
-    iget-object v2, v2, Lcom/meth/music/playback/smart/LoopMix$Clock;->beatTimes:Ljava/io/Serializable;
+    iget-object v2, v2, Lcom/openmusic/app/playback/smart/LoopMix$Clock;->beatTimes:Ljava/io/Serializable;
 
     check-cast v2, [D
 
     .line 154
-    iget v4, v5, Lcom/meth/music/playback/CrossfadeController;->lastLoopBeat:I
+    iget v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->lastLoopBeat:I
 
     if-eq v1, v4, :cond_3d
 
@@ -1743,7 +1743,7 @@
     if-ge v1, v4, :cond_3d
 
     .line 155
-    iput v1, v5, Lcom/meth/music/playback/CrossfadeController;->lastLoopBeat:I
+    iput v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->lastLoopBeat:I
 
     add-int/lit8 v4, v1, 0x1
 
@@ -1774,21 +1774,21 @@
     sub-long v11, v16, v1
 
     .line 158
-    sget-object v1, Lcom/meth/music/data/settings/AppSettings;->smartMixBlend:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/data/settings/AppSettings;->smartMixBlend:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 159
-    new-instance v2, Lcom/meth/music/data/settings/MixBlend;
+    new-instance v2, Lcom/openmusic/app/data/settings/MixBlend;
 
     const/4 v13, 0x1
 
-    invoke-direct {v2, v4, v11, v12, v13}, Lcom/meth/music/data/settings/MixBlend;-><init>(FJZ)V
+    invoke-direct {v2, v4, v11, v12, v13}, Lcom/openmusic/app/data/settings/MixBlend;-><init>(FJZ)V
 
     invoke-interface {v1, v2}, Lkotlinx/coroutines/flow/MutableStateFlow;->setValue(Ljava/lang/Object;)V
 
     .line 160
     :cond_3d
     :goto_20
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->loopPositionMs()Ljava/lang/Long;
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->loopPositionMs()Ljava/lang/Long;
 
     move-result-object v1
 
@@ -1804,7 +1804,7 @@
     move-result-wide v9
 
     .line 162
-    iget-wide v11, v5, Lcom/meth/music/playback/CrossfadeController;->lastLoopPositionMs:J
+    iget-wide v11, v5, Lcom/openmusic/app/playback/CrossfadeController;->lastLoopPositionMs:J
 
     cmp-long v4, v11, v38
 
@@ -1825,12 +1825,12 @@
 
     .line 163
     :goto_21
-    iput-wide v1, v5, Lcom/meth/music/playback/CrossfadeController;->lastLoopPositionMs:J
+    iput-wide v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->lastLoopPositionMs:J
 
     if-nez v11, :cond_3f
 
     .line 164
-    iget-wide v1, v5, Lcom/meth/music/playback/CrossfadeController;->lastLoopAnnounceAt:J
+    iget-wide v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->lastLoopAnnounceAt:J
 
     sub-long v1, v9, v1
 
@@ -1842,23 +1842,23 @@
 
     .line 165
     :cond_3f
-    iput-wide v9, v5, Lcom/meth/music/playback/CrossfadeController;->lastLoopAnnounceAt:J
+    iput-wide v9, v5, Lcom/openmusic/app/playback/CrossfadeController;->lastLoopAnnounceAt:J
 
     .line 166
-    iget-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->onMixPositionJump:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;
+    iget-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->onMixPositionJump:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;
 
     invoke-static {v11}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object v2
 
-    invoke-virtual {v1, v2}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 167
     :cond_40
-    iget-object v1, v3, Lcom/meth/music/playback/loopmix/LoopMixSession;->clock:Lcom/meth/music/playback/smart/LoopMix$Clock;
+    iget-object v1, v3, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->clock:Lcom/openmusic/app/playback/smart/LoopMix$Clock;
 
     .line 168
-    invoke-virtual {v1}, Lcom/meth/music/playback/smart/LoopMix$Clock;->getElementAt()D
+    invoke-virtual {v1}, Lcom/openmusic/app/playback/smart/LoopMix$Clock;->getElementAt()D
 
     move-result-wide v1
 
@@ -1869,7 +1869,7 @@
     if-ltz v1, :cond_95
 
     .line 169
-    iget-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->loopSession:Lcom/meth/music/playback/loopmix/LoopMixSession;
+    iget-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopSession:Lcom/openmusic/app/playback/loopmix/LoopMixSession;
 
     .line 170
     sget-object v2, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
@@ -1877,7 +1877,7 @@
     if-eqz v1, :cond_41
 
     .line 171
-    iget-wide v9, v1, Lcom/meth/music/playback/loopmix/LoopMixSession;->alignedErrorMs:D
+    iget-wide v9, v1, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->alignedErrorMs:D
 
     goto :goto_22
 
@@ -1902,7 +1902,7 @@
     invoke-static {v3, v11, v2, v4, v14}, Lio/ktor/http/FileContentTypeKt$$ExternalSyntheticOutline0;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 174
-    iget-object v2, v5, Lcom/meth/music/playback/CrossfadeController;->loopAlignJob:Lkotlinx/coroutines/Job;
+    iget-object v2, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopAlignJob:Lkotlinx/coroutines/Job;
 
     const/4 v4, 0x0
 
@@ -1912,53 +1912,53 @@
 
     .line 175
     :cond_42
-    iput-object v4, v5, Lcom/meth/music/playback/CrossfadeController;->loopAlignJob:Lkotlinx/coroutines/Job;
+    iput-object v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopAlignJob:Lkotlinx/coroutines/Job;
 
     .line 176
-    iput-object v4, v5, Lcom/meth/music/playback/CrossfadeController;->loopSession:Lcom/meth/music/playback/loopmix/LoopMixSession;
+    iput-object v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopSession:Lcom/openmusic/app/playback/loopmix/LoopMixSession;
 
     if-eqz v1, :cond_43
 
     .line 177
-    invoke-virtual {v1}, Lcom/meth/music/playback/loopmix/LoopMixSession;->getOutPort()Lcom/meth/music/playback/loopmix/LoopMixPort;
+    invoke-virtual {v1}, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->getOutPort()Lcom/openmusic/app/playback/loopmix/LoopMixPort;
 
     move-result-object v2
 
     if-eqz v2, :cond_43
 
-    invoke-virtual {v2}, Lcom/meth/music/playback/loopmix/LoopMixPort;->disarm()V
+    invoke-virtual {v2}, Lcom/openmusic/app/playback/loopmix/LoopMixPort;->disarm()V
 
     :cond_43
     if-eqz v1, :cond_44
 
     .line 178
-    invoke-virtual {v1}, Lcom/meth/music/playback/loopmix/LoopMixSession;->getInPort()Lcom/meth/music/playback/loopmix/LoopMixPort;
+    invoke-virtual {v1}, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->getInPort()Lcom/openmusic/app/playback/loopmix/LoopMixPort;
 
     move-result-object v2
 
     if-eqz v2, :cond_44
 
-    invoke-virtual {v2}, Lcom/meth/music/playback/loopmix/LoopMixPort;->disarm()V
+    invoke-virtual {v2}, Lcom/openmusic/app/playback/loopmix/LoopMixPort;->disarm()V
 
     .line 179
     :cond_44
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->finish()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->finish()V
 
     if-eqz v1, :cond_95
 
     .line 180
-    iget-object v1, v1, Lcom/meth/music/playback/loopmix/LoopMixSession;->renderer:Lcom/meth/music/playback/loopmix/LoopMixRenderer;
+    iget-object v1, v1, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->renderer:Lcom/openmusic/app/playback/loopmix/LoopMixRenderer;
 
     .line 181
-    iget-object v6, v5, Lcom/meth/music/playback/CrossfadeController;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->scope:Lkotlinx/coroutines/CoroutineScope;
 
-    new-instance v9, Lcom/meth/music/data/stats/Backup$writeTo$2;
+    new-instance v9, Lcom/openmusic/app/data/stats/Backup$writeTo$2;
 
     const/16 v2, 0x15
 
     const/4 v4, 0x0
 
-    invoke-direct {v9, v1, v4, v2}, Lcom/meth/music/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v9, v1, v4, v2}, Lcom/openmusic/app/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     const/4 v10, 0x3
 
@@ -1974,7 +1974,7 @@
 
     .line 182
     :goto_23
-    invoke-virtual {v5, v6}, Lcom/meth/music/playback/CrossfadeController;->loopBail(Z)V
+    invoke-virtual {v5, v6}, Lcom/openmusic/app/playback/CrossfadeController;->loopBail(Z)V
 
     goto/16 :goto_4a
 
@@ -1984,14 +1984,14 @@
     move-object/from16 v42, v2
 
     .line 183
-    iget-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-nez v1, :cond_45
 
     const/4 v11, 0x1
 
     .line 184
-    invoke-virtual {v5, v11}, Lcom/meth/music/playback/CrossfadeController;->loopBail(Z)V
+    invoke-virtual {v5, v11}, Lcom/openmusic/app/playback/CrossfadeController;->loopBail(Z)V
 
     goto/16 :goto_4a
 
@@ -2006,13 +2006,13 @@
     if-nez v2, :cond_46
 
     .line 186
-    invoke-virtual {v5, v11}, Lcom/meth/music/playback/CrossfadeController;->loopBail(Z)V
+    invoke-virtual {v5, v11}, Lcom/openmusic/app/playback/CrossfadeController;->loopBail(Z)V
 
     goto/16 :goto_4a
 
     .line 187
     :cond_46
-    iget-object v2, v5, Lcom/meth/music/playback/CrossfadeController;->loopSession:Lcom/meth/music/playback/loopmix/LoopMixSession;
+    iget-object v2, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopSession:Lcom/openmusic/app/playback/loopmix/LoopMixSession;
 
     if-nez v2, :cond_47
 
@@ -2021,7 +2021,7 @@
 
     move-result-wide v1
 
-    iget-wide v3, v5, Lcom/meth/music/playback/CrossfadeController;->armDeadline:J
+    iget-wide v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->armDeadline:J
 
     cmp-long v1, v1, v3
 
@@ -2030,17 +2030,17 @@
     const/4 v4, 0x0
 
     .line 189
-    iput-object v4, v5, Lcom/meth/music/playback/CrossfadeController;->loopPlanned:Lcom/meth/music/playback/smart/LoopMix$Plan;
+    iput-object v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopPlanned:Lcom/openmusic/app/playback/smart/LoopMix$Plan;
 
     .line 190
     const-string/jumbo v1, "the decks took too long"
 
-    iput-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->loopRefusal:Ljava/lang/String;
+    iput-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->loopRefusal:Ljava/lang/String;
 
     const/4 v6, 0x0
 
     .line 191
-    invoke-virtual {v5, v6}, Lcom/meth/music/playback/CrossfadeController;->loopBail(Z)V
+    invoke-virtual {v5, v6}, Lcom/openmusic/app/playback/CrossfadeController;->loopBail(Z)V
 
     goto/16 :goto_4a
 
@@ -2048,38 +2048,38 @@
     const/4 v6, 0x0
 
     .line 192
-    invoke-virtual {v2}, Lcom/meth/music/playback/loopmix/LoopMixSession;->getOutPort()Lcom/meth/music/playback/loopmix/LoopMixPort;
+    invoke-virtual {v2}, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->getOutPort()Lcom/openmusic/app/playback/loopmix/LoopMixPort;
 
     move-result-object v3
 
     .line 193
-    iget-boolean v3, v3, Lcom/meth/music/playback/loopmix/LoopMixPort;->interrupted:Z
+    iget-boolean v3, v3, Lcom/openmusic/app/playback/loopmix/LoopMixPort;->interrupted:Z
 
     if-eqz v3, :cond_48
 
     .line 194
-    invoke-virtual {v5, v6}, Lcom/meth/music/playback/CrossfadeController;->loopBail(Z)V
+    invoke-virtual {v5, v6}, Lcom/openmusic/app/playback/CrossfadeController;->loopBail(Z)V
 
     goto/16 :goto_4a
 
     .line 195
     :cond_48
-    invoke-virtual {v2}, Lcom/meth/music/playback/loopmix/LoopMixSession;->getOutPort()Lcom/meth/music/playback/loopmix/LoopMixPort;
+    invoke-virtual {v2}, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->getOutPort()Lcom/openmusic/app/playback/loopmix/LoopMixPort;
 
     move-result-object v3
 
     .line 196
-    iget-boolean v3, v3, Lcom/meth/music/playback/loopmix/LoopMixPort;->tookOver:Z
+    iget-boolean v3, v3, Lcom/openmusic/app/playback/loopmix/LoopMixPort;->tookOver:Z
 
     if-eqz v3, :cond_49
 
     .line 197
-    sget-object v1, Lcom/meth/music/playback/CrossfadeController$Phase;->LOOP_RUNNING:Lcom/meth/music/playback/CrossfadeController$Phase;
+    sget-object v1, Lcom/openmusic/app/playback/CrossfadeController$Phase;->LOOP_RUNNING:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
-    iput-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->phase:Lcom/meth/music/playback/CrossfadeController$Phase;
+    iput-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->phase:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
     .line 198
-    sget-object v1, Lcom/meth/music/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     const/4 v4, 0x0
 
@@ -2087,7 +2087,7 @@
     invoke-interface {v1, v4}, Lkotlinx/coroutines/flow/MutableStateFlow;->setValue(Ljava/lang/Object;)V
 
     .line 200
-    sget-object v1, Lcom/meth/music/data/settings/AppSettings;->smartMixInProgress:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/data/settings/AppSettings;->smartMixInProgress:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 201
     sget-object v3, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
@@ -2095,7 +2095,7 @@
     invoke-interface {v1, v3}, Lkotlinx/coroutines/flow/MutableStateFlow;->setValue(Ljava/lang/Object;)V
 
     .line 202
-    iget-object v6, v5, Lcom/meth/music/playback/CrossfadeController;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     invoke-static {}, Lkotlinx/coroutines/Dispatchers;->getDefault()Lkotlinx/coroutines/CoroutineDispatcher;
 
@@ -2127,7 +2127,7 @@
 
     move-result v1
 
-    invoke-virtual {v2, v3, v4, v1}, Lcom/meth/music/playback/loopmix/LoopMixSession;->mixSeconds(JZ)Ljava/lang/Double;
+    invoke-virtual {v2, v3, v4, v1}, Lcom/openmusic/app/playback/loopmix/LoopMixSession;->mixSeconds(JZ)Ljava/lang/Double;
 
     move-result-object v1
 
@@ -2144,7 +2144,7 @@
     const/4 v11, 0x1
 
     .line 204
-    invoke-virtual {v5, v11}, Lcom/meth/music/playback/CrossfadeController;->loopBail(Z)V
+    invoke-virtual {v5, v11}, Lcom/openmusic/app/playback/CrossfadeController;->loopBail(Z)V
 
     goto/16 :goto_4a
 
@@ -2154,22 +2154,22 @@
     move-object/from16 v42, v2
 
     .line 205
-    iget-boolean v1, v5, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     if-eqz v1, :cond_4a
 
-    iget-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
 
     goto :goto_24
 
     :cond_4a
-    iget-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
 
     :goto_24
     if-nez v1, :cond_4b
 
     .line 206
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->finish()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->finish()V
 
     goto/16 :goto_4a
 
@@ -2179,7 +2179,7 @@
 
     move-result-wide v2
 
-    iget-wide v7, v5, Lcom/meth/music/playback/CrossfadeController;->bailStartedAt:J
+    iget-wide v7, v5, Lcom/openmusic/app/playback/CrossfadeController;->bailStartedAt:J
 
     sub-long/2addr v2, v7
 
@@ -2196,16 +2196,16 @@
     if-gez v3, :cond_4e
 
     .line 208
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-ne v1, v3, :cond_4c
 
     .line 209
-    iget-boolean v3, v5, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     if-eqz v3, :cond_4c
 
-    iget v3, v5, Lcom/meth/music/playback/CrossfadeController;->outgoingItemIndex:I
+    iget v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoingItemIndex:I
 
     const/4 v4, -0x1
 
@@ -2215,7 +2215,7 @@
 
     move-result v3
 
-    iget v4, v5, Lcom/meth/music/playback/CrossfadeController;->outgoingItemIndex:I
+    iget v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoingItemIndex:I
 
     if-eq v3, v4, :cond_4c
 
@@ -2223,9 +2223,9 @@
 
     .line 210
     :cond_4c
-    iget v3, v5, Lcom/meth/music/playback/CrossfadeController;->bailFromGain:F
+    iget v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->bailFromGain:F
 
-    invoke-static {v2}, Lcom/meth/music/playback/CrossfadeController;->fallGain(F)F
+    invoke-static {v2}, Lcom/openmusic/app/playback/CrossfadeController;->fallGain(F)F
 
     move-result v2
 
@@ -2236,7 +2236,7 @@
     invoke-interface {v1, v13}, Landroidx/media3/common/Player;->setVolume(F)V
 
     .line 212
-    iget-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->onBlendHeadroom:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;
+    iget-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->onBlendHeadroom:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;
 
     add-float/2addr v13, v6
 
@@ -2264,13 +2264,13 @@
 
     move-result-object v2
 
-    invoke-virtual {v1, v2}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     goto/16 :goto_4a
 
     .line 215
     :cond_4e
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->finish()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->finish()V
 
     goto/16 :goto_4a
 
@@ -2282,17 +2282,17 @@
     const-wide/16 v38, 0x0
 
     .line 216
-    iget-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-nez v1, :cond_4f
 
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->finishSleepFade()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->finishSleepFade()V
 
     goto/16 :goto_4a
 
     .line 217
     :cond_4f
-    sget-object v2, Lcom/meth/music/playback/SleepTimer;->afterTrack:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v2, Lcom/openmusic/app/playback/SleepTimer;->afterTrack:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 218
     invoke-interface {v2}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -2313,12 +2313,12 @@
     const/4 v4, 0x0
 
     .line 220
-    iput-object v4, v5, Lcom/meth/music/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
+    iput-object v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
 
     .line 221
-    sget-object v1, Lcom/meth/music/playback/CrossfadeController$Phase;->IDLE:Lcom/meth/music/playback/CrossfadeController$Phase;
+    sget-object v1, Lcom/openmusic/app/playback/CrossfadeController$Phase;->IDLE:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
-    iput-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->phase:Lcom/meth/music/playback/CrossfadeController$Phase;
+    iput-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->phase:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
     goto/16 :goto_4a
 
@@ -2328,7 +2328,7 @@
 
     move-result-wide v2
 
-    iget-wide v7, v5, Lcom/meth/music/playback/CrossfadeController;->sleepFadeStartPositionMs:J
+    iget-wide v7, v5, Lcom/openmusic/app/playback/CrossfadeController;->sleepFadeStartPositionMs:J
 
     sub-long/2addr v2, v7
 
@@ -2341,7 +2341,7 @@
     long-to-float v2, v2
 
     .line 223
-    iget-wide v3, v5, Lcom/meth/music/playback/CrossfadeController;->sleepFadeMs:J
+    iget-wide v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->sleepFadeMs:J
 
     long-to-float v3, v3
 
@@ -2352,9 +2352,9 @@
     move-result v2
 
     .line 224
-    iget v3, v5, Lcom/meth/music/playback/CrossfadeController;->sleepFadeStartGain:F
+    iget v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->sleepFadeStartGain:F
 
-    invoke-static {v2}, Lcom/meth/music/playback/CrossfadeController;->fallGain(F)F
+    invoke-static {v2}, Lcom/openmusic/app/playback/CrossfadeController;->fallGain(F)F
 
     move-result v4
 
@@ -2386,7 +2386,7 @@
 
     .line 227
     :cond_51
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->finishSleepFade()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->finishSleepFade()V
 
     goto/16 :goto_4a
 
@@ -2402,40 +2402,40 @@
     const-wide/16 v36, 0x190
 
     .line 228
-    iget-object v2, v5, Lcom/meth/music/playback/CrossfadeController;->tracks:Lcom/google/common/collect/Maps$9;
+    iget-object v2, v5, Lcom/openmusic/app/playback/CrossfadeController;->tracks:Lcom/google/common/collect/Maps$9;
 
-    iget-object v3, v5, Lcom/meth/music/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoing:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-nez v3, :cond_52
 
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->bail()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->bail()V
 
     goto/16 :goto_4a
 
     .line 229
     :cond_52
-    iget-object v4, v5, Lcom/meth/music/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-nez v4, :cond_53
 
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->bail()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->bail()V
 
     goto/16 :goto_4a
 
     .line 230
     :cond_53
-    invoke-virtual {v5, v4}, Lcom/meth/music/playback/CrossfadeController;->effectiveFadeSpan(Landroidx/media3/exoplayer/ExoPlayer;)J
+    invoke-virtual {v5, v4}, Lcom/openmusic/app/playback/CrossfadeController;->effectiveFadeSpan(Landroidx/media3/exoplayer/ExoPlayer;)J
 
     move-result-wide v7
 
     .line 231
-    iget-object v9, v5, Lcom/meth/music/playback/CrossfadeController;->inClock:Lcom/meth/music/playback/CrossfadeController$PositionClock;
+    iget-object v9, v5, Lcom/openmusic/app/playback/CrossfadeController;->inClock:Lcom/openmusic/app/playback/CrossfadeController$PositionClock;
 
-    invoke-virtual {v9, v4}, Lcom/meth/music/playback/CrossfadeController$PositionClock;->read(Landroidx/media3/exoplayer/ExoPlayer;)D
+    invoke-virtual {v9, v4}, Lcom/openmusic/app/playback/CrossfadeController$PositionClock;->read(Landroidx/media3/exoplayer/ExoPlayer;)D
 
     move-result-wide v9
 
-    iget-wide v11, v5, Lcom/meth/music/playback/CrossfadeController;->incomingCueTimeMs:J
+    iget-wide v11, v5, Lcom/openmusic/app/playback/CrossfadeController;->incomingCueTimeMs:J
 
     long-to-double v11, v11
 
@@ -2450,19 +2450,19 @@
     double-to-float v9, v9
 
     .line 232
-    iget-object v10, v5, Lcom/meth/music/playback/CrossfadeController;->render:Lcom/meth/music/playback/CrossfadeController$Render;
+    iget-object v10, v5, Lcom/openmusic/app/playback/CrossfadeController;->render:Lcom/openmusic/app/playback/CrossfadeController$Render;
 
     .line 233
-    iget-boolean v10, v10, Lcom/meth/music/playback/CrossfadeController$Render;->advanced:Z
+    iget-boolean v10, v10, Lcom/openmusic/app/playback/CrossfadeController$Render;->advanced:Z
 
     if-eqz v10, :cond_54
 
     long-to-float v10, v7
 
     .line 234
-    iget-wide v11, v5, Lcom/meth/music/playback/CrossfadeController;->incomingPlaybackRate:D
+    iget-wide v11, v5, Lcom/openmusic/app/playback/CrossfadeController;->incomingPlaybackRate:D
 
-    iget-wide v13, v5, Lcom/meth/music/playback/CrossfadeController;->outgoingPlaybackRate:D
+    iget-wide v13, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoingPlaybackRate:D
 
     div-double/2addr v11, v13
 
@@ -2515,11 +2515,11 @@
     move-result-wide v13
 
     .line 237
-    iget-object v15, v5, Lcom/meth/music/playback/CrossfadeController;->outClock:Lcom/meth/music/playback/CrossfadeController$PositionClock;
+    iget-object v15, v5, Lcom/openmusic/app/playback/CrossfadeController;->outClock:Lcom/openmusic/app/playback/CrossfadeController$PositionClock;
 
     move-object/from16 v26, v2
 
-    invoke-virtual {v15, v3}, Lcom/meth/music/playback/CrossfadeController$PositionClock;->read(Landroidx/media3/exoplayer/ExoPlayer;)D
+    invoke-virtual {v15, v3}, Lcom/openmusic/app/playback/CrossfadeController$PositionClock;->read(Landroidx/media3/exoplayer/ExoPlayer;)D
 
     move-result-wide v1
 
@@ -2575,7 +2575,7 @@
     move-result v2
 
     .line 241
-    iget-boolean v12, v5, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v12, v5, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     if-nez v12, :cond_58
 
@@ -2587,7 +2587,7 @@
 
     if-ne v12, v13, :cond_58
 
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->bail()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->bail()V
 
     goto/16 :goto_4a
 
@@ -2627,12 +2627,12 @@
     move-result v8
 
     .line 244
-    invoke-virtual {v5, v2}, Lcom/meth/music/playback/CrossfadeController;->mixRise(F)F
+    invoke-virtual {v5, v2}, Lcom/openmusic/app/playback/CrossfadeController;->mixRise(F)F
 
     move-result v12
 
     .line 245
-    invoke-virtual {v5, v2}, Lcom/meth/music/playback/CrossfadeController;->mixFall(F)F
+    invoke-virtual {v5, v2}, Lcom/openmusic/app/playback/CrossfadeController;->mixFall(F)F
 
     move-result v14
 
@@ -2640,11 +2640,11 @@
     invoke-interface {v4, v12}, Landroidx/media3/common/Player;->setVolume(F)V
 
     .line 247
-    iget-boolean v12, v5, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v12, v5, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     if-eqz v12, :cond_59
 
-    iget v12, v5, Lcom/meth/music/playback/CrossfadeController;->outgoingItemIndex:I
+    iget v12, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoingItemIndex:I
 
     const/4 v15, -0x1
 
@@ -2654,7 +2654,7 @@
 
     move-result v12
 
-    iget v15, v5, Lcom/meth/music/playback/CrossfadeController;->outgoingItemIndex:I
+    iget v15, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoingItemIndex:I
 
     if-eq v12, v15, :cond_59
 
@@ -2668,10 +2668,10 @@
     invoke-interface {v3, v13}, Landroidx/media3/common/Player;->setVolume(F)V
 
     .line 249
-    iget-object v12, v5, Lcom/meth/music/playback/CrossfadeController;->onBlendHeadroom:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;
+    iget-object v12, v5, Lcom/openmusic/app/playback/CrossfadeController;->onBlendHeadroom:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;
 
     .line 250
-    invoke-virtual {v5, v8}, Lcom/meth/music/playback/CrossfadeController;->mixRise(F)F
+    invoke-virtual {v5, v8}, Lcom/openmusic/app/playback/CrossfadeController;->mixRise(F)F
 
     move-result v13
 
@@ -2685,7 +2685,7 @@
 
     add-float/2addr v14, v11
 
-    invoke-virtual {v5, v14, v10}, Lcom/meth/music/playback/CrossfadeController;->outgoingLevel(FF)F
+    invoke-virtual {v5, v14, v10}, Lcom/openmusic/app/playback/CrossfadeController;->outgoingLevel(FF)F
 
     move-result v7
 
@@ -2718,25 +2718,25 @@
     move-result-object v7
 
     .line 253
-    invoke-virtual {v12, v7}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v12, v7}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 254
-    iget-object v7, v5, Lcom/meth/music/playback/CrossfadeController;->render:Lcom/meth/music/playback/CrossfadeController$Render;
+    iget-object v7, v5, Lcom/openmusic/app/playback/CrossfadeController;->render:Lcom/openmusic/app/playback/CrossfadeController$Render;
 
     .line 255
-    iget-boolean v7, v7, Lcom/meth/music/playback/CrossfadeController$Render;->phaseLock:Z
+    iget-boolean v7, v7, Lcom/openmusic/app/playback/CrossfadeController$Render;->phaseLock:Z
 
     if-eqz v7, :cond_6d
 
     .line 256
-    iget-object v7, v5, Lcom/meth/music/playback/CrossfadeController;->lockErrors:[D
+    iget-object v7, v5, Lcom/openmusic/app/playback/CrossfadeController;->lockErrors:[D
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     move-result-wide v12
 
     .line 257
-    iget-wide v14, v5, Lcom/meth/music/playback/CrossfadeController;->nudgeUntil:J
+    iget-wide v14, v5, Lcom/openmusic/app/playback/CrossfadeController;->nudgeUntil:J
 
     move/from16 v23, v6
 
@@ -2769,10 +2769,10 @@
 
     .line 259
     :cond_5c
-    iput-wide v6, v5, Lcom/meth/music/playback/CrossfadeController;->nudgeUntil:J
+    iput-wide v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->nudgeUntil:J
 
     .line 260
-    sget-object v6, Lcom/meth/music/data/settings/AppSettings;->playbackSpeed:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v6, Lcom/openmusic/app/data/settings/AppSettings;->playbackSpeed:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 261
     invoke-interface {v6}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -2785,7 +2785,7 @@
 
     move-result-wide v6
 
-    iget-wide v14, v5, Lcom/meth/music/playback/CrossfadeController;->incomingPlaybackRate:D
+    iget-wide v14, v5, Lcom/openmusic/app/playback/CrossfadeController;->incomingPlaybackRate:D
 
     mul-double/2addr v6, v14
 
@@ -2797,12 +2797,12 @@
     add-long v12, v12, v36
 
     .line 263
-    iput-wide v12, v5, Lcom/meth/music/playback/CrossfadeController;->lockQuietUntil:J
+    iput-wide v12, v5, Lcom/openmusic/app/playback/CrossfadeController;->lockQuietUntil:J
 
     const/4 v6, 0x0
 
     .line 264
-    iput v6, v5, Lcom/meth/music/playback/CrossfadeController;->lockCount:I
+    iput v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->lockCount:I
 
     goto :goto_2d
 
@@ -2814,7 +2814,7 @@
     if-gez v6, :cond_5b
 
     .line 265
-    iget-wide v6, v5, Lcom/meth/music/playback/CrossfadeController;->lockQuietUntil:J
+    iget-wide v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->lockQuietUntil:J
 
     cmp-long v6, v12, v6
 
@@ -2849,26 +2849,26 @@
 
     .line 267
     :cond_60
-    iget-object v6, v5, Lcom/meth/music/playback/CrossfadeController;->beatScratch:[D
+    iget-object v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->beatScratch:[D
 
-    iget-object v7, v5, Lcom/meth/music/playback/CrossfadeController;->outgoingAnalysis:Lcom/meth/music/playback/smart/TrackAnalysis;
+    iget-object v7, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoingAnalysis:Lcom/openmusic/app/playback/smart/TrackAnalysis;
 
     .line 268
-    iget-object v14, v5, Lcom/meth/music/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v14, v5, Lcom/openmusic/app/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-ne v3, v14, :cond_61
 
-    iget-object v14, v5, Lcom/meth/music/playback/CrossfadeController;->inClock:Lcom/meth/music/playback/CrossfadeController$PositionClock;
+    iget-object v14, v5, Lcom/openmusic/app/playback/CrossfadeController;->inClock:Lcom/openmusic/app/playback/CrossfadeController$PositionClock;
 
     :goto_2e
-    invoke-virtual {v14, v3}, Lcom/meth/music/playback/CrossfadeController$PositionClock;->read(Landroidx/media3/exoplayer/ExoPlayer;)D
+    invoke-virtual {v14, v3}, Lcom/openmusic/app/playback/CrossfadeController$PositionClock;->read(Landroidx/media3/exoplayer/ExoPlayer;)D
 
     move-result-wide v14
 
     goto :goto_2f
 
     :cond_61
-    iget-object v14, v5, Lcom/meth/music/playback/CrossfadeController;->outClock:Lcom/meth/music/playback/CrossfadeController$PositionClock;
+    iget-object v14, v5, Lcom/openmusic/app/playback/CrossfadeController;->outClock:Lcom/openmusic/app/playback/CrossfadeController$PositionClock;
 
     goto :goto_2e
 
@@ -2876,7 +2876,7 @@
     div-double v14, v14, v16
 
     .line 269
-    invoke-virtual {v5, v7, v14, v15}, Lcom/meth/music/playback/CrossfadeController;->beatAt(Lcom/meth/music/playback/smart/TrackAnalysis;D)Z
+    invoke-virtual {v5, v7, v14, v15}, Lcom/openmusic/app/playback/CrossfadeController;->beatAt(Lcom/openmusic/app/playback/smart/TrackAnalysis;D)Z
 
     move-result v7
 
@@ -2911,19 +2911,19 @@
     move-object/from16 v26, v6
 
     .line 272
-    iget-object v6, v5, Lcom/meth/music/playback/CrossfadeController;->incomingAnalysis:Lcom/meth/music/playback/smart/TrackAnalysis;
+    iget-object v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->incomingAnalysis:Lcom/openmusic/app/playback/smart/TrackAnalysis;
 
     move/from16 v30, v7
 
     .line 273
-    iget-object v7, v5, Lcom/meth/music/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v7, v5, Lcom/openmusic/app/playback/CrossfadeController;->incoming:Landroidx/media3/exoplayer/ExoPlayer;
 
     if-ne v4, v7, :cond_63
 
-    iget-object v7, v5, Lcom/meth/music/playback/CrossfadeController;->inClock:Lcom/meth/music/playback/CrossfadeController$PositionClock;
+    iget-object v7, v5, Lcom/openmusic/app/playback/CrossfadeController;->inClock:Lcom/openmusic/app/playback/CrossfadeController$PositionClock;
 
     :goto_31
-    invoke-virtual {v7, v4}, Lcom/meth/music/playback/CrossfadeController$PositionClock;->read(Landroidx/media3/exoplayer/ExoPlayer;)D
+    invoke-virtual {v7, v4}, Lcom/openmusic/app/playback/CrossfadeController$PositionClock;->read(Landroidx/media3/exoplayer/ExoPlayer;)D
 
     move-result-wide v43
 
@@ -2932,7 +2932,7 @@
     goto :goto_32
 
     :cond_63
-    iget-object v7, v5, Lcom/meth/music/playback/CrossfadeController;->outClock:Lcom/meth/music/playback/CrossfadeController$PositionClock;
+    iget-object v7, v5, Lcom/openmusic/app/playback/CrossfadeController;->outClock:Lcom/openmusic/app/playback/CrossfadeController$PositionClock;
 
     goto :goto_31
 
@@ -2940,7 +2940,7 @@
     div-double v7, v43, v16
 
     .line 274
-    invoke-virtual {v5, v6, v7, v8}, Lcom/meth/music/playback/CrossfadeController;->beatAt(Lcom/meth/music/playback/smart/TrackAnalysis;D)Z
+    invoke-virtual {v5, v6, v7, v8}, Lcom/openmusic/app/playback/CrossfadeController;->beatAt(Lcom/openmusic/app/playback/smart/TrackAnalysis;D)Z
 
     move-result v6
 
@@ -2951,11 +2951,11 @@
 
     .line 275
     :cond_64
-    iget-wide v6, v5, Lcom/meth/music/playback/CrossfadeController;->incomingPlaybackRate:D
+    iget-wide v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->incomingPlaybackRate:D
 
     move-wide/from16 v43, v6
 
-    iget-wide v6, v5, Lcom/meth/music/playback/CrossfadeController;->outgoingPlaybackRate:D
+    iget-wide v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->outgoingPlaybackRate:D
 
     div-double v6, v43, v6
 
@@ -3046,11 +3046,11 @@
 
     .line 280
     :cond_68
-    iget v1, v5, Lcom/meth/music/playback/CrossfadeController;->lockCount:I
+    iget v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->lockCount:I
 
     add-int/lit8 v2, v1, 0x1
 
-    iput v2, v5, Lcom/meth/music/playback/CrossfadeController;->lockCount:I
+    iput v2, v5, Lcom/openmusic/app/playback/CrossfadeController;->lockCount:I
 
     aput-wide v34, v25, v1
 
@@ -3064,7 +3064,7 @@
     const/4 v6, 0x0
 
     .line 281
-    iput v6, v5, Lcom/meth/music/playback/CrossfadeController;->lockCount:I
+    iput v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->lockCount:I
 
     .line 282
     invoke-static/range {v25 .. v25}, Lkotlin/collections/ArraysKt;->sort([D)V
@@ -3090,13 +3090,13 @@
     add-long/2addr v12, v1
 
     .line 285
-    iput-wide v12, v5, Lcom/meth/music/playback/CrossfadeController;->lockQuietUntil:J
+    iput-wide v12, v5, Lcom/openmusic/app/playback/CrossfadeController;->lockQuietUntil:J
 
     goto :goto_39
 
     .line 286
     :cond_6a
-    sget-object v6, Lcom/meth/music/data/settings/AppSettings;->playbackSpeed:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v6, Lcom/openmusic/app/data/settings/AppSettings;->playbackSpeed:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 287
     invoke-interface {v6}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -3109,7 +3109,7 @@
 
     move-result-wide v6
 
-    iget-wide v14, v5, Lcom/meth/music/playback/CrossfadeController;->incomingPlaybackRate:D
+    iget-wide v14, v5, Lcom/openmusic/app/playback/CrossfadeController;->incomingPlaybackRate:D
 
     mul-double/2addr v6, v14
 
@@ -3195,13 +3195,13 @@
 
     add-long/2addr v12, v1
 
-    iput-wide v12, v5, Lcom/meth/music/playback/CrossfadeController;->nudgeUntil:J
+    iput-wide v12, v5, Lcom/openmusic/app/playback/CrossfadeController;->nudgeUntil:J
 
     goto :goto_39
 
     .line 291
     :goto_37
-    iput v6, v5, Lcom/meth/music/playback/CrossfadeController;->lockCount:I
+    iput v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->lockCount:I
 
     goto :goto_39
 
@@ -3227,14 +3227,14 @@
     div-double v6, v6, v16
 
     .line 292
-    iget-boolean v8, v5, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v8, v5, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     if-nez v8, :cond_6f
 
-    iget-object v8, v5, Lcom/meth/music/playback/CrossfadeController;->render:Lcom/meth/music/playback/CrossfadeController$Render;
+    iget-object v8, v5, Lcom/openmusic/app/playback/CrossfadeController;->render:Lcom/openmusic/app/playback/CrossfadeController$Render;
 
     .line 293
-    iget v8, v8, Lcom/meth/music/playback/CrossfadeController$Render;->handoffAt:F
+    iget v8, v8, Lcom/openmusic/app/playback/CrossfadeController$Render;->handoffAt:F
 
     cmpl-float v8, v30, v8
 
@@ -3261,33 +3261,33 @@
 
     move-result-object v12
 
-    invoke-virtual {v5, v3, v4, v8, v12}, Lcom/meth/music/playback/CrossfadeController;->handOff(Landroidx/media3/exoplayer/ExoPlayer;Landroidx/media3/exoplayer/ExoPlayer;Ljava/lang/Double;Ljava/lang/Double;)V
+    invoke-virtual {v5, v3, v4, v8, v12}, Lcom/openmusic/app/playback/CrossfadeController;->handOff(Landroidx/media3/exoplayer/ExoPlayer;Landroidx/media3/exoplayer/ExoPlayer;Ljava/lang/Double;Ljava/lang/Double;)V
 
     .line 296
     :cond_6f
-    sget-object v8, Lcom/meth/music/playback/AutoMixVisualFeed;->mutableState:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v8, Lcom/openmusic/app/playback/AutoMixVisualFeed;->mutableState:Lkotlinx/coroutines/flow/MutableStateFlow;
 
-    iget-object v8, v5, Lcom/meth/music/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
+    iget-object v8, v5, Lcom/openmusic/app/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
 
-    invoke-static {v8, v6, v7, v1, v2}, Lcom/meth/music/playback/AutoMixVisualFeed;->advance(Ljava/lang/Long;DD)V
+    invoke-static {v8, v6, v7, v1, v2}, Lcom/openmusic/app/playback/AutoMixVisualFeed;->advance(Ljava/lang/Long;DD)V
 
     cmpl-float v1, v30, v23
 
     if-ltz v1, :cond_70
 
     .line 297
-    iget-object v2, v5, Lcom/meth/music/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
+    iget-object v2, v5, Lcom/openmusic/app/playback/CrossfadeController;->visualGeneration:Ljava/lang/Long;
 
-    invoke-static {v2}, Lcom/meth/music/playback/AutoMixVisualFeed;->complete(Ljava/lang/Long;)V
+    invoke-static {v2}, Lcom/openmusic/app/playback/AutoMixVisualFeed;->complete(Ljava/lang/Long;)V
 
     :cond_70
     const/4 v6, 0x0
 
     .line 298
-    invoke-virtual {v5, v3, v4, v6}, Lcom/meth/music/playback/CrossfadeController;->publishBlend(Landroidx/media3/exoplayer/ExoPlayer;Landroidx/media3/exoplayer/ExoPlayer;Z)V
+    invoke-virtual {v5, v3, v4, v6}, Lcom/openmusic/app/playback/CrossfadeController;->publishBlend(Landroidx/media3/exoplayer/ExoPlayer;Landroidx/media3/exoplayer/ExoPlayer;Z)V
 
     .line 299
-    sget-object v2, Lcom/meth/music/data/settings/AppSettings;->smartMixView:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v2, Lcom/openmusic/app/data/settings/AppSettings;->smartMixView:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 300
     invoke-interface {v2}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -3297,7 +3297,7 @@
     if-eqz v2, :cond_71
 
     .line 301
-    sget-object v2, Lcom/meth/music/data/settings/AppSettings;->smartMixProgress:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v2, Lcom/openmusic/app/data/settings/AppSettings;->smartMixProgress:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 302
     invoke-static/range {v30 .. v30}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
@@ -3312,10 +3312,10 @@
 
     move-result-object v2
 
-    invoke-virtual {v5, v9, v2}, Lcom/meth/music/playback/CrossfadeController;->rideFilters(FLjava/lang/Float;)V
+    invoke-virtual {v5, v9, v2}, Lcom/openmusic/app/playback/CrossfadeController;->rideFilters(FLjava/lang/Float;)V
 
     .line 304
-    iget-boolean v2, v5, Lcom/meth/music/playback/CrossfadeController;->smartFadeActive:Z
+    iget-boolean v2, v5, Lcom/openmusic/app/playback/CrossfadeController;->smartFadeActive:Z
 
     if-eqz v2, :cond_73
 
@@ -3344,7 +3344,7 @@
 
     .line 306
     :cond_73
-    invoke-static {}, Lcom/meth/music/playback/CrossfadeController;->configuredFadeMs()J
+    invoke-static {}, Lcom/openmusic/app/playback/CrossfadeController;->configuredFadeMs()J
 
     move-result-wide v6
 
@@ -3358,20 +3358,20 @@
 
     .line 307
     :goto_3b
-    iget-object v6, v5, Lcom/meth/music/playback/CrossfadeController;->render:Lcom/meth/music/playback/CrossfadeController$Render;
+    iget-object v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->render:Lcom/openmusic/app/playback/CrossfadeController$Render;
 
     .line 308
-    iget-boolean v7, v6, Lcom/meth/music/playback/CrossfadeController$Render;->echo:Z
+    iget-boolean v7, v6, Lcom/openmusic/app/playback/CrossfadeController$Render;->echo:Z
 
     if-eqz v7, :cond_75
 
     float-to-double v7, v11
 
     .line 309
-    iget-wide v11, v6, Lcom/meth/music/playback/CrossfadeController$Render;->echoAt:D
+    iget-wide v11, v6, Lcom/openmusic/app/playback/CrossfadeController$Render;->echoAt:D
 
     .line 310
-    iget v6, v6, Lcom/meth/music/playback/CrossfadeController$Render;->echoTailMs:F
+    iget v6, v6, Lcom/openmusic/app/playback/CrossfadeController$Render;->echoTailMs:F
 
     div-float/2addr v6, v10
 
@@ -3415,10 +3415,10 @@
 
     .line 311
     :goto_40
-    invoke-virtual {v5, v3, v4, v12, v12}, Lcom/meth/music/playback/CrossfadeController;->handOff(Landroidx/media3/exoplayer/ExoPlayer;Landroidx/media3/exoplayer/ExoPlayer;Ljava/lang/Double;Ljava/lang/Double;)V
+    invoke-virtual {v5, v3, v4, v12, v12}, Lcom/openmusic/app/playback/CrossfadeController;->handOff(Landroidx/media3/exoplayer/ExoPlayer;Landroidx/media3/exoplayer/ExoPlayer;Ljava/lang/Double;Ljava/lang/Double;)V
 
     .line 312
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->finish()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->finish()V
 
     goto/16 :goto_4a
 
@@ -3428,7 +3428,7 @@
     move-object/from16 v42, v2
 
     .line 313
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->driveArming()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->driveArming()V
 
     goto/16 :goto_4a
 
@@ -3438,11 +3438,11 @@
     move-object/from16 v42, v2
 
     .line 314
-    iget-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->versionSwapActive:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;
+    iget-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->versionSwapActive:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;
 
-    iget-object v2, v5, Lcom/meth/music/playback/CrossfadeController;->active:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;
+    iget-object v2, v5, Lcom/openmusic/app/playback/CrossfadeController;->active:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;
 
-    invoke-virtual {v2}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
+    invoke-virtual {v2}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
 
     move-result-object v2
 
@@ -3477,7 +3477,7 @@
     move-result-wide v3
 
     .line 318
-    sget-object v6, Lcom/meth/music/data/settings/AppSettings;->mixViewOpen:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v6, Lcom/openmusic/app/data/settings/AppSettings;->mixViewOpen:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 319
     invoke-interface {v6}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -3501,7 +3501,7 @@
 
     .line 320
     :goto_41
-    iget-wide v8, v5, Lcom/meth/music/playback/CrossfadeController;->pausedMarkerAt:J
+    iget-wide v8, v5, Lcom/openmusic/app/playback/CrossfadeController;->pausedMarkerAt:J
 
     sub-long v8, v3, v8
 
@@ -3513,10 +3513,10 @@
 
     .line 321
     :cond_7a
-    iput-wide v3, v5, Lcom/meth/music/playback/CrossfadeController;->pausedMarkerAt:J
+    iput-wide v3, v5, Lcom/openmusic/app/playback/CrossfadeController;->pausedMarkerAt:J
 
     .line 322
-    invoke-virtual {v1}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
+    invoke-virtual {v1}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
 
     move-result-object v1
 
@@ -3529,16 +3529,16 @@
     if-nez v1, :cond_95
 
     .line 323
-    sget-object v1, Lcom/meth/music/data/listentogether/ListenTogether;->state:Lkotlinx/coroutines/flow/StateFlow;
+    sget-object v1, Lcom/openmusic/app/data/listentogether/ListenTogether;->state:Lkotlinx/coroutines/flow/StateFlow;
 
     .line 324
     invoke-interface {v1}, Lkotlinx/coroutines/flow/StateFlow;->getValue()Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lcom/meth/music/data/listentogether/ListenTogether$State;
+    check-cast v1, Lcom/openmusic/app/data/listentogether/ListenTogether$State;
 
-    invoke-virtual {v1}, Lcom/meth/music/data/listentogether/ListenTogether$State;->getInParty()Z
+    invoke-virtual {v1}, Lcom/openmusic/app/data/listentogether/ListenTogether$State;->getInParty()Z
 
     move-result v1
 
@@ -3614,7 +3614,7 @@
 
     .line 328
     :cond_7f
-    invoke-static {v1}, Lcom/meth/music/playback/CrossfadeController;->queuedDurationMs(Landroidx/media3/common/MediaItem;)J
+    invoke-static {v1}, Lcom/openmusic/app/playback/CrossfadeController;->queuedDurationMs(Landroidx/media3/common/MediaItem;)J
 
     move-result-wide v2
 
@@ -3638,16 +3638,16 @@
 
     .line 329
     :cond_81
-    iget-object v2, v5, Lcom/meth/music/playback/CrossfadeController;->analysisFor:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;
+    iget-object v2, v5, Lcom/openmusic/app/playback/CrossfadeController;->analysisFor:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;
 
-    invoke-virtual {v2, v1}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, v1}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lcom/meth/music/playback/smart/TrackAnalysis;
+    check-cast v1, Lcom/openmusic/app/playback/smart/TrackAnalysis;
 
     .line 330
-    iget-wide v1, v1, Lcom/meth/music/playback/smart/TrackAnalysis;->duration:D
+    iget-wide v1, v1, Lcom/openmusic/app/playback/smart/TrackAnalysis;->duration:D
 
     const/16 v6, 0x3e8
 
@@ -3689,7 +3689,7 @@
 
     .line 333
     :goto_47
-    invoke-virtual {v5, v1, v2, v11}, Lcom/meth/music/playback/CrossfadeController;->considerSmartTransition(JZ)V
+    invoke-virtual {v5, v1, v2, v11}, Lcom/openmusic/app/playback/CrossfadeController;->considerSmartTransition(JZ)V
 
     goto/16 :goto_4a
 
@@ -3697,15 +3697,15 @@
     const/4 v6, 0x0
 
     .line 334
-    iput-boolean v6, v5, Lcom/meth/music/playback/CrossfadeController;->holdWanted:Z
+    iput-boolean v6, v5, Lcom/openmusic/app/playback/CrossfadeController;->holdWanted:Z
 
     const/4 v4, 0x0
 
     .line 335
-    iput-object v4, v5, Lcom/meth/music/playback/CrossfadeController;->plannedTransition:Lkotlin/Pair;
+    iput-object v4, v5, Lcom/openmusic/app/playback/CrossfadeController;->plannedTransition:Lkotlin/Pair;
 
     .line 336
-    invoke-virtual {v1}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
+    invoke-virtual {v1}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;->invoke()Ljava/lang/Object;
 
     move-result-object v1
 
@@ -3721,23 +3721,23 @@
 
     .line 337
     :cond_84
-    sget-object v1, Lcom/meth/music/data/listentogether/ListenTogether;->state:Lkotlinx/coroutines/flow/StateFlow;
+    sget-object v1, Lcom/openmusic/app/data/listentogether/ListenTogether;->state:Lkotlinx/coroutines/flow/StateFlow;
 
     .line 338
     invoke-interface {v1}, Lkotlinx/coroutines/flow/StateFlow;->getValue()Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lcom/meth/music/data/listentogether/ListenTogether$State;
+    check-cast v1, Lcom/openmusic/app/data/listentogether/ListenTogether$State;
 
-    invoke-virtual {v1}, Lcom/meth/music/data/listentogether/ListenTogether$State;->getInParty()Z
+    invoke-virtual {v1}, Lcom/openmusic/app/data/listentogether/ListenTogether$State;->getInParty()Z
 
     move-result v1
 
     if-eqz v1, :cond_85
 
     .line 339
-    sget-object v1, Lcom/meth/music/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     const/4 v4, 0x0
 
@@ -3745,7 +3745,7 @@
     invoke-interface {v1, v4}, Lkotlinx/coroutines/flow/MutableStateFlow;->setValue(Ljava/lang/Object;)V
 
     .line 341
-    sget-object v1, Lcom/meth/music/data/settings/AppSettings;->smartMixInProgress:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/data/settings/AppSettings;->smartMixInProgress:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 342
     sget-object v2, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
@@ -3758,22 +3758,22 @@
     const/4 v4, 0x0
 
     .line 343
-    sget-object v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->status:Lkotlinx/coroutines/flow/StateFlow;
+    sget-object v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->status:Lkotlinx/coroutines/flow/StateFlow;
 
     .line 344
     invoke-interface {v1}, Lkotlinx/coroutines/flow/StateFlow;->getValue()Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput$Status;
+    check-cast v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput$Status;
 
     .line 345
-    iget-boolean v1, v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput$Status;->active:Z
+    iget-boolean v1, v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput$Status;->active:Z
 
     if-eqz v1, :cond_86
 
     .line 346
-    sget-object v1, Lcom/meth/music/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 347
     invoke-interface {v1, v4}, Lkotlinx/coroutines/flow/MutableStateFlow;->setValue(Ljava/lang/Object;)V
@@ -3789,7 +3789,7 @@
     if-nez v1, :cond_87
 
     .line 349
-    sget-object v1, Lcom/meth/music/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 350
     invoke-interface {v1, v4}, Lkotlinx/coroutines/flow/MutableStateFlow;->setValue(Ljava/lang/Object;)V
@@ -3837,11 +3837,11 @@
 
     if-eqz v1, :cond_89
 
-    invoke-virtual {v5, v2, v8, v9}, Lcom/meth/music/playback/CrossfadeController;->requestAnalysisAround(Landroidx/media3/exoplayer/ExoPlayer;J)V
+    invoke-virtual {v5, v2, v8, v9}, Lcom/openmusic/app/playback/CrossfadeController;->requestAnalysisAround(Landroidx/media3/exoplayer/ExoPlayer;J)V
 
     .line 354
     :cond_89
-    sget-object v1, Lcom/meth/music/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/data/settings/AppSettings;->smartTransitionWindow:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     const/4 v4, 0x0
 
@@ -3867,13 +3867,13 @@
     const/4 v6, 0x0
 
     .line 357
-    invoke-virtual {v5, v8, v9, v6}, Lcom/meth/music/playback/CrossfadeController;->considerSmartTransition(JZ)V
+    invoke-virtual {v5, v8, v9, v6}, Lcom/openmusic/app/playback/CrossfadeController;->considerSmartTransition(JZ)V
 
     goto/16 :goto_49
 
     .line 358
     :cond_8b
-    invoke-static {}, Lcom/meth/music/playback/CrossfadeController;->configuredFadeMs()J
+    invoke-static {}, Lcom/openmusic/app/playback/CrossfadeController;->configuredFadeMs()J
 
     move-result-wide v6
 
@@ -3887,7 +3887,7 @@
 
     .line 359
     :cond_8c
-    invoke-static {}, Lcom/meth/music/playback/CrossfadeController;->configuredFadeMs()J
+    invoke-static {}, Lcom/openmusic/app/playback/CrossfadeController;->configuredFadeMs()J
 
     move-result-wide v6
 
@@ -3943,7 +3943,7 @@
 
     move-result-object v1
 
-    iput-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->plannedTransition:Lkotlin/Pair;
+    iput-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->plannedTransition:Lkotlin/Pair;
 
     .line 362
     :cond_90
@@ -3954,7 +3954,7 @@
     sub-long v3, v8, v3
 
     .line 363
-    sget-object v1, Lcom/meth/music/playback/SleepTimer;->afterTrack:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/playback/SleepTimer;->afterTrack:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 364
     invoke-interface {v1}, Lkotlinx/coroutines/flow/MutableStateFlow;->getValue()Ljava/lang/Object;
@@ -3977,13 +3977,13 @@
 
     .line 365
     :cond_91
-    invoke-virtual {v5, v6, v7}, Lcom/meth/music/playback/CrossfadeController;->beginSleepFadeOut(J)V
+    invoke-virtual {v5, v6, v7}, Lcom/openmusic/app/playback/CrossfadeController;->beginSleepFadeOut(J)V
 
     goto :goto_49
 
     .line 366
     :cond_92
-    invoke-virtual {v5, v2, v8, v9}, Lcom/meth/music/playback/CrossfadeController;->holdAhead(Landroidx/media3/exoplayer/ExoPlayer;J)V
+    invoke-virtual {v5, v2, v8, v9}, Lcom/openmusic/app/playback/CrossfadeController;->holdAhead(Landroidx/media3/exoplayer/ExoPlayer;J)V
 
     const-wide/16 v1, 0xfa0
 
@@ -3997,9 +3997,9 @@
 
     .line 367
     :cond_93
-    new-instance v19, Lcom/meth/music/playback/CrossfadeController$Render;
+    new-instance v19, Lcom/openmusic/app/playback/CrossfadeController$Render;
 
-    invoke-direct/range {v19 .. v19}, Lcom/meth/music/playback/CrossfadeController$Render;-><init>()V
+    invoke-direct/range {v19 .. v19}, Lcom/openmusic/app/playback/CrossfadeController$Render;-><init>()V
 
     const/4 v10, 0x0
 
@@ -4014,32 +4014,32 @@
     const/16 v20, 0x0
 
     .line 368
-    invoke-virtual/range {v5 .. v20}, Lcom/meth/music/playback/CrossfadeController;->begin(JJZJDDJLcom/meth/music/playback/CrossfadeController$Render;Lcom/meth/music/playback/smart/TransitionPlan;)Z
+    invoke-virtual/range {v5 .. v20}, Lcom/openmusic/app/playback/CrossfadeController;->begin(JJZJDDJLcom/openmusic/app/playback/CrossfadeController$Render;Lcom/openmusic/app/playback/smart/TransitionPlan;)Z
 
     .line 369
     :cond_94
     :goto_49
-    iget-boolean v1, v5, Lcom/meth/music/playback/CrossfadeController;->holdWanted:Z
+    iget-boolean v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->holdWanted:Z
 
     if-nez v1, :cond_95
 
-    iget-object v1, v5, Lcom/meth/music/playback/CrossfadeController;->phase:Lcom/meth/music/playback/CrossfadeController$Phase;
+    iget-object v1, v5, Lcom/openmusic/app/playback/CrossfadeController;->phase:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
-    sget-object v2, Lcom/meth/music/playback/CrossfadeController$Phase;->IDLE:Lcom/meth/music/playback/CrossfadeController$Phase;
+    sget-object v2, Lcom/openmusic/app/playback/CrossfadeController$Phase;->IDLE:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
     if-ne v1, v2, :cond_95
 
-    invoke-virtual {v5}, Lcom/meth/music/playback/CrossfadeController;->releaseHold()V
+    invoke-virtual {v5}, Lcom/openmusic/app/playback/CrossfadeController;->releaseHold()V
 
     .line 370
     :cond_95
     :goto_4a
     iget-object v1, v0, Lcoil3/network/NetworkFetcher$fetch$2;->this$0:Ljava/lang/Object;
 
-    check-cast v1, Lcom/meth/music/playback/CrossfadeController;
+    check-cast v1, Lcom/openmusic/app/playback/CrossfadeController;
 
     .line 371
-    iget-object v1, v1, Lcom/meth/music/playback/CrossfadeController;->phase:Lcom/meth/music/playback/CrossfadeController$Phase;
+    iget-object v1, v1, Lcom/openmusic/app/playback/CrossfadeController;->phase:Lcom/openmusic/app/playback/CrossfadeController$Phase;
 
     .line 372
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
@@ -4194,7 +4194,7 @@
 
     .line 25
     .line 26
-    check-cast v0, Lcom/meth/music/data/sources/AddonSource;
+    check-cast v0, Lcom/openmusic/app/data/sources/AddonSource;
 
     .line 27
     .line 28
@@ -4227,7 +4227,7 @@
 
     .line 41
     .line 42
-    check-cast v0, Lcom/meth/music/data/model/Song;
+    check-cast v0, Lcom/openmusic/app/data/model/Song;
 
     .line 43
     .line 44
@@ -4235,7 +4235,7 @@
 
     .line 45
     .line 46
-    check-cast v1, Lcom/meth/music/ui/MainViewModel;
+    check-cast v1, Lcom/openmusic/app/ui/MainViewModel;
 
     .line 47
     .line 48
@@ -4260,7 +4260,7 @@
 
     .line 57
     .line 58
-    check-cast v0, Lcom/meth/music/ui/MainViewModel;
+    check-cast v0, Lcom/openmusic/app/ui/MainViewModel;
 
     .line 59
     .line 60
@@ -4285,7 +4285,7 @@
 
     .line 69
     .line 70
-    check-cast v0, Lcom/meth/music/data/model/UserPlaylist;
+    check-cast v0, Lcom/openmusic/app/data/model/UserPlaylist;
 
     .line 71
     .line 72
@@ -4293,7 +4293,7 @@
 
     .line 73
     .line 74
-    check-cast v1, Lcom/meth/music/ui/MainViewModel;
+    check-cast v1, Lcom/openmusic/app/ui/MainViewModel;
 
     .line 75
     .line 76
@@ -4392,7 +4392,7 @@
 
     .line 121
     .line 122
-    check-cast v0, Lcom/meth/music/playback/PlaybackService;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService;
 
     .line 123
     .line 124
@@ -4400,7 +4400,7 @@
 
     .line 125
     .line 126
-    check-cast v1, Lcom/meth/music/playback/PlaybackService$QueueUndoEdit;
+    check-cast v1, Lcom/openmusic/app/playback/PlaybackService$QueueUndoEdit;
 
     .line 127
     .line 128
@@ -4425,7 +4425,7 @@
 
     .line 137
     .line 138
-    check-cast v0, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 139
     .line 140
@@ -4458,7 +4458,7 @@
 
     .line 153
     .line 154
-    check-cast v1, Lcom/meth/music/playback/CrossfadeController;
+    check-cast v1, Lcom/openmusic/app/playback/CrossfadeController;
 
     .line 155
     .line 156
@@ -4487,7 +4487,7 @@
 
     .line 167
     .line 168
-    check-cast v1, Lcom/meth/music/BitChordApplication$$ExternalSyntheticLambda6;
+    check-cast v1, Lcom/openmusic/app/BitChordApplication$$ExternalSyntheticLambda6;
 
     .line 169
     .line 170
@@ -4516,7 +4516,7 @@
 
     .line 181
     .line 182
-    check-cast v0, Lcom/meth/music/download/DownloadService;
+    check-cast v0, Lcom/openmusic/app/download/DownloadService;
 
     .line 183
     .line 184
@@ -4524,7 +4524,7 @@
 
     .line 185
     .line 186
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 187
     .line 188
@@ -4578,7 +4578,7 @@
 
     .line 211
     .line 212
-    check-cast v0, Lcom/meth/music/dj/KilexDj$Chip;
+    check-cast v0, Lcom/openmusic/app/dj/KilexDj$Chip;
 
     .line 213
     .line 214
@@ -4586,7 +4586,7 @@
 
     .line 215
     .line 216
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 217
     .line 218
@@ -4611,7 +4611,7 @@
 
     .line 227
     .line 228
-    check-cast v0, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    check-cast v0, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 229
     .line 230
@@ -4619,7 +4619,7 @@
 
     .line 231
     .line 232
-    check-cast v1, Lcom/meth/music/data/stats/StoredBucket;
+    check-cast v1, Lcom/openmusic/app/data/stats/StoredBucket;
 
     .line 233
     .line 234
@@ -4677,7 +4677,7 @@
 
     .line 259
     .line 260
-    check-cast v0, Lcom/meth/music/data/scrobbling/ScrobbleManager;
+    check-cast v0, Lcom/openmusic/app/data/scrobbling/ScrobbleManager;
 
     .line 261
     .line 262
@@ -4685,7 +4685,7 @@
 
     .line 263
     .line 264
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 265
     .line 266
@@ -4735,7 +4735,7 @@
 
     .line 287
     .line 288
-    check-cast v1, Lcom/meth/music/data/backup/RemoteDevice;
+    check-cast v1, Lcom/openmusic/app/data/backup/RemoteDevice;
 
     .line 289
     .line 290
@@ -4764,7 +4764,7 @@
 
     .line 301
     .line 302
-    check-cast v0, Lcom/meth/music/data/model/ShelfItem;
+    check-cast v0, Lcom/openmusic/app/data/model/ShelfItem;
 
     .line 303
     .line 304
@@ -6297,7 +6297,7 @@
 
     .line 21
     .line 22
-    sget v0, Lcom/meth/music/ui/components/FloatingBottomBarKt;->PILL_INSET:F
+    sget v0, Lcom/openmusic/app/ui/components/FloatingBottomBarKt;->PILL_INSET:F
 
     .line 23
     .line 24
@@ -6385,7 +6385,7 @@
     .line 63
     .line 64
     .line 65
-    new-instance p1, Lcom/meth/music/download/Downloads$run$2;
+    new-instance p1, Lcom/openmusic/app/download/Downloads$run$2;
 
     .line 66
     .line 67
@@ -6393,7 +6393,7 @@
 
     .line 68
     .line 69
-    check-cast v1, Lcom/meth/music/data/sources/AddonSource;
+    check-cast v1, Lcom/openmusic/app/data/sources/AddonSource;
 
     .line 70
     .line 71
@@ -6405,7 +6405,7 @@
 
     .line 74
     .line 75
-    invoke-direct {p1, v1, v2, v4}, Lcom/meth/music/download/Downloads$run$2;-><init>(Lcom/meth/music/data/sources/AddonSource;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {p1, v1, v2, v4}, Lcom/openmusic/app/download/Downloads$run$2;-><init>(Lcom/openmusic/app/data/sources/AddonSource;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
 
     .line 76
     .line 77
@@ -6464,7 +6464,7 @@
 
     .line 100
     .line 101
-    check-cast v0, Lcom/meth/music/ui/MainViewModel;
+    check-cast v0, Lcom/openmusic/app/ui/MainViewModel;
 
     .line 102
     .line 103
@@ -6472,7 +6472,7 @@
 
     .line 104
     .line 105
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 106
     .line 107
@@ -6539,11 +6539,11 @@
     .line 136
     .line 137
     .line 138
-    sget-object p1, Lcom/meth/music/data/YtMusicRepository;->INSTANCE:Lcom/meth/music/data/YtMusicRepository;
+    sget-object p1, Lcom/openmusic/app/data/YtMusicRepository;->INSTANCE:Lcom/openmusic/app/data/YtMusicRepository;
 
     .line 139
     .line 140
-    iget-object v3, v1, Lcom/meth/music/data/model/Song;->videoId:Ljava/lang/String;
+    iget-object v3, v1, Lcom/openmusic/app/data/model/Song;->videoId:Ljava/lang/String;
 
     .line 141
     .line 142
@@ -6551,7 +6551,7 @@
 
     .line 143
     .line 144
-    invoke-virtual {p1, v3, p0}, Lcom/meth/music/data/YtMusicRepository;->related-gIAlu-s(Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {p1, v3, p0}, Lcom/openmusic/app/data/YtMusicRepository;->related-gIAlu-s(Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 145
     .line 146
@@ -6580,15 +6580,15 @@
 
     .line 156
     .line 157
-    check-cast p1, Lcom/meth/music/data/model/RelatedPage;
+    check-cast p1, Lcom/openmusic/app/data/model/RelatedPage;
 
     .line 158
     .line 159
-    new-instance v2, Lcom/meth/music/data/model/UiState$Success;
+    new-instance v2, Lcom/openmusic/app/data/model/UiState$Success;
 
     .line 160
     .line 161
-    invoke-direct {v2, p1}, Lcom/meth/music/data/model/UiState$Success;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v2, p1}, Lcom/openmusic/app/data/model/UiState$Success;-><init>(Ljava/lang/Object;)V
 
     .line 162
     .line 163
@@ -6597,15 +6597,15 @@
 
     .line 165
     :cond_7
-    new-instance p1, Lcom/meth/music/data/model/UiState$Error;
+    new-instance p1, Lcom/openmusic/app/data/model/UiState$Error;
 
     .line 166
     .line 167
-    sget-object v3, Lcom/meth/music/ui/MainViewModel;->MIX_WORDS:Lkotlin/text/Regex;
+    sget-object v3, Lcom/openmusic/app/ui/MainViewModel;->MIX_WORDS:Lkotlin/text/Regex;
 
     .line 168
     .line 169
-    invoke-virtual {v0, v2}, Lcom/meth/music/ui/MainViewModel;->friendly(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-virtual {v0, v2}, Lcom/openmusic/app/ui/MainViewModel;->friendly(Ljava/lang/Throwable;)Ljava/lang/String;
 
     .line 170
     .line 171
@@ -6613,7 +6613,7 @@
     move-result-object v2
 
     .line 173
-    invoke-direct {p1, v2}, Lcom/meth/music/data/model/UiState$Error;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v2}, Lcom/openmusic/app/data/model/UiState$Error;-><init>(Ljava/lang/String;)V
 
     .line 174
     .line 175
@@ -6622,11 +6622,11 @@
 
     .line 177
     :goto_3
-    iget-object v1, v1, Lcom/meth/music/data/model/Song;->videoId:Ljava/lang/String;
+    iget-object v1, v1, Lcom/openmusic/app/data/model/Song;->videoId:Ljava/lang/String;
 
     .line 178
     .line 179
-    iget-object v0, v0, Lcom/meth/music/ui/MainViewModel;->_songStory:Lkotlinx/coroutines/flow/MutableStateFlow;
+    iget-object v0, v0, Lcom/openmusic/app/ui/MainViewModel;->_songStory:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 180
     .line 181
@@ -6642,7 +6642,7 @@
     move-object v3, p1
 
     .line 186
-    check-cast v3, Lcom/meth/music/ui/player/SongStory;
+    check-cast v3, Lcom/openmusic/app/ui/player/SongStory;
 
     .line 187
     .line 188
@@ -6650,7 +6650,7 @@
 
     .line 189
     .line 190
-    iget-object v5, v3, Lcom/meth/music/ui/player/SongStory;->videoId:Ljava/lang/String;
+    iget-object v5, v3, Lcom/openmusic/app/ui/player/SongStory;->videoId:Ljava/lang/String;
 
     .line 191
     .line 192
@@ -6678,7 +6678,7 @@
 
     .line 201
     .line 202
-    invoke-static {v3, v2, v4, v4, v5}, Lcom/meth/music/ui/player/SongStory;->copy$default(Lcom/meth/music/ui/player/SongStory;Lcom/meth/music/data/model/UiState;Lcom/meth/music/data/SongInfo;Lcom/meth/music/data/genius/GeniusMeaning$Meaning;I)Lcom/meth/music/ui/player/SongStory;
+    invoke-static {v3, v2, v4, v4, v5}, Lcom/openmusic/app/ui/player/SongStory;->copy$default(Lcom/openmusic/app/ui/player/SongStory;Lcom/openmusic/app/data/model/UiState;Lcom/openmusic/app/data/SongInfo;Lcom/openmusic/app/data/genius/GeniusMeaning$Meaning;I)Lcom/openmusic/app/ui/player/SongStory;
 
     .line 203
     .line 204
@@ -6712,11 +6712,11 @@
 
     .line 216
     .line 217
-    check-cast v0, Lcom/meth/music/ui/MainViewModel;
+    check-cast v0, Lcom/openmusic/app/ui/MainViewModel;
 
     .line 218
     .line 219
-    iget-object v1, v0, Lcom/meth/music/ui/MainViewModel;->_extensionExplore:Lkotlinx/coroutines/flow/MutableStateFlow;
+    iget-object v1, v0, Lcom/openmusic/app/ui/MainViewModel;->_extensionExplore:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 220
     .line 221
@@ -6744,7 +6744,7 @@
 
     .line 232
     .line 233
-    check-cast v2, Lcom/meth/music/ui/MainViewModel;
+    check-cast v2, Lcom/openmusic/app/ui/MainViewModel;
 
     .line 234
     .line 235
@@ -6779,7 +6779,7 @@
     .line 248
     .line 249
     .line 250
-    sget-object p1, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
+    sget-object p1, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
 
     .line 251
     .line 252
@@ -6791,7 +6791,7 @@
 
     .line 255
     .line 256
-    invoke-virtual {p1, p0}, Lcom/meth/music/extension/ExtensionCalls;->moods(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->moods(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 257
     .line 258
@@ -6815,7 +6815,7 @@
 
     .line 265
     .line 266
-    invoke-static {v2, p1}, Lcom/meth/music/ui/MainViewModel;->access$exploreSectionsOf(Lcom/meth/music/ui/MainViewModel;Ljava/util/Map;)Ljava/util/ArrayList;
+    invoke-static {v2, p1}, Lcom/openmusic/app/ui/MainViewModel;->access$exploreSectionsOf(Lcom/openmusic/app/ui/MainViewModel;Ljava/util/Map;)Ljava/util/ArrayList;
 
     .line 267
     .line 268
@@ -6835,7 +6835,7 @@
 
     .line 275
     .line 276
-    invoke-static {v0, p1}, Lcom/meth/music/ui/MainViewModel;->access$publishExtensionExplore(Lcom/meth/music/ui/MainViewModel;Ljava/util/ArrayList;)V
+    invoke-static {v0, p1}, Lcom/openmusic/app/ui/MainViewModel;->access$publishExtensionExplore(Lcom/openmusic/app/ui/MainViewModel;Ljava/util/ArrayList;)V
 
     .line 277
     .line 278
@@ -6852,7 +6852,7 @@
     move-result-object p1
 
     .line 284
-    instance-of p1, p1, Lcom/meth/music/data/model/UiState$Success;
+    instance-of p1, p1, Lcom/openmusic/app/data/model/UiState$Success;
 
     .line 285
     .line 286
@@ -6860,7 +6860,7 @@
 
     .line 287
     .line 288
-    new-instance p1, Lcom/meth/music/data/model/UiState$Error;
+    new-instance p1, Lcom/openmusic/app/data/model/UiState$Error;
 
     .line 289
     .line 290
@@ -6869,7 +6869,7 @@
     .line 291
     .line 292
     .line 293
-    invoke-virtual {v0, v2}, Lcom/meth/music/ui/MainViewModel;->text(I)Ljava/lang/String;
+    invoke-virtual {v0, v2}, Lcom/openmusic/app/ui/MainViewModel;->text(I)Ljava/lang/String;
 
     .line 294
     .line 295
@@ -6877,7 +6877,7 @@
     move-result-object v0
 
     .line 297
-    invoke-direct {p1, v0}, Lcom/meth/music/data/model/UiState$Error;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/openmusic/app/data/model/UiState$Error;-><init>(Ljava/lang/String;)V
 
     .line 298
     .line 299
@@ -6902,11 +6902,11 @@
 
     .line 307
     .line 308
-    check-cast v0, Lcom/meth/music/data/model/UserPlaylist;
+    check-cast v0, Lcom/openmusic/app/data/model/UserPlaylist;
 
     .line 309
     .line 310
-    iget-object v1, v0, Lcom/meth/music/data/model/UserPlaylist;->playlistId:Ljava/lang/String;
+    iget-object v1, v0, Lcom/openmusic/app/data/model/UserPlaylist;->playlistId:Ljava/lang/String;
 
     .line 311
     .line 312
@@ -6973,7 +6973,7 @@
     .line 341
     .line 342
     .line 343
-    sget-object p1, Lcom/meth/music/data/YtMusicRepository;->INSTANCE:Lcom/meth/music/data/YtMusicRepository;
+    sget-object p1, Lcom/openmusic/app/data/YtMusicRepository;->INSTANCE:Lcom/openmusic/app/data/YtMusicRepository;
 
     .line 344
     .line 345
@@ -6981,7 +6981,7 @@
 
     .line 346
     .line 347
-    invoke-virtual {p1, v1, p0}, Lcom/meth/music/data/YtMusicRepository;->deletePlaylist-gIAlu-s(Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {p1, v1, p0}, Lcom/openmusic/app/data/YtMusicRepository;->deletePlaylist-gIAlu-s(Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 348
     .line 349
@@ -7003,7 +7003,7 @@
 
     .line 356
     .line 357
-    check-cast v3, Lcom/meth/music/ui/MainViewModel;
+    check-cast v3, Lcom/openmusic/app/ui/MainViewModel;
 
     .line 358
     .line 359
@@ -7023,11 +7023,11 @@
 
     .line 366
     .line 367
-    iget-object p1, v3, Lcom/meth/music/ui/MainViewModel;->_playlists:Lkotlinx/coroutines/flow/MutableStateFlow;
+    iget-object p1, v3, Lcom/openmusic/app/ui/MainViewModel;->_playlists:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 368
     .line 369
-    iget-object v4, v3, Lcom/meth/music/ui/MainViewModel;->_detailStack:Lkotlinx/coroutines/flow/MutableStateFlow;
+    iget-object v4, v3, Lcom/openmusic/app/ui/MainViewModel;->_detailStack:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 370
     .line 371
@@ -7085,11 +7085,11 @@
     move-object v9, v8
 
     .line 397
-    check-cast v9, Lcom/meth/music/data/model/UserPlaylist;
+    check-cast v9, Lcom/openmusic/app/data/model/UserPlaylist;
 
     .line 398
     .line 399
-    iget-object v9, v9, Lcom/meth/music/data/model/UserPlaylist;->playlistId:Ljava/lang/String;
+    iget-object v9, v9, Lcom/openmusic/app/data/model/UserPlaylist;->playlistId:Ljava/lang/String;
 
     .line 400
     .line 401
@@ -7119,16 +7119,16 @@
     .line 412
     .line 413
     .line 414
-    new-instance p1, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda3;
+    new-instance p1, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda3;
 
     .line 415
     .line 416
-    invoke-direct {p1, v0, v2}, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda3;-><init>(Lcom/meth/music/data/model/UserPlaylist;I)V
+    invoke-direct {p1, v0, v2}, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda3;-><init>(Lcom/openmusic/app/data/model/UserPlaylist;I)V
 
     .line 417
     .line 418
     .line 419
-    invoke-virtual {v3, p1}, Lcom/meth/music/ui/MainViewModel;->editPlaylistShelf(Lkotlin/jvm/functions/Function1;)V
+    invoke-virtual {v3, p1}, Lcom/openmusic/app/ui/MainViewModel;->editPlaylistShelf(Lkotlin/jvm/functions/Function1;)V
 
     .line 420
     .line 421
@@ -7187,15 +7187,15 @@
     move-object v6, v2
 
     .line 448
-    check-cast v6, Lcom/meth/music/data/model/DetailPage;
+    check-cast v6, Lcom/openmusic/app/data/model/DetailPage;
 
     .line 449
     .line 450
-    iget-object v6, v6, Lcom/meth/music/data/model/DetailPage;->browseId:Ljava/lang/String;
+    iget-object v6, v6, Lcom/openmusic/app/data/model/DetailPage;->browseId:Ljava/lang/String;
 
     .line 451
     .line 452
-    invoke-virtual {v0}, Lcom/meth/music/data/model/UserPlaylist;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/model/UserPlaylist;->getBrowseId()Ljava/lang/String;
 
     .line 453
     .line 454
@@ -7229,7 +7229,7 @@
     .line 467
     .line 468
     .line 469
-    iget-object p1, v3, Lcom/meth/music/ui/MainViewModel;->navigator:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object p1, v3, Lcom/openmusic/app/ui/MainViewModel;->navigator:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 470
     .line 471
@@ -7253,12 +7253,12 @@
     move-result v0
 
     .line 481
-    invoke-virtual {p1, v0}, Lcom/meth/music/ui/navigation/AppNavigator;->onDetailStackShrunk(I)V
+    invoke-virtual {p1, v0}, Lcom/openmusic/app/ui/navigation/AppNavigator;->onDetailStackShrunk(I)V
 
     .line 482
     .line 483
     .line 484
-    iput-boolean v5, v3, Lcom/meth/music/ui/MainViewModel;->libraryStale:Z
+    iput-boolean v5, v3, Lcom/openmusic/app/ui/MainViewModel;->libraryStale:Z
 
     .line 485
     .line 486
@@ -7390,7 +7390,7 @@
     move-object v4, p1
 
     .line 544
-    check-cast v4, Lcom/meth/music/data/sources/SourceStream;
+    check-cast v4, Lcom/openmusic/app/data/sources/SourceStream;
 
     .line 545
     .line 546
@@ -7450,7 +7450,7 @@
     .line 570
     .line 571
     .line 572
-    sget-object p1, Lcom/meth/music/playback/QualityUpgrade;->INSTANCE:Lcom/meth/music/playback/QualityUpgrade;
+    sget-object p1, Lcom/openmusic/app/playback/QualityUpgrade;->INSTANCE:Lcom/openmusic/app/playback/QualityUpgrade;
 
     .line 573
     .line 574
@@ -7474,7 +7474,7 @@
 
     .line 583
     .line 584
-    invoke-virtual {p1, v1, v2, p0}, Lcom/meth/music/playback/QualityUpgrade;->lookAgain(Ljava/lang/String;Ljava/lang/Integer;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {p1, v1, v2, p0}, Lcom/openmusic/app/playback/QualityUpgrade;->lookAgain(Ljava/lang/String;Ljava/lang/Integer;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 585
     .line 586
@@ -7499,7 +7499,7 @@
 
     .line 593
     .line 594
-    check-cast v0, Lcom/meth/music/playback/PlaybackService;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService;
 
     .line 595
     .line 596
@@ -7555,7 +7555,7 @@
     .line 620
     .line 621
     :goto_10
-    iget-object p1, v0, Lcom/meth/music/playback/PlaybackService;->queueUndoEdit:Lcom/meth/music/playback/PlaybackService$QueueUndoEdit;
+    iget-object p1, v0, Lcom/openmusic/app/playback/PlaybackService;->queueUndoEdit:Lcom/openmusic/app/playback/PlaybackService$QueueUndoEdit;
 
     .line 622
     .line 623
@@ -7563,7 +7563,7 @@
 
     .line 624
     .line 625
-    check-cast v2, Lcom/meth/music/playback/PlaybackService$QueueUndoEdit;
+    check-cast v2, Lcom/openmusic/app/playback/PlaybackService$QueueUndoEdit;
 
     .line 626
     .line 627
@@ -7571,7 +7571,7 @@
 
     .line 628
     .line 629
-    iget-wide v2, v2, Lcom/meth/music/playback/PlaybackService$QueueUndoEdit;->expiresAt:J
+    iget-wide v2, v2, Lcom/openmusic/app/playback/PlaybackService$QueueUndoEdit;->expiresAt:J
 
     .line 630
     .line 631
@@ -7631,11 +7631,11 @@
     .line 657
     :cond_21
     :goto_11
-    sget-object p1, Lcom/meth/music/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
+    sget-object p1, Lcom/openmusic/app/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
 
     .line 658
     .line 659
-    invoke-virtual {v0}, Lcom/meth/music/playback/PlaybackService;->checkQueueUndoValidity()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/PlaybackService;->checkQueueUndoValidity()V
 
     .line 660
     .line 661
@@ -7708,7 +7708,7 @@
 
     .line 692
     .line 693
-    check-cast p1, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    check-cast p1, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 694
     .line 695
@@ -7724,7 +7724,7 @@
 
     .line 700
     .line 701
-    invoke-static {p1, v1, p0}, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->access$resolveMediaItems(Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;Ljava/util/List;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static {p1, v1, p0}, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->access$resolveMediaItems(Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;Ljava/util/List;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 702
     .line 703
@@ -7745,7 +7745,7 @@
 
     .line 709
     :pswitch_8
-    invoke-direct {p0, p1}, Lcoil3/network/NetworkFetcher$fetch$2;->invokeSuspend$com$meth$music$playback$CrossfadeController$start$1(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct {p0, p1}, Lcoil3/network/NetworkFetcher$fetch$2;->invokeSuspend$com$openmusic$app$playback$CrossfadeController$start$1(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 710
     .line 711
@@ -7824,7 +7824,7 @@
     .line 745
     .line 746
     .line 747
-    sget-object p1, Lcom/meth/music/playback/AudioCache;->cache:Landroidx/media3/datasource/cache/SimpleCache;
+    sget-object p1, Lcom/openmusic/app/playback/AudioCache;->cache:Landroidx/media3/datasource/cache/SimpleCache;
 
     .line 748
     .line 749
@@ -7904,7 +7904,7 @@
 
     .line 785
     .line 786
-    sget-object v6, Lcom/meth/music/playback/AudioCache;->cache:Landroidx/media3/datasource/cache/SimpleCache;
+    sget-object v6, Lcom/openmusic/app/playback/AudioCache;->cache:Landroidx/media3/datasource/cache/SimpleCache;
 
     .line 787
     .line 788
@@ -7973,7 +7973,7 @@
 
     .line 816
     :cond_2a
-    sget-object p1, Lcom/meth/music/playback/AudioCache;->_contentsChanged:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object p1, Lcom/openmusic/app/playback/AudioCache;->_contentsChanged:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 817
     .line 818
@@ -8029,7 +8029,7 @@
 
     .line 843
     .line 844
-    check-cast v1, Lcom/meth/music/BitChordApplication$$ExternalSyntheticLambda6;
+    check-cast v1, Lcom/openmusic/app/BitChordApplication$$ExternalSyntheticLambda6;
 
     .line 845
     .line 846
@@ -8134,7 +8134,7 @@
     .line 891
     .line 892
     .line 893
-    sget-object p1, Lcom/meth/music/download/Downloads;->INSTANCE:Lcom/meth/music/download/Downloads;
+    sget-object p1, Lcom/openmusic/app/download/Downloads;->INSTANCE:Lcom/openmusic/app/download/Downloads;
 
     .line 894
     .line 895
@@ -8142,7 +8142,7 @@
 
     .line 896
     .line 897
-    check-cast p1, Lcom/meth/music/download/DownloadService;
+    check-cast p1, Lcom/openmusic/app/download/DownloadService;
 
     .line 898
     .line 899
@@ -8150,7 +8150,7 @@
 
     .line 900
     .line 901
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 902
     .line 903
@@ -8166,11 +8166,11 @@
     move-result-object v2
 
     .line 909
-    new-instance v5, Lcom/meth/music/download/Downloads$run$2;
+    new-instance v5, Lcom/openmusic/app/download/Downloads$run$2;
 
     .line 910
     .line 911
-    invoke-direct {v5, v1, p1, v4, v3}, Lcom/meth/music/download/Downloads$run$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v5, v1, p1, v4, v3}, Lcom/openmusic/app/download/Downloads$run$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 912
     .line 913
@@ -8338,15 +8338,15 @@
     move-result-object v1
 
     .line 990
-    check-cast v1, Lcom/meth/music/dj/CustomMix$Seed;
+    check-cast v1, Lcom/openmusic/app/dj/CustomMix$Seed;
 
     .line 991
     .line 992
-    new-instance v9, Lcom/meth/music/dj/CustomMix$picture$found$1;
+    new-instance v9, Lcom/openmusic/app/dj/CustomMix$picture$found$1;
 
     .line 993
     .line 994
-    invoke-direct {v9, v1, v4, v5}, Lcom/meth/music/dj/CustomMix$picture$found$1;-><init>(Lcom/meth/music/dj/CustomMix$Seed;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v9, v1, v4, v5}, Lcom/openmusic/app/dj/CustomMix$picture$found$1;-><init>(Lcom/openmusic/app/dj/CustomMix$Seed;Lkotlin/coroutines/Continuation;I)V
 
     .line 995
     .line 996
@@ -8468,7 +8468,7 @@
     .line 1048
     .line 1049
     .line 1050
-    sget-object p1, Lcom/meth/music/dj/KilexDj;->INSTANCE:Lcom/meth/music/dj/KilexDj;
+    sget-object p1, Lcom/openmusic/app/dj/KilexDj;->INSTANCE:Lcom/openmusic/app/dj/KilexDj;
 
     .line 1051
     .line 1052
@@ -8476,7 +8476,7 @@
 
     .line 1053
     .line 1054
-    check-cast p1, Lcom/meth/music/dj/KilexDj$Chip;
+    check-cast p1, Lcom/openmusic/app/dj/KilexDj$Chip;
 
     .line 1055
     .line 1056
@@ -8484,7 +8484,7 @@
 
     .line 1057
     .line 1058
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 1059
     .line 1060
@@ -8492,11 +8492,11 @@
 
     .line 1061
     .line 1062
-    new-instance v2, Lcom/meth/music/dj/KilexDj$collect$2;
+    new-instance v2, Lcom/openmusic/app/dj/KilexDj$collect$2;
 
     .line 1063
     .line 1064
-    invoke-direct {v2, v1, p1, v4}, Lcom/meth/music/dj/KilexDj$collect$2;-><init>(Lcom/meth/music/data/model/Song;Lcom/meth/music/dj/KilexDj$Chip;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v2, v1, p1, v4}, Lcom/openmusic/app/dj/KilexDj$collect$2;-><init>(Lcom/openmusic/app/data/model/Song;Lcom/openmusic/app/dj/KilexDj$Chip;Lkotlin/coroutines/Continuation;)V
 
     .line 1065
     .line 1066
@@ -8582,7 +8582,7 @@
     .line 1103
     .line 1104
     .line 1105
-    sget-object p1, Lcom/meth/music/data/stats/ListeningStats;->INSTANCE:Lcom/meth/music/data/stats/ListeningStats;
+    sget-object p1, Lcom/openmusic/app/data/stats/ListeningStats;->INSTANCE:Lcom/openmusic/app/data/stats/ListeningStats;
 
     .line 1106
     .line 1107
@@ -8590,11 +8590,11 @@
 
     .line 1108
     .line 1109
-    check-cast p1, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    check-cast p1, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 1110
     .line 1111
-    iget-object p1, p1, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;->key:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;->key:Ljava/lang/Object;
 
     .line 1112
     .line 1113
@@ -8606,7 +8606,7 @@
 
     .line 1116
     .line 1117
-    check-cast v1, Lcom/meth/music/data/stats/StoredBucket;
+    check-cast v1, Lcom/openmusic/app/data/stats/StoredBucket;
 
     .line 1118
     .line 1119
@@ -8614,7 +8614,7 @@
 
     .line 1120
     .line 1121
-    invoke-static {p1, v1, p0}, Lcom/meth/music/data/stats/ListeningStats;->access$write-0E7RQCE(Ljava/lang/String;Lcom/meth/music/data/stats/StoredBucket;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static {p1, v1, p0}, Lcom/openmusic/app/data/stats/ListeningStats;->access$write-0E7RQCE(Ljava/lang/String;Lcom/openmusic/app/data/stats/StoredBucket;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 1122
     .line 1123
@@ -8708,7 +8708,7 @@
     .line 1162
     .line 1163
     .line 1164
-    new-instance p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
+    new-instance p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 1165
     .line 1166
@@ -8720,7 +8720,7 @@
 
     .line 1169
     .line 1170
-    invoke-direct {p1, v1, v4, v5}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v1, v4, v5}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
 
     .line 1171
     .line 1172
@@ -8746,7 +8746,7 @@
     .line 1182
     :cond_3d
     :goto_21
-    new-instance p1, Lcom/meth/music/data/stats/Backup$writeTo$2;
+    new-instance p1, Lcom/openmusic/app/data/stats/Backup$writeTo$2;
 
     .line 1183
     .line 1184
@@ -8762,7 +8762,7 @@
 
     .line 1189
     .line 1190
-    invoke-direct {p1, v1, v4, v3}, Lcom/meth/music/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v1, v4, v3}, Lcom/openmusic/app/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 1191
     .line 1192
@@ -8797,7 +8797,7 @@
 
     .line 1204
     .line 1205
-    check-cast v0, Lcom/meth/music/data/model/Song;
+    check-cast v0, Lcom/openmusic/app/data/model/Song;
 
     .line 1206
     .line 1207
@@ -8805,7 +8805,7 @@
 
     .line 1208
     .line 1209
-    check-cast v1, Lcom/meth/music/data/scrobbling/ScrobbleManager;
+    check-cast v1, Lcom/openmusic/app/data/scrobbling/ScrobbleManager;
 
     .line 1210
     .line 1211
@@ -8860,7 +8860,7 @@
     .line 1234
     .line 1235
     .line 1236
-    iget-wide v6, v1, Lcom/meth/music/data/scrobbling/ScrobbleManager;->scrobbleRemainingMillis:J
+    iget-wide v6, v1, Lcom/openmusic/app/data/scrobbling/ScrobbleManager;->scrobbleRemainingMillis:J
 
     .line 1237
     .line 1238
@@ -8885,7 +8885,7 @@
     .line 1247
     :cond_41
     :goto_24
-    iget-object p1, v0, Lcom/meth/music/data/model/Song;->durationText:Ljava/lang/String;
+    iget-object p1, v0, Lcom/openmusic/app/data/model/Song;->durationText:Ljava/lang/String;
 
     .line 1248
     .line 1249
@@ -8893,7 +8893,7 @@
 
     .line 1250
     .line 1251
-    invoke-static {p1}, Lcom/meth/music/data/scrobbling/ScrobbleManager;->parseDurationSeconds(Ljava/lang/String;)I
+    invoke-static {p1}, Lcom/openmusic/app/data/scrobbling/ScrobbleManager;->parseDurationSeconds(Ljava/lang/String;)I
 
     .line 1252
     .line 1253
@@ -8902,12 +8902,12 @@
 
     .line 1255
     :cond_42
-    invoke-virtual {v1, v0, v3}, Lcom/meth/music/data/scrobbling/ScrobbleManager;->scrobbleSong(Lcom/meth/music/data/model/Song;I)V
+    invoke-virtual {v1, v0, v3}, Lcom/openmusic/app/data/scrobbling/ScrobbleManager;->scrobbleSong(Lcom/openmusic/app/data/model/Song;I)V
 
     .line 1256
     .line 1257
     .line 1258
-    iput-object v4, v1, Lcom/meth/music/data/scrobbling/ScrobbleManager;->scrobbleJob:Lkotlinx/coroutines/Job;
+    iput-object v4, v1, Lcom/openmusic/app/data/scrobbling/ScrobbleManager;->scrobbleJob:Lkotlinx/coroutines/Job;
 
     .line 1259
     .line 1260
@@ -8979,11 +8979,11 @@
     .line 1290
     .line 1291
     .line 1292
-    sget-object p1, Lcom/meth/music/data/backup/DriveBackup;->_result:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object p1, Lcom/openmusic/app/data/backup/DriveBackup;->_result:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 1293
     .line 1294
-    sget-object v1, Lcom/meth/music/data/backup/DriveBackup;->INSTANCE:Lcom/meth/music/data/backup/DriveBackup;
+    sget-object v1, Lcom/openmusic/app/data/backup/DriveBackup;->INSTANCE:Lcom/openmusic/app/data/backup/DriveBackup;
 
     .line 1295
     .line 1296
@@ -9008,7 +9008,7 @@
 
     .line 1306
     .line 1307
-    invoke-virtual {v1, v2, v5, p0}, Lcom/meth/music/data/backup/DriveBackup;->runSync$app_prodRelease(Landroid/content/Context;ZLkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {v1, v2, v5, p0}, Lcom/openmusic/app/data/backup/DriveBackup;->runSync$app_prodRelease(Landroid/content/Context;ZLkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 1308
     .line 1309
@@ -9031,11 +9031,11 @@
 
     .line 1316
     :goto_26
-    check-cast p1, Lcom/meth/music/data/backup/DriveBackup$RunOutcome;
+    check-cast p1, Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome;
 
     .line 1317
     .line 1318
-    instance-of v1, p1, Lcom/meth/music/data/backup/DriveBackup$RunOutcome$Done;
+    instance-of v1, p1, Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$Done;
 
     .line 1319
     .line 1320
@@ -9043,23 +9043,23 @@
 
     .line 1321
     .line 1322
-    new-instance v4, Lcom/meth/music/data/backup/DriveBackup$Result$Synced;
+    new-instance v4, Lcom/openmusic/app/data/backup/DriveBackup$Result$Synced;
 
     .line 1323
     .line 1324
-    check-cast p1, Lcom/meth/music/data/backup/DriveBackup$RunOutcome$Done;
+    check-cast p1, Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$Done;
 
     .line 1325
     .line 1326
-    iget v1, p1, Lcom/meth/music/data/backup/DriveBackup$RunOutcome$Done;->uploaded:I
+    iget v1, p1, Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$Done;->uploaded:I
 
     .line 1327
     .line 1328
-    iget p1, p1, Lcom/meth/music/data/backup/DriveBackup$RunOutcome$Done;->downloaded:I
+    iget p1, p1, Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$Done;->downloaded:I
 
     .line 1329
     .line 1330
-    invoke-direct {v4, v1, p1}, Lcom/meth/music/data/backup/DriveBackup$Result$Synced;-><init>(II)V
+    invoke-direct {v4, v1, p1}, Lcom/openmusic/app/data/backup/DriveBackup$Result$Synced;-><init>(II)V
 
     .line 1331
     .line 1332
@@ -9068,7 +9068,7 @@
 
     .line 1334
     :cond_46
-    instance-of v1, p1, Lcom/meth/music/data/backup/DriveBackup$RunOutcome$Failed;
+    instance-of v1, p1, Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$Failed;
 
     .line 1335
     .line 1336
@@ -9076,19 +9076,19 @@
 
     .line 1337
     .line 1338
-    new-instance v4, Lcom/meth/music/data/backup/DriveBackup$Result$Failed;
+    new-instance v4, Lcom/openmusic/app/data/backup/DriveBackup$Result$Failed;
 
     .line 1339
     .line 1340
-    check-cast p1, Lcom/meth/music/data/backup/DriveBackup$RunOutcome$Failed;
+    check-cast p1, Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$Failed;
 
     .line 1341
     .line 1342
-    iget-object p1, p1, Lcom/meth/music/data/backup/DriveBackup$RunOutcome$Failed;->message:Ljava/lang/String;
+    iget-object p1, p1, Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$Failed;->message:Ljava/lang/String;
 
     .line 1343
     .line 1344
-    invoke-direct {v4, p1, v3}, Lcom/meth/music/data/backup/DriveBackup$Result$Failed;-><init>(Ljava/lang/String;Z)V
+    invoke-direct {v4, p1, v3}, Lcom/openmusic/app/data/backup/DriveBackup$Result$Failed;-><init>(Ljava/lang/String;Z)V
 
     .line 1345
     .line 1346
@@ -9097,7 +9097,7 @@
 
     .line 1348
     :cond_47
-    sget-object v1, Lcom/meth/music/data/backup/DriveBackup$RunOutcome$Busy;->INSTANCE:Lcom/meth/music/data/backup/DriveBackup$RunOutcome$Busy;
+    sget-object v1, Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$Busy;->INSTANCE:Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$Busy;
 
     .line 1349
     .line 1350
@@ -9113,7 +9113,7 @@
 
     .line 1355
     .line 1356
-    sget-object v1, Lcom/meth/music/data/backup/DriveBackup$RunOutcome$NeedsSignIn;->INSTANCE:Lcom/meth/music/data/backup/DriveBackup$RunOutcome$NeedsSignIn;
+    sget-object v1, Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$NeedsSignIn;->INSTANCE:Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$NeedsSignIn;
 
     .line 1357
     .line 1358
@@ -9129,7 +9129,7 @@
 
     .line 1363
     .line 1364
-    sget-object v1, Lcom/meth/music/data/backup/DriveBackup$RunOutcome$NotReady;->INSTANCE:Lcom/meth/music/data/backup/DriveBackup$RunOutcome$NotReady;
+    sget-object v1, Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$NotReady;->INSTANCE:Lcom/openmusic/app/data/backup/DriveBackup$RunOutcome$NotReady;
 
     .line 1365
     .line 1366
@@ -9236,7 +9236,7 @@
     .line 1412
     .line 1413
     .line 1414
-    sget-object p1, Lcom/meth/music/data/backup/ReplaySync;->INSTANCE:Lcom/meth/music/data/backup/ReplaySync;
+    sget-object p1, Lcom/openmusic/app/data/backup/ReplaySync;->INSTANCE:Lcom/openmusic/app/data/backup/ReplaySync;
 
     .line 1415
     .line 1416
@@ -9244,7 +9244,7 @@
 
     .line 1417
     .line 1418
-    check-cast v2, Lcom/meth/music/data/backup/RemoteDevice;
+    check-cast v2, Lcom/openmusic/app/data/backup/RemoteDevice;
 
     .line 1419
     .line 1420
@@ -9264,7 +9264,7 @@
 
     .line 1427
     .line 1428
-    invoke-virtual {p1, v0, v2, p0}, Lcom/meth/music/data/backup/ReplaySync;->remove(Ljava/lang/String;Lcom/meth/music/data/backup/RemoteDevice;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, v2, p0}, Lcom/openmusic/app/data/backup/ReplaySync;->remove(Ljava/lang/String;Lcom/openmusic/app/data/backup/RemoteDevice;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 1429
     .line 1430
@@ -9294,7 +9294,7 @@
 
     .line 1439
     .line 1440
-    check-cast v0, Lcom/meth/music/data/model/ShelfItem;
+    check-cast v0, Lcom/openmusic/app/data/model/ShelfItem;
 
     .line 1441
     .line 1442
@@ -9403,7 +9403,7 @@
     .line 1492
     .line 1493
     .line 1494
-    invoke-virtual {v0}, Lcom/meth/music/data/model/ShelfItem;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/model/ShelfItem;->getBrowseId()Ljava/lang/String;
 
     .line 1495
     .line 1496
@@ -9428,7 +9428,7 @@
     move-result-object v3
 
     .line 1507
-    sget-object p1, Lcom/meth/music/data/YtMusicRepository;->INSTANCE:Lcom/meth/music/data/YtMusicRepository;
+    sget-object p1, Lcom/openmusic/app/data/YtMusicRepository;->INSTANCE:Lcom/openmusic/app/data/YtMusicRepository;
 
     .line 1508
     .line 1509
@@ -9448,7 +9448,7 @@
 
     .line 1516
     .line 1517
-    invoke-virtual {p1, v3, p0}, Lcom/meth/music/data/YtMusicRepository;->playlistAsAudio-gIAlu-s(Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {p1, v3, p0}, Lcom/openmusic/app/data/YtMusicRepository;->playlistAsAudio-gIAlu-s(Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 1518
     .line 1519
@@ -9525,11 +9525,11 @@
     .line 1548
     :cond_54
     :goto_2d
-    sget-object p1, Lcom/meth/music/data/YtMusicRepository;->INSTANCE:Lcom/meth/music/data/YtMusicRepository;
+    sget-object p1, Lcom/openmusic/app/data/YtMusicRepository;->INSTANCE:Lcom/openmusic/app/data/YtMusicRepository;
 
     .line 1549
     .line 1550
-    invoke-virtual {v0}, Lcom/meth/music/data/model/ShelfItem;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/model/ShelfItem;->getBrowseId()Ljava/lang/String;
 
     .line 1551
     .line 1552
@@ -9558,7 +9558,7 @@
 
     .line 1564
     .line 1565
-    invoke-virtual {p1, v0, p0}, Lcom/meth/music/data/YtMusicRepository;->browseSongs-gIAlu-s(Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, p0}, Lcom/openmusic/app/data/YtMusicRepository;->browseSongs-gIAlu-s(Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 1566
     .line 1567
@@ -9591,7 +9591,7 @@
 
     .line 1579
     :cond_56
-    check-cast p1, Lcom/meth/music/data/YtMusicRepository$SongPage;
+    check-cast p1, Lcom/openmusic/app/data/YtMusicRepository$SongPage;
 
     .line 1580
     .line 1581
@@ -9599,7 +9599,7 @@
 
     .line 1582
     .line 1583
-    iget-object v4, p1, Lcom/meth/music/data/YtMusicRepository$SongPage;->songs:Ljava/util/List;
+    iget-object v4, p1, Lcom/openmusic/app/data/YtMusicRepository$SongPage;->songs:Ljava/util/List;
 
     .line 1584
     .line 1585
@@ -9695,7 +9695,7 @@
 
     .line 1626
     .line 1627
-    sget-object v2, Lcom/meth/music/ui/player/QueueBulkAction;->PLAYLIST:Lcom/meth/music/ui/player/QueueBulkAction;
+    sget-object v2, Lcom/openmusic/app/ui/player/QueueBulkAction;->PLAYLIST:Lcom/openmusic/app/ui/player/QueueBulkAction;
 
     .line 1628
     .line 1629
@@ -9817,7 +9817,7 @@
 
     .line 1684
     .line 1685
-    sget-object v4, Lcom/meth/music/playback/PlayerConnectionKt;->queueSnapshotRefreshRevision:Landroidx/compose/runtime/ParcelableSnapshotMutableLongState;
+    sget-object v4, Lcom/openmusic/app/playback/PlayerConnectionKt;->queueSnapshotRefreshRevision:Landroidx/compose/runtime/ParcelableSnapshotMutableLongState;
 
     .line 1686
     .line 1687
@@ -9905,11 +9905,11 @@
     move-result-object v9
 
     .line 1729
-    check-cast v9, Lcom/meth/music/data/model/QueueEntryIdentity;
+    check-cast v9, Lcom/openmusic/app/data/model/QueueEntryIdentity;
 
     .line 1730
     .line 1731
-    iget-object v9, v9, Lcom/meth/music/data/model/QueueEntryIdentity;->mediaId:Ljava/lang/String;
+    iget-object v9, v9, Lcom/openmusic/app/data/model/QueueEntryIdentity;->mediaId:Ljava/lang/String;
 
     .line 1732
     .line 1733
@@ -9986,11 +9986,11 @@
     move-result-object v9
 
     .line 1770
-    check-cast v9, Lcom/meth/music/data/model/QueueEntryIdentity;
+    check-cast v9, Lcom/openmusic/app/data/model/QueueEntryIdentity;
 
     .line 1771
     .line 1772
-    iget-object v9, v9, Lcom/meth/music/data/model/QueueEntryIdentity;->queueEntryId:Ljava/lang/String;
+    iget-object v9, v9, Lcom/openmusic/app/data/model/QueueEntryIdentity;->queueEntryId:Ljava/lang/String;
 
     .line 1773
     .line 1774
@@ -10076,11 +10076,11 @@
     move-result-object v9
 
     .line 1815
-    check-cast v9, Lcom/meth/music/data/model/QueueEntryIdentity;
+    check-cast v9, Lcom/openmusic/app/data/model/QueueEntryIdentity;
 
     .line 1816
     .line 1817
-    iget-object v9, v9, Lcom/meth/music/data/model/QueueEntryIdentity;->queueEntryId:Ljava/lang/String;
+    iget-object v9, v9, Lcom/openmusic/app/data/model/QueueEntryIdentity;->queueEntryId:Ljava/lang/String;
 
     .line 1818
     .line 1819
@@ -10179,11 +10179,11 @@
     move-result-object v1
 
     .line 1864
-    check-cast v1, Lcom/meth/music/data/model/QueueEntryIdentity;
+    check-cast v1, Lcom/openmusic/app/data/model/QueueEntryIdentity;
 
     .line 1865
     .line 1866
-    iget v1, v1, Lcom/meth/music/data/model/QueueEntryIdentity;->occurrence:I
+    iget v1, v1, Lcom/openmusic/app/data/model/QueueEntryIdentity;->occurrence:I
 
     .line 1867
     .line 1868
@@ -10217,11 +10217,11 @@
     .line 1881
     .line 1882
     .line 1883
-    const-string v0, "com.meth.music.action.QUEUE_REMOVE_ENTRIES_WITH_UNDO"
+    const-string v0, "com.openmusic.app.action.QUEUE_REMOVE_ENTRIES_WITH_UNDO"
 
     .line 1884
     .line 1885
-    invoke-static {p1, v0, v4, p0}, Lcom/meth/music/playback/PlayerConnectionKt;->acknowledgedQueueEdit(Landroidx/media3/session/MediaController;Ljava/lang/String;Landroid/os/Bundle;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static {p1, v0, v4, p0}, Lcom/openmusic/app/playback/PlayerConnectionKt;->acknowledgedQueueEdit(Landroidx/media3/session/MediaController;Ljava/lang/String;Landroid/os/Bundle;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 1886
     .line 1887
@@ -10324,11 +10324,11 @@
 
     .line 1931
     .line 1932
-    sget-object v2, Lcom/meth/music/playback/PlayerConnectionKt;->queueSnapshotRefreshRevision:Landroidx/compose/runtime/ParcelableSnapshotMutableLongState;
+    sget-object v2, Lcom/openmusic/app/playback/PlayerConnectionKt;->queueSnapshotRefreshRevision:Landroidx/compose/runtime/ParcelableSnapshotMutableLongState;
 
     .line 1933
     .line 1934
-    const-string v2, "com.meth.music.action.QUEUE_UNDO"
+    const-string v2, "com.openmusic.app.action.QUEUE_UNDO"
 
     .line 1935
     .line 1936
@@ -10360,7 +10360,7 @@
     move-result-object v1
 
     .line 1950
-    invoke-static {p1, v2, v1, p0}, Lcom/meth/music/playback/PlayerConnectionKt;->acknowledgedQueueEdit(Landroidx/media3/session/MediaController;Ljava/lang/String;Landroid/os/Bundle;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static {p1, v2, v1, p0}, Lcom/openmusic/app/playback/PlayerConnectionKt;->acknowledgedQueueEdit(Landroidx/media3/session/MediaController;Ljava/lang/String;Landroid/os/Bundle;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 1951
     .line 1952
@@ -10418,7 +10418,7 @@
 
     .line 1975
     .line 1976
-    check-cast v1, Lcom/meth/music/ui/components/QueueActionNotice;
+    check-cast v1, Lcom/openmusic/app/ui/components/QueueActionNotice;
 
     .line 1977
     .line 1978
@@ -10453,7 +10453,7 @@
     .line 1991
     .line 1992
     .line 1993
-    sget-object p1, Lcom/meth/music/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
+    sget-object p1, Lcom/openmusic/app/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
 
     .line 1994
     .line 1995
@@ -10465,7 +10465,7 @@
     move-result-object p1
 
     .line 1999
-    check-cast p1, Lcom/meth/music/ui/components/QueueActionNotice;
+    check-cast p1, Lcom/openmusic/app/ui/components/QueueActionNotice;
 
     .line 2000
     .line 2001
@@ -10513,7 +10513,7 @@
 
     .line 2020
     :goto_3c
-    sget-object p1, Lcom/meth/music/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
+    sget-object p1, Lcom/openmusic/app/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
 
     .line 2021
     .line 2022
@@ -10525,7 +10525,7 @@
     move-result-object p1
 
     .line 2026
-    check-cast p1, Lcom/meth/music/ui/components/QueueActionNotice;
+    check-cast p1, Lcom/openmusic/app/ui/components/QueueActionNotice;
 
     .line 2027
     .line 2028
@@ -10533,11 +10533,11 @@
 
     .line 2029
     .line 2030
-    iget p1, p1, Lcom/meth/music/ui/components/QueueActionNotice;->id:I
+    iget p1, p1, Lcom/openmusic/app/ui/components/QueueActionNotice;->id:I
 
     .line 2031
     .line 2032
-    iget v1, v1, Lcom/meth/music/ui/components/QueueActionNotice;->id:I
+    iget v1, v1, Lcom/openmusic/app/ui/components/QueueActionNotice;->id:I
 
     .line 2033
     .line 2034

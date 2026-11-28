@@ -215,11 +215,11 @@
 
     .line 4
     .line 5
-    check-cast v0, Lcom/meth/music/ui/replay/Fonts;
+    check-cast v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 6
     .line 7
-    invoke-virtual {v0}, Lcom/meth/music/ui/replay/Fonts;->unregister()V
+    invoke-virtual {v0}, Lcom/openmusic/app/ui/replay/Fonts;->unregister()V
 
     .line 8
     .line 9

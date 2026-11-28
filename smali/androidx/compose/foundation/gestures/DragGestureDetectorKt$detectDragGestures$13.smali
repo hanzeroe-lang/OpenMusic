@@ -33,7 +33,7 @@
 
 .field public L$4:Lkotlin/jvm/internal/Ref$LongRef;
 
-.field public L$5:Lcom/meth/music/ui/player/Camelot;
+.field public L$5:Lcom/openmusic/app/ui/player/Camelot;
 
 .field public L$6:Landroidx/compose/ui/input/pointer/PointerInputChange;
 
@@ -291,7 +291,7 @@
 
     .line 53
     .line 54
-    iget-object v15, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/meth/music/ui/player/Camelot;
+    iget-object v15, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 55
     .line 56
@@ -394,7 +394,7 @@
 
     .line 107
     .line 108
-    iget-object v3, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/meth/music/ui/player/Camelot;
+    iget-object v3, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 109
     .line 110
@@ -542,7 +542,7 @@
 
     .line 184
     .line 185
-    iget-object v4, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/meth/music/ui/player/Camelot;
+    iget-object v4, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 186
     .line 187
@@ -621,7 +621,7 @@
 
     .line 224
     .line 225
-    iget-object v3, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/meth/music/ui/player/Camelot;
+    iget-object v3, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 226
     .line 227
@@ -997,14 +997,14 @@
 
     .line 412
     .line 413
-    new-instance v2, Lcom/meth/music/ui/player/Camelot;
+    new-instance v2, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 414
     .line 415
     const/4 v3, 0x1
 
     .line 416
-    invoke-direct {v2, v7, v8, v9, v3}, Lcom/meth/music/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
+    invoke-direct {v2, v7, v8, v9, v3}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
 
     .line 417
     .line 418
@@ -1045,7 +1045,7 @@
 
     .line 433
     .line 434
-    iput-object v3, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/meth/music/ui/player/Camelot;
+    iput-object v3, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 435
     .line 436
@@ -1344,7 +1344,7 @@
 
     .line 566
     .line 567
-    invoke-virtual/range {v20 .. v25}, Lcom/meth/music/ui/player/Camelot;->addPositions-akrDWew(JJF)J
+    invoke-virtual/range {v20 .. v25}, Lcom/openmusic/app/ui/player/Camelot;->addPositions-akrDWew(JJF)J
 
     .line 568
     .line 569
@@ -1407,7 +1407,7 @@
 
     .line 596
     .line 597
-    iput-wide v8, v11, Lcom/meth/music/ui/player/Camelot;->color:J
+    iput-wide v8, v11, Lcom/openmusic/app/ui/player/Camelot;->color:J
 
     .line 598
     .line 599
@@ -1457,7 +1457,7 @@
 
     .line 618
     .line 619
-    iput-object v11, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/meth/music/ui/player/Camelot;
+    iput-object v11, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 620
     .line 621
@@ -1683,7 +1683,7 @@
 
     .line 715
     .line 716
-    iput-object v15, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/meth/music/ui/player/Camelot;
+    iput-object v15, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 717
     .line 718
@@ -1973,14 +1973,14 @@
 
     .line 850
     .line 851
-    new-instance v8, Lcom/meth/music/ui/player/Camelot;
+    new-instance v8, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 852
     .line 853
     const/4 v9, 0x1
 
     .line 854
-    invoke-direct {v8, v7, v5, v6, v9}, Lcom/meth/music/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
+    invoke-direct {v8, v7, v5, v6, v9}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
 
     .line 855
     .line 856
@@ -2012,7 +2012,7 @@
 
     .line 868
     .line 869
-    iput-object v8, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/meth/music/ui/player/Camelot;
+    iput-object v8, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 870
     .line 871
@@ -2329,7 +2329,7 @@
 
     .line 1009
     .line 1010
-    invoke-virtual/range {v20 .. v25}, Lcom/meth/music/ui/player/Camelot;->addPositions-akrDWew(JJF)J
+    invoke-virtual/range {v20 .. v25}, Lcom/openmusic/app/ui/player/Camelot;->addPositions-akrDWew(JJF)J
 
     .line 1011
     .line 1012
@@ -2410,7 +2410,7 @@
 
     .line 1047
     .line 1048
-    iput-wide v12, v9, Lcom/meth/music/ui/player/Camelot;->color:J
+    iput-wide v12, v9, Lcom/openmusic/app/ui/player/Camelot;->color:J
 
     .line 1049
     .line 1050
@@ -2456,7 +2456,7 @@
 
     .line 1068
     .line 1069
-    iput-object v9, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/meth/music/ui/player/Camelot;
+    iput-object v9, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 1070
     .line 1071
@@ -2697,7 +2697,7 @@
 
     .line 1181
     .line 1182
-    iput-object v15, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/meth/music/ui/player/Camelot;
+    iput-object v15, v0, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$detectDragGestures$13;->L$5:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 1183
     .line 1184

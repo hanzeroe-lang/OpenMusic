@@ -1911,14 +1911,14 @@
     .line 8
     .line 9
     .line 10
-    new-instance v1, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda1;
+    new-instance v1, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda1;
 
     .line 11
     .line 12
     const/4 v2, 0x2
 
     .line 13
-    invoke-direct {v1, p0, p1, v2}, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v1, p0, p1, v2}, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;II)V
 
     .line 14
     .line 15

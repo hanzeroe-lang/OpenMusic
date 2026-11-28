@@ -1915,14 +1915,14 @@
 
     .line 10
     .line 11
-    new-instance p2, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda126;
+    new-instance p2, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda126;
 
     .line 12
     .line 13
     const/4 v0, 0x1
 
     .line 14
-    invoke-direct {p2, p0, p1, v0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda126;-><init>(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;I)V
+    invoke-direct {p2, p0, p1, v0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda126;-><init>(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;I)V
 
     .line 15
     .line 16
@@ -1958,14 +1958,14 @@
 
     .line 6
     .line 7
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda126;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda126;
 
     .line 8
     .line 9
     const/4 v1, 0x2
 
     .line 10
-    invoke-direct {v0, p0, p1, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda126;-><init>(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;I)V
+    invoke-direct {v0, p0, p1, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda126;-><init>(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;I)V
 
     .line 11
     .line 12

@@ -118,7 +118,7 @@
     const/4 v6, 0x1
 
     .line 48
-    invoke-static {v0, v4, v5, v6, v3}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
+    invoke-static {v0, v4, v5, v6, v3}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
 
     .line 49
     .line 50

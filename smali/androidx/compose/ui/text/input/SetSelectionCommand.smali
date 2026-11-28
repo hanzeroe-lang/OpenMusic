@@ -43,11 +43,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/ui/player/CardLayout;
+    check-cast v0, Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lcom/meth/music/ui/player/CardLayout;->getLength()I
+    invoke-virtual {v0}, Lcom/openmusic/app/ui/player/CardLayout;->getLength()I
 
     .line 6
     .line 7
@@ -74,11 +74,11 @@
 
     .line 17
     .line 18
-    check-cast v1, Lcom/meth/music/ui/player/CardLayout;
+    check-cast v1, Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 19
     .line 20
-    invoke-virtual {v1}, Lcom/meth/music/ui/player/CardLayout;->getLength()I
+    invoke-virtual {v1}, Lcom/openmusic/app/ui/player/CardLayout;->getLength()I
 
     .line 21
     .line 22

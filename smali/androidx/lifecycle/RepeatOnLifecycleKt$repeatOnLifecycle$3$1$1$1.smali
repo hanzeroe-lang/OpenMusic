@@ -102,7 +102,7 @@
 
     .line 17
     .line 18
-    new-instance v5, Lcom/meth/music/download/Downloads$run$2;
+    new-instance v5, Lcom/openmusic/app/download/Downloads$run$2;
 
     .line 19
     .line 20
@@ -117,7 +117,7 @@
 
     .line 24
     .line 25
-    invoke-direct {v5, v2, p1, v1, p2}, Lcom/meth/music/download/Downloads$run$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v5, v2, p1, v1, p2}, Lcom/openmusic/app/download/Downloads$run$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 26
     .line 27

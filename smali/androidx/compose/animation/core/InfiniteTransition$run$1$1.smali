@@ -254,7 +254,7 @@
     .line 65
     :cond_3
     :goto_0
-    new-instance v5, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
+    new-instance v5, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
 
     .line 66
     .line 67
@@ -269,7 +269,7 @@
 
     .line 71
     .line 72
-    invoke-direct/range {v5 .. v10}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v5 .. v10}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 73
     .line 74
@@ -358,14 +358,14 @@
 
     .line 114
     .line 115
-    new-instance p1, Lcom/meth/music/ui/screens/ListenTogetherScreenKt$$ExternalSyntheticLambda23;
+    new-instance p1, Lcom/openmusic/app/ui/screens/ListenTogetherScreenKt$$ExternalSyntheticLambda23;
 
     .line 116
     .line 117
     const/4 v1, 0x1
 
     .line 118
-    invoke-direct {p1, v10, v1}, Lcom/meth/music/ui/screens/ListenTogetherScreenKt$$ExternalSyntheticLambda23;-><init>(Lkotlinx/coroutines/CoroutineScope;I)V
+    invoke-direct {p1, v10, v1}, Lcom/openmusic/app/ui/screens/ListenTogetherScreenKt$$ExternalSyntheticLambda23;-><init>(Lkotlinx/coroutines/CoroutineScope;I)V
 
     .line 119
     .line 120

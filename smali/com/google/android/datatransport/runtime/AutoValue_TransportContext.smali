@@ -36,11 +36,11 @@
     return-void
 .end method
 
-.method public static builder()Lcom/meth/music/ui/replay/Fonts;
+.method public static builder()Lcom/openmusic/app/ui/replay/Fonts;
     .locals 3
 
     .line 1
-    new-instance v0, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 2
     .line 3
@@ -51,7 +51,7 @@
     const/4 v2, 0x0
 
     .line 6
-    invoke-direct {v0, v1, v2}, Lcom/meth/music/ui/replay/Fonts;-><init>(IZ)V
+    invoke-direct {v0, v1, v2}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(IZ)V
 
     .line 7
     .line 8
@@ -60,7 +60,7 @@
 
     .line 10
     .line 11
-    iput-object v1, v0, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iput-object v1, v0, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 12
     .line 13

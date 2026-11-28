@@ -1247,14 +1247,14 @@
 
     .line 526
     .line 527
-    new-instance v2, Lcom/meth/music/ui/graphics/FadingEdgesKt$$ExternalSyntheticLambda1;
+    new-instance v2, Lcom/openmusic/app/ui/graphics/FadingEdgesKt$$ExternalSyntheticLambda1;
 
     .line 528
     .line 529
     const/4 v5, 0x2
 
     .line 530
-    invoke-direct {v2, v0, v1, v6, v5}, Lcom/meth/music/ui/graphics/FadingEdgesKt$$ExternalSyntheticLambda1;-><init>(FLjava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v1, v6, v5}, Lcom/openmusic/app/ui/graphics/FadingEdgesKt$$ExternalSyntheticLambda1;-><init>(FLjava/lang/Object;Ljava/lang/Object;I)V
 
     .line 531
     .line 532

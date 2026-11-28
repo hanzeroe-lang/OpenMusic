@@ -75,7 +75,7 @@
     .line 15
     .line 16
     .line 17
-    new-instance v0, Lcom/meth/music/ui/player/PlayerQueueKt$queueSection$2$1$1$invoke$$inlined$onDispose$1;
+    new-instance v0, Lcom/openmusic/app/ui/player/PlayerQueueKt$queueSection$2$1$1$invoke$$inlined$onDispose$1;
 
     .line 18
     .line 19
@@ -83,7 +83,7 @@
 
     .line 20
     .line 21
-    invoke-direct {v0, p1, v1, v2}, Lcom/meth/music/ui/player/PlayerQueueKt$queueSection$2$1$1$invoke$$inlined$onDispose$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1, v2}, Lcom/openmusic/app/ui/player/PlayerQueueKt$queueSection$2$1$1$invoke$$inlined$onDispose$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 22
     .line 23

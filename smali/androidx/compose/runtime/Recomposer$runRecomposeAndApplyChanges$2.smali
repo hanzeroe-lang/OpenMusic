@@ -1395,14 +1395,14 @@
 
     .line 277
     .line 278
-    new-instance v5, Lcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda102;
+    new-instance v5, Lcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda102;
 
     .line 279
     .line 280
     const/4 v15, 0x1
 
     .line 281
-    invoke-direct/range {v5 .. v15}, Lcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda102;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v5 .. v15}, Lcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda102;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 282
     .line 283
@@ -1786,7 +1786,7 @@
 
     .line 462
     .line 463
-    iget-object v14, v13, Landroidx/compose/runtime/CompositionImpl;->rememberManager:Lcom/meth/music/ui/player/SongStoryActions;
+    iget-object v14, v13, Landroidx/compose/runtime/CompositionImpl;->rememberManager:Lcom/openmusic/app/ui/player/SongStoryActions;
 
     .line 464
     .line 465
@@ -1807,7 +1807,7 @@
 
     .line 473
     :try_start_2
-    invoke-virtual {v14, v15, v13}, Lcom/meth/music/ui/player/SongStoryActions;->prepare(Ljava/util/Set;Landroidx/compose/runtime/tooling/CompositionErrorContextImpl;)V
+    invoke-virtual {v14, v15, v13}, Lcom/openmusic/app/ui/player/SongStoryActions;->prepare(Ljava/util/Set;Landroidx/compose/runtime/tooling/CompositionErrorContextImpl;)V
 
     .line 474
     .line 475
@@ -1831,7 +1831,7 @@
 
     .line 483
     .line 484
-    new-instance v15, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+    new-instance v15, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
     .line 485
     .line 486
@@ -1843,7 +1843,7 @@
 
     .line 489
     .line 490
-    invoke-direct {v15, v14, v0}, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v15, v14, v0}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;I)V
 
     .line 491
     .line 492
@@ -1873,14 +1873,14 @@
     .line 503
     .line 504
     .line 505
-    invoke-virtual {v14}, Lcom/meth/music/ui/player/SongStoryActions;->dispatchRememberObservers()V
+    invoke-virtual {v14}, Lcom/openmusic/app/ui/player/SongStoryActions;->dispatchRememberObservers()V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
     .line 506
     .line 507
     .line 508
-    invoke-virtual {v14}, Lcom/meth/music/ui/player/SongStoryActions;->clear()V
+    invoke-virtual {v14}, Lcom/openmusic/app/ui/player/SongStoryActions;->clear()V
 
     .line 509
     .line 510
@@ -1914,7 +1914,7 @@
 
     .line 520
     :goto_a
-    invoke-virtual {v14}, Lcom/meth/music/ui/player/SongStoryActions;->clear()V
+    invoke-virtual {v14}, Lcom/openmusic/app/ui/player/SongStoryActions;->clear()V
 
     .line 521
     .line 522

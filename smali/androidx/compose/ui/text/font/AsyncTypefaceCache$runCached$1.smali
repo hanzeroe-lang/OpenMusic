@@ -62,7 +62,7 @@
     const/4 v0, 0x0
 
     .line 13
-    invoke-virtual {p1, v0, v0, v0, p0}, Lcom/caverock/androidsvg/SVG;->runCached(Landroidx/compose/ui/text/font/Font;Lcom/google/android/gms/wearable/internal/zzke;Lcom/meth/music/data/YtMusicRepository$rate$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, v0, v0, p0}, Lcom/caverock/androidsvg/SVG;->runCached(Landroidx/compose/ui/text/font/Font;Lcom/google/android/gms/wearable/internal/zzke;Lcom/openmusic/app/data/YtMusicRepository$rate$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 14
     .line 15

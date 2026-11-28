@@ -754,14 +754,14 @@
     .line 195
     .line 196
     :cond_4
-    new-instance v5, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda148;
+    new-instance v5, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda148;
 
     .line 197
     .line 198
     const/4 v4, 0x4
 
     .line 199
-    invoke-direct {v5, v4, v0, v12, v6}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda148;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v5, v4, v0, v12, v6}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda148;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 200
     .line 201
@@ -937,14 +937,14 @@
 
     .line 287
     .line 288
-    new-instance v7, Lcom/meth/music/data/stats/Backup$writeTo$2;
+    new-instance v7, Lcom/openmusic/app/data/stats/Backup$writeTo$2;
 
     .line 289
     .line 290
     const/4 v13, 0x7
 
     .line 291
-    invoke-direct {v7, v4, v8, v13}, Lcom/meth/music/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v7, v4, v8, v13}, Lcom/openmusic/app/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 292
     .line 293
@@ -1363,14 +1363,14 @@
 
     .line 485
     .line 486
-    new-instance v3, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+    new-instance v3, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
     .line 487
     .line 488
     const/4 v4, 0x7
 
     .line 489
-    invoke-direct {v3, v0, v1, v4}, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v3, v0, v1, v4}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;II)V
 
     .line 490
     .line 491
@@ -1786,7 +1786,7 @@
 
     .line 180
     .line 181
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;
 
     .line 182
     .line 183
@@ -1805,7 +1805,7 @@
     move v1, p4
 
     .line 188
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 189
     .line 190

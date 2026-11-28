@@ -92,7 +92,7 @@
 
     .line 21
     .line 22
-    new-instance v1, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;
+    new-instance v1, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;
 
     .line 23
     .line 24
@@ -103,12 +103,12 @@
 
     .line 26
     .line 27
-    invoke-direct {v1, v3, v2}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;-><init>(Landroidx/compose/runtime/MutableState;I)V
+    invoke-direct {v1, v3, v2}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;-><init>(Landroidx/compose/runtime/MutableState;I)V
 
     .line 28
     .line 29
     .line 30
-    invoke-direct {p3, p1, v1}, Landroidx/compose/foundation/lazy/layout/LazyLayoutItemContentFactory;-><init>(Landroidx/compose/runtime/saveable/SaveableStateHolder;Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;)V
+    invoke-direct {p3, p1, v1}, Landroidx/compose/foundation/lazy/layout/LazyLayoutItemContentFactory;-><init>(Landroidx/compose/runtime/saveable/SaveableStateHolder;Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;)V
 
     .line 31
     .line 32
@@ -544,14 +544,14 @@
     .line 245
     .line 246
     :cond_c
-    new-instance v4, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;
+    new-instance v4, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;
 
     .line 247
     .line 248
     const/4 v0, 0x7
 
     .line 249
-    invoke-direct {v4, p3, v3, v0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v4, p3, v3, v0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 250
     .line 251

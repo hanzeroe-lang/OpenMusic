@@ -20,7 +20,7 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda193;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda193;
 
     .line 2
     .line 3
@@ -28,7 +28,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda193;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda193;-><init>(I)V
 
     .line 6
     .line 7
@@ -62,7 +62,7 @@
 
     .line 22
     .line 23
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda193;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda193;
 
     .line 24
     .line 25
@@ -70,7 +70,7 @@
 
     .line 26
     .line 27
-    invoke-direct {v0, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda193;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda193;-><init>(I)V
 
     .line 28
     .line 29
@@ -101,7 +101,7 @@
 
     .line 43
     .line 44
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda193;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda193;
 
     .line 45
     .line 46
@@ -109,7 +109,7 @@
 
     .line 47
     .line 48
-    invoke-direct {v0, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda193;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda193;-><init>(I)V
 
     .line 49
     .line 50
@@ -140,7 +140,7 @@
 
     .line 64
     .line 65
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda193;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda193;
 
     .line 66
     .line 67
@@ -148,7 +148,7 @@
 
     .line 68
     .line 69
-    invoke-direct {v0, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda193;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda193;-><init>(I)V
 
     .line 70
     .line 71
@@ -179,7 +179,7 @@
 
     .line 85
     .line 86
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda193;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda193;
 
     .line 87
     .line 88
@@ -187,7 +187,7 @@
 
     .line 89
     .line 90
-    invoke-direct {v0, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda193;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda193;-><init>(I)V
 
     .line 91
     .line 92
@@ -2139,11 +2139,11 @@
 
     .line 142
     .line 143
-    sget-object v3, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/meth/music/ui/replay/Fonts;
+    sget-object v3, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 144
     .line 145
-    invoke-virtual {v3}, Lcom/meth/music/ui/replay/Fonts;->getCurrent()Landroidx/compose/ui/text/intl/LocaleList;
+    invoke-virtual {v3}, Lcom/openmusic/app/ui/replay/Fonts;->getCurrent()Landroidx/compose/ui/text/intl/LocaleList;
 
     .line 146
     .line 147

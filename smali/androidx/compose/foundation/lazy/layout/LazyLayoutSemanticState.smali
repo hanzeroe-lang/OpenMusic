@@ -19,5 +19,5 @@
 .method public abstract getViewport()I
 .end method
 
-.method public abstract scrollToItem(ILcom/meth/music/data/stats/ListeningStats$year$2;)Ljava/lang/Object;
+.method public abstract scrollToItem(ILcom/openmusic/app/data/stats/ListeningStats$year$2;)Ljava/lang/Object;
 .end method

@@ -16,14 +16,14 @@
     .locals 8
 
     .line 1
-    new-instance v7, Lcom/meth/music/ui/player/SongStoryKt$$ExternalSyntheticLambda24;
+    new-instance v7, Lcom/openmusic/app/ui/player/SongStoryKt$$ExternalSyntheticLambda24;
 
     .line 2
     .line 3
     const/4 v0, 0x1
 
     .line 4
-    invoke-direct {v7, v0, p6, p1}, Lcom/meth/music/ui/player/SongStoryKt$$ExternalSyntheticLambda24;-><init>(ILkotlin/jvm/functions/Function1;Z)V
+    invoke-direct {v7, v0, p6, p1}, Lcom/openmusic/app/ui/player/SongStoryKt$$ExternalSyntheticLambda24;-><init>(ILkotlin/jvm/functions/Function1;Z)V
 
     .line 5
     .line 6

@@ -191,14 +191,14 @@
 
     .line 64
     .line 65
-    new-instance v5, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda23;
+    new-instance v5, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda23;
 
     .line 66
     .line 67
     const/4 v7, 0x2
 
     .line 68
-    invoke-direct {v5, p0, p1, v7}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda23;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v5, p0, p1, v7}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda23;-><init>(Ljava/lang/Object;II)V
 
     .line 69
     .line 70

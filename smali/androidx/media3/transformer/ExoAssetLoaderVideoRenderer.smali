@@ -20,14 +20,14 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/caverock/androidsvg/SVG;ILcom/meth/music/ui/player/Camelot;Landroidx/media3/transformer/AssetLoader$Listener;Landroid/media/metrics/LogSessionId;I)V
+.method public constructor <init>(Lcom/caverock/androidsvg/SVG;ILcom/openmusic/app/ui/player/Camelot;Landroidx/media3/transformer/AssetLoader$Listener;Landroid/media/metrics/LogSessionId;I)V
     .locals 1
 
     .line 1
     const/4 v0, 0x2
 
     .line 2
-    invoke-direct {p0, v0, p3, p4}, Landroidx/media3/transformer/ExoAssetLoaderBaseRenderer;-><init>(ILcom/meth/music/ui/player/Camelot;Landroidx/media3/transformer/AssetLoader$Listener;)V
+    invoke-direct {p0, v0, p3, p4}, Landroidx/media3/transformer/ExoAssetLoaderBaseRenderer;-><init>(ILcom/openmusic/app/ui/player/Camelot;Landroidx/media3/transformer/AssetLoader$Listener;)V
 
     .line 3
     .line 4

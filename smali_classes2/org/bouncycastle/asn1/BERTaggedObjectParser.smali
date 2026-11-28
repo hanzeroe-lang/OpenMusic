@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final _parser:Lcom/meth/music/ui/player/CardLayout;
+.field public final _parser:Lcom/openmusic/app/ui/player/CardLayout;
 
 .field public final _tagClass:I
 
@@ -15,7 +15,7 @@
 
 
 # direct methods
-.method public constructor <init>(IILcom/meth/music/ui/player/CardLayout;)V
+.method public constructor <init>(IILcom/openmusic/app/ui/player/CardLayout;)V
     .locals 0
 
     .line 1
@@ -32,7 +32,7 @@
 
     .line 7
     .line 8
-    iput-object p3, p0, Lorg/bouncycastle/asn1/BERTaggedObjectParser;->_parser:Lcom/meth/music/ui/player/CardLayout;
+    iput-object p3, p0, Lorg/bouncycastle/asn1/BERTaggedObjectParser;->_parser:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 9
     .line 10
@@ -53,11 +53,11 @@
 
     .line 4
     .line 5
-    iget-object v2, p0, Lorg/bouncycastle/asn1/BERTaggedObjectParser;->_parser:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v2, p0, Lorg/bouncycastle/asn1/BERTaggedObjectParser;->_parser:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 6
     .line 7
-    invoke-virtual {v2, v0, v1}, Lcom/meth/music/ui/player/CardLayout;->loadTaggedIL(II)Lorg/bouncycastle/asn1/DLTaggedObject;
+    invoke-virtual {v2, v0, v1}, Lcom/openmusic/app/ui/player/CardLayout;->loadTaggedIL(II)Lorg/bouncycastle/asn1/DLTaggedObject;
 
     .line 8
     .line 9

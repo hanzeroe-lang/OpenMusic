@@ -452,7 +452,7 @@
 
     .line 8
     .line 9
-    new-instance v5, Lcom/meth/music/data/model/ModelsKt$$ExternalSyntheticLambda0;
+    new-instance v5, Lcom/openmusic/app/data/model/ModelsKt$$ExternalSyntheticLambda0;
 
     .line 10
     .line 11
@@ -460,7 +460,7 @@
 
     .line 12
     .line 13
-    invoke-direct {v5, p0}, Lcom/meth/music/data/model/ModelsKt$$ExternalSyntheticLambda0;-><init>(I)V
+    invoke-direct {v5, p0}, Lcom/openmusic/app/data/model/ModelsKt$$ExternalSyntheticLambda0;-><init>(I)V
 
     .line 14
     .line 15
@@ -3212,7 +3212,7 @@
     move-result-object v2
 
     .line 1222
-    invoke-static {v2}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v2}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 1223
     .line 1224
@@ -3236,7 +3236,7 @@
     move-result-object v2
 
     .line 1234
-    invoke-static {v2}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v2}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 1235
     .line 1236
@@ -3260,7 +3260,7 @@
     move-result-object v2
 
     .line 1246
-    invoke-static {v2}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v2}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 1247
     .line 1248
@@ -3284,7 +3284,7 @@
     move-result-object v2
 
     .line 1258
-    invoke-static {v2}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v2}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 1259
     .line 1260
@@ -3348,7 +3348,7 @@
 
     .line 1286
     .line 1287
-    invoke-static {v2, v3}, Lcom/meth/music/download/Mp4Sidx;->deserialize([BLjava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v2, v3}, Lcom/openmusic/app/download/Mp4Sidx;->deserialize([BLjava/lang/Class;)Ljava/lang/Object;
 
     .line 1288
     .line 1289
@@ -3655,7 +3655,7 @@
     move-result-object v2
 
     .line 1435
-    invoke-static {v2}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v2}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 1436
     .line 1437
@@ -3679,7 +3679,7 @@
     move-result-object v2
 
     .line 1447
-    invoke-static {v2}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v2}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 1448
     .line 1449
@@ -3703,7 +3703,7 @@
     move-result-object v2
 
     .line 1459
-    invoke-static {v2}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v2}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 1460
     .line 1461
@@ -3727,7 +3727,7 @@
     move-result-object v2
 
     .line 1471
-    invoke-static {v2}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v2}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 1472
     .line 1473
@@ -3791,7 +3791,7 @@
 
     .line 1499
     .line 1500
-    invoke-static {v2, v3}, Lcom/meth/music/download/Mp4Sidx;->deserialize([BLjava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v2, v3}, Lcom/openmusic/app/download/Mp4Sidx;->deserialize([BLjava/lang/Class;)Ljava/lang/Object;
 
     .line 1501
     .line 1502
@@ -4018,7 +4018,7 @@
     move-result-object v0
 
     .line 1609
-    invoke-static {v0}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v0}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 1610
     .line 1611
@@ -4238,7 +4238,7 @@
     move-result-object v0
 
     .line 1716
-    invoke-static {v0}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v0}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 1717
     .line 1718
@@ -7116,7 +7116,7 @@
 
     .line 186
     .line 187
-    invoke-virtual {v5, v9}, Landroidx/compose/runtime/Latch;->encodeSpecificVersion(Lcom/google/zxing/qrcode/decoder/Version;)Lcom/meth/music/ui/replay/Fonts;
+    invoke-virtual {v5, v9}, Landroidx/compose/runtime/Latch;->encodeSpecificVersion(Lcom/google/zxing/qrcode/decoder/Version;)Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 188
     .line 189
@@ -7128,7 +7128,7 @@
 
     .line 192
     .line 193
-    invoke-virtual {v5, v11}, Landroidx/compose/runtime/Latch;->encodeSpecificVersion(Lcom/google/zxing/qrcode/decoder/Version;)Lcom/meth/music/ui/replay/Fonts;
+    invoke-virtual {v5, v11}, Landroidx/compose/runtime/Latch;->encodeSpecificVersion(Lcom/google/zxing/qrcode/decoder/Version;)Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 194
     .line 195
@@ -7144,7 +7144,7 @@
 
     .line 200
     .line 201
-    invoke-virtual {v5, v14}, Landroidx/compose/runtime/Latch;->encodeSpecificVersion(Lcom/google/zxing/qrcode/decoder/Version;)Lcom/meth/music/ui/replay/Fonts;
+    invoke-virtual {v5, v14}, Landroidx/compose/runtime/Latch;->encodeSpecificVersion(Lcom/google/zxing/qrcode/decoder/Version;)Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 202
     .line 203
@@ -7152,7 +7152,7 @@
     move-result-object v5
 
     .line 205
-    filled-new-array {v9, v11, v5}, [Lcom/meth/music/ui/replay/Fonts;
+    filled-new-array {v9, v11, v5}, [Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 206
     .line 207
@@ -7184,7 +7184,7 @@
 
     .line 219
     .line 220
-    iget-object v6, v10, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iget-object v6, v10, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 221
     .line 222
@@ -7192,7 +7192,7 @@
 
     .line 223
     .line 224
-    invoke-virtual {v10, v6}, Lcom/meth/music/ui/replay/Fonts;->getSize(Lcom/google/zxing/qrcode/decoder/Version;)I
+    invoke-virtual {v10, v6}, Lcom/openmusic/app/ui/replay/Fonts;->getSize(Lcom/google/zxing/qrcode/decoder/Version;)I
 
     .line 225
     .line 226
@@ -7263,7 +7263,7 @@
     .line 255
     .line 256
     .line 257
-    iget-object v6, v0, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object v6, v0, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 258
     .line 259
@@ -7308,11 +7308,11 @@
 
     .line 278
     .line 279
-    iget-object v10, v8, Lcom/google/zxing/qrcode/encoder/MinimalEncoder$ResultList$ResultNode;->this$1:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v10, v8, Lcom/google/zxing/qrcode/encoder/MinimalEncoder$ResultList$ResultNode;->this$1:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 280
     .line 281
-    iget-object v11, v10, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iget-object v11, v10, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 282
     .line 283
@@ -7353,7 +7353,7 @@
     move-result v2
 
     .line 302
-    iget-object v10, v10, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iget-object v10, v10, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 303
     .line 304
@@ -7521,7 +7521,7 @@
 
     .line 382
     .line 383
-    iget-object v0, v0, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 384
     .line 385
@@ -12845,7 +12845,7 @@
     return-object v0
 .end method
 
-.method public static mapFromPcmEncoding(Lcom/meth/music/playback/audio/PcmEncoding;)I
+.method public static mapFromPcmEncoding(Lcom/openmusic/app/playback/audio/PcmEncoding;)I
     .locals 2
 
     .line 1
@@ -13610,7 +13610,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/meth/music/data/webdav/WebDavAuth;->INSTANCE:Lcom/meth/music/data/webdav/WebDavAuth;
+    sget-object v0, Lcom/openmusic/app/data/webdav/WebDavAuth;->INSTANCE:Lcom/openmusic/app/data/webdav/WebDavAuth;
 
     .line 2
     .line 3
@@ -13652,7 +13652,7 @@
     .line 23
     .line 24
     .line 25
-    invoke-static {p0}, Lcom/meth/music/data/webdav/WebDavConfig;->hostOf(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/openmusic/app/data/webdav/WebDavConfig;->hostOf(Ljava/lang/String;)Ljava/lang/String;
 
     .line 26
     .line 27
@@ -13660,7 +13660,7 @@
     move-result-object p0
 
     .line 29
-    invoke-static {p1, p2}, Lcom/meth/music/data/webdav/WebDavConfig;->basicAuthHeader(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, Lcom/openmusic/app/data/webdav/WebDavConfig;->basicAuthHeader(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 30
     .line 31
@@ -13668,11 +13668,11 @@
     move-result-object p1
 
     .line 33
-    sput-object p0, Lcom/meth/music/data/webdav/WebDavAuth;->host:Ljava/lang/String;
+    sput-object p0, Lcom/openmusic/app/data/webdav/WebDavAuth;->host:Ljava/lang/String;
 
     .line 34
     .line 35
-    sput-object p1, Lcom/meth/music/data/webdav/WebDavAuth;->authHeader:Ljava/lang/String;
+    sput-object p1, Lcom/openmusic/app/data/webdav/WebDavAuth;->authHeader:Ljava/lang/String;
 
     .line 36
     .line 37

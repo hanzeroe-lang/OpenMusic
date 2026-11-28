@@ -237,7 +237,7 @@
     const/4 v4, 0x0
 
     .line 33
-    invoke-direct {v2, v3, v4}, Lcom/meth/music/ui/replay/Fonts;-><init>(IZ)V
+    invoke-direct {v2, v3, v4}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(IZ)V
 
     .line 34
     .line 35
@@ -246,11 +246,11 @@
 
     .line 37
     .line 38
-    check-cast v3, Lcom/meth/music/ui/replay/Fonts;
+    check-cast v3, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 39
     .line 40
-    iput-object v2, v3, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iput-object v2, v3, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 41
     .line 42
@@ -258,7 +258,7 @@
 
     .line 43
     .line 44
-    iput-object v0, v2, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iput-object v0, v2, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 45
     .line 46
@@ -266,7 +266,7 @@
 
     .line 47
     .line 48
-    iput-object v0, v2, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iput-object v0, v2, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 49
     .line 50

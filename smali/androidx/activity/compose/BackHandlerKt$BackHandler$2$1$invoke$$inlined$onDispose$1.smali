@@ -61,11 +61,11 @@
     .line 9
     .line 10
     .line 11
-    check-cast v4, Lcom/meth/music/ui/theme/ActivityOrientation;
+    check-cast v4, Lcom/openmusic/app/ui/theme/ActivityOrientation;
 
     .line 12
     .line 13
-    iget-object v0, v4, Lcom/meth/music/ui/theme/ActivityOrientation;->listener:Lcom/meth/music/ui/theme/ActivityOrientation$request$1;
+    iget-object v0, v4, Lcom/openmusic/app/ui/theme/ActivityOrientation;->listener:Lcom/openmusic/app/ui/theme/ActivityOrientation$request$1;
 
     .line 14
     .line 15
@@ -79,11 +79,11 @@
     .line 19
     .line 20
     :cond_0
-    iput-object v3, v4, Lcom/meth/music/ui/theme/ActivityOrientation;->listener:Lcom/meth/music/ui/theme/ActivityOrientation$request$1;
+    iput-object v3, v4, Lcom/openmusic/app/ui/theme/ActivityOrientation;->listener:Lcom/openmusic/app/ui/theme/ActivityOrientation$request$1;
 
     .line 21
     .line 22
-    iget-object v0, v4, Lcom/meth/music/ui/theme/ActivityOrientation;->original:Ljava/lang/Integer;
+    iget-object v0, v4, Lcom/openmusic/app/ui/theme/ActivityOrientation;->original:Ljava/lang/Integer;
 
     .line 23
     .line 24
@@ -99,7 +99,7 @@
     move-result v0
 
     .line 30
-    iget-object v1, v4, Lcom/meth/music/ui/theme/ActivityOrientation;->activity:Landroid/app/Activity;
+    iget-object v1, v4, Lcom/openmusic/app/ui/theme/ActivityOrientation;->activity:Landroid/app/Activity;
 
     .line 31
     .line 32
@@ -109,7 +109,7 @@
     .line 34
     .line 35
     :cond_1
-    iput-object v3, v4, Lcom/meth/music/ui/theme/ActivityOrientation;->original:Ljava/lang/Integer;
+    iput-object v3, v4, Lcom/openmusic/app/ui/theme/ActivityOrientation;->original:Ljava/lang/Integer;
 
     .line 36
     .line 37
@@ -117,7 +117,7 @@
 
     .line 38
     :pswitch_0
-    check-cast v4, Lcom/meth/music/ui/replay/year/YearClipPlayer;
+    check-cast v4, Lcom/openmusic/app/ui/replay/year/YearClipPlayer;
 
     .line 39
     .line 40
@@ -166,7 +166,7 @@
     move-result-object v5
 
     .line 63
-    iget-object v0, v4, Lcom/meth/music/ui/replay/year/YearClipPlayer;->decks:[Lcom/meth/music/ui/replay/year/YearClipPlayer$Deck;
+    iget-object v0, v4, Lcom/openmusic/app/ui/replay/year/YearClipPlayer;->decks:[Lcom/openmusic/app/ui/replay/year/YearClipPlayer$Deck;
 
     .line 64
     .line 65
@@ -182,7 +182,7 @@
 
     .line 69
     .line 70
-    iget-object v7, v6, Lcom/meth/music/ui/replay/year/YearClipPlayer$Deck;->fade:Ljava/lang/Object;
+    iget-object v7, v6, Lcom/openmusic/app/ui/replay/year/YearClipPlayer$Deck;->fade:Ljava/lang/Object;
 
     .line 71
     .line 72
@@ -200,7 +200,7 @@
     .line 78
     .line 79
     :cond_2
-    iget-object v6, v6, Lcom/meth/music/ui/replay/year/YearClipPlayer$Deck;->player:Ljava/lang/Object;
+    iget-object v6, v6, Lcom/openmusic/app/ui/replay/year/YearClipPlayer$Deck;->player:Ljava/lang/Object;
 
     .line 80
     .line 81
@@ -229,7 +229,7 @@
 
     .line 93
     :cond_3
-    new-instance v8, Lcom/meth/music/wear/WatchInstaller$refresh$1$2$1;
+    new-instance v8, Lcom/openmusic/app/wear/WatchInstaller$refresh$1$2$1;
 
     .line 94
     .line 95
@@ -237,7 +237,7 @@
 
     .line 96
     .line 97
-    invoke-direct {v8, v4, v6, v3, v7}, Lcom/meth/music/wear/WatchInstaller$refresh$1$2$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v8, v4, v6, v3, v7}, Lcom/openmusic/app/wear/WatchInstaller$refresh$1$2$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 98
     .line 99
@@ -285,11 +285,11 @@
 
     .line 117
     :pswitch_2
-    check-cast v4, Lcom/meth/music/ui/player/PlayerDock;
+    check-cast v4, Lcom/openmusic/app/ui/player/PlayerDock;
 
     .line 118
     .line 119
-    iget-object v0, v4, Lcom/meth/music/ui/player/PlayerDock;->attached$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    iget-object v0, v4, Lcom/openmusic/app/ui/player/PlayerDock;->attached$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 120
     .line 121
@@ -306,11 +306,11 @@
 
     .line 127
     :pswitch_3
-    check-cast v4, Lcom/meth/music/ui/player/SongInfoTransition;
+    check-cast v4, Lcom/openmusic/app/ui/player/SongInfoTransition;
 
     .line 128
     .line 129
-    invoke-virtual {v4}, Lcom/meth/music/ui/player/SongInfoTransition;->clear()V
+    invoke-virtual {v4}, Lcom/openmusic/app/ui/player/SongInfoTransition;->clear()V
 
     .line 130
     .line 131
@@ -319,15 +319,15 @@
 
     .line 133
     :pswitch_4
-    sget-object v0, Lcom/meth/music/download/Downloads;->INSTANCE:Lcom/meth/music/download/Downloads;
+    sget-object v0, Lcom/openmusic/app/download/Downloads;->INSTANCE:Lcom/openmusic/app/download/Downloads;
 
     .line 134
     .line 135
-    check-cast v4, Lcom/meth/music/data/model/Song;
+    check-cast v4, Lcom/openmusic/app/data/model/Song;
 
     .line 136
     .line 137
-    iget-object v0, v4, Lcom/meth/music/data/model/Song;->videoId:Ljava/lang/String;
+    iget-object v0, v4, Lcom/openmusic/app/data/model/Song;->videoId:Ljava/lang/String;
 
     .line 138
     .line 139
@@ -341,7 +341,7 @@
     .line 143
     .line 144
     .line 145
-    sget-object v1, Lcom/meth/music/download/Downloads;->_active:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/download/Downloads;->_active:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 146
     .line 147
@@ -365,7 +365,7 @@
     move-result-object v1
 
     .line 157
-    instance-of v1, v1, Lcom/meth/music/download/DownloadState$Failed;
+    instance-of v1, v1, Lcom/openmusic/app/download/DownloadState$Failed;
 
     .line 158
     .line 159
@@ -373,7 +373,7 @@
 
     .line 160
     .line 161
-    invoke-static {v0}, Lcom/meth/music/download/Downloads;->clear(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/openmusic/app/download/Downloads;->clear(Ljava/lang/String;)V
 
     .line 162
     .line 163

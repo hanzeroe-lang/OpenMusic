@@ -52,15 +52,15 @@
         <item quantity="other">Log copied · %1$d lines</item>
         <item quantity="one">Log copied · %1$d line</item>
     </plurals>
-    <plurals name="meth_bulk_download_failed">
+    <plurals name="openmusic_bulk_download_failed">
         <item quantity="other">"%d couldn't be read, so they weren't downloaded."</item>
         <item quantity="one">"%d couldn't be read, so it wasn't downloaded."</item>
     </plurals>
-    <plurals name="meth_mix_song_count">
+    <plurals name="openmusic_mix_song_count">
         <item quantity="other">%1$d songs</item>
         <item quantity="one">%1$d song</item>
     </plurals>
-    <plurals name="meth_selected_count">
+    <plurals name="openmusic_selected_count">
         <item quantity="other">%1$d selected</item>
         <item quantity="one">%1$d selected</item>
     </plurals>

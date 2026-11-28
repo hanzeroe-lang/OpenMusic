@@ -692,7 +692,7 @@
 
     .line 241
     .line 242
-    new-instance v15, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda25;
+    new-instance v15, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda25;
 
     .line 243
     .line 244
@@ -745,7 +745,7 @@
 
     .line 264
     .line 265
-    invoke-direct/range {v9 .. v15}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda25;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v9 .. v15}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda25;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 266
     .line 267
@@ -852,7 +852,7 @@
     move-object v13, v10
 
     .line 318
-    new-instance v10, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
+    new-instance v10, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
 
     .line 319
     .line 320
@@ -862,7 +862,7 @@
     move-object v14, v0
 
     .line 322
-    invoke-direct/range {v10 .. v15}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v10 .. v15}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 323
     .line 324

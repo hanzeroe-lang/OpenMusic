@@ -168,7 +168,7 @@
 
     .line 61
     .line 62
-    new-instance v2, Lcom/meth/music/data/YtMusicRepository$rate$2;
+    new-instance v2, Lcom/openmusic/app/data/YtMusicRepository$rate$2;
 
     .line 63
     .line 64
@@ -176,7 +176,7 @@
 
     .line 65
     .line 66
-    invoke-direct {v2, p1, p0, v5, v6}, Lcom/meth/music/data/YtMusicRepository$rate$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v2, p1, p0, v5, v6}, Lcom/openmusic/app/data/YtMusicRepository$rate$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 67
     .line 68
@@ -197,7 +197,7 @@
 
     .line 76
     .line 77
-    invoke-virtual {p2, v4, v2, v0}, Lcom/my/kizzy/rpc/ArtworkCache;->getOrFetch(Ljava/lang/String;Lcom/meth/music/data/YtMusicRepository$rate$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {p2, v4, v2, v0}, Lcom/my/kizzy/rpc/ArtworkCache;->getOrFetch(Ljava/lang/String;Lcom/openmusic/app/data/YtMusicRepository$rate$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 78
     .line 79

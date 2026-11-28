@@ -36,7 +36,7 @@
 
 
 # virtual methods
-.method public final execute(Landroidx/compose/ui/text/input/GapBuffer;Landroidx/compose/runtime/Applier;Landroidx/compose/runtime/SlotWriter;Lcom/meth/music/ui/player/SongStoryActions;Landroidx/compose/runtime/changelist/OperationErrorContext;)V
+.method public final execute(Landroidx/compose/ui/text/input/GapBuffer;Landroidx/compose/runtime/Applier;Landroidx/compose/runtime/SlotWriter;Lcom/openmusic/app/ui/player/SongStoryActions;Landroidx/compose/runtime/changelist/OperationErrorContext;)V
     .locals 0
 
     .line 1
@@ -55,7 +55,7 @@
 
     .line 7
     .line 8
-    iget-object p2, p4, Lcom/meth/music/ui/player/SongStoryActions;->onOpenNote:Ljava/lang/Object;
+    iget-object p2, p4, Lcom/openmusic/app/ui/player/SongStoryActions;->onOpenNote:Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -91,7 +91,7 @@
 
     .line 23
     .line 24
-    iget-object p2, p4, Lcom/meth/music/ui/player/SongStoryActions;->onOpenUrl:Ljava/lang/Object;
+    iget-object p2, p4, Lcom/openmusic/app/ui/player/SongStoryActions;->onOpenUrl:Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -112,12 +112,12 @@
     .line 33
     .line 34
     .line 35
-    iput-object p2, p4, Lcom/meth/music/ui/player/SongStoryActions;->onOpenUrl:Ljava/lang/Object;
+    iput-object p2, p4, Lcom/openmusic/app/ui/player/SongStoryActions;->onOpenUrl:Ljava/lang/Object;
 
     .line 36
     .line 37
     :cond_1
-    iget-object p3, p4, Lcom/meth/music/ui/player/SongStoryActions;->onPlay:Ljava/lang/Object;
+    iget-object p3, p4, Lcom/openmusic/app/ui/player/SongStoryActions;->onPlay:Ljava/lang/Object;
 
     .line 38
     .line 39
@@ -134,7 +134,7 @@
 
     .line 45
     .line 46
-    iput-object p1, p4, Lcom/meth/music/ui/player/SongStoryActions;->onPlay:Ljava/lang/Object;
+    iput-object p1, p4, Lcom/openmusic/app/ui/player/SongStoryActions;->onPlay:Ljava/lang/Object;
 
     .line 47
     .line 48

@@ -10,7 +10,7 @@
 # instance fields
 .field public durationUs:J
 
-.field public final formatQueue:Lcom/meth/music/ui/player/CardLayout;
+.field public final formatQueue:Lcom/openmusic/app/ui/player/CardLayout;
 
 .field public lastBufferTimeUs:J
 
@@ -106,16 +106,16 @@
 
     .line 13
     .line 14
-    new-instance p1, Lcom/meth/music/ui/player/CardLayout;
+    new-instance p1, Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 15
     .line 16
-    invoke-direct {p1}, Lcom/meth/music/ui/player/CardLayout;-><init>()V
+    invoke-direct {p1}, Lcom/openmusic/app/ui/player/CardLayout;-><init>()V
 
     .line 17
     .line 18
     .line 19
-    iput-object p1, p0, Landroidx/media3/exoplayer/mediacodec/MediaCodecRenderer$OutputStreamInfo;->formatQueue:Lcom/meth/music/ui/player/CardLayout;
+    iput-object p1, p0, Landroidx/media3/exoplayer/mediacodec/MediaCodecRenderer$OutputStreamInfo;->formatQueue:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 20
     .line 21

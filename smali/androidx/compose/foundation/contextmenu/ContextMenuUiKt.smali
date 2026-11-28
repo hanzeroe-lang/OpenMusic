@@ -587,7 +587,7 @@
 
     .line 242
     .line 243
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;
 
     .line 244
     .line 245
@@ -598,7 +598,7 @@
 
     .line 247
     .line 248
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 249
     .line 250
@@ -802,14 +802,14 @@
     .line 81
     .line 82
     :cond_7
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;
 
     .line 83
     .line 84
     const/4 v2, 0x2
 
     .line 85
-    invoke-direct {v0, p2, p1, v2}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v0, p2, p1, v2}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 86
     .line 87
@@ -887,7 +887,7 @@
 
     .line 121
     .line 122
-    new-instance v2, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;
+    new-instance v2, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;
 
     .line 123
     .line 124
@@ -903,7 +903,7 @@
     move v7, p5
 
     .line 128
-    invoke-direct/range {v2 .. v8}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/Function;III)V
+    invoke-direct/range {v2 .. v8}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/Function;III)V
 
     .line 129
     .line 130
@@ -1345,11 +1345,11 @@
     .line 184
     .line 185
     :cond_f
-    new-instance v11, Lcom/meth/music/ui/player/PlayerQueueKt$$ExternalSyntheticLambda36;
+    new-instance v11, Lcom/openmusic/app/ui/player/PlayerQueueKt$$ExternalSyntheticLambda36;
 
     .line 186
     .line 187
-    invoke-direct {v11, v1, v15, v8}, Lcom/meth/music/ui/player/PlayerQueueKt$$ExternalSyntheticLambda36;-><init>(ZILkotlin/jvm/functions/Function0;)V
+    invoke-direct {v11, v1, v15, v8}, Lcom/openmusic/app/ui/player/PlayerQueueKt$$ExternalSyntheticLambda36;-><init>(ZILkotlin/jvm/functions/Function0;)V
 
     .line 188
     .line 189
@@ -1992,7 +1992,7 @@
 
     .line 505
     .line 506
-    new-instance v0, Lcom/meth/music/ui/screens/KilexLibraryKt$$ExternalSyntheticLambda20;
+    new-instance v0, Lcom/openmusic/app/ui/screens/KilexLibraryKt$$ExternalSyntheticLambda20;
 
     .line 507
     .line 508
@@ -2022,7 +2022,7 @@
 
     .line 519
     .line 520
-    invoke-direct/range {v0 .. v7}, Lcom/meth/music/ui/screens/KilexLibraryKt$$ExternalSyntheticLambda20;-><init>(Ljava/lang/String;ZLandroidx/compose/foundation/contextmenu/ContextMenuColors;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function0;I)V
+    invoke-direct/range {v0 .. v7}, Lcom/openmusic/app/ui/screens/KilexLibraryKt$$ExternalSyntheticLambda20;-><init>(Ljava/lang/String;ZLandroidx/compose/foundation/contextmenu/ContextMenuColors;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function0;I)V
 
     .line 521
     .line 522

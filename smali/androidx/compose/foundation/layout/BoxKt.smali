@@ -323,14 +323,14 @@
 
     .line 119
     .line 120
-    new-instance v0, Lcom/meth/music/ui/components/CommonKt$$ExternalSyntheticLambda13;
+    new-instance v0, Lcom/openmusic/app/ui/components/CommonKt$$ExternalSyntheticLambda13;
 
     .line 121
     .line 122
     const/4 v1, 0x1
 
     .line 123
-    invoke-direct {v0, p0, p2, v1}, Lcom/meth/music/ui/components/CommonKt$$ExternalSyntheticLambda13;-><init>(Landroidx/compose/ui/Modifier;II)V
+    invoke-direct {v0, p0, p2, v1}, Lcom/openmusic/app/ui/components/CommonKt$$ExternalSyntheticLambda13;-><init>(Landroidx/compose/ui/Modifier;II)V
 
     .line 124
     .line 125

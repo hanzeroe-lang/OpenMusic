@@ -737,7 +737,7 @@
     return-object v1
 .end method
 
-.method public static final lens(Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;FFZ)V
+.method public static final lens(Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;FFZ)V
     .locals 16
 
     .line 1
@@ -798,7 +798,7 @@
     .line 28
     .line 29
     :cond_0
-    iget v6, v0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->padding:F
+    iget v6, v0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->padding:F
 
     .line 30
     .line 31
@@ -825,20 +825,20 @@
 
     .line 41
     :cond_1
-    iput v6, v0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->padding:F
+    iput v6, v0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->padding:F
 
     .line 42
     .line 43
     :cond_2
-    iget-object v6, v0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->this$0:Lcom/meth/music/ui/components/backdrop/DrawBackdropNode;
+    iget-object v6, v0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->this$0:Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode;
 
     .line 44
     .line 45
-    iget-object v6, v6, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode;->shapeProvider:Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;
+    iget-object v6, v6, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode;->shapeProvider:Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;
 
     .line 46
     .line 47
-    iget-object v6, v6, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->shapeBlock:Lkotlin/jvm/functions/Function0;
+    iget-object v6, v6, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->shapeBlock:Lkotlin/jvm/functions/Function0;
 
     .line 48
     .line 49
@@ -862,7 +862,7 @@
 
     .line 58
     .line 59
-    iget-wide v7, v0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->size:J
+    iget-wide v7, v0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->size:J
 
     .line 60
     .line 61
@@ -881,7 +881,7 @@
     div-float/2addr v9, v10
 
     .line 68
-    iget-object v10, v0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->layoutDirection:Landroidx/compose/ui/unit/LayoutDirection;
+    iget-object v10, v0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->layoutDirection:Landroidx/compose/ui/unit/LayoutDirection;
 
     .line 69
     .line 70
@@ -1193,7 +1193,7 @@
 
     .line 202
     .line 203
-    invoke-virtual {v0, v7, v8}, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->obtainRuntimeShader(Ljava/lang/String;Ljava/lang/String;)Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;
+    invoke-virtual {v0, v7, v8}, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->obtainRuntimeShader(Ljava/lang/String;Ljava/lang/String;)Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;
 
     .line 204
     .line 205
@@ -1201,7 +1201,7 @@
     move-result-object v7
 
     .line 207
-    iget-wide v8, v0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->size:J
+    iget-wide v8, v0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->size:J
 
     .line 208
     .line 209
@@ -1223,7 +1223,7 @@
     move-result v8
 
     .line 217
-    iget-wide v9, v0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->size:J
+    iget-wide v9, v0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->size:J
 
     .line 218
     .line 219
@@ -1261,16 +1261,16 @@
     .line 235
     .line 236
     .line 237
-    iget-object v12, v7, Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;->shader:Landroid/graphics/RuntimeShader;
+    iget-object v12, v7, Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;->shader:Landroid/graphics/RuntimeShader;
 
     .line 238
     .line 239
-    invoke-static {v12, v10, v8, v9}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RuntimeShader;Ljava/lang/String;FF)V
+    invoke-static {v12, v10, v8, v9}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RuntimeShader;Ljava/lang/String;FF)V
 
     .line 240
     .line 241
     .line 242
-    iget v8, v0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->padding:F
+    iget v8, v0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->padding:F
 
     .line 243
     .line 244
@@ -1286,11 +1286,11 @@
     .line 248
     .line 249
     .line 250
-    iget-object v10, v7, Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;->shader:Landroid/graphics/RuntimeShader;
+    iget-object v10, v7, Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;->shader:Landroid/graphics/RuntimeShader;
 
     .line 251
     .line 252
-    invoke-static {v10, v9, v8, v8}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RuntimeShader;Ljava/lang/String;FF)V
+    invoke-static {v10, v9, v8, v8}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RuntimeShader;Ljava/lang/String;FF)V
 
     .line 253
     .line 254
@@ -1314,11 +1314,11 @@
     .line 264
     .line 265
     .line 266
-    iget-object v8, v7, Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;->shader:Landroid/graphics/RuntimeShader;
+    iget-object v8, v7, Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;->shader:Landroid/graphics/RuntimeShader;
 
     .line 267
     .line 268
-    invoke-static {v8, v6}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RuntimeShader;[F)V
+    invoke-static {v8, v6}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RuntimeShader;[F)V
 
     .line 269
     .line 270
@@ -1327,7 +1327,7 @@
 
     .line 272
     .line 273
-    invoke-virtual {v7, v6, v1}, Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;->setFloatUniform(Ljava/lang/String;F)V
+    invoke-virtual {v7, v6, v1}, Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;->setFloatUniform(Ljava/lang/String;F)V
 
     .line 274
     .line 275
@@ -1339,7 +1339,7 @@
     neg-float v2, v2
 
     .line 279
-    invoke-virtual {v7, v1, v2}, Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;->setFloatUniform(Ljava/lang/String;F)V
+    invoke-virtual {v7, v1, v2}, Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;->setFloatUniform(Ljava/lang/String;F)V
 
     .line 280
     .line 281
@@ -1360,7 +1360,7 @@
 
     .line 288
     .line 289
-    invoke-virtual {v7, v2, v5}, Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;->setFloatUniform(Ljava/lang/String;F)V
+    invoke-virtual {v7, v2, v5}, Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;->setFloatUniform(Ljava/lang/String;F)V
 
     .line 290
     .line 291
@@ -1369,7 +1369,7 @@
 
     .line 293
     .line 294
-    invoke-virtual {v7, v2, v1}, Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;->setFloatUniform(Ljava/lang/String;F)V
+    invoke-virtual {v7, v2, v1}, Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;->setFloatUniform(Ljava/lang/String;F)V
 
     .line 295
     .line 296
@@ -1402,11 +1402,11 @@
     .line 311
     .line 312
     .line 313
-    iget-object v1, v7, Lcom/meth/music/ui/components/backdrop/AndroidRuntimeShader;->shader:Landroid/graphics/RuntimeShader;
+    iget-object v1, v7, Lcom/openmusic/app/ui/components/backdrop/AndroidRuntimeShader;->shader:Landroid/graphics/RuntimeShader;
 
     .line 314
     .line 315
-    invoke-static {v1}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RuntimeShader;)Landroid/graphics/RenderEffect;
+    invoke-static {v1}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RuntimeShader;)Landroid/graphics/RenderEffect;
 
     .line 316
     .line 317
@@ -1454,7 +1454,7 @@
 
     .line 340
     .line 341
-    iget-object v1, v0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->renderEffect:Landroidx/compose/ui/graphics/RenderEffect;
+    iget-object v1, v0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->renderEffect:Landroidx/compose/ui/graphics/RenderEffect;
 
     .line 342
     .line 343
@@ -1487,7 +1487,7 @@
     move-result-object v1
 
     .line 358
-    invoke-static {v2, v1}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
+    invoke-static {v2, v1}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
 
     .line 359
     .line 360
@@ -1514,7 +1514,7 @@
     .line 371
     .line 372
     :cond_e
-    iput-object v2, v0, Lcom/meth/music/ui/components/backdrop/DrawBackdropNode$effectScope$1;->renderEffect:Landroidx/compose/ui/graphics/RenderEffect;
+    iput-object v2, v0, Lcom/openmusic/app/ui/components/backdrop/DrawBackdropNode$effectScope$1;->renderEffect:Landroidx/compose/ui/graphics/RenderEffect;
 
     .line 373
     .line 374
@@ -1544,7 +1544,7 @@
     return-void
 .end method
 
-.method public static final permits(Lcom/meth/music/data/settings/AudioQuality;Lcom/meth/music/data/sources/SourceKind;)Z
+.method public static final permits(Lcom/openmusic/app/data/settings/AudioQuality;Lcom/openmusic/app/data/sources/SourceKind;)Z
     .locals 2
 
     .line 1
@@ -1616,7 +1616,7 @@
 
     .line 33
     :cond_1
-    iget-boolean p0, p1, Lcom/meth/music/data/sources/SourceKind;->canServeLossless:Z
+    iget-boolean p0, p1, Lcom/openmusic/app/data/sources/SourceKind;->canServeLossless:Z
 
     .line 34
     .line 35
@@ -1628,7 +1628,7 @@
 
     .line 38
     :cond_2
-    sget-object p0, Lcom/meth/music/data/sources/SourceKind;->YOUTUBE:Lcom/meth/music/data/sources/SourceKind;
+    sget-object p0, Lcom/openmusic/app/data/sources/SourceKind;->YOUTUBE:Lcom/openmusic/app/data/sources/SourceKind;
 
     .line 39
     .line 40

@@ -706,11 +706,11 @@
     iput-object p1, p0, Lcom/google/android/gms/cast/zzat;->zza:Ljava/lang/Object;
 
     .line 47
-    new-instance p1, Lcom/meth/music/ui/player/Camelot;
+    new-instance p1, Lcom/openmusic/app/ui/player/Camelot;
 
     const/16 v0, 0x8
 
-    invoke-direct {p1, v0}, Lcom/meth/music/ui/player/Camelot;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/openmusic/app/ui/player/Camelot;-><init>(I)V
 
     iput-object p1, p0, Lcom/google/android/gms/cast/zzat;->zzb:Ljava/lang/Object;
 
@@ -743,7 +743,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/meth/music/data/model/QueueEntryIdentity;Lcom/meth/music/ui/player/DecodedAutoMixCover;Ljava/lang/Long;)V
+.method public constructor <init>(Lcom/openmusic/app/data/model/QueueEntryIdentity;Lcom/openmusic/app/ui/player/DecodedAutoMixCover;Ljava/lang/Long;)V
     .locals 1
 
     const/16 v0, 0x1b
@@ -3187,7 +3187,7 @@
     move-object v5, v0
 
     .line 40
-    check-cast v5, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    check-cast v5, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 41
     .line 42
@@ -3218,7 +3218,7 @@
 
     .line 54
     .line 55
-    invoke-direct/range {v1 .. v6}, Lcom/google/android/datatransport/runtime/TransportRuntime;-><init>(Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/scheduling/Scheduler;Lcom/meth/music/data/stats/ListeningStats$OpenBucket;Landroidx/emoji2/text/MetadataRepo;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/android/datatransport/runtime/TransportRuntime;-><init>(Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/scheduling/Scheduler;Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;Landroidx/emoji2/text/MetadataRepo;)V
 
     .line 56
     .line 57
@@ -7597,11 +7597,11 @@
 
     .line 64
     .line 65
-    check-cast v1, Lcom/meth/music/ui/player/Camelot;
+    check-cast v1, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 66
     .line 67
-    invoke-virtual {v1}, Lcom/meth/music/ui/player/Camelot;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/openmusic/app/ui/player/Camelot;->toString()Ljava/lang/String;
 
     .line 68
     .line 69

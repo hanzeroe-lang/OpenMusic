@@ -9,13 +9,13 @@
 # instance fields
 .field public final synthetic $r8$classId:I
 
-.field public final synthetic f$0:Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+.field public final synthetic f$0:Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
 .field public final synthetic f$1:Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/meth/music/data/stats/ListeningStats$OpenBucket;Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;I)V
+.method public synthetic constructor <init>(Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;I)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader$$ExternalSyntheticLambda3;->f$0:Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    iput-object p1, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader$$ExternalSyntheticLambda3;->f$0:Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 4
     .line 5
@@ -54,11 +54,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader$$ExternalSyntheticLambda3;->f$0:Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    iget-object v0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader$$ExternalSyntheticLambda3;->f$0:Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 7
     .line 8
-    iget-object v0, v0, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;->artists:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;->artists:Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -111,11 +111,11 @@
 
     .line 33
     .line 34
-    iget-object v1, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader$$ExternalSyntheticLambda3;->f$0:Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    iget-object v1, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader$$ExternalSyntheticLambda3;->f$0:Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 35
     .line 36
-    iget-object v1, v1, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;->artists:Ljava/lang/Object;
+    iget-object v1, v1, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;->artists:Ljava/lang/Object;
 
     .line 37
     .line 38

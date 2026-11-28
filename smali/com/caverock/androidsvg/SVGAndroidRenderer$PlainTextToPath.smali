@@ -142,11 +142,11 @@
 
     .line 30
     .line 31
-    iget-object v3, p1, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v3, p1, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 32
     .line 33
-    invoke-direct {v2, v3}, Lcom/caverock/androidsvg/SVGAndroidRenderer$PathConverter;-><init>(Lcom/meth/music/ui/player/CardLayout;)V
+    invoke-direct {v2, v3}, Lcom/caverock/androidsvg/SVGAndroidRenderer$PathConverter;-><init>(Lcom/openmusic/app/ui/player/CardLayout;)V
 
     .line 34
     .line 35

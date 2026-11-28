@@ -541,11 +541,11 @@
 
     .line 4
     :cond_25
-    new-instance v5, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;
+    new-instance v5, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;
 
     const/4 v14, 0x1
 
-    invoke-direct {v5, v1, v14}, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;-><init>(Landroidx/compose/foundation/pager/PagerState;I)V
+    invoke-direct {v5, v1, v14}, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;-><init>(Landroidx/compose/foundation/pager/PagerState;I)V
 
     .line 5
     invoke-virtual {v6, v5}, Landroidx/compose/runtime/ComposerImpl;->updateRememberedValue(Ljava/lang/Object;)V
@@ -652,9 +652,9 @@
 
     sget-object v12, Landroidx/compose/runtime/NeverEqualPolicy;->INSTANCE$1:Landroidx/compose/runtime/NeverEqualPolicy;
 
-    new-instance v15, Lcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda13;
+    new-instance v15, Lcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda13;
 
-    invoke-direct {v15, v9, v14, v5}, Lcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda13;-><init>(Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Lkotlin/jvm/functions/Function0;)V
+    invoke-direct {v15, v9, v14, v5}, Lcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda13;-><init>(Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Lkotlin/jvm/functions/Function0;)V
 
     invoke-static {v12, v15}, Landroidx/compose/runtime/Updater;->derivedStateOf(Landroidx/compose/runtime/SnapshotMutationPolicy;Lkotlin/jvm/functions/Function0;)Landroidx/compose/runtime/DerivedSnapshotState;
 
@@ -663,11 +663,11 @@
     .line 12
     invoke-static {}, Landroidx/compose/runtime/Updater;->referentialEqualityPolicy()V
 
-    new-instance v9, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;
+    new-instance v9, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;
 
     move/from16 v14, v38
 
-    invoke-direct {v9, v5, v1, v14}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v9, v5, v1, v14}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     invoke-static {v12, v9}, Landroidx/compose/runtime/Updater;->derivedStateOf(Landroidx/compose/runtime/SnapshotMutationPolicy;Lkotlin/jvm/functions/Function0;)Landroidx/compose/runtime/DerivedSnapshotState;
 
@@ -745,11 +745,11 @@
 
     .line 23
     :cond_2e
-    new-instance v14, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;
+    new-instance v14, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;
 
     const/4 v12, 0x2
 
-    invoke-direct {v14, v1, v12}, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;-><init>(Landroidx/compose/foundation/pager/PagerState;I)V
+    invoke-direct {v14, v1, v12}, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;-><init>(Landroidx/compose/foundation/pager/PagerState;I)V
 
     .line 24
     invoke-virtual {v6, v14}, Landroidx/compose/runtime/ComposerImpl;->updateRememberedValue(Ljava/lang/Object;)V
@@ -1510,11 +1510,11 @@
     if-eqz v6, :cond_65
 
     .line 76
-    new-instance v4, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda5;
+    new-instance v4, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda5;
 
     const/4 v13, 0x1
 
-    invoke-direct {v4, v5, v1, v9, v13}, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda5;-><init>(ZLjava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v4, v5, v1, v9, v13}, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda5;-><init>(ZLjava/lang/Object;Ljava/lang/Object;I)V
 
     .line 77
     invoke-static {v15, v5, v4}, Landroidx/compose/ui/semantics/SemanticsModifierKt;->semantics(Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function1;)Landroidx/compose/ui/Modifier;
@@ -1557,11 +1557,11 @@
     move-result-object v0
 
     .line 83
-    new-instance v2, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1;
+    new-instance v2, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1;
 
     const/4 v3, 0x3
 
-    invoke-direct {v2, v1, v3}, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v1, v3}, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {v15, v1, v2}, Landroidx/compose/ui/input/pointer/SuspendingPointerInputFilterKt;->pointerInput(Landroidx/compose/ui/Modifier;Ljava/lang/Object;Landroidx/compose/ui/input/pointer/PointerInputEventHandler;)Landroidx/compose/ui/Modifier;
 
@@ -2426,9 +2426,9 @@
 
     .line 17
     :cond_3
-    new-instance v0, Lcom/meth/music/download/Downloads$run$2;
+    new-instance v0, Lcom/openmusic/app/download/Downloads$run$2;
 
-    invoke-direct {v0, p2, p3, p0, v2}, Lcom/meth/music/download/Downloads$run$2;-><init>(Landroidx/lifecycle/LifecycleRegistry;Lkotlin/coroutines/CoroutineContext;Lkotlinx/coroutines/flow/Flow;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v0, p2, p3, p0, v2}, Lcom/openmusic/app/download/Downloads$run$2;-><init>(Landroidx/lifecycle/LifecycleRegistry;Lkotlin/coroutines/CoroutineContext;Lkotlinx/coroutines/flow/Flow;Lkotlin/coroutines/Continuation;)V
 
     .line 18
     invoke-virtual {p4, v0}, Landroidx/compose/runtime/ComposerImpl;->updateRememberedValue(Ljava/lang/Object;)V

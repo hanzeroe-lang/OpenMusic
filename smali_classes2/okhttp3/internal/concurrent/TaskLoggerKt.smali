@@ -379,7 +379,7 @@
 
     .line 150
     .line 151
-    invoke-static {p0, v0, v1, p1}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1, p1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 152
     .line 153

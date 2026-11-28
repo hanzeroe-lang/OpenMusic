@@ -118,7 +118,7 @@
 
     .line 10
     .line 11
-    new-instance v3, Lcom/meth/music/ui/player/PlayerVolume$drag$1;
+    new-instance v3, Lcom/openmusic/app/ui/player/PlayerVolume$drag$1;
 
     .line 12
     .line 13
@@ -132,7 +132,7 @@
 
     .line 16
     .line 17
-    invoke-direct {v3, v4, p1, v1, v2}, Lcom/meth/music/ui/player/PlayerVolume$drag$1;-><init>(Ljava/lang/Object;FLkotlin/coroutines/Continuation;I)V
+    invoke-direct {v3, v4, p1, v1, v2}, Lcom/openmusic/app/ui/player/PlayerVolume$drag$1;-><init>(Ljava/lang/Object;FLkotlin/coroutines/Continuation;I)V
 
     .line 18
     .line 19

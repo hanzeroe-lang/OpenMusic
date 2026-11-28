@@ -16,7 +16,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/playback/PlaybackService$createCrossfadeController$4;)V
+.method public constructor <init>(Lcom/openmusic/app/playback/PlaybackService$createCrossfadeController$4;)V
     .locals 2
 
     .line 1

@@ -194,7 +194,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic m(Landroid/os/PowerManager;Landroidx/arch/core/executor/ArchTaskExecutor$$ExternalSyntheticLambda0;Lcom/meth/music/playback/smart/TrackAnalyzer$$ExternalSyntheticLambda14;)V
+.method public static bridge synthetic m(Landroid/os/PowerManager;Landroidx/arch/core/executor/ArchTaskExecutor$$ExternalSyntheticLambda0;Lcom/openmusic/app/playback/smart/TrackAnalyzer$$ExternalSyntheticLambda14;)V
     .locals 0
 
     .line 19
@@ -235,7 +235,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic m(Lcom/meth/music/download/DownloadService;Landroid/app/Notification;)V
+.method public static bridge synthetic m(Lcom/openmusic/app/download/DownloadService;Landroid/app/Notification;)V
     .locals 2
 
     .line 22

@@ -253,14 +253,14 @@
 
     .line 99
     :cond_3
-    new-instance v3, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;
+    new-instance v3, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;
 
     .line 100
     .line 101
     const/4 v4, 0x2
 
     .line 102
-    invoke-direct {v3, v0, v1, v4}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v3, v0, v1, v4}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 103
     .line 104

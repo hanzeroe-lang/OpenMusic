@@ -201,14 +201,14 @@
 
     .line 55
     .line 56
-    new-instance v0, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    new-instance v0, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 57
     .line 58
     const/4 v1, 0x5
 
     .line 59
-    invoke-direct {v0, p0, v1}, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 60
     .line 61

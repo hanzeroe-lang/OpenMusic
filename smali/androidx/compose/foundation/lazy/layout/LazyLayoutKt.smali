@@ -862,11 +862,11 @@
 
     .line 254
     .line 255
-    new-instance v0, Lcom/meth/music/ui/screens/HomeScreenKt$$ExternalSyntheticLambda7;
+    new-instance v0, Lcom/openmusic/app/ui/screens/HomeScreenKt$$ExternalSyntheticLambda7;
 
     .line 256
     .line 257
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/ui/screens/HomeScreenKt$$ExternalSyntheticLambda7;-><init>(Ljava/lang/Object;ILandroidx/compose/foundation/lazy/layout/LazyLayoutPinnedItemList;Landroidx/compose/runtime/internal/ComposableLambdaImpl;I)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/ui/screens/HomeScreenKt$$ExternalSyntheticLambda7;-><init>(Ljava/lang/Object;ILandroidx/compose/foundation/lazy/layout/LazyLayoutPinnedItemList;Landroidx/compose/runtime/internal/ComposableLambdaImpl;I)V
 
     .line 258
     .line 259
@@ -1047,14 +1047,14 @@
     .line 79
     .line 80
     :cond_1
-    new-instance v6, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;
+    new-instance v6, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;
 
     .line 81
     .line 82
     const/4 v5, 0x5
 
     .line 83
-    invoke-direct {v6, v1, v3, v5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v6, v1, v3, v5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 84
     .line 85
@@ -1089,7 +1089,7 @@
     move-result-object v0
 
     .line 101
-    new-instance v2, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;
+    new-instance v2, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;
 
     .line 102
     .line 103
@@ -1097,7 +1097,7 @@
 
     .line 104
     .line 105
-    invoke-direct {v2, p0, v1, v3}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v1, v3}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 106
     .line 107
@@ -1146,14 +1146,14 @@
 
     .line 129
     .line 130
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda241;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda241;
 
     .line 131
     .line 132
     const/4 v1, 0x2
 
     .line 133
-    invoke-direct {v0, p0, p2, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda241;-><init>(Landroidx/compose/runtime/internal/ComposableLambdaImpl;II)V
+    invoke-direct {v0, p0, p2, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda241;-><init>(Landroidx/compose/runtime/internal/ComposableLambdaImpl;II)V
 
     .line 134
     .line 135
@@ -1395,7 +1395,7 @@
 
     .line 101
     .line 102
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;
 
     .line 103
     .line 104
@@ -1414,7 +1414,7 @@
     move v5, p5
 
     .line 109
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;-><init>(Landroidx/compose/foundation/lazy/layout/LazyLayoutItemProvider;Ljava/lang/Object;ILjava/lang/Object;I)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;-><init>(Landroidx/compose/foundation/lazy/layout/LazyLayoutItemProvider;Ljava/lang/Object;ILjava/lang/Object;I)V
 
     .line 110
     .line 111

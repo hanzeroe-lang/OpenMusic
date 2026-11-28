@@ -160,7 +160,7 @@
     move-result-object v2
 
     .line 62
-    new-instance v5, Lcom/meth/music/data/stats/ListeningStats$year$2;
+    new-instance v5, Lcom/openmusic/app/data/stats/ListeningStats$year$2;
 
     .line 63
     .line 64
@@ -170,7 +170,7 @@
     const/4 v3, 0x1
 
     .line 66
-    invoke-direct {v5, p1, v1, v3, v0}, Lcom/meth/music/data/stats/ListeningStats$year$2;-><init>(ILkotlin/coroutines/Continuation;ILjava/lang/Object;)V
+    invoke-direct {v5, p1, v1, v3, v0}, Lcom/openmusic/app/data/stats/ListeningStats$year$2;-><init>(ILkotlin/coroutines/Continuation;ILjava/lang/Object;)V
 
     .line 67
     .line 68

@@ -160,7 +160,7 @@
 
     .line 20
     .line 21
-    invoke-static {v0, v1, v2}, Lcom/meth/music/auth/DiscordLoginScreenKt;->access$DiscordLoginScreen$lambda$6$0$0$harvestToken(Lkotlin/jvm/internal/Ref$BooleanRef;Lkotlin/jvm/internal/Ref$IntRef;Landroid/webkit/WebView;)V
+    invoke-static {v0, v1, v2}, Lcom/openmusic/app/auth/DiscordLoginScreenKt;->access$DiscordLoginScreen$lambda$6$0$0$harvestToken(Lkotlin/jvm/internal/Ref$BooleanRef;Lkotlin/jvm/internal/Ref$IntRef;Landroid/webkit/WebView;)V
 
     .line 22
     .line 23
@@ -811,7 +811,7 @@
 
     .line 330
     .line 331
-    check-cast v3, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda209;
+    check-cast v3, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda209;
 
     .line 332
     .line 333
@@ -832,7 +832,7 @@
     .line 340
     :cond_5
     :try_start_4
-    invoke-virtual {v3}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda209;->invoke()Ljava/lang/Object;
+    invoke-virtual {v3}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda209;->invoke()Ljava/lang/Object;
 
     .line 341
     .line 342
@@ -1258,11 +1258,11 @@
 
     .line 546
     .line 547
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 548
     .line 549
-    invoke-virtual {v0, v2, v3}, Lcom/meth/music/ui/navigation/AppNavigator;->onError(ILandroidx/media3/session/SessionError;)V
+    invoke-virtual {v0, v2, v3}, Lcom/openmusic/app/ui/navigation/AppNavigator;->onError(ILandroidx/media3/session/SessionError;)V
     :try_end_5
     .catch Landroid/os/RemoteException; {:try_start_5 .. :try_end_5} :catch_2
 

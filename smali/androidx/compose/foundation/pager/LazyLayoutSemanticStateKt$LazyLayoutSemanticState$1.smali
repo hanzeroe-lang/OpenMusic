@@ -284,7 +284,7 @@
     goto :goto_0
 .end method
 
-.method public final scrollToItem(ILcom/meth/music/data/stats/ListeningStats$year$2;)Ljava/lang/Object;
+.method public final scrollToItem(ILcom/openmusic/app/data/stats/ListeningStats$year$2;)Ljava/lang/Object;
     .locals 1
 
     .line 1

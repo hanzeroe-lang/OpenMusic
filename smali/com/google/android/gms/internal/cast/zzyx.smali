@@ -120,7 +120,7 @@
     const/4 v6, 0x3
 
     .line 7
-    invoke-static {v4, v6, p2, v5, v3}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
+    invoke-static {v4, v6, p2, v5, v3}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
 
     move-result p2
 
@@ -222,7 +222,7 @@
     const/4 v5, 0x3
 
     .line 22
-    invoke-static {v2, v5, p1, v3, v4}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
+    invoke-static {v2, v5, p1, v3, v4}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
 
     move-result p1
 

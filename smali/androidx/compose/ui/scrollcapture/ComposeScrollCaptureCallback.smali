@@ -74,19 +74,19 @@
     move-result p2
 
     .line 26
-    new-instance p3, Lcom/meth/music/ui/player/PlayerVolume$drag$1;
+    new-instance p3, Lcom/openmusic/app/ui/player/PlayerVolume$drag$1;
 
     .line 27
     .line 28
     const/4 p4, 0x0
 
     .line 29
-    invoke-direct {p3, p0, p4}, Lcom/meth/music/ui/player/PlayerVolume$drag$1;-><init>(Landroidx/compose/ui/scrollcapture/ComposeScrollCaptureCallback;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {p3, p0, p4}, Lcom/openmusic/app/ui/player/PlayerVolume$drag$1;-><init>(Landroidx/compose/ui/scrollcapture/ComposeScrollCaptureCallback;Lkotlin/coroutines/Continuation;)V
 
     .line 30
     .line 31
     .line 32
-    invoke-direct {p1, p2, p3}, Landroidx/compose/ui/scrollcapture/RelativeScroller;-><init>(ILcom/meth/music/ui/player/PlayerVolume$drag$1;)V
+    invoke-direct {p1, p2, p3}, Landroidx/compose/ui/scrollcapture/RelativeScroller;-><init>(ILcom/openmusic/app/ui/player/PlayerVolume$drag$1;)V
 
     .line 33
     .line 34
@@ -936,7 +936,7 @@
     .locals 7
 
     .line 1
-    new-instance v0, Lcom/meth/music/download/Downloads$run$2;
+    new-instance v0, Lcom/openmusic/app/download/Downloads$run$2;
 
     .line 2
     .line 3
@@ -958,7 +958,7 @@
     move-object v4, p4
 
     .line 9
-    invoke-direct/range {v0 .. v6}, Lcom/meth/music/download/Downloads$run$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v0 .. v6}, Lcom/openmusic/app/download/Downloads$run$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 10
     .line 11

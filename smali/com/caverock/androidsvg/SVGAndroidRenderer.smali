@@ -8558,11 +8558,11 @@
 
     .line 111
     .line 112
-    iget-object v8, v1, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v8, v1, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 113
     .line 114
-    invoke-direct {v7, v8}, Lcom/caverock/androidsvg/SVGAndroidRenderer$PathConverter;-><init>(Lcom/meth/music/ui/player/CardLayout;)V
+    invoke-direct {v7, v8}, Lcom/caverock/androidsvg/SVGAndroidRenderer$PathConverter;-><init>(Lcom/openmusic/app/ui/player/CardLayout;)V
 
     .line 115
     .line 116
@@ -11124,11 +11124,11 @@
 
     .line 132
     .line 133
-    iget-object v2, v2, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v2, v2, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 134
     .line 135
-    invoke-direct {v3, v2}, Lcom/caverock/androidsvg/SVGAndroidRenderer$PathConverter;-><init>(Lcom/meth/music/ui/player/CardLayout;)V
+    invoke-direct {v3, v2}, Lcom/caverock/androidsvg/SVGAndroidRenderer$PathConverter;-><init>(Lcom/openmusic/app/ui/player/CardLayout;)V
 
     .line 136
     .line 137
@@ -13840,7 +13840,7 @@
     check-cast p1, Lcom/caverock/androidsvg/SVG$Path;
 
     .line 158
-    iget-object v0, p1, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v0, p1, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/openmusic/app/ui/player/CardLayout;
 
     if-nez v0, :cond_38
 
@@ -13906,9 +13906,9 @@
     :cond_3c
     new-instance v0, Lcom/caverock/androidsvg/SVGAndroidRenderer$PathConverter;
 
-    iget-object v1, p1, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v1, p1, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/openmusic/app/ui/player/CardLayout;
 
-    invoke-direct {v0, v1}, Lcom/caverock/androidsvg/SVGAndroidRenderer$PathConverter;-><init>(Lcom/meth/music/ui/player/CardLayout;)V
+    invoke-direct {v0, v1}, Lcom/caverock/androidsvg/SVGAndroidRenderer$PathConverter;-><init>(Lcom/openmusic/app/ui/player/CardLayout;)V
 
     .line 166
     iget-object v0, v0, Lcom/caverock/androidsvg/SVGAndroidRenderer$PathConverter;->path:Landroid/graphics/Path;
@@ -16258,11 +16258,11 @@
 
     .line 118
     .line 119
-    iget-object v1, v1, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v1, v1, Lcom/caverock/androidsvg/SVG$Path;->d:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 120
     .line 121
-    invoke-direct {v6, v0, v1}, Lcom/caverock/androidsvg/SVGAndroidRenderer$MarkerPositionCalculator;-><init>(Lcom/caverock/androidsvg/SVGAndroidRenderer;Lcom/meth/music/ui/player/CardLayout;)V
+    invoke-direct {v6, v0, v1}, Lcom/caverock/androidsvg/SVGAndroidRenderer$MarkerPositionCalculator;-><init>(Lcom/caverock/androidsvg/SVGAndroidRenderer;Lcom/openmusic/app/ui/player/CardLayout;)V
 
     .line 122
     .line 123

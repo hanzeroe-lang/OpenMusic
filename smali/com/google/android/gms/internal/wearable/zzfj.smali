@@ -826,7 +826,7 @@
     move-result v3
 
     .line 102
-    invoke-static {v3, v3, v2, v1}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m$1(IIII)I
+    invoke-static {v3, v3, v2, v1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m$1(IIII)I
 
     .line 103
     .line 104

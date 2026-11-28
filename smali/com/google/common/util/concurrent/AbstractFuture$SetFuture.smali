@@ -67,7 +67,7 @@
     move-result-object v0
 
     .line 14
-    sget-object v1, Lcom/google/common/util/concurrent/AbstractFuture;->ATOMIC_HELPER:Lcom/meth/music/data/smb/SmbAuth;
+    sget-object v1, Lcom/google/common/util/concurrent/AbstractFuture;->ATOMIC_HELPER:Lcom/openmusic/app/data/smb/SmbAuth;
 
     .line 15
     .line 16
@@ -75,7 +75,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {v1, v2, p0, v0}, Lcom/meth/music/data/smb/SmbAuth;->casValue(Lcom/google/common/util/concurrent/AbstractFuture;Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {v1, v2, p0, v0}, Lcom/openmusic/app/data/smb/SmbAuth;->casValue(Lcom/google/common/util/concurrent/AbstractFuture;Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 19
     .line 20

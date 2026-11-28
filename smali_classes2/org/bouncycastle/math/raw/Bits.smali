@@ -476,7 +476,7 @@
     throw v0
 .end method
 
-.method public static final contextEntryKey(Lcom/meth/music/data/model/Song;)Ljava/lang/String;
+.method public static final contextEntryKey(Lcom/openmusic/app/data/model/Song;)Ljava/lang/String;
     .locals 2
 
     .line 1
@@ -489,11 +489,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lcom/meth/music/data/model/Song;->setVideoId:Ljava/lang/String;
+    iget-object v0, p0, Lcom/openmusic/app/data/model/Song;->setVideoId:Ljava/lang/String;
 
     .line 7
     .line 8
-    iget-object p0, p0, Lcom/meth/music/data/model/Song;->videoId:Ljava/lang/String;
+    iget-object p0, p0, Lcom/openmusic/app/data/model/Song;->videoId:Ljava/lang/String;
 
     .line 9
     .line 10
@@ -1453,15 +1453,15 @@
     move-object v2, v1
 
     .line 27
-    check-cast v2, Lcom/meth/music/data/lyrics/LyricSyllable;
+    check-cast v2, Lcom/openmusic/app/data/lyrics/LyricSyllable;
 
     .line 28
     .line 29
-    iget v3, v2, Lcom/meth/music/data/lyrics/LyricSyllable;->endChar:I
+    iget v3, v2, Lcom/openmusic/app/data/lyrics/LyricSyllable;->endChar:I
 
     .line 30
     .line 31
-    iget v2, v2, Lcom/meth/music/data/lyrics/LyricSyllable;->startChar:I
+    iget v2, v2, Lcom/openmusic/app/data/lyrics/LyricSyllable;->startChar:I
 
     .line 32
     .line 33
@@ -1482,14 +1482,14 @@
 
     .line 41
     :cond_1
-    new-instance p0, Lcom/meth/music/data/lyrics/LrcLib$parseLrc$$inlined$sortedBy$1;
+    new-instance p0, Lcom/openmusic/app/data/lyrics/LrcLib$parseLrc$$inlined$sortedBy$1;
 
     .line 42
     .line 43
     const/4 v1, 0x5
 
     .line 44
-    invoke-direct {p0, v1}, Lcom/meth/music/data/lyrics/LrcLib$parseLrc$$inlined$sortedBy$1;-><init>(I)V
+    invoke-direct {p0, v1}, Lcom/openmusic/app/data/lyrics/LrcLib$parseLrc$$inlined$sortedBy$1;-><init>(I)V
 
     .line 45
     .line 46
@@ -1599,19 +1599,19 @@
     .line 96
     .line 97
     :cond_3
-    check-cast v4, Lcom/meth/music/data/lyrics/LyricSyllable;
+    check-cast v4, Lcom/openmusic/app/data/lyrics/LyricSyllable;
 
     .line 98
     .line 99
-    new-instance v6, Lcom/meth/music/data/lyrics/LyricSyllable;
+    new-instance v6, Lcom/openmusic/app/data/lyrics/LyricSyllable;
 
     .line 100
     .line 101
-    iget-wide v9, v4, Lcom/meth/music/data/lyrics/LyricSyllable;->startMs:J
+    iget-wide v9, v4, Lcom/openmusic/app/data/lyrics/LyricSyllable;->startMs:J
 
     .line 102
     .line 103
-    iget-wide v7, v4, Lcom/meth/music/data/lyrics/LyricSyllable;->endMs:J
+    iget-wide v7, v4, Lcom/openmusic/app/data/lyrics/LyricSyllable;->endMs:J
 
     .line 104
     .line 105
@@ -1634,7 +1634,7 @@
 
     .line 113
     :cond_4
-    iget v3, v4, Lcom/meth/music/data/lyrics/LyricSyllable;->startChar:I
+    iget v3, v4, Lcom/openmusic/app/data/lyrics/LyricSyllable;->startChar:I
 
     .line 114
     .line 115
@@ -1650,7 +1650,7 @@
     move-result-object v3
 
     .line 120
-    check-cast v3, Lcom/meth/music/data/lyrics/LyricSyllable;
+    check-cast v3, Lcom/openmusic/app/data/lyrics/LyricSyllable;
 
     .line 121
     .line 122
@@ -1658,7 +1658,7 @@
 
     .line 123
     .line 124
-    iget v3, v3, Lcom/meth/music/data/lyrics/LyricSyllable;->startChar:I
+    iget v3, v3, Lcom/openmusic/app/data/lyrics/LyricSyllable;->startChar:I
 
     .line 125
     .line 126
@@ -1673,7 +1673,7 @@
 
     .line 129
     :goto_3
-    invoke-direct/range {v6 .. v12}, Lcom/meth/music/data/lyrics/LyricSyllable;-><init>(IIJJ)V
+    invoke-direct/range {v6 .. v12}, Lcom/openmusic/app/data/lyrics/LyricSyllable;-><init>(IIJJ)V
 
     .line 130
     .line 131
@@ -2219,7 +2219,7 @@
     return-wide v4
 .end method
 
-.method public static final toGroup(Lcom/meth/music/data/OfflinePlaylist;)Lcom/meth/music/data/LocalGroup;
+.method public static final toGroup(Lcom/openmusic/app/data/OfflinePlaylist;)Lcom/openmusic/app/data/LocalGroup;
     .locals 9
 
     .line 1
@@ -2232,7 +2232,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/meth/music/data/OfflinePlaylist;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/openmusic/app/data/OfflinePlaylist;->getBrowseId()Ljava/lang/String;
 
     .line 7
     .line 8
@@ -2240,11 +2240,11 @@
     move-result-object v2
 
     .line 10
-    iget-object v3, p0, Lcom/meth/music/data/OfflinePlaylist;->title:Ljava/lang/String;
+    iget-object v3, p0, Lcom/openmusic/app/data/OfflinePlaylist;->title:Ljava/lang/String;
 
     .line 11
     .line 12
-    invoke-virtual {p0}, Lcom/meth/music/data/OfflinePlaylist;->isLiked()Z
+    invoke-virtual {p0}, Lcom/openmusic/app/data/OfflinePlaylist;->isLiked()Z
 
     .line 13
     .line 14
@@ -2268,7 +2268,7 @@
 
     .line 21
     :cond_1
-    iget-object v0, p0, Lcom/meth/music/data/OfflinePlaylist;->songs:Ljava/util/List;
+    iget-object v0, p0, Lcom/openmusic/app/data/OfflinePlaylist;->songs:Ljava/util/List;
 
     .line 22
     .line 23
@@ -2301,11 +2301,11 @@
     move-result-object v4
 
     .line 37
-    check-cast v4, Lcom/meth/music/data/model/Song;
+    check-cast v4, Lcom/openmusic/app/data/model/Song;
 
     .line 38
     .line 39
-    iget-object v4, v4, Lcom/meth/music/data/model/Song;->thumbnailUrl:Ljava/lang/String;
+    iget-object v4, v4, Lcom/openmusic/app/data/model/Song;->thumbnailUrl:Ljava/lang/String;
 
     .line 40
     .line 41
@@ -2320,15 +2320,15 @@
 
     .line 45
     :goto_1
-    sget-object v6, Lcom/meth/music/data/model/BrowseType;->PLAYLIST:Lcom/meth/music/data/model/BrowseType;
+    sget-object v6, Lcom/openmusic/app/data/model/BrowseType;->PLAYLIST:Lcom/openmusic/app/data/model/BrowseType;
 
     .line 46
     .line 47
-    iget-object v7, p0, Lcom/meth/music/data/OfflinePlaylist;->songs:Ljava/util/List;
+    iget-object v7, p0, Lcom/openmusic/app/data/OfflinePlaylist;->songs:Ljava/util/List;
 
     .line 48
     .line 49
-    new-instance v1, Lcom/meth/music/data/LocalGroup;
+    new-instance v1, Lcom/openmusic/app/data/LocalGroup;
 
     .line 50
     .line 51
@@ -2339,7 +2339,7 @@
 
     .line 53
     .line 54
-    invoke-direct/range {v1 .. v8}, Lcom/meth/music/data/LocalGroup;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/data/model/BrowseType;Ljava/util/List;Ljava/lang/String;)V
+    invoke-direct/range {v1 .. v8}, Lcom/openmusic/app/data/LocalGroup;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/data/model/BrowseType;Ljava/util/List;Ljava/lang/String;)V
 
     .line 55
     .line 56

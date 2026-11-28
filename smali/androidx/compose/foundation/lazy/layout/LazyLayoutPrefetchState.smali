@@ -12,7 +12,7 @@
 
 .field public prefetchHandleProvider:Landroidx/compose/runtime/Latch;
 
-.field public final prefetchMetrics:Lcom/meth/music/ui/replay/Fonts;
+.field public final prefetchMetrics:Lcom/openmusic/app/ui/replay/Fonts;
 
 .field public realizedNestedPrefetchCount:I
 
@@ -27,19 +27,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 5
     .line 6
     const/4 v1, 0x2
 
     .line 7
-    invoke-direct {v0, v1}, Lcom/meth/music/ui/replay/Fonts;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(I)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutPrefetchState;->prefetchMetrics:Lcom/meth/music/ui/replay/Fonts;
+    iput-object v0, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutPrefetchState;->prefetchMetrics:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 11
     .line 12
@@ -91,11 +91,11 @@
 
     .line 12
     .line 13
-    iget-object v4, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutPrefetchState;->prefetchMetrics:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v4, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutPrefetchState;->prefetchMetrics:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 14
     .line 15
-    invoke-direct {v1, v0, p1, v4, p5}, Landroidx/compose/foundation/lazy/layout/PrefetchHandleProvider$HandleAndRequestImpl;-><init>(Landroidx/compose/runtime/Latch;ILcom/meth/music/ui/replay/Fonts;Lkotlin/jvm/functions/Function1;)V
+    invoke-direct {v1, v0, p1, v4, p5}, Landroidx/compose/foundation/lazy/layout/PrefetchHandleProvider$HandleAndRequestImpl;-><init>(Landroidx/compose/runtime/Latch;ILcom/openmusic/app/ui/replay/Fonts;Lkotlin/jvm/functions/Function1;)V
 
     .line 16
     .line 17

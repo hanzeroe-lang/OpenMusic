@@ -296,7 +296,7 @@
 
     .line 94
     .line 95
-    invoke-static {v4, v2, v0, v3, v1}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v2, v0, v3, v1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 96
     .line 97
@@ -788,7 +788,7 @@
 
     .line 336
     .line 337
-    invoke-static {v6}, Lcom/meth/music/data/smb/SmbAuth;->zza(I)Lcom/google/android/gms/common/api/Status;
+    invoke-static {v6}, Lcom/openmusic/app/data/smb/SmbAuth;->zza(I)Lcom/google/android/gms/common/api/Status;
 
     .line 338
     .line 339
@@ -1015,7 +1015,7 @@
 
     .line 441
     .line 442
-    invoke-static {v6}, Lcom/meth/music/data/smb/SmbAuth;->zza(I)Lcom/google/android/gms/common/api/Status;
+    invoke-static {v6}, Lcom/openmusic/app/data/smb/SmbAuth;->zza(I)Lcom/google/android/gms/common/api/Status;
 
     .line 443
     .line 444

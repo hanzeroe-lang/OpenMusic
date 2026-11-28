@@ -97,14 +97,14 @@
     .line 24
     .line 25
     .line 26
-    new-instance v2, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda11;
+    new-instance v2, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda11;
 
     .line 27
     .line 28
     const/4 v3, 0x1
 
     .line 29
-    invoke-direct {v2, p2, v3}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda11;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p2, v3}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda11;-><init>(Ljava/lang/Object;I)V
 
     .line 30
     .line 31

@@ -71,7 +71,7 @@
 
     .line 9
     .line 10
-    iget-object p3, p1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object p3, p1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 11
     .line 12

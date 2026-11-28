@@ -354,7 +354,7 @@
 
     int-to-long p2, p2
 
-    invoke-static {p1, p2, p3}, Lcom/meth/music/download/Mp4Sidx;->isIndexValid(IJ)Z
+    invoke-static {p1, p2, p3}, Lcom/openmusic/app/download/Mp4Sidx;->isIndexValid(IJ)Z
 
     move-result p1
 
@@ -1354,7 +1354,7 @@
 
     .line 329
     .line 330
-    invoke-static {v1}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v1}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 331
     .line 332
@@ -1914,7 +1914,7 @@
 
     .line 213
     .line 214
-    invoke-static {v5}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v5}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 215
     .line 216
@@ -2664,7 +2664,7 @@
 
     .line 576
     .line 577
-    invoke-static {v2}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v2}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 578
     .line 579
@@ -2866,7 +2866,7 @@
 
     .line 678
     .line 679
-    invoke-static {v1}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v1}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 680
     .line 681

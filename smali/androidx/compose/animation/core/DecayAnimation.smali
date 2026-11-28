@@ -217,11 +217,11 @@
 
     .line 93
     .line 94
-    check-cast v4, Lcom/meth/music/playback/PeakLimiter;
+    check-cast v4, Lcom/openmusic/app/playback/PeakLimiter;
 
     .line 95
     .line 96
-    invoke-virtual {v4, v5}, Lcom/meth/music/playback/PeakLimiter;->getSplineDeceleration(F)D
+    invoke-virtual {v4, v5}, Lcom/openmusic/app/playback/PeakLimiter;->getSplineDeceleration(F)D
 
     .line 97
     .line 98
@@ -600,11 +600,11 @@
 
     .line 80
     .line 81
-    check-cast v9, Lcom/meth/music/playback/PeakLimiter;
+    check-cast v9, Lcom/openmusic/app/playback/PeakLimiter;
 
     .line 82
     .line 83
-    invoke-virtual {v9, v11}, Lcom/meth/music/playback/PeakLimiter;->flingInfo(F)Landroidx/compose/animation/FlingCalculator$FlingInfo;
+    invoke-virtual {v9, v11}, Lcom/openmusic/app/playback/PeakLimiter;->flingInfo(F)Landroidx/compose/animation/FlingCalculator$FlingInfo;
 
     .line 84
     .line 85

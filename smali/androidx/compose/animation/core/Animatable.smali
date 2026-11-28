@@ -751,7 +751,7 @@
     .locals 3
 
     .line 1
-    new-instance v0, Lcom/meth/music/data/TopPicks$applePhotos$2$1$1;
+    new-instance v0, Lcom/openmusic/app/data/TopPicks$applePhotos$2$1$1;
 
     .line 2
     .line 3
@@ -761,7 +761,7 @@
     const/4 v2, 0x1
 
     .line 5
-    invoke-direct {v0, p0, v1, v2}, Lcom/meth/music/data/TopPicks$applePhotos$2$1$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v0, p0, v1, v2}, Lcom/openmusic/app/data/TopPicks$applePhotos$2$1$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 6
     .line 7

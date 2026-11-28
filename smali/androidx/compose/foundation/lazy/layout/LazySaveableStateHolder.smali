@@ -357,7 +357,7 @@
 
     .line 124
     .line 125
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;
 
     .line 126
     .line 127
@@ -376,7 +376,7 @@
     move v1, p4
 
     .line 132
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 133
     .line 134

@@ -195,7 +195,7 @@
 
     .line 40
     .line 41
-    new-instance v7, Lcom/meth/music/playback/AiSing$init$2;
+    new-instance v7, Lcom/openmusic/app/playback/AiSing$init$2;
 
     .line 42
     .line 43
@@ -205,7 +205,7 @@
     const/4 v1, 0x1
 
     .line 45
-    invoke-direct {v7, p1, v3, v1}, Lcom/meth/music/playback/AiSing$init$2;-><init>(ILkotlin/coroutines/Continuation;I)V
+    invoke-direct {v7, p1, v3, v1}, Lcom/openmusic/app/playback/AiSing$init$2;-><init>(ILkotlin/coroutines/Continuation;I)V
 
     .line 46
     .line 47

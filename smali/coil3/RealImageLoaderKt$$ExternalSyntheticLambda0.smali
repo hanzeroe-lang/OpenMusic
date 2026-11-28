@@ -257,14 +257,14 @@
 
     .line 111
     .line 112
-    new-instance v5, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda3;
+    new-instance v5, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda3;
 
     .line 113
     .line 114
     const/4 v6, 0x1
 
     .line 115
-    invoke-direct {v5, v6}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda3;-><init>(I)V
+    invoke-direct {v5, v6}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda3;-><init>(I)V
 
     .line 116
     .line 117

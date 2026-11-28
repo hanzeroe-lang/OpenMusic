@@ -12660,11 +12660,11 @@
 
     .line 142
     .line 143
-    check-cast v5, Lcom/meth/music/ui/player/Camelot;
+    check-cast v5, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 144
     .line 145
-    invoke-virtual {v5}, Lcom/meth/music/ui/player/Camelot;->reset()V
+    invoke-virtual {v5}, Lcom/openmusic/app/ui/player/Camelot;->reset()V
 
     .line 146
     .line 147

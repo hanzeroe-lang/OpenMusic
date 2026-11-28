@@ -923,14 +923,14 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Lcom/meth/music/ui/utils/SheetGestureGuardKt$containSheetGestures$1$1;
+    new-instance v1, Lcom/openmusic/app/ui/utils/SheetGestureGuardKt$containSheetGestures$1$1;
 
     .line 6
     .line 7
     const/4 v2, 0x0
 
     .line 8
-    invoke-direct {v1, v0, p1, v2}, Lcom/meth/music/ui/utils/SheetGestureGuardKt$containSheetGestures$1$1;-><init>(Lkotlin/coroutines/CoroutineContext;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v1, v0, p1, v2}, Lcom/openmusic/app/ui/utils/SheetGestureGuardKt$containSheetGestures$1$1;-><init>(Lkotlin/coroutines/CoroutineContext;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)V
 
     .line 9
     .line 10

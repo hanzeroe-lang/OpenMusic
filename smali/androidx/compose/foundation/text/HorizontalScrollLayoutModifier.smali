@@ -344,7 +344,7 @@
 
     .line 45
     .line 46
-    new-instance v0, Lcom/meth/music/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;
+    new-instance v0, Lcom/openmusic/app/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;
 
     .line 47
     .line 48
@@ -357,7 +357,7 @@
     move-object v4, p1
 
     .line 51
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 52
     .line 53

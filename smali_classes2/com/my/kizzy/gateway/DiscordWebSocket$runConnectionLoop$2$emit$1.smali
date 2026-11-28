@@ -14,15 +14,15 @@
 
 .field public synthetic result:Ljava/lang/Object;
 
-.field public final synthetic this$0:Lcom/meth/music/playback/PartySync$start$1$2;
+.field public final synthetic this$0:Lcom/openmusic/app/playback/PartySync$start$1$2;
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/playback/PartySync$start$1$2;Lkotlin/coroutines/Continuation;)V
+.method public constructor <init>(Lcom/openmusic/app/playback/PartySync$start$1$2;Lkotlin/coroutines/Continuation;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/my/kizzy/gateway/DiscordWebSocket$runConnectionLoop$2$emit$1;->this$0:Lcom/meth/music/playback/PartySync$start$1$2;
+    iput-object p1, p0, Lcom/my/kizzy/gateway/DiscordWebSocket$runConnectionLoop$2$emit$1;->this$0:Lcom/openmusic/app/playback/PartySync$start$1$2;
 
     .line 2
     .line 3
@@ -59,14 +59,14 @@
 
     .line 9
     .line 10
-    iget-object p1, p0, Lcom/my/kizzy/gateway/DiscordWebSocket$runConnectionLoop$2$emit$1;->this$0:Lcom/meth/music/playback/PartySync$start$1$2;
+    iget-object p1, p0, Lcom/my/kizzy/gateway/DiscordWebSocket$runConnectionLoop$2$emit$1;->this$0:Lcom/openmusic/app/playback/PartySync$start$1$2;
 
     .line 11
     .line 12
     const/4 v0, 0x0
 
     .line 13
-    invoke-virtual {p1, v0, p0}, Lcom/meth/music/playback/PartySync$start$1$2;->emit(Lio/ktor/websocket/Frame;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, p0}, Lcom/openmusic/app/playback/PartySync$start$1$2;->emit(Lio/ktor/websocket/Frame;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 14
     .line 15

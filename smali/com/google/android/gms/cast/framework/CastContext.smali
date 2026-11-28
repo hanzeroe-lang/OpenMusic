@@ -841,7 +841,7 @@
 
     .line 370
     .line 371
-    invoke-static {v10}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/net/NetworkRequest$Builder;)V
+    invoke-static {v10}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/net/NetworkRequest$Builder;)V
 
     .line 372
     .line 373
@@ -1708,12 +1708,12 @@
     move-result-object v3
 
     .line 4
-    invoke-static {v3}, Lcom/google/android/gms/cast/framework/CastContext;->zzg(Landroid/content/Context;)Lcom/meth/music/playback/cast/CastOptionsProvider;
+    invoke-static {v3}, Lcom/google/android/gms/cast/framework/CastContext;->zzg(Landroid/content/Context;)Lcom/openmusic/app/playback/cast/CastOptionsProvider;
 
     move-result-object p0
 
     .line 5
-    invoke-virtual {p0, v3}, Lcom/meth/music/playback/cast/CastOptionsProvider;->getCastOptions(Landroid/content/Context;)Lcom/google/android/gms/cast/framework/CastOptions;
+    invoke-virtual {p0, v3}, Lcom/openmusic/app/playback/cast/CastOptionsProvider;->getCastOptions(Landroid/content/Context;)Lcom/google/android/gms/cast/framework/CastOptions;
 
     move-result-object v4
 
@@ -1738,7 +1738,7 @@
     new-instance v2, Lcom/google/android/gms/cast/framework/CastContext;
 
     .line 9
-    invoke-virtual {p0, v3}, Lcom/meth/music/playback/cast/CastOptionsProvider;->getAdditionalSessionProviders(Landroid/content/Context;)Ljava/util/List;
+    invoke-virtual {p0, v3}, Lcom/openmusic/app/playback/cast/CastOptionsProvider;->getAdditionalSessionProviders(Landroid/content/Context;)Ljava/util/List;
 
     move-result-object v5
 
@@ -1809,12 +1809,12 @@
     move-result-object v2
 
     .line 15
-    invoke-static {v2}, Lcom/google/android/gms/cast/framework/CastContext;->zzg(Landroid/content/Context;)Lcom/meth/music/playback/cast/CastOptionsProvider;
+    invoke-static {v2}, Lcom/google/android/gms/cast/framework/CastContext;->zzg(Landroid/content/Context;)Lcom/openmusic/app/playback/cast/CastOptionsProvider;
 
     move-result-object v4
 
     .line 16
-    invoke-virtual {v4, v2}, Lcom/meth/music/playback/cast/CastOptionsProvider;->getCastOptions(Landroid/content/Context;)Lcom/google/android/gms/cast/framework/CastOptions;
+    invoke-virtual {v4, v2}, Lcom/openmusic/app/playback/cast/CastOptionsProvider;->getCastOptions(Landroid/content/Context;)Lcom/google/android/gms/cast/framework/CastOptions;
 
     move-result-object v3
 
@@ -1835,7 +1835,7 @@
 
     new-instance v1, Lcom/google/android/gms/cast/framework/zzi;
 
-    invoke-direct/range {v1 .. v6}, Lcom/google/android/gms/cast/framework/zzi;-><init>(Landroid/content/Context;Lcom/google/android/gms/cast/framework/CastOptions;Lcom/meth/music/playback/cast/CastOptionsProvider;Lcom/google/android/gms/internal/cast/zzbx;Lcom/google/android/gms/cast/internal/zzn;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/android/gms/cast/framework/zzi;-><init>(Landroid/content/Context;Lcom/google/android/gms/cast/framework/CastOptions;Lcom/openmusic/app/playback/cast/CastOptionsProvider;Lcom/google/android/gms/internal/cast/zzbx;Lcom/google/android/gms/cast/internal/zzn;)V
 
     .line 20
     const-string p0, "Executor must not be null"
@@ -1873,7 +1873,7 @@
     return-object p1
 .end method
 
-.method public static zzg(Landroid/content/Context;)Lcom/meth/music/playback/cast/CastOptionsProvider;
+.method public static zzg(Landroid/content/Context;)Lcom/openmusic/app/playback/cast/CastOptionsProvider;
     .locals 3
 
     .line 1
@@ -1989,7 +1989,7 @@
     move-result-object p0
 
     .line 47
-    const-class v0, Lcom/meth/music/playback/cast/CastOptionsProvider;
+    const-class v0, Lcom/openmusic/app/playback/cast/CastOptionsProvider;
 
     .line 48
     .line 49
@@ -2020,7 +2020,7 @@
     move-result-object p0
 
     .line 62
-    check-cast p0, Lcom/meth/music/playback/cast/CastOptionsProvider;
+    check-cast p0, Lcom/openmusic/app/playback/cast/CastOptionsProvider;
 
     .line 63
     .line 64

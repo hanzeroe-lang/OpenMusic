@@ -16,7 +16,7 @@
 
 .field public volatile _workSpecDao:Landroidx/work/impl/model/WorkSpecDao_Impl;
 
-.field public volatile _workTagDao:Lcom/meth/music/ui/replay/Fonts;
+.field public volatile _workTagDao:Lcom/openmusic/app/ui/replay/Fonts;
 
 
 # direct methods
@@ -521,7 +521,7 @@
     .line 16
     .line 17
     .line 18
-    const-class v2, Lcom/meth/music/ui/replay/Fonts;
+    const-class v2, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 19
     .line 20
@@ -958,11 +958,11 @@
     throw v0
 .end method
 
-.method public final workTagDao()Lcom/meth/music/ui/replay/Fonts;
+.method public final workTagDao()Lcom/openmusic/app/ui/replay/Fonts;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->_workTagDao:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->_workTagDao:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 2
     .line 3
@@ -970,7 +970,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->_workTagDao:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->_workTagDao:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 6
     .line 7
@@ -982,7 +982,7 @@
 
     .line 9
     :try_start_0
-    iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->_workTagDao:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->_workTagDao:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 10
     .line 11
@@ -990,16 +990,16 @@
 
     .line 12
     .line 13
-    new-instance v0, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 14
     .line 15
-    invoke-direct {v0, p0}, Lcom/meth/music/ui/replay/Fonts;-><init>(Landroidx/work/impl/WorkDatabase_Impl;)V
+    invoke-direct {v0, p0}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(Landroidx/work/impl/WorkDatabase_Impl;)V
 
     .line 16
     .line 17
     .line 18
-    iput-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->_workTagDao:Lcom/meth/music/ui/replay/Fonts;
+    iput-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->_workTagDao:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 19
     .line 20
@@ -1015,7 +1015,7 @@
     .line 23
     :cond_1
     :goto_0
-    iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->_workTagDao:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->_workTagDao:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 24
     .line 25

@@ -10,11 +10,11 @@
 
 .field public cachedSizes:Lcom/google/common/collect/Maps$10;
 
-.field public final calculation:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;
+.field public final calculation:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;)V
+.method public constructor <init>(Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;)V
     .locals 2
 
     .line 1
@@ -23,7 +23,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/compose/foundation/lazy/grid/GridSlotCache;->calculation:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;
+    iput-object p1, p0, Landroidx/compose/foundation/lazy/grid/GridSlotCache;->calculation:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;
 
     .line 5
     .line 6

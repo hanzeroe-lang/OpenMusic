@@ -9,13 +9,13 @@
 # instance fields
 .field public final dragScope:Landroidx/compose/material3/SliderState$dragScope$1;
 
-.field public final onDelta:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda57;
+.field public final onDelta:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda57;
 
 .field public final scrollMutex:Landroidx/compose/foundation/MutatorMutex;
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda57;)V
+.method public constructor <init>(Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda57;)V
     .locals 1
 
     .line 1
@@ -24,7 +24,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/compose/foundation/gestures/DefaultDraggableState;->onDelta:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda57;
+    iput-object p1, p0, Landroidx/compose/foundation/gestures/DefaultDraggableState;->onDelta:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda57;
 
     .line 5
     .line 6

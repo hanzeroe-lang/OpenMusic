@@ -1074,7 +1074,7 @@
 
     .line 525
     .line 526
-    check-cast v2, Lcom/meth/music/data/backup/DriveBackup$Settings;
+    check-cast v2, Lcom/openmusic/app/data/backup/DriveBackup$Settings;
 
     .line 527
     .line 528
@@ -1083,7 +1083,7 @@
     .line 529
     .line 530
     .line 531
-    iget-object v3, v2, Lcom/meth/music/data/backup/DriveBackup$Settings;->identity:Lcom/meth/music/data/backup/DeviceIdentity;
+    iget-object v3, v2, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->identity:Lcom/openmusic/app/data/backup/DeviceIdentity;
 
     .line 532
     .line 533
@@ -1104,7 +1104,7 @@
 
     .line 539
     .line 540
-    invoke-static/range {v3 .. v8}, Lcom/meth/music/data/backup/DeviceIdentity;->copy$default(Lcom/meth/music/data/backup/DeviceIdentity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Lcom/meth/music/data/backup/DeviceIdentity;
+    invoke-static/range {v3 .. v8}, Lcom/openmusic/app/data/backup/DeviceIdentity;->copy$default(Lcom/openmusic/app/data/backup/DeviceIdentity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Lcom/openmusic/app/data/backup/DeviceIdentity;
 
     .line 541
     .line 542
@@ -1135,7 +1135,7 @@
     const/4 v10, 0x0
 
     .line 553
-    invoke-static/range {v2 .. v13}, Lcom/meth/music/data/backup/DriveBackup$Settings;->copy$default(Lcom/meth/music/data/backup/DriveBackup$Settings;Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/data/backup/BackupFrequency;ZJLjava/lang/String;ZLcom/meth/music/data/backup/DeviceIdentity;Ljava/lang/String;I)Lcom/meth/music/data/backup/DriveBackup$Settings;
+    invoke-static/range {v2 .. v13}, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->copy$default(Lcom/openmusic/app/data/backup/DriveBackup$Settings;Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/data/backup/BackupFrequency;ZJLjava/lang/String;ZLcom/openmusic/app/data/backup/DeviceIdentity;Ljava/lang/String;I)Lcom/openmusic/app/data/backup/DriveBackup$Settings;
 
     .line 554
     .line 555
@@ -1151,7 +1151,7 @@
 
     .line 559
     .line 560
-    check-cast v2, Lcom/meth/music/data/backup/DriveBackup$Settings;
+    check-cast v2, Lcom/openmusic/app/data/backup/DriveBackup$Settings;
 
     .line 561
     .line 562
@@ -1193,7 +1193,7 @@
     const/4 v11, 0x0
 
     .line 578
-    invoke-static/range {v2 .. v13}, Lcom/meth/music/data/backup/DriveBackup$Settings;->copy$default(Lcom/meth/music/data/backup/DriveBackup$Settings;Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/data/backup/BackupFrequency;ZJLjava/lang/String;ZLcom/meth/music/data/backup/DeviceIdentity;Ljava/lang/String;I)Lcom/meth/music/data/backup/DriveBackup$Settings;
+    invoke-static/range {v2 .. v13}, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->copy$default(Lcom/openmusic/app/data/backup/DriveBackup$Settings;Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/data/backup/BackupFrequency;ZJLjava/lang/String;ZLcom/openmusic/app/data/backup/DeviceIdentity;Ljava/lang/String;I)Lcom/openmusic/app/data/backup/DriveBackup$Settings;
 
     .line 579
     .line 580
@@ -1295,7 +1295,7 @@
     .line 623
     .line 624
     .line 625
-    sget-object v2, Lcom/meth/music/data/AppleArtistPhotos;->INSTANCE:Lcom/meth/music/data/AppleArtistPhotos;
+    sget-object v2, Lcom/openmusic/app/data/AppleArtistPhotos;->INSTANCE:Lcom/openmusic/app/data/AppleArtistPhotos;
 
     .line 626
     .line 627
@@ -1303,7 +1303,7 @@
 
     .line 628
     .line 629
-    invoke-static {v1, v2}, Lcom/meth/music/data/AppleArtistPhotos;->string(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Lcom/openmusic/app/data/AppleArtistPhotos;->string(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
 
     .line 630
     .line 631
@@ -1320,11 +1320,11 @@
     .line 636
     .line 637
     :cond_2
-    sget-object v2, Lcom/meth/music/data/AppleCatalogue;->INSTANCE:Lcom/meth/music/data/AppleCatalogue;
+    sget-object v2, Lcom/openmusic/app/data/AppleCatalogue;->INSTANCE:Lcom/openmusic/app/data/AppleCatalogue;
 
     .line 638
     .line 639
-    invoke-static {v1}, Lcom/meth/music/data/AppleCatalogue;->matchKey(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/openmusic/app/data/AppleCatalogue;->matchKey(Ljava/lang/String;)Ljava/lang/String;
 
     .line 640
     .line 641

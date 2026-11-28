@@ -1573,11 +1573,11 @@
     .line 41
     iget-object p1, p0, Landroidx/media3/transformer/SequenceAssetLoader;->handler:Landroidx/media3/common/util/SystemHandlerWrapper;
 
-    new-instance v0, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    new-instance v0, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     const/16 v1, 0x9
 
-    invoke-direct {v0, p0, v1}, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroidx/media3/common/util/SystemHandlerWrapper;->post(Ljava/lang/Runnable;)Z
 

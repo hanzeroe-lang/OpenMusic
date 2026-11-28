@@ -87,7 +87,7 @@
 
     .line 10
     .line 11
-    sget-object v2, Lcom/meth/music/ui/screens/DiscordScreenKt;->lambda$1308646835:Landroidx/compose/runtime/internal/ComposableLambdaImpl;
+    sget-object v2, Lcom/openmusic/app/ui/screens/DiscordScreenKt;->lambda$1308646835:Landroidx/compose/runtime/internal/ComposableLambdaImpl;
 
     .line 12
     .line 13
@@ -1614,7 +1614,7 @@
 
     .line 20
     .line 21
-    sget-object v0, Lcom/meth/music/ui/screens/DiscordScreenKt;->lambda$1308646835:Landroidx/compose/runtime/internal/ComposableLambdaImpl;
+    sget-object v0, Lcom/openmusic/app/ui/screens/DiscordScreenKt;->lambda$1308646835:Landroidx/compose/runtime/internal/ComposableLambdaImpl;
 
     .line 22
     .line 23

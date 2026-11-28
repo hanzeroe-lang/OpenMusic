@@ -407,7 +407,7 @@
 
     .line 157
     .line 158
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda225;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda225;
 
     .line 159
     .line 160
@@ -429,7 +429,7 @@
     move v6, p6
 
     .line 166
-    invoke-direct/range {v0 .. v6}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda225;-><init>(Landroidx/compose/animation/core/Transition;Landroidx/compose/animation/core/Transition$TransitionAnimationState;Ljava/lang/Object;Ljava/lang/Object;Landroidx/compose/animation/core/FiniteAnimationSpec;I)V
+    invoke-direct/range {v0 .. v6}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda225;-><init>(Landroidx/compose/animation/core/Transition;Landroidx/compose/animation/core/Transition$TransitionAnimationState;Ljava/lang/Object;Ljava/lang/Object;Landroidx/compose/animation/core/FiniteAnimationSpec;I)V
 
     .line 167
     .line 168

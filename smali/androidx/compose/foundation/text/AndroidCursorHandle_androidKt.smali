@@ -359,7 +359,7 @@
 
     .line 144
     .line 145
-    new-instance v3, Lcom/meth/music/ui/components/TopFadeBlurKt$$ExternalSyntheticLambda3;
+    new-instance v3, Lcom/openmusic/app/ui/components/TopFadeBlurKt$$ExternalSyntheticLambda3;
 
     .line 146
     .line 147
@@ -375,7 +375,7 @@
     move v8, p5
 
     .line 151
-    invoke-direct/range {v3 .. v9}, Lcom/meth/music/ui/components/TopFadeBlurKt$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;Ljava/lang/Object;JII)V
+    invoke-direct/range {v3 .. v9}, Lcom/openmusic/app/ui/components/TopFadeBlurKt$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;Ljava/lang/Object;JII)V
 
     .line 152
     .line 153
@@ -514,14 +514,14 @@
     move-result-object v0
 
     .line 54
-    new-instance v1, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda9;
+    new-instance v1, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda9;
 
     .line 55
     .line 56
     const/4 v2, 0x2
 
     .line 57
-    invoke-direct {v1, v2}, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda9;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda9;-><init>(I)V
 
     .line 58
     .line 59
@@ -561,14 +561,14 @@
 
     .line 76
     .line 77
-    new-instance v0, Lcom/meth/music/ui/components/CommonKt$$ExternalSyntheticLambda13;
+    new-instance v0, Lcom/openmusic/app/ui/components/CommonKt$$ExternalSyntheticLambda13;
 
     .line 78
     .line 79
     const/4 v1, 0x2
 
     .line 80
-    invoke-direct {v0, p3, p0, p1, v1}, Lcom/meth/music/ui/components/CommonKt$$ExternalSyntheticLambda13;-><init>(Landroidx/compose/ui/Modifier;III)V
+    invoke-direct {v0, p3, p0, p1, v1}, Lcom/openmusic/app/ui/components/CommonKt$$ExternalSyntheticLambda13;-><init>(Landroidx/compose/ui/Modifier;III)V
 
     .line 81
     .line 82

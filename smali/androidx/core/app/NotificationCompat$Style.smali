@@ -105,7 +105,7 @@
 
 
 # virtual methods
-.method public abstract apply(Lcom/meth/music/ui/replay/Fonts;)V
+.method public abstract apply(Lcom/openmusic/app/ui/replay/Fonts;)V
 .end method
 
 .method public abstract getAndMeasure--hBUhpc(IIIJ)Landroidx/compose/foundation/lazy/layout/LazyLayoutMeasuredItem;

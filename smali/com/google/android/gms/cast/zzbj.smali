@@ -134,7 +134,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {v0, v5}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/meth/music/wear/WearCommandService;
+    invoke-virtual {v0, v5}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/openmusic/app/wear/WearCommandService;
 
     .line 23
     .line 24

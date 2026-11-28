@@ -34,7 +34,7 @@
     const/4 p2, 0x2
 
     .line 10
-    invoke-static {p2}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->_isCompatible$1(I)Z
+    invoke-static {p2}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->_isCompatible$1(I)Z
 
     .line 11
     .line 12

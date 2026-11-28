@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lcom/meth/music/ui/player/TalkComment;Lkotlin/jvm/functions/Function1;II)V
+.method public synthetic constructor <init>(Lcom/openmusic/app/ui/player/TalkComment;Lkotlin/jvm/functions/Function1;II)V
     .locals 0
 
     .line 3
@@ -234,7 +234,7 @@
 
     .line 47
     .line 48
-    sget-object v2, Lcom/meth/music/ui/icons/SfIcons;->FrameRate$delegate:Lkotlin/Lazy;
+    sget-object v2, Lcom/openmusic/app/ui/icons/SfIcons;->FrameRate$delegate:Lkotlin/Lazy;
 
     .line 49
     .line 50
@@ -287,7 +287,7 @@
     const/4 v14, 0x0
 
     .line 69
-    invoke-static/range {v2 .. v16}, Lcom/meth/music/ui/screens/SettingsSheetKt;->SettingsRow(Landroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Ljava/lang/String;Ljava/lang/String;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V
+    invoke-static/range {v2 .. v16}, Lcom/openmusic/app/ui/screens/SettingsSheetKt;->SettingsRow(Landroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Ljava/lang/String;Ljava/lang/String;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V
 
     .line 70
     .line 71
@@ -443,7 +443,7 @@
     .line 147
     .line 148
     :cond_2
-    new-instance v3, Lcom/meth/music/data/innertube/Innertube$$ExternalSyntheticLambda3;
+    new-instance v3, Lcom/openmusic/app/data/innertube/Innertube$$ExternalSyntheticLambda3;
 
     .line 149
     .line 150
@@ -451,7 +451,7 @@
 
     .line 151
     .line 152
-    invoke-direct {v3, v1, v2}, Lcom/meth/music/data/innertube/Innertube$$ExternalSyntheticLambda3;-><init>(Ljava/util/List;I)V
+    invoke-direct {v3, v1, v2}, Lcom/openmusic/app/data/innertube/Innertube$$ExternalSyntheticLambda3;-><init>(Ljava/util/List;I)V
 
     .line 153
     .line 154
@@ -469,11 +469,11 @@
 
     .line 160
     .line 161
-    sget v15, Lcom/meth/music/ui/screens/SettingsSheetKt;->TEXT_INSET:F
+    sget v15, Lcom/openmusic/app/ui/screens/SettingsSheetKt;->TEXT_INSET:F
 
     .line 162
     .line 163
-    sget v17, Lcom/meth/music/ui/screens/SettingsSheetKt;->ROW_INSET:F
+    sget v17, Lcom/openmusic/app/ui/screens/SettingsSheetKt;->ROW_INSET:F
 
     .line 164
     .line 165
@@ -525,7 +525,7 @@
     const/4 v11, 0x0
 
     .line 187
-    invoke-static/range {v6 .. v14}, Lcom/meth/music/ui/screens/SettingsSheetKt;->SegmentedControl(Ljava/util/List;ILkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLjava/util/Set;Landroidx/compose/runtime/Composer;II)V
+    invoke-static/range {v6 .. v14}, Lcom/openmusic/app/ui/screens/SettingsSheetKt;->SegmentedControl(Ljava/util/List;ILkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;ZLjava/util/Set;Landroidx/compose/runtime/Composer;II)V
 
     .line 188
     .line 189
@@ -552,7 +552,7 @@
 
     .line 198
     .line 199
-    check-cast v1, Lcom/meth/music/data/LocalGroup;
+    check-cast v1, Lcom/openmusic/app/data/LocalGroup;
 
     .line 200
     .line 201
@@ -601,7 +601,7 @@
     move-result v4
 
     .line 224
-    invoke-static {v1, v2, v3, v4}, Lcom/meth/music/ui/screens/LocalFolderKt;->ArtistAvatar(Lcom/meth/music/data/LocalGroup;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v2, v3, v4}, Lcom/openmusic/app/ui/screens/LocalFolderKt;->ArtistAvatar(Lcom/openmusic/app/data/LocalGroup;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
 
     .line 225
     .line 226
@@ -666,7 +666,7 @@
 
     .line 255
     .line 256
-    invoke-static {v1, v2, v3, v4, v5}, Lcom/meth/music/ui/screens/DiscordScreenKt;->Label(Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
+    invoke-static {v1, v2, v3, v4, v5}, Lcom/openmusic/app/ui/screens/DiscordScreenKt;->Label(Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;II)V
 
     .line 257
     .line 258
@@ -683,7 +683,7 @@
 
     .line 263
     .line 264
-    check-cast v1, Lcom/meth/music/ui/replay/year/YearSlide;
+    check-cast v1, Lcom/openmusic/app/ui/replay/year/YearSlide;
 
     .line 265
     .line 266
@@ -691,7 +691,7 @@
 
     .line 267
     .line 268
-    check-cast v2, Lcom/meth/music/ui/player/MeshPalette;
+    check-cast v2, Lcom/openmusic/app/ui/player/MeshPalette;
 
     .line 269
     .line 270
@@ -732,7 +732,7 @@
     move-result v4
 
     .line 289
-    invoke-static {v1, v2, v3, v4}, Lcom/meth/music/ui/replay/year/BestPart;->YearBackdrop(Lcom/meth/music/ui/replay/year/YearSlide;Lcom/meth/music/ui/player/MeshPalette;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v2, v3, v4}, Lcom/openmusic/app/ui/replay/year/BestPart;->YearBackdrop(Lcom/openmusic/app/ui/replay/year/YearSlide;Lcom/openmusic/app/ui/player/MeshPalette;Landroidx/compose/runtime/Composer;I)V
 
     .line 290
     .line 291
@@ -749,7 +749,7 @@
 
     .line 296
     .line 297
-    check-cast v1, Lcom/meth/music/data/stats/ReplaySummary;
+    check-cast v1, Lcom/openmusic/app/data/stats/ReplaySummary;
 
     .line 298
     .line 299
@@ -798,7 +798,7 @@
     move-result v4
 
     .line 322
-    invoke-static {v1, v2, v3, v4}, Lcom/meth/music/ui/replay/ReplayStoriesKt;->ArtworkCollage(Lcom/meth/music/data/stats/ReplaySummary;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v2, v3, v4}, Lcom/openmusic/app/ui/replay/ReplayStoriesKt;->ArtworkCollage(Lcom/openmusic/app/data/stats/ReplaySummary;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
 
     .line 323
     .line 324
@@ -815,7 +815,7 @@
 
     .line 329
     .line 330
-    check-cast v1, Lcom/meth/music/ui/player/TalkComment;
+    check-cast v1, Lcom/openmusic/app/ui/player/TalkComment;
 
     .line 331
     .line 332
@@ -864,7 +864,7 @@
 
     .line 354
     .line 355
-    invoke-static {v1, v2, v5, v3, v4}, Lcom/meth/music/ui/player/PlayerTalkKt;->CommentRow(Lcom/meth/music/ui/player/TalkComment;Lkotlin/jvm/functions/Function1;ILandroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v2, v5, v3, v4}, Lcom/openmusic/app/ui/player/PlayerTalkKt;->CommentRow(Lcom/openmusic/app/ui/player/TalkComment;Lkotlin/jvm/functions/Function1;ILandroidx/compose/runtime/Composer;I)V
 
     .line 356
     .line 357
@@ -881,7 +881,7 @@
 
     .line 362
     .line 363
-    check-cast v1, Lcom/meth/music/ui/player/TalkComment;
+    check-cast v1, Lcom/openmusic/app/ui/player/TalkComment;
 
     .line 364
     .line 365
@@ -930,7 +930,7 @@
     move-result v4
 
     .line 388
-    invoke-static {v1, v2, v3, v4}, Lcom/meth/music/ui/player/PlayerTalkKt;->Bubble(Lcom/meth/music/ui/player/TalkComment;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v2, v3, v4}, Lcom/openmusic/app/ui/player/PlayerTalkKt;->Bubble(Lcom/openmusic/app/ui/player/TalkComment;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V
 
     .line 389
     .line 390
@@ -996,7 +996,7 @@
     move-result v4
 
     .line 421
-    invoke-static {v1, v2, v3, v4}, Lcom/meth/music/ui/player/NowPlayingScreenKt;->WhileShown(Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/internal/ComposableLambdaImpl;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v2, v3, v4}, Lcom/openmusic/app/ui/player/NowPlayingScreenKt;->WhileShown(Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/internal/ComposableLambdaImpl;Landroidx/compose/runtime/Composer;I)V
 
     .line 422
     .line 423
@@ -1013,7 +1013,7 @@
 
     .line 428
     .line 429
-    check-cast v1, Lcom/meth/music/ui/player/DecodedAutoMixCover;
+    check-cast v1, Lcom/openmusic/app/ui/player/DecodedAutoMixCover;
 
     .line 430
     .line 431
@@ -1062,7 +1062,7 @@
     move-result v4
 
     .line 454
-    invoke-static {v1, v2, v3, v4}, Lcom/meth/music/ui/player/AutoMixCoverKt;->DecodedCover(Lcom/meth/music/ui/player/DecodedAutoMixCover;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v2, v3, v4}, Lcom/openmusic/app/ui/player/AutoMixCoverKt;->DecodedCover(Lcom/openmusic/app/ui/player/DecodedAutoMixCover;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
 
     .line 455
     .line 456
@@ -1079,7 +1079,7 @@
 
     .line 461
     .line 462
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 463
     .line 464
@@ -1128,7 +1128,7 @@
     move-result v4
 
     .line 487
-    invoke-static {v1, v2, v3, v4}, Lcom/meth/music/ui/components/QrCodeKt;->SongInfoDialog(Lcom/meth/music/data/model/Song;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v2, v3, v4}, Lcom/openmusic/app/ui/components/QrCodeKt;->SongInfoDialog(Lcom/openmusic/app/data/model/Song;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V
 
     .line 488
     .line 489
@@ -1194,7 +1194,7 @@
     move-result v4
 
     .line 520
-    invoke-static {v1, v2, v3, v4}, Lcom/meth/music/ui/components/SkeletonsKt;->ShimmerBox(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v2, v3, v4}, Lcom/openmusic/app/ui/components/SkeletonsKt;->ShimmerBox(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;Landroidx/compose/runtime/Composer;I)V
 
     .line 521
     .line 522
@@ -1211,7 +1211,7 @@
 
     .line 527
     .line 528
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 529
     .line 530
@@ -1260,7 +1260,7 @@
     move-result v4
 
     .line 553
-    invoke-static {v1, v2, v3, v4}, Lcom/meth/music/ui/components/MiniPlayerKt;->MiniPlayerArtwork(Lcom/meth/music/data/model/Song;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v2, v3, v4}, Lcom/openmusic/app/ui/components/MiniPlayerKt;->MiniPlayerArtwork(Lcom/openmusic/app/data/model/Song;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;I)V
 
     .line 554
     .line 555

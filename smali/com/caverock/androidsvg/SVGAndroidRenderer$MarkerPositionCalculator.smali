@@ -25,7 +25,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/caverock/androidsvg/SVGAndroidRenderer;Lcom/meth/music/ui/player/CardLayout;)V
+.method public constructor <init>(Lcom/caverock/androidsvg/SVGAndroidRenderer;Lcom/openmusic/app/ui/player/CardLayout;)V
     .locals 2
 
     .line 1
@@ -83,7 +83,7 @@
 
     .line 26
     :cond_0
-    invoke-virtual {p2, p0}, Lcom/meth/music/ui/player/CardLayout;->enumeratePath(Lcom/caverock/androidsvg/SVG$PathInterface;)V
+    invoke-virtual {p2, p0}, Lcom/openmusic/app/ui/player/CardLayout;->enumeratePath(Lcom/caverock/androidsvg/SVG$PathInterface;)V
 
     .line 27
     .line 28

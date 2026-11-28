@@ -55,14 +55,14 @@
 
     .line 2
     .line 3
-    new-instance v1, Lcom/meth/music/ui/replay/ReplayStoriesKt$Stage$1$1$2;
+    new-instance v1, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$Stage$1$1$2;
 
     .line 4
     .line 5
     const/4 v2, 0x0
 
     .line 6
-    invoke-direct {v1, p0, p1, v2}, Lcom/meth/music/ui/replay/ReplayStoriesKt$Stage$1$1$2;-><init>(Landroidx/compose/material3/internal/AnchoredDraggableState$draggableState$1;Landroidx/work/ListenableFutureKt$launchFuture$1$2;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v1, p0, p1, v2}, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$Stage$1$1$2;-><init>(Landroidx/compose/material3/internal/AnchoredDraggableState$draggableState$1;Landroidx/work/ListenableFutureKt$launchFuture$1$2;Lkotlin/coroutines/Continuation;)V
 
     .line 7
     .line 8
@@ -71,7 +71,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {p1, v0, v1, p2}, Landroidx/compose/material3/internal/AnchoredDraggableState;->anchoredDrag(Landroidx/compose/foundation/MutatePriority;Lcom/meth/music/ui/replay/ReplayStoriesKt$Stage$1$1$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, v1, p2}, Landroidx/compose/material3/internal/AnchoredDraggableState;->anchoredDrag(Landroidx/compose/foundation/MutatePriority;Lcom/openmusic/app/ui/replay/ReplayStoriesKt$Stage$1$1$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 12
     .line 13

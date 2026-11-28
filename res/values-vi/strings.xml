@@ -35,7 +35,7 @@
     <string name="activity_watching">Đang xem</string>
     <string name="add_account">Thêm tài khoản</string>
     <string name="add_addon">Thêm tiện ích mở rộng</string>
-    <string name="add_addon_detail">Trỏ METH tới máy chủ tiện ích bạn tự lưu trữ hoặc được chia sẻ liên kết</string>
+    <string name="add_addon_detail">Trỏ OpenMusic tới máy chủ tiện ích bạn tự lưu trữ hoặc được chia sẻ liên kết</string>
     <string name="add_module_source">Thêm nguồn module</string>
     <string name="add_to_library">Thêm vào thư viện</string>
     <string name="add_to_playlist">Thêm vào danh sách phát</string>
@@ -43,7 +43,7 @@
     <string name="addon_blocked_quality">Chất lượng âm thanh khi dùng %1$s đang đặt là %2$s. Bài hát từ %3$s chỉ phát ở Lossless — hãy đổi trong Cài đặt → Chất lượng âm thanh để phát bài này.</string>
     <string name="addon_blocked_title">Không thể phát bài hát này</string>
     <string name="addon_blocked_watch">Nhạc đang phát qua đồng hồ của bạn, vốn giới hạn âm thanh dưới Lossless. Bài hát từ %1$s sẽ phát lại khi điện thoại lấy lại quyền phát nhạc.</string>
-    <string name="addon_url_description">Dán URL của tiện ích mở rộng — đường dẫn gốc hoặc manifest.json. METH sẽ đọc các mục có thể tìm kiếm và phát, sau đó yêu cầu bản nhạc qua giao thức HTTP tiêu chuẩn.</string>
+    <string name="addon_url_description">Dán URL của tiện ích mở rộng — đường dẫn gốc hoặc manifest.json. OpenMusic sẽ đọc các mục có thể tìm kiếm và phát, sau đó yêu cầu bản nhạc qua giao thức HTTP tiêu chuẩn.</string>
     <string name="advanced_automix">Automix nâng cao</string>
     <string name="advanced_automix_subtitle">Trộn nhạc như DJ: giữ nhịp khớp nhau, chuyển bài đúng phách và cắt giữa những bài không hòa hợp. Không xử lý thêm.</string>
     <string name="after_this_song">Sau bài hát này</string>
@@ -62,7 +62,7 @@
     <string name="app_icon">Biểu tượng ứng dụng</string>
     <string name="app_icon_default">Mặc định</string>
     <string name="app_language">Ngôn ngữ ứng dụng</string>
-    <string name="app_language_description">Chọn ngôn ngữ sử dụng trong METH.</string>
+    <string name="app_language_description">Chọn ngôn ngữ sử dụng trong OpenMusic.</string>
     <string name="app_name">OpenMusic</string>
     <string name="appearance">Giao diện</string>
     <string name="artist">nghệ sĩ</string>
@@ -89,7 +89,7 @@
     <string name="auto_empty_recents_subtitle">Songs you play will appear here</string>
     <string name="auto_empty_recents_title">No recent songs</string>
     <string name="auto_liked">Liked songs</string>
-    <string name="auto_login_subtitle">Open METH on your phone to sign in</string>
+    <string name="auto_login_subtitle">Open OpenMusic on your phone to sign in</string>
     <string name="auto_login_title">Sign in to YouTube on your phone</string>
     <string name="auto_quick_picks">Quick picks</string>
     <string name="auto_recents">Recent</string>
@@ -129,15 +129,15 @@
     <string name="bit_perfect_confirm_title">Bật đầu ra bit-perfect?</string>
     <string name="bit_perfect_mode_dap_exclusive">DAC tích hợp (AAudio độc quyền)</string>
     <string name="bit_perfect_mode_dap_exclusive_subtitle">Dành cho máy nghe nhạc có DAC riêng. Mở đầu ra tai nghe hoặc line độc quyền ở tần số của từng bản nhạc. Không phải thiết bị nào cũng cho phép chế độ độc quyền.</string>
-    <string name="bit_perfect_mode_off_subtitle">Âm thanh đi qua bộ trộn của Android và các hiệu ứng của METH.</string>
+    <string name="bit_perfect_mode_off_subtitle">Âm thanh đi qua bộ trộn của Android và các hiệu ứng của OpenMusic.</string>
     <string name="bit_perfect_mode_usb_android">DAC USB</string>
     <string name="bit_perfect_mode_usb_android_subtitle">Android 14 mở DAC ở tần số và độ sâu bit của từng bản nhạc, không trộn và không lấy mẫu lại.</string>
     <string name="bit_perfect_mode_usb_direct">DAC USB (trình điều khiển trực tiếp)</string>
-    <string name="bit_perfect_mode_usb_direct_subtitle">METH tự điều khiển DAC trên mọi phiên bản Android và đặt âm lượng ngay trên DAC. Cần quyền USB. Có thể to hơn nhiều so với đầu ra thông thường.</string>
+    <string name="bit_perfect_mode_usb_direct_subtitle">OpenMusic tự điều khiển DAC trên mọi phiên bản Android và đặt âm lượng ngay trên DAC. Cần quyền USB. Có thể to hơn nhiều so với đầu ra thông thường.</string>
     <string name="bit_perfect_output">Đầu ra bit-perfect</string>
     <string name="bit_perfect_requires_android_14">Yêu cầu Android 14 trở lên</string>
     <string name="bit_perfect_requires_android_8_1">Yêu cầu Android 8.1 trở lên</string>
-    <string name="bit_perfect_sheet_warning">Gửi bản nhạc đến DAC mà không thay đổi. Bộ chỉnh âm, chuẩn hóa âm lượng, chuyển bài mượt, Automix, tốc độ phát và âm lượng của METH được bỏ qua.</string>
+    <string name="bit_perfect_sheet_warning">Gửi bản nhạc đến DAC mà không thay đổi. Bộ chỉnh âm, chuẩn hóa âm lượng, chuyển bài mượt, Automix, tốc độ phát và âm lượng của OpenMusic được bỏ qua.</string>
     <string name="bit_perfect_status_active">%1$s · %2$s kHz · %3$d-bit</string>
     <string name="bit_perfect_status_dac_limited">%1$s · %2$s kHz · %3$d-bit · mức tối đa của DAC, đã chuyển đổi từ định dạng của bản nhạc này</string>
     <string name="bit_perfect_status_inexact">%1$s · không chính xác: nguồn này không phải PCM lossless</string>
@@ -272,7 +272,7 @@
     <string name="couldnt_find">Không thể tìm thấy %1$s</string>
     <string name="couldnt_load_tracks">Không thể tải các bài hát này</string>
     <string name="couldnt_open_link">Không thể mở liên kết đó</string>
-    <string name="counted_on_device_with_bitchord">Được thống kê trên thiết bị này bằng METH</string>
+    <string name="counted_on_device_with_bitchord">Được thống kê trên thiết bị này bằng OpenMusic</string>
     <string name="create_playlist">Tạo danh sách phát</string>
     <string name="crossfade">Chuyển bài mượt (Crossfade)</string>
     <string name="crossfade_subtitle">Hòa quyện bài hát hiện tại vào bài tiếp theo</string>
@@ -286,7 +286,7 @@
     <string name="default_error_message">Giá trị nhập không hợp lệ</string>
     <string name="default_notification_channel_name">Đang phát</string>
     <string name="default_popup_window_title">Cửa sổ bật lên</string>
-    <string name="default_replay_holder">Người nghe METH</string>
+    <string name="default_replay_holder">Người nghe OpenMusic</string>
     <string name="default_youtube_profile">Hồ sơ mặc định của YouTube Music</string>
     <string name="delete">Xóa</string>
     <string name="delete_download">Xóa bản tải xuống</string>
@@ -308,7 +308,7 @@
     <string name="discord_presence_footer">Thẻ sẽ cập nhật khi bài hát, vị trí phát hoặc trạng thái phát thay đổi. Thẻ sẽ biến mất khi dừng phát.</string>
     <string name="discord_show_audio_quality">Hiển thị chất lượng âm thanh</string>
     <string name="discord_show_audio_quality_subtitle">Thông số Hi-Res, lossless và Dolby trên thẻ trạng thái</string>
-    <string name="discord_sign_in_footer">Đăng nhập sẽ mở trang đăng nhập của Discord. Không có thông tin nào được nhập vào METH.</string>
+    <string name="discord_sign_in_footer">Đăng nhập sẽ mở trang đăng nhập của Discord. Không có thông tin nào được nhập vào OpenMusic.</string>
     <string name="discord_token">Token Discord</string>
     <string name="discord_token_description">Dán mã token tài khoản Discord của bạn. Token được mã hóa an toàn trên thiết bị này và chỉ được gửi đến Discord.</string>
     <string name="discord_token_rejected">Discord đã từ chối token đó.</string>
@@ -412,7 +412,7 @@
     <string name="drive_this_phone_subtitle">Thiết bị mà điện thoại này sao lưu dưới tên</string>
     <string name="dropdown_menu">Trình đơn thả xuống</string>
     <string name="enable">Bật</string>
-    <string name="enable_high_performance_confirmation">Chỉ bật nếu mức sử dụng pin của METH được đặt thành Không hạn chế. Android vẫn có thể giới hạn tần số quét khi thiết bị nóng hoặc pin yếu.</string>
+    <string name="enable_high_performance_confirmation">Chỉ bật nếu mức sử dụng pin của OpenMusic được đặt thành Không hạn chế. Android vẫn có thể giới hạn tần số quét khi thiết bị nóng hoặc pin yếu.</string>
     <string name="enable_high_performance_title">Bật chế độ hiệu năng cao?</string>
     <string name="enabled">Đã bật</string>
     <string name="english">Tiếng Anh</string>
@@ -452,7 +452,7 @@
     <string name="equalizer_dynamic">Dynamic</string>
     <string name="equalizer_focused">Focused</string>
     <string name="equalizer_focused_footer">Drag left for a warmer sound and right for a brighter one; down scoops the middle, up brings it forward. Focused works on narrower stretches, so it changes less around what it moves.</string>
-    <string name="equalizer_footer">Shapes the sound inside METH, before it reaches the system.</string>
+    <string name="equalizer_footer">Shapes the sound inside OpenMusic, before it reaches the system.</string>
     <string name="equalizer_manual">Manual</string>
     <string name="equalizer_preset">Preset</string>
     <string name="equalizer_reset">Reset all bands</string>
@@ -530,7 +530,7 @@
     <string name="hide_volume_bar_subtitle">Bỏ thanh trượt âm lượng khỏi trình phát chính</string>
     <string name="high">Cao</string>
     <string name="high_performance_active">Đã yêu cầu %1$d Hz. Android có thể giảm tần số khi cần.</string>
-    <string name="high_performance_battery_warning">Trước tiên hãy đặt mức sử dụng pin của METH thành Không hạn chế. Tần số quét cao hơn sử dụng nhiều pin, CPU và GPU hơn, đồng thời có thể làm thiết bị ấm lên.</string>
+    <string name="high_performance_battery_warning">Trước tiên hãy đặt mức sử dụng pin của OpenMusic thành Không hạn chế. Tần số quét cao hơn sử dụng nhiều pin, CPU và GPU hơn, đồng thời có thể làm thiết bị ấm lên.</string>
     <string name="high_performance_before_enabling">Trước khi bật</string>
     <string name="high_performance_mode">Chế độ hiệu năng cao</string>
     <string name="high_performance_subtitle">Sử dụng đầy đủ hiệu ứng chuyển động và làm mờ, đồng thời yêu cầu tần số quét màn hình cao hơn</string>
@@ -651,7 +651,7 @@ Do you want to switch your party server and join party %2$s?"</string>
     <string name="listen_together_not_now">Để sau</string>
     <string name="listen_together_nothing_playing">Nothing playing yet</string>
     <string name="listen_together_now_playing">Now playing</string>
-    <string name="listen_together_official_server_dialog_message">"This party is hosted on the official METH server.
+    <string name="listen_together_official_server_dialog_message">"This party is hosted on the official OpenMusic server.
 
 Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="listen_together_official_server_dialog_title">Switch to official server?</string>
@@ -721,7 +721,7 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="lyrics_share_gradient">Chuyển màu</string>
     <string name="lyrics_share_image">Hình ảnh</string>
     <string name="lyrics_share_saving">Đang lưu…</string>
-    <string name="lyrics_share_show_logo">Hiện logo METH</string>
+    <string name="lyrics_share_show_logo">Hiện logo OpenMusic</string>
     <string name="lyrics_share_story">Chuyển thành story</string>
     <string name="lyrics_share_story_revert">Chuyển thành thẻ</string>
     <string name="lyrics_share_title">Chia sẻ lời bài hát</string>
@@ -845,7 +845,7 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="onboarding_next">Tiếp</string>
     <string name="onboarding_sign_in_google">Đăng nhập bằng Google</string>
     <string name="onboarding_skip_sign_in">Bỏ qua đăng nhập</string>
-    <string name="onboarding_title">Hàng triệu bài hát, phát trực tuyến trên METH</string>
+    <string name="onboarding_title">Hàng triệu bài hát, phát trực tuyến trên OpenMusic</string>
     <string name="one_hour">1 giờ</string>
     <string name="open">Mở</string>
     <string name="open_album">Mở album</string>
@@ -983,7 +983,7 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="replay_artist_focus">Một nghệ sĩ</string>
     <string name="replay_artist_start">Suốt cả tháng,</string>
     <string name="replay_artist_start_week">Suốt cả tuần,</string>
-    <string name="replay_empty_description">Hãy nghe thêm một chút và METH sẽ biến lịch sử nghe của bạn thành bản tóm tắt Replay.</string>
+    <string name="replay_empty_description">Hãy nghe thêm một chút và OpenMusic sẽ biến lịch sử nghe của bạn thành bản tóm tắt Replay.</string>
     <string name="replay_genre_end">đã định hình gu âm nhạc của bạn.</string>
     <string name="replay_genre_focus">Thể loại của bạn</string>
     <string name="replay_genre_start">Cùng nhau,</string>
@@ -1041,7 +1041,7 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="replay_year_night_owl_detail">Phần lớn thời gian nghe là sau 22 giờ.</string>
     <string name="replay_year_open">Mở Replay %1$s</string>
     <string name="replay_year_opener_detail">Cùng nhìn lại những gì bạn đã nghe.</string>
-    <string name="replay_year_opener_end">trên METH</string>
+    <string name="replay_year_opener_end">trên OpenMusic</string>
     <string name="replay_year_opener_start">Của bạn</string>
     <string name="replay_year_song_start">Và bài hát của năm…</string>
     <string name="replay_year_summary_artists">Nghệ sĩ hàng đầu</string>
@@ -1064,7 +1064,7 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="saved">Đã lưu</string>
     <string name="saved_bang">Đã lưu!</string>
     <string name="saved_on_this_device">Đã lưu trên thiết bị này</string>
-    <string name="saved_to_bitchord_folder">Đã lưu vào Music/Meth</string>
+    <string name="saved_to_bitchord_folder">Đã lưu vào Music/OpenMusic</string>
     <string name="saved_to_downloads">Đã lưu vào mục Tải xuống</string>
     <string name="saved_to_youtube_music">Đã lưu vào YouTube Music</string>
     <string name="saved_to_youtube_music_account">Đã lưu vào tài khoản YouTube Music của bạn</string>
@@ -1175,7 +1175,7 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="smart_version_alignment">Smart audio alignment</string>
     <string name="smart_version_alignment_subtitle">Analyze audio waveforms to match the exact corresponding playback moment</string>
     <string name="smb">SMB</string>
-    <string name="smb_description">Trỏ METH tới thư mục nhạc chia sẻ — NAS hoặc máy Windows hỗ trợ SMB.</string>
+    <string name="smb_description">Trỏ OpenMusic tới thư mục nhạc chia sẻ — NAS hoặc máy Windows hỗ trợ SMB.</string>
     <string name="smb_disconnect">Ngắt kết nối</string>
     <string name="smb_empty">Không tìm thấy tệp âm thanh nào trên thư mục chia sẻ SMB. Kiểm tra máy chủ trong mục Nguồn.</string>
     <string name="smb_folder_hint">Thư mục trong share, ví dụ media/music (không bắt buộc)</string>
@@ -1233,10 +1233,10 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="source_setup_required">Nhấn để hoàn tất thiết lập</string>
     <string name="source_skipped_by_quality">Không dùng trên %1$s · chất lượng được đặt thành %2$s</string>
     <string name="source_unreachable">Hiện không thể truy cập · %1$s</string>
-    <string name="source_unrecognised">METH không nhận dạng được liên kết đó</string>
+    <string name="source_unrecognised">OpenMusic không nhận dạng được liên kết đó</string>
     <string name="sources">Nguồn nhạc</string>
     <string name="sources_no_lossless">Không có nguồn nào được bật có thể cung cấp âm thanh Lossless. Hãy thêm tiện ích mở rộng để phát các tệp Lossless mà không cần chuyển mã.</string>
-    <string name="sources_order_footer">Nếu một nguồn không có bản nhạc hoặc không thể kết nối, METH sẽ thử nguồn tiếp theo. Các nguồn nằm trên YouTube có thể thay thế bản ghi âm của YouTube khi tìm được phiên bản tốt hơn.</string>
+    <string name="sources_order_footer">Nếu một nguồn không có bản nhạc hoặc không thể kết nối, OpenMusic sẽ thử nguồn tiếp theo. Các nguồn nằm trên YouTube có thể thay thế bản ghi âm của YouTube khi tìm được phiên bản tốt hơn.</string>
     <string name="sources_order_header">Các nguồn nhạc, được thử theo thứ tự này</string>
     <string name="sources_quality_capped">Kết nối này được đặt dưới chất lượng Cao, vì vậy luồng phát sẽ được chuyển mã để phù hợp giới hạn đó. Việc tải xuống không bị ảnh hưởng.</string>
     <string name="sources_subtitle">Nguồn cung cấp âm thanh và thứ tự ưu tiên</string>
@@ -1317,7 +1317,7 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="synced_lyrics_subtitle">Làm sáng các từ trên trình phát khi đang được hát</string>
     <string name="system">Hệ thống</string>
     <string name="system_equalizer">System equalizer</string>
-    <string name="system_equalizer_footer">"Runs after METH's, on the whole audio session. Using both applies both."</string>
+    <string name="system_equalizer_footer">"Runs after OpenMusic's, on the whole audio session. Using both applies both."</string>
     <string name="system_equalizer_subtitle">"Your device's own panel"</string>
     <string name="tab">Thẻ</string>
     <string name="tap_share_for_picture">Nhấn Chia sẻ để tạo hình ảnh</string>
@@ -1356,10 +1356,10 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="unpin">Bỏ ghim</string>
     <string name="unsubscribe">Hủy đăng ký</string>
     <string name="update_available">Có bản cập nhật mới: v%1$s</string>
-    <string name="update_available_body">METH %1$s đã sẵn sàng để tải xuống.</string>
-    <string name="update_downloading_body">Đang tải xuống METH %1$s…</string>
-    <string name="update_failed_body">Không thể tải xuống METH %1$s.</string>
-    <string name="update_ready_body">METH %1$s đã sẵn sàng để cài đặt.</string>
+    <string name="update_available_body">OpenMusic %1$s đã sẵn sàng để tải xuống.</string>
+    <string name="update_downloading_body">Đang tải xuống OpenMusic %1$s…</string>
+    <string name="update_failed_body">Không thể tải xuống OpenMusic %1$s.</string>
+    <string name="update_ready_body">OpenMusic %1$s đã sẵn sàng để cài đặt.</string>
     <string name="upgrade_length_slack">Dung sai độ dài bản nhạc</string>
     <string name="upgrade_length_slack_footer">Dung sai lớn hơn chấp nhận nhiều kết quả khớp hơn; dung sai nhỏ hơn sẽ chặt chẽ hơn. Mặc định là 5 giây.</string>
     <string name="upgrade_length_slack_subtitle">Chênh lệch thời lượng tối đa cho phép của luồng thay thế</string>
@@ -1370,7 +1370,7 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="upload_notification_title">Đang tải lên</string>
     <string name="upload_to_webdav">Tải lên WebDAV</string>
     <string name="usb_allow_fixed_volume">Cho phép DAC không có điều khiển âm lượng</string>
-    <string name="usb_allow_fixed_volume_confirm_message">METH không thể đặt âm lượng cho loại DAC này, nên nó phát ở mức tối đa và chỉ núm vặn của chính DAC, nếu có, mới điều chỉnh độ to. Âm thanh có thể to đến mức nguy hiểm với tai nghe nhạy.</string>
+    <string name="usb_allow_fixed_volume_confirm_message">OpenMusic không thể đặt âm lượng cho loại DAC này, nên nó phát ở mức tối đa và chỉ núm vặn của chính DAC, nếu có, mới điều chỉnh độ to. Âm thanh có thể to đến mức nguy hiểm với tai nghe nhạy.</string>
     <string name="usb_allow_fixed_volume_confirm_title">Phát ở mức tối đa?</string>
     <string name="usb_allow_fixed_volume_subtitle">Nếu không, DAC như vậy sẽ phát qua đầu ra thông thường</string>
     <string name="use_all_audio_folders">Dùng tất cả thư mục âm thanh</string>
@@ -1397,15 +1397,15 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="wear_os_install">Cài đặt</string>
     <string name="wear_os_install_title">Cài đặt trên đồng hồ của bạn</string>
     <string name="wear_os_installed">Đã cài đặt. Bạn có thể tắt lại Gỡ lỗi không dây.</string>
-    <string name="wear_os_installing">Đang cài METH lên đồng hồ của bạn…</string>
+    <string name="wear_os_installing">Đang cài OpenMusic lên đồng hồ của bạn…</string>
     <string name="wear_os_looking">Đang tìm đồng hồ…</string>
     <string name="wear_os_no_watch">Chưa kết nối đồng hồ nào</string>
     <string name="wear_os_no_watch_subtitle">Trước tiên hãy ghép nối đồng hồ Wear OS với điện thoại này trong ứng dụng đồng hành của đồng hồ.</string>
-    <string name="wear_os_not_installed">METH chưa có trên đồng hồ này</string>
+    <string name="wear_os_not_installed">OpenMusic chưa có trên đồng hồ này</string>
     <string name="wear_os_page_title">Wear OS</string>
     <string name="wear_os_pairing">Đang ghép nối…</string>
     <string name="wear_os_searching">Đang tìm đồng hồ của bạn trên Wi-Fi…</string>
-    <string name="wear_os_section">METH cho Wear OS</string>
+    <string name="wear_os_section">OpenMusic cho Wear OS</string>
     <string name="wear_os_send_failed">Không thể gửi bản cập nhật (%1$s)</string>
     <string name="wear_os_sending">Đang gửi đến đồng hồ của bạn…</string>
     <string name="wear_os_sent">Đã gửi — hãy hoàn tất trên đồng hồ nếu được yêu cầu</string>
@@ -1426,7 +1426,7 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="webdav_apply_to_all">Áp dụng cho tất cả</string>
     <string name="webdav_conflict_message">Ghi đè, hay giữ cả hai bản?</string>
     <string name="webdav_conflict_title">“%1$s” đã có trên máy chủ</string>
-    <string name="webdav_description">Trỏ METH tới thư mục nhạc WebDAV — thư mục Music trên Nextcloud của bạn hoặc bất kỳ máy chủ nào hỗ trợ WebDAV.</string>
+    <string name="webdav_description">Trỏ OpenMusic tới thư mục nhạc WebDAV — thư mục Music trên Nextcloud của bạn hoặc bất kỳ máy chủ nào hỗ trợ WebDAV.</string>
     <string name="webdav_disconnect">Ngắt kết nối</string>
     <string name="webdav_empty">Không tìm thấy tệp âm thanh nào trên máy chủ WebDAV. Kiểm tra URL trong Cài đặt.</string>
     <string name="webdav_keep_both">Giữ cả hai</string>
@@ -1464,7 +1464,7 @@ Do you want to switch back to the official server and join party %1$s?"</string>
     <string name="your_listening_experience">Trải nghiệm nghe nhạc của bạn</string>
     <string name="your_lyrics_card">Thẻ lời bài hát của bạn</string>
     <string name="your_playlists">Danh sách phát của bạn</string>
-    <string name="your_replay">METH Replay của bạn</string>
+    <string name="your_replay">OpenMusic Replay của bạn</string>
     <string name="youtube_music_account">Tài khoản YouTube Music</string>
     <string name="youtube_premium_audio">Âm thanh YouTube Premium</string>
     <string name="youtube_premium_audio_subtitle">Tôi có Premium: phát Opus chất lượng cao hơn ~256 kbps thay vì 160 kbps tiêu chuẩn</string>

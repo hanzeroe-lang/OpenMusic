@@ -265,7 +265,7 @@
     move-result-object v2
 
     .line 84
-    new-instance v4, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v4, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 85
     .line 86
@@ -273,7 +273,7 @@
 
     .line 87
     .line 88
-    invoke-direct {v4, v5, v1, v3, p3}, Lcom/meth/music/ui/replay/Fonts;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v4, v5, v1, v3, p3}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 89
     .line 90
@@ -309,7 +309,7 @@
     move-result-object p3
 
     .line 106
-    new-instance v1, Lcom/meth/music/ui/player/Camelot;
+    new-instance v1, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 107
     .line 108
@@ -317,7 +317,7 @@
 
     .line 109
     .line 110
-    invoke-direct {v1, v0, p1, p2, v2}, Lcom/meth/music/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
+    invoke-direct {v1, v0, p1, p2, v2}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
 
     .line 111
     .line 112

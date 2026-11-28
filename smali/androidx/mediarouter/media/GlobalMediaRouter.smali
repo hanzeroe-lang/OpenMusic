@@ -28,7 +28,7 @@
 
 .field public final mLowRam:Z
 
-.field public mMediaSession:Lcom/meth/music/ui/replay/Fonts;
+.field public mMediaSession:Lcom/openmusic/app/ui/replay/Fonts;
 
 .field public mMr2Provider:Landroidx/mediarouter/media/MediaRoute2Provider;
 
@@ -488,7 +488,7 @@
 
     .line 201
     .line 202
-    new-instance v4, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    new-instance v4, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 203
     .line 204
@@ -496,12 +496,12 @@
 
     .line 205
     .line 206
-    invoke-direct {v4, p0, v5}, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, p0, v5}, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 207
     .line 208
     .line 209
-    invoke-direct {v3, v4}, Landroidx/media3/exoplayer/StandaloneMediaClock;-><init>(Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;)V
+    invoke-direct {v3, v4}, Landroidx/media3/exoplayer/StandaloneMediaClock;-><init>(Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;)V
 
     .line 210
     .line 211
@@ -2954,7 +2954,7 @@
 
     .line 30
     .line 31
-    check-cast v2, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    check-cast v2, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 32
     .line 33
@@ -3495,7 +3495,7 @@
 
     .line 281
     .line 282
-    check-cast v5, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    check-cast v5, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 283
     .line 284
@@ -4034,7 +4034,7 @@
 
     .line 80
     .line 81
-    iget-object v4, p0, Landroidx/mediarouter/media/GlobalMediaRouter;->mMediaSession:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v4, p0, Landroidx/mediarouter/media/GlobalMediaRouter;->mMediaSession:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 82
     .line 83
@@ -4111,7 +4111,7 @@
 
     .line 113
     .line 114
-    iget-object v0, v4, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object v0, v4, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 115
     .line 116
@@ -4123,7 +4123,7 @@
 
     .line 119
     .line 120
-    iget-object v1, v4, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iget-object v1, v4, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 121
     .line 122
@@ -4168,12 +4168,12 @@
 
     .line 141
     .line 142
-    invoke-direct/range {v3 .. v8}, Landroidx/palette/graphics/Palette$Builder;-><init>(Lcom/meth/music/ui/replay/Fonts;IIILjava/lang/String;)V
+    invoke-direct/range {v3 .. v8}, Landroidx/palette/graphics/Palette$Builder;-><init>(Lcom/openmusic/app/ui/replay/Fonts;IIILjava/lang/String;)V
 
     .line 143
     .line 144
     .line 145
-    iput-object v3, v4, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iput-object v3, v4, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 146
     .line 147
@@ -4207,7 +4207,7 @@
     .line 161
     :cond_6
     :goto_4
-    invoke-virtual {v4}, Lcom/meth/music/ui/replay/Fonts;->clearVolumeHandling()V
+    invoke-virtual {v4}, Lcom/openmusic/app/ui/replay/Fonts;->clearVolumeHandling()V
 
     .line 162
     .line 163
@@ -4245,7 +4245,7 @@
 
     .line 178
     :cond_9
-    iget-object v0, p0, Landroidx/mediarouter/media/GlobalMediaRouter;->mMediaSession:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/mediarouter/media/GlobalMediaRouter;->mMediaSession:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 179
     .line 180
@@ -4253,7 +4253,7 @@
 
     .line 181
     .line 182
-    invoke-virtual {v0}, Lcom/meth/music/ui/replay/Fonts;->clearVolumeHandling()V
+    invoke-virtual {v0}, Lcom/openmusic/app/ui/replay/Fonts;->clearVolumeHandling()V
 
     .line 183
     .line 184

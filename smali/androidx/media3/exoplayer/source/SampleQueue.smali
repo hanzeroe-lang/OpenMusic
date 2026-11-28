@@ -23,7 +23,7 @@
 
 .field public final drmSessionManager:Landroidx/media3/exoplayer/drm/DrmSessionManager;
 
-.field public final extrasHolder:Lcom/meth/music/playback/LastPlayed$Snapshot;
+.field public final extrasHolder:Lcom/openmusic/app/playback/LastPlayed$Snapshot;
 
 .field public flags:[I
 
@@ -111,7 +111,7 @@
 
     .line 14
     .line 15
-    new-instance p1, Lcom/meth/music/playback/LastPlayed$Snapshot;
+    new-instance p1, Lcom/openmusic/app/playback/LastPlayed$Snapshot;
 
     .line 16
     .line 17
@@ -120,7 +120,7 @@
     .line 18
     .line 19
     .line 20
-    iput-object p1, p0, Landroidx/media3/exoplayer/source/SampleQueue;->extrasHolder:Lcom/meth/music/playback/LastPlayed$Snapshot;
+    iput-object p1, p0, Landroidx/media3/exoplayer/source/SampleQueue;->extrasHolder:Lcom/openmusic/app/playback/LastPlayed$Snapshot;
 
     .line 21
     .line 22
@@ -3397,7 +3397,7 @@
 
     .line 16
     :goto_0
-    iget-object v6, v1, Landroidx/media3/exoplayer/source/SampleQueue;->extrasHolder:Lcom/meth/music/playback/LastPlayed$Snapshot;
+    iget-object v6, v1, Landroidx/media3/exoplayer/source/SampleQueue;->extrasHolder:Lcom/openmusic/app/playback/LastPlayed$Snapshot;
 
     .line 17
     .line 18
@@ -3689,7 +3689,7 @@
 
     .line 142
     .line 143
-    iput v3, v6, Lcom/meth/music/playback/LastPlayed$Snapshot;->index:I
+    iput v3, v6, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->index:I
 
     .line 144
     .line 145
@@ -3701,7 +3701,7 @@
 
     .line 148
     .line 149
-    iput-wide v7, v6, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iput-wide v7, v6, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 150
     .line 151
@@ -3713,7 +3713,7 @@
 
     .line 154
     .line 155
-    iput-object v0, v6, Lcom/meth/music/playback/LastPlayed$Snapshot;->songs:Ljava/lang/Object;
+    iput-object v0, v6, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->songs:Ljava/lang/Object;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -3877,7 +3877,7 @@
 
     .line 219
     .line 220
-    iget-object v3, v1, Landroidx/media3/exoplayer/source/SampleQueue;->extrasHolder:Lcom/meth/music/playback/LastPlayed$Snapshot;
+    iget-object v3, v1, Landroidx/media3/exoplayer/source/SampleQueue;->extrasHolder:Lcom/openmusic/app/playback/LastPlayed$Snapshot;
 
     .line 221
     .line 222
@@ -3897,7 +3897,7 @@
 
     .line 229
     .line 230
-    invoke-static {v6, v2, v3, v0}, Landroidx/media3/exoplayer/source/SampleDataQueue;->readSampleData(Lcoil3/memory/RealStrongMemoryCache$cache$1;Landroidx/media3/decoder/DecoderInputBuffer;Lcom/meth/music/playback/LastPlayed$Snapshot;Landroidx/media3/common/util/ParsableByteArray;)Lcoil3/memory/RealStrongMemoryCache$cache$1;
+    invoke-static {v6, v2, v3, v0}, Landroidx/media3/exoplayer/source/SampleDataQueue;->readSampleData(Lcoil3/memory/RealStrongMemoryCache$cache$1;Landroidx/media3/decoder/DecoderInputBuffer;Lcom/openmusic/app/playback/LastPlayed$Snapshot;Landroidx/media3/common/util/ParsableByteArray;)Lcoil3/memory/RealStrongMemoryCache$cache$1;
 
     .line 231
     .line 232
@@ -3910,7 +3910,7 @@
 
     .line 235
     .line 236
-    iget-object v3, v1, Landroidx/media3/exoplayer/source/SampleQueue;->extrasHolder:Lcom/meth/music/playback/LastPlayed$Snapshot;
+    iget-object v3, v1, Landroidx/media3/exoplayer/source/SampleQueue;->extrasHolder:Lcom/openmusic/app/playback/LastPlayed$Snapshot;
 
     .line 237
     .line 238
@@ -3930,7 +3930,7 @@
 
     .line 245
     .line 246
-    invoke-static {v6, v2, v3, v7}, Landroidx/media3/exoplayer/source/SampleDataQueue;->readSampleData(Lcoil3/memory/RealStrongMemoryCache$cache$1;Landroidx/media3/decoder/DecoderInputBuffer;Lcom/meth/music/playback/LastPlayed$Snapshot;Landroidx/media3/common/util/ParsableByteArray;)Lcoil3/memory/RealStrongMemoryCache$cache$1;
+    invoke-static {v6, v2, v3, v7}, Landroidx/media3/exoplayer/source/SampleDataQueue;->readSampleData(Lcoil3/memory/RealStrongMemoryCache$cache$1;Landroidx/media3/decoder/DecoderInputBuffer;Lcom/openmusic/app/playback/LastPlayed$Snapshot;Landroidx/media3/common/util/ParsableByteArray;)Lcoil3/memory/RealStrongMemoryCache$cache$1;
 
     .line 247
     .line 248

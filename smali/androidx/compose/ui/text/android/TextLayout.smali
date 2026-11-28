@@ -6,7 +6,7 @@
 # instance fields
 .field public backingLayoutHelper:Lcoil3/ComponentRegistry$Builder;
 
-.field public backingWordIterator:Lcom/meth/music/ui/player/CardLayout;
+.field public backingWordIterator:Lcom/openmusic/app/ui/player/CardLayout;
 
 .field public final bottomPadding:I
 
@@ -2678,11 +2678,11 @@
     return p1
 .end method
 
-.method public final getWordIterator()Lcom/meth/music/ui/player/CardLayout;
+.method public final getWordIterator()Lcom/openmusic/app/ui/player/CardLayout;
     .locals 4
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/ui/text/android/TextLayout;->backingWordIterator:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v0, p0, Landroidx/compose/ui/text/android/TextLayout;->backingWordIterator:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 2
     .line 3
@@ -2694,7 +2694,7 @@
 
     .line 6
     :cond_0
-    new-instance v0, Lcom/meth/music/ui/player/CardLayout;
+    new-instance v0, Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 7
     .line 8
@@ -2738,12 +2738,12 @@
     move-result-object v3
 
     .line 28
-    invoke-direct {v0, v2, v1, v3}, Lcom/meth/music/ui/player/CardLayout;-><init>(Ljava/lang/CharSequence;ILjava/util/Locale;)V
+    invoke-direct {v0, v2, v1, v3}, Lcom/openmusic/app/ui/player/CardLayout;-><init>(Ljava/lang/CharSequence;ILjava/util/Locale;)V
 
     .line 29
     .line 30
     .line 31
-    iput-object v0, p0, Landroidx/compose/ui/text/android/TextLayout;->backingWordIterator:Lcom/meth/music/ui/player/CardLayout;
+    iput-object v0, p0, Landroidx/compose/ui/text/android/TextLayout;->backingWordIterator:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 32
     .line 33

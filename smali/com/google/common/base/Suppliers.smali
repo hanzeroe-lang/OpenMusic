@@ -8,11 +8,11 @@
 
 
 # direct methods
-.method public static final access$downloadBadge(Lcom/meth/music/data/sources/StreamFormat;)Ljava/lang/String;
+.method public static final access$downloadBadge(Lcom/openmusic/app/data/sources/StreamFormat;)Ljava/lang/String;
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lcom/meth/music/data/sources/StreamFormat;->isDolbyAtmos()Z
+    invoke-virtual {p0}, Lcom/openmusic/app/data/sources/StreamFormat;->isDolbyAtmos()Z
 
     .line 2
     .line 3
@@ -20,7 +20,7 @@
     move-result v0
 
     .line 5
-    iget-object p0, p0, Lcom/meth/music/data/sources/StreamFormat;->codec:Ljava/lang/String;
+    iget-object p0, p0, Lcom/openmusic/app/data/sources/StreamFormat;->codec:Ljava/lang/String;
 
     .line 6
     .line 7
@@ -2297,7 +2297,7 @@
 
     .line 16
     .line 17
-    invoke-static {v3}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([[B)[[B
+    invoke-static {v3}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([[B)[[B
 
     .line 18
     .line 19
@@ -2940,7 +2940,7 @@
     return-object v0
 .end method
 
-.method public static open(Landroid/hardware/usb/UsbManager;Landroid/hardware/usb/UsbDevice;IIIZZLjava/lang/Double;)Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectTransport;
+.method public static open(Landroid/hardware/usb/UsbManager;Landroid/hardware/usb/UsbDevice;IIIZZLjava/lang/Double;)Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectTransport;
     .locals 17
 
     .line 1
@@ -3046,7 +3046,7 @@
     .line 50
     .line 51
     :try_start_1
-    sget-object v10, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectNative;->INSTANCE:Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectNative;
+    sget-object v10, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectNative;->INSTANCE:Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectNative;
 
     .line 52
     .line 53
@@ -3058,7 +3058,7 @@
     move-result v11
 
     .line 57
-    invoke-static {v9}, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectNative;->encode(Ljava/util/List;)[I
+    invoke-static {v9}, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectNative;->encode(Ljava/util/List;)[I
 
     .line 58
     .line 59
@@ -3066,7 +3066,7 @@
     move-result-object v12
 
     .line 61
-    invoke-virtual {v10, v11, v12}, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectNative;->open(I[I)J
+    invoke-virtual {v10, v11, v12}, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectNative;->open(I[I)J
 
     .line 62
     .line 63
@@ -3078,7 +3078,7 @@
 
     .line 65
     :try_start_2
-    invoke-virtual {v10, v11, v12}, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectNative;->chosen(J)I
+    invoke-virtual {v10, v11, v12}, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectNative;->chosen(J)I
 
     .line 66
     .line 67
@@ -3094,7 +3094,7 @@
     move-result-object v9
 
     .line 73
-    check-cast v9, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Plan;
+    check-cast v9, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Plan;
 
     .line 74
     .line 75
@@ -3107,19 +3107,19 @@
     .line 78
     .line 79
     .line 80
-    iget-object v13, v9, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Plan;->alternate:Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;
+    iget-object v13, v9, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Plan;->alternate:Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;
 
     .line 81
     .line 82
-    iget v14, v13, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->control:I
+    iget v14, v13, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->control:I
 
     .line 83
     .line 84
-    iget v13, v13, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->terminal:I
+    iget v13, v13, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->terminal:I
 
     .line 85
     .line 86
-    invoke-static {v14, v13, v0, v8}, Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume;->feature(III[B)Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Feature;
+    invoke-static {v14, v13, v0, v8}, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume;->feature(III[B)Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Feature;
 
     .line 87
     .line 88
@@ -3138,7 +3138,7 @@
 
     .line 93
     .line 94
-    invoke-static {v10, v0}, Lcom/meth/music/download/Mp4Sidx;->open(Landroidx/media3/session/MediaSessionStub$$ExternalSyntheticLambda76;Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Feature;)Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Volume;
+    invoke-static {v10, v0}, Lcom/openmusic/app/download/Mp4Sidx;->open(Landroidx/media3/session/MediaSessionStub$$ExternalSyntheticLambda76;Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Feature;)Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Volume;
 
     .line 95
     .line 96
@@ -3201,7 +3201,7 @@
 
     .line 121
     :cond_0
-    check-cast v0, Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Volume;
+    check-cast v0, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Volume;
 
     .line 122
     .line 123
@@ -3243,7 +3243,7 @@
 
     .line 137
     :cond_2
-    new-instance v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;
+    new-instance v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;
 
     .line 138
     .line 139
@@ -3252,7 +3252,7 @@
     .line 140
     .line 141
     .line 142
-    invoke-direct {v0, v5, v4}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;-><init>(Ljava/lang/String;Ljava/lang/IllegalStateException;)V
+    invoke-direct {v0, v5, v4}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;-><init>(Ljava/lang/String;Ljava/lang/IllegalStateException;)V
 
     .line 143
     .line 144
@@ -3285,7 +3285,7 @@
     move-result-wide v13
 
     .line 156
-    iget-object v0, v8, Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Volume;->snapshot:Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Snapshot;
+    iget-object v0, v8, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Volume;->snapshot:Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Snapshot;
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
@@ -3296,7 +3296,7 @@
     .line 159
     .line 160
     :try_start_6
-    iget-wide v6, v0, Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Snapshot;->restoreLimitDb:D
+    iget-wide v6, v0, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Snapshot;->restoreLimitDb:D
 
     .line 161
     .line 162
@@ -3308,7 +3308,7 @@
     move-result-wide v6
 
     .line 166
-    invoke-virtual {v8, v10, v6, v7}, Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Volume;->set(Lcom/meth/music/playback/audio/bitperfect/usb/UsbControl;D)Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Snapshot;
+    invoke-virtual {v8, v10, v6, v7}, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Volume;->set(Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbControl;D)Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Snapshot;
 
     .line 167
     .line 168
@@ -3431,11 +3431,11 @@
     .line 216
     .line 217
     :cond_7
-    iget-object v6, v9, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Plan;->format:Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;
+    iget-object v6, v9, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Plan;->format:Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;
 
     .line 218
     .line 219
-    new-instance v7, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectTransport;
+    new-instance v7, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectTransport;
     :try_end_7
     .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_1
 
@@ -3470,7 +3470,7 @@
     .line 234
     .line 235
     :try_start_8
-    invoke-direct/range {p0 .. p7}, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectTransport;-><init>(Landroid/hardware/usb/UsbDeviceConnection;JILjava/lang/String;Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Volume;)V
+    invoke-direct/range {p0 .. p7}, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectTransport;-><init>(Landroid/hardware/usb/UsbDeviceConnection;JILjava/lang/String;Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Volume;)V
     :try_end_8
     .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_8} :catch_2
 
@@ -3537,7 +3537,7 @@
     .line 259
     .line 260
     :try_start_9
-    new-instance v5, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;
+    new-instance v5, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;
 
     .line 261
     .line 262
@@ -3566,7 +3566,7 @@
 
     .line 272
     .line 273
-    new-instance v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;
+    new-instance v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;
 
     .line 274
     .line 275
@@ -3574,7 +3574,7 @@
 
     .line 276
     .line 277
-    invoke-direct {v0, v5, v4}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;-><init>(Ljava/lang/String;Ljava/lang/IllegalStateException;)V
+    invoke-direct {v0, v5, v4}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;-><init>(Ljava/lang/String;Ljava/lang/IllegalStateException;)V
 
     .line 278
     .line 279
@@ -3587,7 +3587,7 @@
 
     .line 282
     .line 283
-    new-instance v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;
+    new-instance v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;
 
     .line 284
     .line 285
@@ -3595,7 +3595,7 @@
 
     .line 286
     .line 287
-    invoke-direct {v0, v5, v4}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;-><init>(Ljava/lang/String;Ljava/lang/IllegalStateException;)V
+    invoke-direct {v0, v5, v4}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;-><init>(Ljava/lang/String;Ljava/lang/IllegalStateException;)V
 
     .line 288
     .line 289
@@ -3614,11 +3614,11 @@
 
     .line 294
     .line 295
-    sget-object v0, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectNative;->INSTANCE:Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectNative;
+    sget-object v0, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectNative;->INSTANCE:Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectNative;
 
     .line 296
     .line 297
-    invoke-virtual {v0, v11, v12}, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectNative;->close(J)V
+    invoke-virtual {v0, v11, v12}, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectNative;->close(J)V
 
     .line 298
     .line 299
@@ -3670,7 +3670,7 @@
     .line 320
     .line 321
     :goto_9
-    instance-of v0, v5, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;
+    instance-of v0, v5, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;
 
     .line 322
     .line 323
@@ -3681,7 +3681,7 @@
     move-object v4, v5
 
     .line 326
-    check-cast v4, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;
+    check-cast v4, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;
 
     .line 327
     .line 328
@@ -3694,7 +3694,7 @@
 
     .line 331
     :cond_c
-    new-instance v4, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;
+    new-instance v4, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;
 
     .line 332
     .line 333
@@ -3713,7 +3713,7 @@
 
     .line 340
     :cond_d
-    new-instance v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;
+    new-instance v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;
 
     .line 341
     .line 342
@@ -3721,7 +3721,7 @@
 
     .line 343
     .line 344
-    invoke-direct {v0, v1, v4}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransportException;-><init>(Ljava/lang/String;Ljava/lang/IllegalStateException;)V
+    invoke-direct {v0, v1, v4}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransportException;-><init>(Ljava/lang/String;Ljava/lang/IllegalStateException;)V
 
     .line 345
     .line 346
@@ -3743,14 +3743,14 @@
     .line 5
     .line 6
     :try_start_0
-    invoke-static {p2}, Lorg/slf4j/MDC;->parse([B)Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Device;
+    invoke-static {p2}, Lorg/slf4j/MDC;->parse([B)Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Device;
 
     .line 7
     .line 8
     .line 9
     move-result-object p2
     :try_end_0
-    .catch Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$MalformedDescriptorException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$MalformedDescriptorException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 10
     const-string v0, "device"
@@ -3770,7 +3770,7 @@
 
     .line 18
     .line 19
-    invoke-static {p2, p0, p3, p4}, Lorg/slf4j/MDC;->formats(Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Device;III)Ljava/util/List;
+    invoke-static {p2, p0, p3, p4}, Lorg/slf4j/MDC;->formats(Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Device;III)Ljava/util/List;
 
     .line 20
     .line 21
@@ -3783,7 +3783,7 @@
     .line 24
     .line 25
     :cond_0
-    sget-object p1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectPcm;->STANDARD_RATES:Ljava/util/List;
+    sget-object p1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectPcm;->STANDARD_RATES:Ljava/util/List;
 
     .line 26
     .line 27
@@ -3803,7 +3803,7 @@
     move-result-object p1
 
     .line 35
-    invoke-static {p0, p1}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectPcm;->rankRates(ILjava/util/List;)Ljava/util/List;
+    invoke-static {p0, p1}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectPcm;->rankRates(ILjava/util/List;)Ljava/util/List;
 
     .line 36
     .line 37
@@ -3861,7 +3861,7 @@
     move-result v1
 
     .line 64
-    invoke-static {p2, v1, p3, v0}, Lorg/slf4j/MDC;->formats(Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Device;III)Ljava/util/List;
+    invoke-static {p2, v1, p3, v0}, Lorg/slf4j/MDC;->formats(Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Device;III)Ljava/util/List;
 
     .line 65
     .line 66
@@ -3931,11 +3931,11 @@
     move-result-object v5
 
     .line 99
-    check-cast v5, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;
+    check-cast v5, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;
 
     .line 100
     .line 101
-    iget v5, v5, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->bits:I
+    iget v5, v5, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->bits:I
 
     .line 102
     .line 103
@@ -4087,7 +4087,7 @@
     move-result-object p3
 
     .line 175
-    check-cast p3, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;
+    check-cast p3, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;
 
     .line 176
     .line 177
@@ -4099,7 +4099,7 @@
     move-result-object p2
 
     .line 181
-    check-cast p2, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;
+    check-cast p2, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;
 
     .line 182
     .line 183
@@ -4121,7 +4121,7 @@
     .line 191
     .line 192
     .line 193
-    iget-object p4, p3, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->endpoints:Ljava/util/List;
+    iget-object p4, p3, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->endpoints:Ljava/util/List;
 
     .line 194
     .line 195
@@ -4163,11 +4163,11 @@
     move-object v4, v1
 
     .line 212
-    check-cast v4, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;
+    check-cast v4, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;
 
     .line 213
     .line 214
-    iget v5, v4, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->address:I
+    iget v5, v4, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->address:I
 
     .line 215
     .line 216
@@ -4179,7 +4179,7 @@
 
     .line 219
     .line 220
-    iget v4, v4, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->attributes:I
+    iget v4, v4, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->attributes:I
 
     .line 221
     .line 222
@@ -4207,7 +4207,7 @@
 
     .line 232
     :goto_4
-    check-cast v1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;
+    check-cast v1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;
 
     .line 233
     .line 234
@@ -4220,7 +4220,7 @@
     .line 237
     .line 238
     :cond_7
-    iget p4, v1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->interval:I
+    iget p4, v1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->interval:I
 
     .line 239
     .line 240
@@ -4235,7 +4235,7 @@
 
     .line 244
     .line 245
-    iget p4, v1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->maxPacket:I
+    iget p4, v1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->maxPacket:I
 
     .line 246
     .line 247
@@ -4256,7 +4256,7 @@
     .line 254
     .line 255
     :cond_8
-    iget-object p4, p3, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->endpoints:Ljava/util/List;
+    iget-object p4, p3, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->endpoints:Ljava/util/List;
 
     .line 256
     .line 257
@@ -4292,11 +4292,11 @@
     move-object v5, v4
 
     .line 272
-    check-cast v5, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;
+    check-cast v5, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;
 
     .line 273
     .line 274
-    iget v6, v5, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->address:I
+    iget v6, v5, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->address:I
 
     .line 275
     .line 276
@@ -4308,7 +4308,7 @@
 
     .line 279
     .line 280
-    iget v5, v5, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->attributes:I
+    iget v5, v5, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->attributes:I
 
     .line 281
     .line 282
@@ -4320,7 +4320,7 @@
 
     .line 285
     .line 286
-    iget v7, v1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->syncAddress:I
+    iget v7, v1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->syncAddress:I
 
     .line 287
     .line 288
@@ -4345,11 +4345,11 @@
     .line 296
     :cond_b
     :goto_5
-    check-cast v4, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;
+    check-cast v4, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;
 
     .line 297
     .line 298
-    iget p4, v1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->attributes:I
+    iget p4, v1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->attributes:I
 
     .line 299
     .line 300
@@ -4379,7 +4379,7 @@
 
     .line 310
     .line 311
-    iget p4, v4, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->maxPacket:I
+    iget p4, v4, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->maxPacket:I
 
     .line 312
     .line 313
@@ -4396,7 +4396,7 @@
     .line 318
     .line 319
     :cond_d
-    iget-boolean p4, p3, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->uac2:Z
+    iget-boolean p4, p3, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->uac2:Z
 
     .line 320
     .line 321
@@ -4404,7 +4404,7 @@
 
     .line 322
     .line 323
-    iget-boolean p4, v1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->rateControl:Z
+    iget-boolean p4, v1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;->rateControl:Z
 
     .line 324
     .line 325
@@ -4412,11 +4412,11 @@
 
     .line 326
     .line 327
-    iget-object p4, p3, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->rates:Ljava/util/List;
+    iget-object p4, p3, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->rates:Ljava/util/List;
 
     .line 328
     .line 329
-    iget v2, p2, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;->sampleRate:I
+    iget v2, p2, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;->sampleRate:I
 
     .line 330
     .line 331
@@ -4428,7 +4428,7 @@
     move-result-object v2
 
     .line 335
-    iget v5, p2, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;->sampleRate:I
+    iget v5, p2, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;->sampleRate:I
 
     .line 336
     .line 337
@@ -4472,11 +4472,11 @@
 
     .line 356
     :cond_e
-    new-instance v3, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Plan;
+    new-instance v3, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Plan;
 
     .line 357
     .line 358
-    invoke-direct {v3, p3, p2, v1, v4}, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Plan;-><init>(Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;)V
+    invoke-direct {v3, p3, p2, v1, v4}, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Plan;-><init>(Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$OutputFormat;Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Endpoint;)V
 
     .line 359
     .line 360
@@ -5108,7 +5108,7 @@
 
     .line 286
     .line 287
-    invoke-static {v10}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v10}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 288
     .line 289
@@ -5155,7 +5155,7 @@
 
     .line 307
     .line 308
-    invoke-static {v5}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v5}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 309
     .line 310
@@ -5645,7 +5645,7 @@
 
     .line 33
     .line 34
-    new-instance v1, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;
+    new-instance v1, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;
 
     .line 35
     .line 36
@@ -5653,7 +5653,7 @@
 
     .line 37
     .line 38
-    invoke-direct {v1, v2}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;-><init>(I)V
 
     .line 39
     .line 40
@@ -5670,7 +5670,7 @@
 
     .line 46
     .line 47
-    new-instance v1, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;
+    new-instance v1, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;
 
     .line 48
     .line 49
@@ -5678,7 +5678,7 @@
 
     .line 50
     .line 51
-    invoke-direct {v1, v2}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;-><init>(I)V
 
     .line 52
     .line 53
@@ -5903,11 +5903,11 @@
     move-result-object v2
 
     .line 30
-    check-cast v2, Lcom/meth/music/data/lyrics/LyricLine;
+    check-cast v2, Lcom/openmusic/app/data/lyrics/LyricLine;
 
     .line 31
     .line 32
-    iget-wide v2, v2, Lcom/meth/music/data/lyrics/LyricLine;->timeMs:J
+    iget-wide v2, v2, Lcom/openmusic/app/data/lyrics/LyricLine;->timeMs:J
 
     .line 33
     .line 34
@@ -5923,7 +5923,7 @@
 
     .line 39
     .line 40
-    new-instance v6, Lcom/meth/music/data/lyrics/LyricLine;
+    new-instance v6, Lcom/openmusic/app/data/lyrics/LyricLine;
 
     .line 41
     .line 42
@@ -5951,7 +5951,7 @@
     const/4 v12, 0x0
 
     .line 52
-    invoke-direct/range {v6 .. v14}, Lcom/meth/music/data/lyrics/LyricLine;-><init>(JLjava/lang/String;Ljava/util/List;Ljava/lang/Long;Lcom/meth/music/data/lyrics/LyricLine;Lcom/meth/music/data/lyrics/LyricAlignment;I)V
+    invoke-direct/range {v6 .. v14}, Lcom/openmusic/app/data/lyrics/LyricLine;-><init>(JLjava/lang/String;Ljava/util/List;Ljava/lang/Long;Lcom/openmusic/app/data/lyrics/LyricLine;Lcom/openmusic/app/data/lyrics/LyricAlignment;I)V
 
     .line 53
     .line 54
@@ -6008,7 +6008,7 @@
     .line 79
     .line 80
     :cond_2
-    check-cast v6, Lcom/meth/music/data/lyrics/LyricLine;
+    check-cast v6, Lcom/openmusic/app/data/lyrics/LyricLine;
 
     .line 81
     .line 82
@@ -6025,7 +6025,7 @@
     move-result-object v3
 
     .line 89
-    check-cast v3, Lcom/meth/music/data/lyrics/LyricLine;
+    check-cast v3, Lcom/openmusic/app/data/lyrics/LyricLine;
 
     .line 90
     .line 91
@@ -6037,7 +6037,7 @@
 
     .line 94
     :cond_3
-    iget-object v8, v6, Lcom/meth/music/data/lyrics/LyricLine;->words:Ljava/util/List;
+    iget-object v8, v6, Lcom/openmusic/app/data/lyrics/LyricLine;->words:Ljava/util/List;
 
     .line 95
     .line 96
@@ -6053,7 +6053,7 @@
 
     .line 101
     .line 102
-    iget-object v8, v6, Lcom/meth/music/data/lyrics/LyricLine;->sungUntilMs:Ljava/lang/Long;
+    iget-object v8, v6, Lcom/openmusic/app/data/lyrics/LyricLine;->sungUntilMs:Ljava/lang/Long;
 
     .line 103
     .line 104
@@ -6062,11 +6062,11 @@
     .line 105
     .line 106
     :cond_4
-    iget-wide v8, v3, Lcom/meth/music/data/lyrics/LyricLine;->timeMs:J
+    iget-wide v8, v3, Lcom/openmusic/app/data/lyrics/LyricLine;->timeMs:J
 
     .line 107
     .line 108
-    invoke-virtual {v6}, Lcom/meth/music/data/lyrics/LyricLine;->getEndMs()J
+    invoke-virtual {v6}, Lcom/openmusic/app/data/lyrics/LyricLine;->getEndMs()J
 
     .line 109
     .line 110
@@ -6085,7 +6085,7 @@
 
     .line 116
     .line 117
-    invoke-virtual {v6}, Lcom/meth/music/data/lyrics/LyricLine;->getEndMs()J
+    invoke-virtual {v6}, Lcom/openmusic/app/data/lyrics/LyricLine;->getEndMs()J
 
     .line 118
     .line 119
@@ -6093,7 +6093,7 @@
     move-result-wide v8
 
     .line 121
-    iget-wide v10, v6, Lcom/meth/music/data/lyrics/LyricLine;->timeMs:J
+    iget-wide v10, v6, Lcom/openmusic/app/data/lyrics/LyricLine;->timeMs:J
 
     .line 122
     .line 123
@@ -6105,11 +6105,11 @@
 
     .line 126
     .line 127
-    new-instance v8, Lcom/meth/music/data/lyrics/LyricLine;
+    new-instance v8, Lcom/openmusic/app/data/lyrics/LyricLine;
 
     .line 128
     .line 129
-    invoke-virtual {v6}, Lcom/meth/music/data/lyrics/LyricLine;->getEndMs()J
+    invoke-virtual {v6}, Lcom/openmusic/app/data/lyrics/LyricLine;->getEndMs()J
 
     .line 130
     .line 131
@@ -6137,7 +6137,7 @@
     const/4 v14, 0x0
 
     .line 141
-    invoke-direct/range {v8 .. v16}, Lcom/meth/music/data/lyrics/LyricLine;-><init>(JLjava/lang/String;Ljava/util/List;Ljava/lang/Long;Lcom/meth/music/data/lyrics/LyricLine;Lcom/meth/music/data/lyrics/LyricAlignment;I)V
+    invoke-direct/range {v8 .. v16}, Lcom/openmusic/app/data/lyrics/LyricLine;-><init>(JLjava/lang/String;Ljava/util/List;Ljava/lang/Long;Lcom/openmusic/app/data/lyrics/LyricLine;Lcom/openmusic/app/data/lyrics/LyricAlignment;I)V
 
     .line 142
     .line 143

@@ -319,7 +319,7 @@
     goto :goto_0
 .end method
 
-.method public final scrollToItem(ILcom/meth/music/data/stats/ListeningStats$year$2;)Ljava/lang/Object;
+.method public final scrollToItem(ILcom/openmusic/app/data/stats/ListeningStats$year$2;)Ljava/lang/Object;
     .locals 3
 
     .line 1
@@ -336,14 +336,14 @@
     .line 6
     .line 7
     .line 8
-    new-instance v1, Lcom/meth/music/data/stats/Backup$writeTo$2;
+    new-instance v1, Lcom/openmusic/app/data/stats/Backup$writeTo$2;
 
     .line 9
     .line 10
     const/4 v2, 0x0
 
     .line 11
-    invoke-direct {v1, v0, p1, v2}, Lcom/meth/music/data/stats/Backup$writeTo$2;-><init>(Landroidx/compose/foundation/lazy/grid/LazyGridState;ILkotlin/coroutines/Continuation;)V
+    invoke-direct {v1, v0, p1, v2}, Lcom/openmusic/app/data/stats/Backup$writeTo$2;-><init>(Landroidx/compose/foundation/lazy/grid/LazyGridState;ILkotlin/coroutines/Continuation;)V
 
     .line 12
     .line 13

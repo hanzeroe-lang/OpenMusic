@@ -70,11 +70,11 @@
 
     .line 17
     .line 18
-    check-cast v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;
+    check-cast v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;
 
     .line 19
     .line 20
-    iget-object v1, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->shapeBlock:Lkotlin/jvm/functions/Function0;
+    iget-object v1, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->shapeBlock:Lkotlin/jvm/functions/Function0;
 
     .line 21
     .line 22
@@ -90,7 +90,7 @@
 
     .line 27
     .line 28
-    iget-object v2, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_shape:Landroidx/compose/ui/graphics/Shape;
+    iget-object v2, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_shape:Landroidx/compose/ui/graphics/Shape;
 
     .line 29
     .line 30
@@ -106,19 +106,19 @@
 
     .line 35
     .line 36
-    iput-object v1, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_shape:Landroidx/compose/ui/graphics/Shape;
+    iput-object v1, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_shape:Landroidx/compose/ui/graphics/Shape;
 
     .line 37
     .line 38
     const/4 v2, 0x0
 
     .line 39
-    iput-object v2, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_outline:Landroidx/compose/ui/graphics/ColorKt;
+    iput-object v2, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_outline:Landroidx/compose/ui/graphics/ColorKt;
 
     .line 40
     .line 41
     :cond_0
-    iget-object v2, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_outline:Landroidx/compose/ui/graphics/ColorKt;
+    iget-object v2, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_outline:Landroidx/compose/ui/graphics/ColorKt;
 
     .line 42
     .line 43
@@ -126,7 +126,7 @@
 
     .line 44
     .line 45
-    iget-wide v2, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_size:J
+    iget-wide v2, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_size:J
 
     .line 46
     .line 47
@@ -142,7 +142,7 @@
 
     .line 52
     .line 53
-    iget-object v2, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_layoutDirection:Landroidx/compose/ui/unit/LayoutDirection;
+    iget-object v2, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_layoutDirection:Landroidx/compose/ui/unit/LayoutDirection;
 
     .line 54
     .line 55
@@ -150,7 +150,7 @@
 
     .line 56
     .line 57
-    iget-object v2, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_density:Ljava/lang/Float;
+    iget-object v2, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_density:Ljava/lang/Float;
 
     .line 58
     .line 59
@@ -175,11 +175,11 @@
     .line 68
     .line 69
     :cond_1
-    iput-wide p1, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_size:J
+    iput-wide p1, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_size:J
 
     .line 70
     .line 71
-    iput-object p3, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_layoutDirection:Landroidx/compose/ui/unit/LayoutDirection;
+    iput-object p3, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_layoutDirection:Landroidx/compose/ui/unit/LayoutDirection;
 
     .line 72
     .line 73
@@ -199,7 +199,7 @@
     move-result-object v2
 
     .line 81
-    iput-object v2, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_density:Ljava/lang/Float;
+    iput-object v2, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_density:Ljava/lang/Float;
 
     .line 82
     .line 83
@@ -211,12 +211,12 @@
     move-result-object p1
 
     .line 87
-    iput-object p1, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_outline:Landroidx/compose/ui/graphics/ColorKt;
+    iput-object p1, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_outline:Landroidx/compose/ui/graphics/ColorKt;
 
     .line 88
     .line 89
     :cond_2
-    iget-object p1, v0, Lcom/meth/music/ui/components/backdrop/internal/ShapeProvider;->_outline:Landroidx/compose/ui/graphics/ColorKt;
+    iget-object p1, v0, Lcom/openmusic/app/ui/components/backdrop/internal/ShapeProvider;->_outline:Landroidx/compose/ui/graphics/ColorKt;
 
     .line 90
     .line 91

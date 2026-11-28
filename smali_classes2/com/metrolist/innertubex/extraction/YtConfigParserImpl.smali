@@ -3173,7 +3173,7 @@
     move-result-object p1
 
     .line 5
-    new-instance v0, Lcom/meth/music/ui/player/IncomingMask$$ExternalSyntheticLambda3;
+    new-instance v0, Lcom/openmusic/app/ui/player/IncomingMask$$ExternalSyntheticLambda3;
 
     .line 6
     .line 7
@@ -3181,7 +3181,7 @@
 
     .line 8
     .line 9
-    invoke-direct {v0, v1, p2, p3, p0}, Lcom/meth/music/ui/player/IncomingMask$$ExternalSyntheticLambda3;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p2, p3, p0}, Lcom/openmusic/app/ui/player/IncomingMask$$ExternalSyntheticLambda3;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 10
     .line 11
@@ -5485,7 +5485,7 @@
     move-result-object v0
 
     .line 55
-    new-instance v1, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;
+    new-instance v1, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;
 
     .line 56
     .line 57
@@ -5493,7 +5493,7 @@
 
     .line 58
     .line 59
-    invoke-direct {v1, p1, v2}, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, p1, v2}, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;-><init>(Ljava/lang/String;I)V
 
     .line 60
     .line 61
@@ -5605,7 +5605,7 @@
     move-result-object v0
 
     .line 32
-    new-instance v1, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;
+    new-instance v1, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;
 
     .line 33
     .line 34
@@ -5613,7 +5613,7 @@
 
     .line 35
     .line 36
-    invoke-direct {v1, p1, v2}, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, p1, v2}, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;-><init>(Ljava/lang/String;I)V
 
     .line 37
     .line 38

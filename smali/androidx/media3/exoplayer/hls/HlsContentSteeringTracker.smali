@@ -45,19 +45,19 @@
 
     .line 5
     .line 6
-    new-instance v1, Lcom/meth/music/playback/AudioCache$$ExternalSyntheticLambda1;
+    new-instance v1, Lcom/openmusic/app/playback/AudioCache$$ExternalSyntheticLambda1;
 
     .line 7
     .line 8
     const/4 v2, 0x1
 
     .line 9
-    invoke-direct {v1, p1, v2}, Lcom/meth/music/playback/AudioCache$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p1, v2}, Lcom/openmusic/app/playback/AudioCache$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 10
     .line 11
     .line 12
-    invoke-direct {v0, v1}, Landroidx/media3/effect/InputSwitcher;-><init>(Lcom/meth/music/playback/AudioCache$$ExternalSyntheticLambda1;)V
+    invoke-direct {v0, v1}, Landroidx/media3/effect/InputSwitcher;-><init>(Lcom/openmusic/app/playback/AudioCache$$ExternalSyntheticLambda1;)V
 
     .line 13
     .line 14

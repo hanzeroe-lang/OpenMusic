@@ -87,16 +87,16 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lcom/meth/music/ui/player/CardLayout;
+    new-instance v0, Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 2
     .line 3
-    invoke-direct {v0, p2}, Lcom/meth/music/ui/player/CardLayout;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p2}, Lcom/openmusic/app/ui/player/CardLayout;-><init>(Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {v0}, Lcom/caverock/androidsvg/SVGParser;->parseProcessingInstructionAttributes(Lcom/meth/music/ui/player/CardLayout;)Ljava/util/HashMap;
+    invoke-static {v0}, Lcom/caverock/androidsvg/SVGParser;->parseProcessingInstructionAttributes(Lcom/openmusic/app/ui/player/CardLayout;)Ljava/util/HashMap;
 
     .line 7
     .line 8

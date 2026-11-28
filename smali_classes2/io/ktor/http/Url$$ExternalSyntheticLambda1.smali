@@ -751,15 +751,15 @@
 
     .line 346
     .line 347
-    check-cast v6, Lcom/meth/music/wear/WatchEntry;
+    check-cast v6, Lcom/openmusic/app/wear/WatchEntry;
 
     .line 348
     .line 349
-    sget-object v0, Lcom/meth/music/wear/WatchInstaller;->scope:Lkotlinx/coroutines/CoroutineScope;
+    sget-object v0, Lcom/openmusic/app/wear/WatchInstaller;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 350
     .line 351
-    iget-object v0, v6, Lcom/meth/music/wear/WatchEntry;->nodeId:Ljava/lang/String;
+    iget-object v0, v6, Lcom/openmusic/app/wear/WatchEntry;->nodeId:Ljava/lang/String;
 
     .line 352
     .line 353
@@ -789,7 +789,7 @@
     move-result-object v2
 
     .line 367
-    sget-object v3, Lcom/meth/music/wear/WatchInstaller;->_update:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v3, Lcom/openmusic/app/wear/WatchInstaller;->_update:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 368
     .line 369
@@ -801,7 +801,7 @@
     move-result-object v4
 
     .line 373
-    instance-of v4, v4, Lcom/meth/music/wear/WatchUpdateState$Sending;
+    instance-of v4, v4, Lcom/openmusic/app/wear/WatchUpdateState$Sending;
 
     .line 374
     .line 375
@@ -813,11 +813,11 @@
 
     .line 378
     :cond_2
-    new-instance v4, Lcom/meth/music/wear/WatchUpdateState$Sending;
+    new-instance v4, Lcom/openmusic/app/wear/WatchUpdateState$Sending;
 
     .line 379
     .line 380
-    invoke-direct {v4, v0}, Lcom/meth/music/wear/WatchUpdateState$Sending;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v0}, Lcom/openmusic/app/wear/WatchUpdateState$Sending;-><init>(Ljava/lang/String;)V
 
     .line 381
     .line 382
@@ -827,15 +827,15 @@
     .line 384
     .line 385
     .line 386
-    sget-object v5, Lcom/meth/music/wear/WatchInstaller;->scope:Lkotlinx/coroutines/CoroutineScope;
+    sget-object v5, Lcom/openmusic/app/wear/WatchInstaller;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 387
     .line 388
-    new-instance v8, Lcom/meth/music/wear/WatchInstaller$sendUpdate$1;
+    new-instance v8, Lcom/openmusic/app/wear/WatchInstaller$sendUpdate$1;
 
     .line 389
     .line 390
-    invoke-direct {v8, v2, v0, v1}, Lcom/meth/music/wear/WatchInstaller$sendUpdate$1;-><init>(Landroid/content/Context;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v8, v2, v0, v1}, Lcom/openmusic/app/wear/WatchInstaller$sendUpdate$1;-><init>(Landroid/content/Context;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
 
     .line 391
     .line 392
@@ -902,7 +902,7 @@
     move-result-object v2
 
     .line 421
-    sget v3, Lcom/meth/music/ui/screens/TopPicksShelfKt;->TOP_PICK_MAX_WIDTH:F
+    sget v3, Lcom/openmusic/app/ui/screens/TopPicksShelfKt;->TOP_PICK_MAX_WIDTH:F
 
     .line 422
     .line 423
@@ -1266,7 +1266,7 @@
 
     .line 587
     .line 588
-    check-cast v6, Lcom/meth/music/data/model/TopPick;
+    check-cast v6, Lcom/openmusic/app/data/model/TopPick;
 
     .line 589
     .line 590
@@ -1348,7 +1348,7 @@
 
     .line 625
     .line 626
-    check-cast v6, Lcom/meth/music/ui/screens/SettingsCategory;
+    check-cast v6, Lcom/openmusic/app/ui/screens/SettingsCategory;
 
     .line 627
     .line 628
@@ -1420,11 +1420,11 @@
 
     .line 661
     .line 662
-    check-cast v6, Lcom/meth/music/data/model/SearchResult$TopTrack;
+    check-cast v6, Lcom/openmusic/app/data/model/SearchResult$TopTrack;
 
     .line 663
     .line 664
-    iget-object v0, v6, Lcom/meth/music/data/model/SearchResult$TopTrack;->song:Lcom/meth/music/data/model/Song;
+    iget-object v0, v6, Lcom/openmusic/app/data/model/SearchResult$TopTrack;->song:Lcom/openmusic/app/data/model/Song;
 
     .line 665
     .line 666
@@ -1461,7 +1461,7 @@
 
     .line 681
     .line 682
-    check-cast v6, Lcom/meth/music/ui/screens/ReplayYearBadge;
+    check-cast v6, Lcom/openmusic/app/ui/screens/ReplayYearBadge;
 
     .line 683
     .line 684
@@ -1474,11 +1474,11 @@
     .line 687
     .line 688
     .line 689
-    iget-object v0, v6, Lcom/meth/music/ui/screens/ReplayYearBadge;->onOpen:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;
+    iget-object v0, v6, Lcom/openmusic/app/ui/screens/ReplayYearBadge;->onOpen:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;
 
     .line 690
     .line 691
-    invoke-virtual {v0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;->invoke()Ljava/lang/Object;
+    invoke-virtual {v0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;->invoke()Ljava/lang/Object;
 
     .line 692
     .line 693
@@ -1491,15 +1491,15 @@
 
     .line 697
     :pswitch_18
-    check-cast v7, Lcom/meth/music/data/model/DetailPage;
+    check-cast v7, Lcom/openmusic/app/data/model/DetailPage;
 
     .line 698
     .line 699
-    check-cast v6, Lcom/meth/music/ui/screens/PlaylistSuggest;
+    check-cast v6, Lcom/openmusic/app/ui/screens/PlaylistSuggest;
 
     .line 700
     .line 701
-    iget-boolean v0, v7, Lcom/meth/music/data/model/DetailPage;->suggestedBoth:Z
+    iget-boolean v0, v7, Lcom/openmusic/app/data/model/DetailPage;->suggestedBoth:Z
 
     .line 702
     .line 703
@@ -1507,11 +1507,11 @@
 
     .line 704
     .line 705
-    iget-object v0, v6, Lcom/meth/music/ui/screens/PlaylistSuggest;->onBoth:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda401;
+    iget-object v0, v6, Lcom/openmusic/app/ui/screens/PlaylistSuggest;->onBoth:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda401;
 
     .line 706
     .line 707
-    invoke-virtual {v0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda401;->invoke()Ljava/lang/Object;
+    invoke-virtual {v0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda401;->invoke()Ljava/lang/Object;
 
     .line 708
     .line 709
@@ -1525,7 +1525,7 @@
 
     .line 713
     :pswitch_19
-    check-cast v7, Lcom/meth/music/ui/screens/PlaylistSelect;
+    check-cast v7, Lcom/openmusic/app/ui/screens/PlaylistSelect;
 
     .line 714
     .line 715
@@ -1547,7 +1547,7 @@
     .line 723
     .line 724
     .line 725
-    iget-object v0, v7, Lcom/meth/music/ui/screens/PlaylistSelect;->likedIds$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    iget-object v0, v7, Lcom/openmusic/app/ui/screens/PlaylistSelect;->likedIds$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 726
     .line 727
@@ -1564,15 +1564,15 @@
 
     .line 733
     :pswitch_1a
-    check-cast v7, Lcom/meth/music/ui/screens/LocalFolderKt$$ExternalSyntheticLambda20;
+    check-cast v7, Lcom/openmusic/app/ui/screens/LocalFolderKt$$ExternalSyntheticLambda20;
 
     .line 734
     .line 735
-    check-cast v6, Lcom/meth/music/data/LocalGroup;
+    check-cast v6, Lcom/openmusic/app/data/LocalGroup;
 
     .line 736
     .line 737
-    invoke-virtual {v7, v6}, Lcom/meth/music/ui/screens/LocalFolderKt$$ExternalSyntheticLambda20;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v7, v6}, Lcom/openmusic/app/ui/screens/LocalFolderKt$$ExternalSyntheticLambda20;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 738
     .line 739

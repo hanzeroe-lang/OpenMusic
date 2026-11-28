@@ -225,7 +225,7 @@
 
     .line 69
     .line 70
-    new-instance v2, Lcom/meth/music/download/Downloads$run$2;
+    new-instance v2, Lcom/openmusic/app/download/Downloads$run$2;
 
     .line 71
     .line 72
@@ -233,7 +233,7 @@
 
     .line 73
     .line 74
-    invoke-direct {v2, p2, v3, p1, v4}, Lcom/meth/music/download/Downloads$run$2;-><init>(Lkotlin/jvm/functions/Function1;Ljava/util/concurrent/atomic/AtomicReference;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v2, p2, v3, p1, v4}, Lcom/openmusic/app/download/Downloads$run$2;-><init>(Lkotlin/jvm/functions/Function1;Ljava/util/concurrent/atomic/AtomicReference;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)V
 
     .line 75
     .line 76

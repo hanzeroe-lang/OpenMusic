@@ -44,7 +44,7 @@
     const/4 p1, 0x0
 
     .line 11
-    invoke-static {p1, p1, p1, p0}, Lcom/meth/music/data/smb/SmbAuth;->access$loadStringArray(Lorg/jetbrains/compose/resources/StringArrayResource;Lorg/jetbrains/compose/resources/DefaultAndroidResourceReader;Lorg/jetbrains/compose/resources/ResourceEnvironment;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static {p1, p1, p1, p0}, Lcom/openmusic/app/data/smb/SmbAuth;->access$loadStringArray(Lorg/jetbrains/compose/resources/StringArrayResource;Lorg/jetbrains/compose/resources/DefaultAndroidResourceReader;Lorg/jetbrains/compose/resources/ResourceEnvironment;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 12
     .line 13

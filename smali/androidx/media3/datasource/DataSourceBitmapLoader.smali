@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/meth/music/ui/screens/GenreFilter;)V
+.method public constructor <init>(Lcom/openmusic/app/ui/screens/GenreFilter;)V
     .locals 2
 
     .line 1
@@ -65,7 +65,7 @@
 
     .line 5
     .line 6
-    iget-object v1, p1, Lcom/meth/music/ui/screens/GenreFilter;->chips:Ljava/lang/Object;
+    iget-object v1, p1, Lcom/openmusic/app/ui/screens/GenreFilter;->chips:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -82,7 +82,7 @@
 
     .line 14
     .line 15
-    iget-object v0, p1, Lcom/meth/music/ui/screens/GenreFilter;->selected:Ljava/lang/Object;
+    iget-object v0, p1, Lcom/openmusic/app/ui/screens/GenreFilter;->selected:Ljava/lang/Object;
 
     .line 16
     .line 17
@@ -124,7 +124,7 @@
 
     .line 34
     .line 35
-    iget-object v0, p1, Lcom/meth/music/ui/screens/GenreFilter;->onSelect:Ljava/lang/Object;
+    iget-object v0, p1, Lcom/openmusic/app/ui/screens/GenreFilter;->onSelect:Ljava/lang/Object;
 
     .line 36
     .line 37
@@ -136,7 +136,7 @@
 
     .line 40
     .line 41
-    iget p1, p1, Lcom/meth/music/ui/screens/GenreFilter;->revision:I
+    iget p1, p1, Lcom/openmusic/app/ui/screens/GenreFilter;->revision:I
 
     .line 42
     .line 43

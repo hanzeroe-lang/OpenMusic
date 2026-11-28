@@ -32,14 +32,14 @@
 
     .line 7
     .line 8
-    new-instance p2, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda115;
+    new-instance p2, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda115;
 
     .line 9
     .line 10
     const/4 v0, 0x1
 
     .line 11
-    invoke-direct {p2, p1, v0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda115;-><init>(Landroidx/compose/foundation/lazy/LazyListState;I)V
+    invoke-direct {p2, p1, v0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda115;-><init>(Landroidx/compose/foundation/lazy/LazyListState;I)V
 
     .line 12
     .line 13
@@ -416,7 +416,7 @@
     goto :goto_0
 .end method
 
-.method public final scrollToItem(ILcom/meth/music/data/stats/ListeningStats$year$2;)Ljava/lang/Object;
+.method public final scrollToItem(ILcom/openmusic/app/data/stats/ListeningStats$year$2;)Ljava/lang/Object;
     .locals 1
 
     .line 1

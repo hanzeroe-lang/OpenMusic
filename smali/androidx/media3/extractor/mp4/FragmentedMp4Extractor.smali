@@ -587,7 +587,7 @@
 
     .line 34
     .line 35
-    invoke-static {v5}, Landroidx/media3/extractor/mp4/Sniffer;->parsePsshAtom([B)Lcom/meth/music/ui/screens/GenreFilter;
+    invoke-static {v5}, Landroidx/media3/extractor/mp4/Sniffer;->parsePsshAtom([B)Lcom/openmusic/app/ui/screens/GenreFilter;
 
     .line 36
     .line 37
@@ -606,7 +606,7 @@
 
     .line 43
     :cond_1
-    iget-object v6, v6, Lcom/meth/music/ui/screens/GenreFilter;->chips:Ljava/lang/Object;
+    iget-object v6, v6, Lcom/openmusic/app/ui/screens/GenreFilter;->chips:Ljava/lang/Object;
 
     .line 44
     .line 45

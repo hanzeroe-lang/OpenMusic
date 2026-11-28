@@ -8,7 +8,7 @@
 
 .field public audioCapabilities:Landroidx/media3/exoplayer/audio/AudioCapabilities;
 
-.field public final audioDeviceCallback:Lcom/meth/music/playback/PlaybackService$outputDeviceCallback$1;
+.field public final audioDeviceCallback:Lcom/openmusic/app/playback/PlaybackService$outputDeviceCallback$1;
 
 .field public final context:Landroid/content/Context;
 
@@ -85,19 +85,19 @@
 
     .line 27
     .line 28
-    new-instance p2, Lcom/meth/music/playback/PlaybackService$outputDeviceCallback$1;
+    new-instance p2, Lcom/openmusic/app/playback/PlaybackService$outputDeviceCallback$1;
 
     .line 29
     .line 30
     const/4 v0, 0x1
 
     .line 31
-    invoke-direct {p2, p0, v0}, Lcom/meth/music/playback/PlaybackService$outputDeviceCallback$1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, Lcom/openmusic/app/playback/PlaybackService$outputDeviceCallback$1;-><init>(Ljava/lang/Object;I)V
 
     .line 32
     .line 33
     .line 34
-    iput-object p2, p0, Landroidx/media3/exoplayer/audio/AudioCapabilitiesReceiver;->audioDeviceCallback:Lcom/meth/music/playback/PlaybackService$outputDeviceCallback$1;
+    iput-object p2, p0, Landroidx/media3/exoplayer/audio/AudioCapabilitiesReceiver;->audioDeviceCallback:Lcom/openmusic/app/playback/PlaybackService$outputDeviceCallback$1;
 
     .line 35
     .line 36

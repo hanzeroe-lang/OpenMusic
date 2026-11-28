@@ -198,7 +198,7 @@
     move-object v2, v0
 
     .line 61
-    check-cast v2, Lcom/meth/music/playback/PlaybackService;
+    check-cast v2, Lcom/openmusic/app/playback/PlaybackService;
 
     .line 62
     .line 63
@@ -211,7 +211,7 @@
     .line 66
     .line 67
     .line 68
-    iget-object v2, v2, Lcom/meth/music/playback/PlaybackService;->mediaSession:Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;
+    iget-object v2, v2, Lcom/openmusic/app/playback/PlaybackService;->mediaSession:Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;
 
     .line 69
     .line 70

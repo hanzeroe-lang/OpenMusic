@@ -153,14 +153,14 @@
     .locals 3
 
     .line 1
-    new-instance v0, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1;
+    new-instance v0, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1;
 
     .line 2
     .line 3
     const/4 v1, 0x2
 
     .line 4
-    invoke-direct {v0, p0, v1}, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1;-><init>(Ljava/lang/Object;I)V
 
     .line 5
     .line 6
@@ -240,7 +240,7 @@
     move-result-object v3
 
     .line 21
-    new-instance v6, Lcom/meth/music/data/stats/Backup$writeTo$2;
+    new-instance v6, Lcom/openmusic/app/data/stats/Backup$writeTo$2;
 
     .line 22
     .line 23
@@ -250,7 +250,7 @@
     const/4 v4, 0x0
 
     .line 25
-    invoke-direct {v6, p0, v4, v2}, Lcom/meth/music/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v6, p0, v4, v2}, Lcom/openmusic/app/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 26
     .line 27

@@ -4,17 +4,17 @@
 
 
 # instance fields
-.field public final synthetic this$0:Lcom/meth/music/ui/player/Camelot;
+.field public final synthetic this$0:Lcom/openmusic/app/ui/player/Camelot;
 
 .field public final synthetic val$seekMap:Landroidx/media3/extractor/SeekMap;
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/ui/player/Camelot;Landroidx/media3/extractor/SeekMap;Landroidx/media3/extractor/SeekMap;)V
+.method public constructor <init>(Lcom/openmusic/app/ui/player/Camelot;Landroidx/media3/extractor/SeekMap;Landroidx/media3/extractor/SeekMap;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Landroidx/media3/extractor/StartOffsetExtractorOutput$1;->this$0:Lcom/meth/music/ui/player/Camelot;
+    iput-object p1, p0, Landroidx/media3/extractor/StartOffsetExtractorOutput$1;->this$0:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 2
     .line 3
@@ -68,11 +68,11 @@
 
     .line 16
     .line 17
-    iget-object v1, p0, Landroidx/media3/extractor/StartOffsetExtractorOutput$1;->this$0:Lcom/meth/music/ui/player/Camelot;
+    iget-object v1, p0, Landroidx/media3/extractor/StartOffsetExtractorOutput$1;->this$0:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 18
     .line 19
-    iget-wide v6, v1, Lcom/meth/music/ui/player/Camelot;->color:J
+    iget-wide v6, v1, Lcom/openmusic/app/ui/player/Camelot;->color:J
 
     .line 20
     .line 21

@@ -424,14 +424,14 @@
     .line 135
     :goto_1
     :try_start_2
-    new-instance p1, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1$1;
+    new-instance p1, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1$1;
 
     .line 136
     .line 137
     const/4 v4, 0x2
 
     .line 138
-    invoke-direct {p1, v1, v5, v4}, Lcom/meth/music/ui/components/MenuAnchorKt$menuAnchor$2$1$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v1, v5, v4}, Lcom/openmusic/app/ui/components/MenuAnchorKt$menuAnchor$2$1$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 139
     .line 140

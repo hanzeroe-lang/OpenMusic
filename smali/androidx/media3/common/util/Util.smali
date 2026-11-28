@@ -8181,7 +8181,7 @@
 
     .line 104
     .line 105
-    invoke-static {p0, p1}, Lcom/meth/music/download/Mp4Sidx;->isFinite(D)Z
+    invoke-static {p0, p1}, Lcom/openmusic/app/download/Mp4Sidx;->isFinite(D)Z
 
     .line 106
     .line 107

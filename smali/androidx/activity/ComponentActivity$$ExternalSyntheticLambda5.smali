@@ -96,7 +96,7 @@
 
     .line 27
     .line 28
-    invoke-static {v0}, Lcom/meth/music/playback/AudioRouting;->outputs(Landroid/media/AudioManager;)Ljava/util/List;
+    invoke-static {v0}, Lcom/openmusic/app/playback/AudioRouting;->outputs(Landroid/media/AudioManager;)Ljava/util/List;
 
     .line 29
     .line 30

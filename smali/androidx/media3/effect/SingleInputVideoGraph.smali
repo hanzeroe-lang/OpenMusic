@@ -405,11 +405,11 @@
 
     .line 29
     .line 30
-    new-instance v7, Lcom/meth/music/ui/player/Camelot;
+    new-instance v7, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 31
     .line 32
-    invoke-direct {v7, p0}, Lcom/meth/music/ui/player/Camelot;-><init>(Landroidx/media3/effect/SingleInputVideoGraph;)V
+    invoke-direct {v7, p0}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Landroidx/media3/effect/SingleInputVideoGraph;)V
 
     .line 33
     .line 34
@@ -434,7 +434,7 @@
 
     .line 44
     .line 45
-    invoke-interface/range {v2 .. v7}, Landroidx/media3/common/VideoFrameProcessor$Factory;->create(Landroid/content/Context;Landroidx/media3/common/DebugViewProvider$$ExternalSyntheticLambda0;Landroidx/media3/common/ColorInfo;ZLcom/meth/music/ui/player/Camelot;)Landroidx/media3/common/VideoFrameProcessor;
+    invoke-interface/range {v2 .. v7}, Landroidx/media3/common/VideoFrameProcessor$Factory;->create(Landroid/content/Context;Landroidx/media3/common/DebugViewProvider$$ExternalSyntheticLambda0;Landroidx/media3/common/ColorInfo;ZLcom/openmusic/app/ui/player/Camelot;)Landroidx/media3/common/VideoFrameProcessor;
 
     .line 46
     .line 47

@@ -88,7 +88,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/meth/music/playback/audio/PrecisionAudioSink;Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;)V
+.method public constructor <init>(Lcom/openmusic/app/playback/audio/PrecisionAudioSink;Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;)V
     .locals 1
 
     const-string v0, "normal"
@@ -124,7 +124,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
@@ -145,7 +145,7 @@
 
     .line 13
     .line 14
-    check-cast v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 15
     .line 16
@@ -162,7 +162,7 @@
     .line 21
     .line 22
     .line 23
-    invoke-virtual {v1, v2}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->canAccept(Landroidx/media3/common/Format;)Z
+    invoke-virtual {v1, v2}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->canAccept(Landroidx/media3/common/Format;)Z
 
     .line 24
     .line 25
@@ -175,7 +175,7 @@
     .line 28
     .line 29
     :try_start_0
-    invoke-virtual {v1, p1}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->configure(Landroidx/media3/exoplayer/audio/AudioSink$AudioSinkConfig;)V
+    invoke-virtual {v1, p1}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->configure(Landroidx/media3/exoplayer/audio/AudioSink$AudioSinkConfig;)V
     :try_end_0
     .catch Landroidx/media3/exoplayer/audio/AudioSink$ConfigurationException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -197,7 +197,7 @@
     .line 36
     .line 37
     .line 38
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->configure(Landroidx/media3/exoplayer/audio/AudioSink$AudioSinkConfig;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->configure(Landroidx/media3/exoplayer/audio/AudioSink$AudioSinkConfig;)V
 
     .line 39
     .line 40
@@ -206,7 +206,7 @@
 
     .line 42
     :cond_0
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->configure(Landroidx/media3/exoplayer/audio/AudioSink$AudioSinkConfig;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->configure(Landroidx/media3/exoplayer/audio/AudioSink$AudioSinkConfig;)V
 
     .line 43
     .line 44
@@ -283,11 +283,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->disableTunneling()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->disableTunneling()V
 
     .line 6
     .line 7
@@ -303,11 +303,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->enableTunnelingV21()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->enableTunnelingV21()V
 
     .line 6
     .line 7
@@ -323,11 +323,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->reset()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->reset()V
 
     .line 6
     .line 7
@@ -336,7 +336,7 @@
 
     .line 9
     .line 10
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 11
     .line 12
@@ -356,7 +356,7 @@
 
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->configure(Landroidx/media3/exoplayer/audio/AudioSink$AudioSinkConfig;)V
+    invoke-virtual {v0, v1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->configure(Landroidx/media3/exoplayer/audio/AudioSink$AudioSinkConfig;)V
 
     .line 21
     .line 22
@@ -370,7 +370,7 @@
 
     .line 26
     .line 27
-    invoke-virtual {v0}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->play()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->play()V
 
     .line 28
     .line 29
@@ -437,11 +437,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    iget-object v0, v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;->sink:Landroidx/media3/exoplayer/audio/DefaultAudioSink;
+    iget-object v0, v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->sink:Landroidx/media3/exoplayer/audio/DefaultAudioSink;
 
     .line 6
     .line 7
@@ -532,11 +532,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 9
     .line 10
-    iget-object v0, v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;->sink:Landroidx/media3/exoplayer/audio/DefaultAudioSink;
+    iget-object v0, v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->sink:Landroidx/media3/exoplayer/audio/DefaultAudioSink;
 
     .line 11
     .line 12
@@ -577,11 +577,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 9
     .line 10
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->canAccept(Landroidx/media3/common/Format;)Z
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->canAccept(Landroidx/media3/common/Format;)Z
 
     .line 11
     .line 12
@@ -604,11 +604,11 @@
 
     .line 19
     .line 20
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 21
     .line 22
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->getFormatSupport(Landroidx/media3/common/Format;)I
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->getFormatSupport(Landroidx/media3/common/Format;)I
 
     .line 23
     .line 24
@@ -746,7 +746,7 @@
 
     .line 45
     .line 46
-    check-cast v3, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v3, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 47
     .line 48
@@ -754,7 +754,7 @@
 
     .line 49
     .line 50
-    iget-object v0, v3, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->outputs:Lcom/google/android/gms/common/wrappers/PackageManagerWrapper;
+    iget-object v0, v3, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->outputs:Lcom/google/android/gms/common/wrappers/PackageManagerWrapper;
 
     .line 51
     .line 52
@@ -763,7 +763,7 @@
     .line 53
     .line 54
     .line 55
-    sget-object v3, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->INSTANCE:Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;
+    sget-object v3, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->INSTANCE:Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;
 
     .line 56
     .line 57
@@ -785,7 +785,7 @@
     .line 65
     .line 66
     .line 67
-    sget-wide v3, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->directReleasedAtMs:J
+    sget-wide v3, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->directReleasedAtMs:J
 
     .line 68
     .line 69
@@ -832,7 +832,7 @@
 
     .line 87
     .line 88
-    sput-wide v5, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->directReleasedAtMs:J
+    sput-wide v5, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->directReleasedAtMs:J
 
     .line 89
     .line 90
@@ -860,11 +860,11 @@
 
     .line 100
     .line 101
-    sget-object v1, Lcom/meth/music/playback/audio/bitperfect/MixerTransport;->ATTRIBUTES:Landroid/media/AudioAttributes;
+    sget-object v1, Lcom/openmusic/app/playback/audio/bitperfect/MixerTransport;->ATTRIBUTES:Landroid/media/AudioAttributes;
 
     .line 102
     .line 103
-    invoke-static {v0}, Lcom/meth/music/playback/audio/bitperfect/MixerTransport$Companion;->usbDevice(Landroid/media/AudioManager;)Landroid/media/AudioDeviceInfo;
+    invoke-static {v0}, Lcom/openmusic/app/playback/audio/bitperfect/MixerTransport$Companion;->usbDevice(Landroid/media/AudioManager;)Landroid/media/AudioDeviceInfo;
 
     .line 104
     .line 105
@@ -895,7 +895,7 @@
 
     .line 114
     .line 115
-    sput-wide v5, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->directReleasedAtMs:J
+    sput-wide v5, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->directReleasedAtMs:J
 
     .line 116
     .line 117
@@ -934,7 +934,7 @@
     .line 130
     :cond_8
     :try_start_0
-    invoke-virtual {v3, p1, p2, p3, p4}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->handleBuffer(IJLjava/nio/ByteBuffer;)Z
+    invoke-virtual {v3, p1, p2, p3, p4}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->handleBuffer(IJLjava/nio/ByteBuffer;)Z
 
     .line 131
     .line 132
@@ -958,11 +958,11 @@
 
     .line 139
     .line 140
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 141
     .line 142
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->handleBuffer(IJLjava/nio/ByteBuffer;)Z
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->handleBuffer(IJLjava/nio/ByteBuffer;)Z
 
     .line 143
     .line 144
@@ -983,11 +983,11 @@
 
     .line 151
     .line 152
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 153
     .line 154
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->handleBuffer(IJLjava/nio/ByteBuffer;)Z
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->handleBuffer(IJLjava/nio/ByteBuffer;)Z
 
     .line 155
     .line 156
@@ -1342,7 +1342,7 @@
 
     .line 39
     .line 40
-    check-cast v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 41
     .line 42
@@ -1360,7 +1360,7 @@
     .line 48
     :cond_2
     :try_start_0
-    invoke-virtual {v1}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->playToEndOfStream()V
+    invoke-virtual {v1}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->playToEndOfStream()V
     :try_end_0
     .catch Landroidx/media3/exoplayer/audio/AudioSink$WriteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1387,11 +1387,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->release()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->release()V
 
     .line 6
     .line 7
@@ -1400,11 +1400,11 @@
 
     .line 9
     .line 10
-    check-cast v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->reset()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->reset()V
 
     .line 13
     .line 14
@@ -1445,11 +1445,11 @@
 
     .line 14
     .line 15
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 16
     .line 17
-    invoke-virtual {v0}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->reset()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->reset()V
 
     .line 18
     .line 19
@@ -1458,11 +1458,11 @@
 
     .line 21
     .line 22
-    check-cast v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 23
     .line 24
-    invoke-virtual {v0}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->reset()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->reset()V
 
     .line 25
     .line 26
@@ -1487,11 +1487,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 9
     .line 10
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setAudioAttributes(Landroidx/media3/common/AudioAttributes;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setAudioAttributes(Landroidx/media3/common/AudioAttributes;)V
 
     .line 11
     .line 12
@@ -1500,11 +1500,11 @@
 
     .line 14
     .line 15
-    check-cast v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 16
     .line 17
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->setAudioAttributes(Landroidx/media3/common/AudioAttributes;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->setAudioAttributes(Landroidx/media3/common/AudioAttributes;)V
 
     .line 18
     .line 19
@@ -1529,11 +1529,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 9
     .line 10
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setAudioOutputProvider(Landroidx/media3/exoplayer/audio/AudioOutputProvider;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setAudioOutputProvider(Landroidx/media3/exoplayer/audio/AudioOutputProvider;)V
 
     .line 11
     .line 12
@@ -1549,11 +1549,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setAudioSessionId(I)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setAudioSessionId(I)V
 
     .line 6
     .line 7
@@ -1578,11 +1578,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 9
     .line 10
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setAuxEffectInfo(Landroidx/media3/common/AuxEffectInfo;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setAuxEffectInfo(Landroidx/media3/common/AuxEffectInfo;)V
 
     .line 11
     .line 12
@@ -1591,11 +1591,11 @@
 
     .line 14
     .line 15
-    check-cast v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 16
     .line 17
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->setAuxEffectInfo(Landroidx/media3/common/AuxEffectInfo;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->setAuxEffectInfo(Landroidx/media3/common/AuxEffectInfo;)V
 
     .line 18
     .line 19
@@ -1620,11 +1620,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 9
     .line 10
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setClock(Landroidx/media3/common/util/SystemClock;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setClock(Landroidx/media3/common/util/SystemClock;)V
 
     .line 11
     .line 12
@@ -1649,11 +1649,11 @@
 
     .line 7
     .line 8
-    check-cast v1, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v1, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 9
     .line 10
-    invoke-virtual {v1, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setListener(Landroidx/media3/exoplayer/audio/AudioSink$Listener;)V
+    invoke-virtual {v1, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setListener(Landroidx/media3/exoplayer/audio/AudioSink$Listener;)V
 
     .line 11
     .line 12
@@ -1662,7 +1662,7 @@
 
     .line 14
     .line 15
-    check-cast v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 16
     .line 17
@@ -1671,7 +1671,7 @@
     .line 18
     .line 19
     .line 20
-    iput-object p1, v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->listener:Landroidx/media3/exoplayer/audio/AudioSink$Listener;
+    iput-object p1, v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->listener:Landroidx/media3/exoplayer/audio/AudioSink$Listener;
 
     .line 21
     .line 22
@@ -1686,11 +1686,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1, p2}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setOffloadDelayPadding(II)V
+    invoke-virtual {v0, p1, p2}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setOffloadDelayPadding(II)V
 
     .line 6
     .line 7
@@ -1706,11 +1706,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setOffloadMode(I)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setOffloadMode(I)V
 
     .line 6
     .line 7
@@ -1726,11 +1726,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1, p2}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setOutputStreamOffsetUs(J)V
+    invoke-virtual {v0, p1, p2}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setOutputStreamOffsetUs(J)V
 
     .line 6
     .line 7
@@ -1755,11 +1755,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 9
     .line 10
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setPlaybackParameters(Landroidx/media3/common/PlaybackParameters;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setPlaybackParameters(Landroidx/media3/common/PlaybackParameters;)V
 
     .line 11
     .line 12
@@ -1768,11 +1768,11 @@
 
     .line 14
     .line 15
-    check-cast v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 16
     .line 17
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->setPlaybackParameters(Landroidx/media3/common/PlaybackParameters;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->setPlaybackParameters(Landroidx/media3/common/PlaybackParameters;)V
 
     .line 18
     .line 19
@@ -1788,11 +1788,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setPlayerId(Landroidx/media3/exoplayer/analytics/PlayerId;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setPlayerId(Landroidx/media3/exoplayer/analytics/PlayerId;)V
 
     .line 6
     .line 7
@@ -1808,11 +1808,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setPreferredDevice(Landroid/media/AudioDeviceInfo;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setPreferredDevice(Landroid/media/AudioDeviceInfo;)V
 
     .line 6
     .line 7
@@ -1828,11 +1828,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setSkipSilenceEnabled(Z)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setSkipSilenceEnabled(Z)V
 
     .line 6
     .line 7
@@ -1848,11 +1848,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setVirtualDeviceId(I)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setVirtualDeviceId(I)V
 
     .line 6
     .line 7
@@ -1868,11 +1868,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->setVolume(F)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->setVolume(F)V
 
     .line 6
     .line 7
@@ -1897,11 +1897,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;
 
     .line 9
     .line 10
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectAudioSink;->canAccept(Landroidx/media3/common/Format;)Z
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectAudioSink;->canAccept(Landroidx/media3/common/Format;)Z
 
     .line 11
     .line 12
@@ -1917,11 +1917,11 @@
 
     .line 17
     .line 18
-    check-cast v0, Lcom/meth/music/playback/audio/PrecisionAudioSink;
+    check-cast v0, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;
 
     .line 19
     .line 20
-    invoke-virtual {v0, p1}, Lcom/meth/music/playback/audio/PrecisionAudioSink;->supportsFormat(Landroidx/media3/common/Format;)Z
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/playback/audio/PrecisionAudioSink;->supportsFormat(Landroidx/media3/common/Format;)Z
 
     .line 21
     .line 22

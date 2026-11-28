@@ -1823,7 +1823,7 @@
     .line 252
     .line 253
     .line 254
-    new-instance v1, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v1, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 255
     .line 256
@@ -1836,12 +1836,12 @@
     .line 259
     .line 260
     .line 261
-    invoke-direct {v1, p1, v2}, Lcom/meth/music/ui/replay/Fonts;-><init>(Lcom/google/android/gms/cast/CastDevice;Lcom/google/android/gms/cast/framework/zzv;)V
+    invoke-direct {v1, p1, v2}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(Lcom/google/android/gms/cast/CastDevice;Lcom/google/android/gms/cast/framework/zzv;)V
 
     .line 262
     .line 263
     .line 264
-    iput-object v4, v1, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iput-object v4, v1, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 265
     .line 266
@@ -1849,7 +1849,7 @@
 
     .line 267
     .line 268
-    invoke-direct {p1, v1}, Lcom/google/android/gms/cast/Cast$CastOptions;-><init>(Lcom/meth/music/ui/replay/Fonts;)V
+    invoke-direct {p1, v1}, Lcom/google/android/gms/cast/Cast$CastOptions;-><init>(Lcom/openmusic/app/ui/replay/Fonts;)V
 
     .line 269
     .line 270

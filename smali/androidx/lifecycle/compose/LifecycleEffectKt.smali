@@ -212,7 +212,7 @@
     .line 95
     .line 96
     :cond_4
-    new-instance v2, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda10;
+    new-instance v2, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda10;
 
     .line 97
     .line 98
@@ -220,7 +220,7 @@
 
     .line 99
     .line 100
-    invoke-direct {v2, p1, p0, v0, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda10;-><init>(Ljava/lang/Object;Ljava/lang/Object;Landroidx/compose/runtime/MutableState;I)V
+    invoke-direct {v2, p1, p0, v0, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda10;-><init>(Ljava/lang/Object;Ljava/lang/Object;Landroidx/compose/runtime/MutableState;I)V
 
     .line 101
     .line 102
@@ -286,7 +286,7 @@
 
     .line 130
     .line 131
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda23;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda23;
 
     .line 132
     .line 133
@@ -302,7 +302,7 @@
     move v1, p4
 
     .line 137
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda23;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda23;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 138
     .line 139

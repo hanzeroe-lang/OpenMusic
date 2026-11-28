@@ -438,7 +438,7 @@
     move-result-object p1
 
     .line 32
-    invoke-static {p1}, Lcom/meth/music/data/smb/SmbAuth;->concat([[B)[B
+    invoke-static {p1}, Lcom/openmusic/app/data/smb/SmbAuth;->concat([[B)[B
 
     .line 33
     .line 34

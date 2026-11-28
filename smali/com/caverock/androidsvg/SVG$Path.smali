@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public d:Lcom/meth/music/ui/player/CardLayout;
+.field public d:Lcom/openmusic/app/ui/player/CardLayout;
 
 
 # virtual methods

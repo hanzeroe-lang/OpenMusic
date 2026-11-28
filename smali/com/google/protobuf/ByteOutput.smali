@@ -717,7 +717,7 @@
     const/4 v5, 0x3
 
     .line 45
-    invoke-static {v1, v5, v2, v4, v3}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
+    invoke-static {v1, v5, v2, v4, v3}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
 
     .line 46
     .line 47
@@ -915,7 +915,7 @@
     const/4 v5, 0x3
 
     .line 45
-    invoke-static {v1, v5, v2, v4, v3}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
+    invoke-static {v1, v5, v2, v4, v3}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
 
     .line 46
     .line 47
@@ -1105,7 +1105,7 @@
     const/4 v5, 0x3
 
     .line 45
-    invoke-static {v1, v5, v2, v4, v3}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
+    invoke-static {v1, v5, v2, v4, v3}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
 
     .line 46
     .line 47
@@ -1295,7 +1295,7 @@
     const/4 v5, 0x3
 
     .line 45
-    invoke-static {v1, v5, v2, v4, v3}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
+    invoke-static {v1, v5, v2, v4, v3}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(IIIII)I
 
     .line 46
     .line 47

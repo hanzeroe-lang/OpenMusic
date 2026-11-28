@@ -727,7 +727,7 @@
 
     .line 326
     .line 327
-    invoke-static {}, Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;->builder()Lcom/meth/music/ui/replay/Fonts;
+    invoke-static {}, Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;->builder()Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 328
     .line 329
@@ -743,7 +743,7 @@
     move-result-object v5
 
     .line 335
-    invoke-virtual {v4, v5}, Lcom/meth/music/ui/replay/Fonts;->setBackendName(Ljava/lang/String;)V
+    invoke-virtual {v4, v5}, Lcom/openmusic/app/ui/replay/Fonts;->setBackendName(Ljava/lang/String;)V
 
     .line 336
     .line 337
@@ -767,7 +767,7 @@
     move-result-object v5
 
     .line 347
-    iput-object v5, v4, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iput-object v5, v4, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 348
     .line 349
@@ -802,11 +802,11 @@
 
     .line 362
     :goto_a
-    iput-object v5, v4, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iput-object v5, v4, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 363
     .line 364
-    invoke-virtual {v4}, Lcom/meth/music/ui/replay/Fonts;->build()Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;
+    invoke-virtual {v4}, Lcom/openmusic/app/ui/replay/Fonts;->build()Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;
 
     .line 365
     .line 366
@@ -984,7 +984,7 @@
 
     .line 13
     .line 14
-    sget-object p1, Lcom/meth/music/data/innertube/InnerTubeXResolver;->INSTANCE:Lcom/meth/music/data/innertube/InnerTubeXResolver;
+    sget-object p1, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->INSTANCE:Lcom/openmusic/app/data/innertube/InnerTubeXResolver;
 
     .line 15
     .line 16
@@ -1043,7 +1043,7 @@
 
     .line 40
     .line 41
-    new-instance v6, Lcom/meth/music/data/hub/Hub$$ExternalSyntheticLambda1;
+    new-instance v6, Lcom/openmusic/app/data/hub/Hub$$ExternalSyntheticLambda1;
 
     .line 42
     .line 43
@@ -1051,7 +1051,7 @@
 
     .line 44
     .line 45
-    invoke-direct {v6, v0}, Lcom/meth/music/data/hub/Hub$$ExternalSyntheticLambda1;-><init>(I)V
+    invoke-direct {v6, v0}, Lcom/openmusic/app/data/hub/Hub$$ExternalSyntheticLambda1;-><init>(I)V
 
     .line 46
     .line 47
@@ -1144,7 +1144,7 @@
 
     .line 90
     :cond_2
-    sget-object v6, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
+    sget-object v6, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
 
     .line 91
     .line 92
@@ -1161,7 +1161,7 @@
     const/4 v9, 0x0
 
     .line 97
-    invoke-static/range {v6 .. v11}, Lcom/meth/music/data/TrackLog;->w$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v6 .. v11}, Lcom/openmusic/app/data/TrackLog;->w$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 98
     .line 99
@@ -1171,7 +1171,7 @@
     .line 101
     :cond_3
     :goto_1
-    sget-object v6, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
+    sget-object v6, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
 
     .line 102
     .line 103
@@ -1188,7 +1188,7 @@
     const/4 v9, 0x0
 
     .line 108
-    invoke-static/range {v6 .. v11}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v6 .. v11}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 109
     .line 110
@@ -1328,7 +1328,7 @@
     .locals 0
 
     .line 1
-    iget-object p3, p1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object p3, p1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 2
     .line 3

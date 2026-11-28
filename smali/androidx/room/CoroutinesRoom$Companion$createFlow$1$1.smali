@@ -354,7 +354,7 @@
     move-result-object v10
 
     .line 107
-    new-instance v5, Lcom/meth/music/data/stats/Backup$exportTo$2;
+    new-instance v5, Lcom/openmusic/app/data/stats/Backup$exportTo$2;
 
     .line 108
     .line 109
@@ -368,7 +368,7 @@
 
     .line 112
     .line 113
-    invoke-direct/range {v5 .. v12}, Lcom/meth/music/data/stats/Backup$exportTo$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v5 .. v12}, Lcom/openmusic/app/data/stats/Backup$exportTo$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 114
     .line 115

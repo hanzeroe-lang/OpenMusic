@@ -641,7 +641,7 @@
     .line 223
     .line 224
     .line 225
-    sget-object v17, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object v17, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 226
     .line 227
@@ -690,7 +690,7 @@
     move-result-object v3
 
     .line 250
-    sget-object v6, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object v6, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 251
     .line 252
@@ -1202,7 +1202,7 @@
     .line 493
     .line 494
     :cond_b
-    sget-object v7, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object v7, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 495
     .line 496
@@ -1255,7 +1255,7 @@
     move-result-object v2
 
     .line 521
-    sget-object v7, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object v7, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 522
     .line 523

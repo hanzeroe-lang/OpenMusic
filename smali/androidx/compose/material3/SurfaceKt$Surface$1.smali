@@ -220,7 +220,7 @@
 
     .line 71
     .line 72
-    new-instance v3, Lcom/meth/music/MainActivityKt$BitChordApp$6$1;
+    new-instance v3, Lcom/openmusic/app/MainActivityKt$BitChordApp$6$1;
 
     .line 73
     .line 74
@@ -230,7 +230,7 @@
     const/4 v5, 0x0
 
     .line 76
-    invoke-direct {v3, v0, v5, v4}, Lcom/meth/music/MainActivityKt$BitChordApp$6$1;-><init>(ILkotlin/coroutines/Continuation;I)V
+    invoke-direct {v3, v0, v5, v4}, Lcom/openmusic/app/MainActivityKt$BitChordApp$6$1;-><init>(ILkotlin/coroutines/Continuation;I)V
 
     .line 77
     .line 78

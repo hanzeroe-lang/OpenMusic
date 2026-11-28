@@ -614,14 +614,14 @@
 
     .line 254
     .line 255
-    new-instance v0, Lcom/meth/music/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;
+    new-instance v0, Lcom/openmusic/app/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;
 
     .line 256
     .line 257
     const/4 v2, 0x3
 
     .line 258
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 259
     .line 260
@@ -630,7 +630,7 @@
 
     .line 262
     .line 263
-    invoke-static {v0, v2}, Landroidx/compose/runtime/snapshots/SnapshotId_jvmKt;->observe(Lcom/meth/music/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+    invoke-static {v0, v2}, Landroidx/compose/runtime/snapshots/SnapshotId_jvmKt;->observe(Lcom/openmusic/app/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
 
     .line 264
     .line 265

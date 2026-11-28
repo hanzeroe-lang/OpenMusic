@@ -841,7 +841,7 @@
     move-result-object v1
 
     .line 131
-    invoke-static {v1}, Lcom/meth/music/download/Mp4Sidx;->zza(Ljava/lang/Integer;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/openmusic/app/download/Mp4Sidx;->zza(Ljava/lang/Integer;)Ljava/lang/String;
 
     .line 132
     .line 133

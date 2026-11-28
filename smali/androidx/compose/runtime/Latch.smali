@@ -1315,7 +1315,7 @@
     throw p1
 .end method
 
-.method public encodeSpecificVersion(Lcom/google/zxing/qrcode/decoder/Version;)Lcom/meth/music/ui/replay/Fonts;
+.method public encodeSpecificVersion(Lcom/google/zxing/qrcode/decoder/Version;)Lcom/openmusic/app/ui/replay/Fonts;
     .locals 12
 
     .line 1
@@ -1574,7 +1574,7 @@
 
     .line 111
     .line 112
-    new-instance v0, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 113
     .line 114
@@ -1590,7 +1590,7 @@
 
     .line 119
     .line 120
-    invoke-direct {v0, p0, p1, v1}, Lcom/meth/music/ui/replay/Fonts;-><init>(Landroidx/compose/runtime/Latch;Lcom/google/zxing/qrcode/decoder/Version;Lcom/google/zxing/qrcode/encoder/MinimalEncoder$Edge;)V
+    invoke-direct {v0, p0, p1, v1}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(Landroidx/compose/runtime/Latch;Lcom/google/zxing/qrcode/decoder/Version;Lcom/google/zxing/qrcode/encoder/MinimalEncoder$Edge;)V
 
     .line 121
     .line 122

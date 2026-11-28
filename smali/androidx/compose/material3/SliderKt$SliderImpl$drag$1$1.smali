@@ -58,11 +58,11 @@
     .line 4
     .line 5
     .line 6
-    check-cast p1, Lcom/meth/music/data/sources/MusicSource;
+    check-cast p1, Lcom/openmusic/app/data/sources/MusicSource;
 
     .line 7
     .line 8
-    check-cast p2, Lcom/meth/music/data/sources/SourceStream;
+    check-cast p2, Lcom/openmusic/app/data/sources/SourceStream;
 
     .line 9
     .line 10
@@ -177,7 +177,7 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/data/sources/SourceStream;
+    check-cast v0, Lcom/openmusic/app/data/sources/SourceStream;
 
     .line 9
     .line 10

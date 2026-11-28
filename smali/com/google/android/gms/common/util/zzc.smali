@@ -8,7 +8,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/os/StrictMode$VmPolicy$Builder;)Landroid/os/StrictMode$VmPolicy$Builder;
+    invoke-static {p0}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/os/StrictMode$VmPolicy$Builder;)Landroid/os/StrictMode$VmPolicy$Builder;
 
     .line 2
     .line 3

@@ -19,7 +19,7 @@
 
 .field public mp4Extractor:Landroidx/media3/extractor/mp4/Mp4Extractor;
 
-.field public mp4ExtractorStartOffsetExtractorInput:Lcom/meth/music/ui/player/Camelot;
+.field public mp4ExtractorStartOffsetExtractorInput:Lcom/openmusic/app/ui/player/Camelot;
 
 .field public mp4StartPosition:J
 
@@ -173,7 +173,7 @@
 
     .line 39
     :cond_1
-    iget-object v3, v0, Landroidx/media3/extractor/heif/HeicMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/meth/music/ui/player/Camelot;
+    iget-object v3, v0, Landroidx/media3/extractor/heif/HeicMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 40
     .line 41
@@ -194,7 +194,7 @@
 
     .line 48
     .line 49
-    new-instance v3, Lcom/meth/music/ui/player/Camelot;
+    new-instance v3, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 50
     .line 51
@@ -202,12 +202,12 @@
 
     .line 52
     .line 53
-    invoke-direct {v3, v1, v4, v5}, Lcom/meth/music/ui/player/Camelot;-><init>(Landroidx/media3/extractor/ExtractorInput;J)V
+    invoke-direct {v3, v1, v4, v5}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Landroidx/media3/extractor/ExtractorInput;J)V
 
     .line 54
     .line 55
     .line 56
-    iput-object v3, v0, Landroidx/media3/extractor/heif/HeicMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/meth/music/ui/player/Camelot;
+    iput-object v3, v0, Landroidx/media3/extractor/heif/HeicMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 57
     .line 58
@@ -221,7 +221,7 @@
     .line 61
     .line 62
     .line 63
-    iget-object v3, v0, Landroidx/media3/extractor/heif/HeicMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/meth/music/ui/player/Camelot;
+    iget-object v3, v0, Landroidx/media3/extractor/heif/HeicMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 64
     .line 65
@@ -283,7 +283,7 @@
     .line 91
     .line 92
     :cond_6
-    new-instance v3, Lcom/meth/music/ui/player/Camelot;
+    new-instance v3, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 93
     .line 94
@@ -291,12 +291,12 @@
 
     .line 95
     .line 96
-    invoke-direct {v3, v1, v7, v8}, Lcom/meth/music/ui/player/Camelot;-><init>(Landroidx/media3/extractor/ExtractorInput;J)V
+    invoke-direct {v3, v1, v7, v8}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Landroidx/media3/extractor/ExtractorInput;J)V
 
     .line 97
     .line 98
     .line 99
-    iput-object v3, v0, Landroidx/media3/extractor/heif/HeicMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/meth/music/ui/player/Camelot;
+    iput-object v3, v0, Landroidx/media3/extractor/heif/HeicMotionPhotoExtractor;->mp4ExtractorStartOffsetExtractorInput:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 100
     .line 101
@@ -320,7 +320,7 @@
 
     .line 110
     .line 111
-    new-instance v4, Lcom/meth/music/ui/player/Camelot;
+    new-instance v4, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 112
     .line 113
@@ -340,7 +340,7 @@
     const/4 v9, 0x5
 
     .line 121
-    invoke-direct {v4, v7, v8, v5, v9}, Lcom/meth/music/ui/player/Camelot;-><init>(JLjava/lang/Object;I)V
+    invoke-direct {v4, v7, v8, v5, v9}, Lcom/openmusic/app/ui/player/Camelot;-><init>(JLjava/lang/Object;I)V
 
     .line 122
     .line 123

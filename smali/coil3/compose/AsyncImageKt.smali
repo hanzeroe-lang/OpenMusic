@@ -390,7 +390,7 @@
     const/4 v14, 0x0
 
     .line 160
-    sget-object v6, Lcoil3/compose/AsyncImagePainter;->DefaultTransform:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda30;
+    sget-object v6, Lcoil3/compose/AsyncImagePainter;->DefaultTransform:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda30;
 
     .line 161
     .line 162

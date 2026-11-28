@@ -62,11 +62,11 @@
 
     .line 9
     .line 10
-    check-cast v0, Lcom/meth/music/ui/replay/Fonts;
+    check-cast v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 11
     .line 12
-    iget-object v0, v0, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -133,11 +133,11 @@
 
     .line 44
     .line 45
-    check-cast v0, Lcom/meth/music/ui/replay/Fonts;
+    check-cast v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 46
     .line 47
-    iget-object v0, v0, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 48
     .line 49

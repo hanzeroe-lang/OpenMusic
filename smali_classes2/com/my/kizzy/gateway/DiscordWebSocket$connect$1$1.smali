@@ -305,7 +305,7 @@
 
     .line 35
     .line 36
-    new-instance v1, Lcom/meth/music/playback/DirectSourceGate$awaitOpen$3;
+    new-instance v1, Lcom/openmusic/app/playback/DirectSourceGate$awaitOpen$3;
 
     .line 37
     .line 38
@@ -319,7 +319,7 @@
     const/4 v5, 0x0
 
     .line 42
-    invoke-direct {v1, v3, v5, v4}, Lcom/meth/music/playback/DirectSourceGate$awaitOpen$3;-><init>(ILkotlin/coroutines/Continuation;I)V
+    invoke-direct {v1, v3, v5, v4}, Lcom/openmusic/app/playback/DirectSourceGate$awaitOpen$3;-><init>(ILkotlin/coroutines/Continuation;I)V
 
     .line 43
     .line 44

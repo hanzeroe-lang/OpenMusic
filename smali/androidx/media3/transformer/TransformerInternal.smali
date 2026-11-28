@@ -320,14 +320,14 @@
 
     .line 130
     .line 131
-    new-instance v4, Lcom/meth/music/ui/screens/GenreFilter;
+    new-instance v4, Lcom/openmusic/app/ui/screens/GenreFilter;
 
     .line 132
     .line 133
     const/4 v5, 0x5
 
     .line 134
-    invoke-direct {v4, v0, v5}, Lcom/meth/music/ui/screens/GenreFilter;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v4, v0, v5}, Lcom/openmusic/app/ui/screens/GenreFilter;-><init>(Landroid/content/Context;I)V
 
     .line 135
     .line 136
@@ -336,7 +336,7 @@
 
     .line 138
     .line 139
-    invoke-direct {v5, v4}, Landroidx/media3/transformer/DefaultDecoderFactory;-><init>(Lcom/meth/music/ui/screens/GenreFilter;)V
+    invoke-direct {v5, v4}, Landroidx/media3/transformer/DefaultDecoderFactory;-><init>(Lcom/openmusic/app/ui/screens/GenreFilter;)V
 
     .line 140
     .line 141
@@ -2610,7 +2610,7 @@
     .line 236
     .line 237
     .line 238
-    new-instance v2, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    new-instance v2, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 239
     .line 240
@@ -2618,7 +2618,7 @@
 
     .line 241
     .line 242
-    invoke-direct {v2, v1, v6}, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v1, v6}, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 243
     .line 244

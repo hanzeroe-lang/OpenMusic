@@ -492,7 +492,7 @@
 
     .line 215
     .line 216
-    check-cast v0, Lcom/meth/music/ui/player/Camelot;
+    check-cast v0, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 217
     .line 218
@@ -504,7 +504,7 @@
 
     .line 221
     .line 222
-    iget-object v0, v0, Lcom/meth/music/ui/player/Camelot;->code:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/player/Camelot;->code:Ljava/lang/Object;
 
     .line 223
     .line 224

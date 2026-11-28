@@ -71,7 +71,7 @@
     const/4 v3, 0x0
 
     .line 7
-    invoke-direct {v0, v1, v2, v3}, Landroidx/compose/foundation/FocusableNode;-><init>(Landroidx/compose/foundation/interaction/MutableInteractionSourceImpl;ILcom/meth/music/MainActivityKt$BitChordApp$28$33$2$1;)V
+    invoke-direct {v0, v1, v2, v3}, Landroidx/compose/foundation/FocusableNode;-><init>(Landroidx/compose/foundation/interaction/MutableInteractionSourceImpl;ILcom/openmusic/app/MainActivityKt$BitChordApp$28$33$2$1;)V
 
     .line 8
     .line 9

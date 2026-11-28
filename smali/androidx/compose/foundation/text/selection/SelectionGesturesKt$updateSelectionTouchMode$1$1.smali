@@ -365,7 +365,7 @@
 
     .line 80
     .line 81
-    sget-object p1, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object p1, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 82
     .line 83

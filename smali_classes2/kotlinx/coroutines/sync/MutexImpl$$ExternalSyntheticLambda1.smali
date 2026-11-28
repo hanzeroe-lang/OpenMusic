@@ -327,7 +327,7 @@
 
     .line 136
     .line 137
-    sget-object v4, Lcom/meth/music/ui/screens/SettingsSheetKt$SliderRow$1$2$1$1;->INSTANCE:Lcom/meth/music/ui/screens/SettingsSheetKt$SliderRow$1$2$1$1;
+    sget-object v4, Lcom/openmusic/app/ui/screens/SettingsSheetKt$SliderRow$1$2$1$1;->INSTANCE:Lcom/openmusic/app/ui/screens/SettingsSheetKt$SliderRow$1$2$1$1;
 
     .line 138
     .line 139
@@ -598,7 +598,7 @@
     .line 259
     .line 260
     .line 261
-    invoke-static {v12, v2, v7}, Lcom/meth/music/ui/components/SourceBadgeKt;->SourceMarks(Ljava/util/List;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v12, v2, v7}, Lcom/openmusic/app/ui/components/SourceBadgeKt;->SourceMarks(Ljava/util/List;Landroidx/compose/runtime/Composer;I)V
 
     .line 262
     .line 263
@@ -625,7 +625,7 @@
 
     .line 272
     .line 273
-    check-cast v13, Lcom/meth/music/ui/player/SongStoryActions;
+    check-cast v13, Lcom/openmusic/app/ui/player/SongStoryActions;
 
     .line 274
     .line 275
@@ -695,11 +695,11 @@
 
     .line 304
     .line 305
-    sget-object v1, Lcom/meth/music/sharedui/resources/Res$font;->INSTANCE$3:Lcom/meth/music/sharedui/resources/Res$font;
+    sget-object v1, Lcom/openmusic/app/sharedui/resources/Res$font;->INSTANCE$3:Lcom/openmusic/app/sharedui/resources/Res$font;
 
     .line 306
     .line 307
-    sget-object v3, Lcom/meth/music/sharedui/resources/String3_commonMainKt;->stereo$delegate:Lkotlin/Lazy;
+    sget-object v3, Lcom/openmusic/app/sharedui/resources/String3_commonMainKt;->stereo$delegate:Lkotlin/Lazy;
 
     .line 308
     .line 309
@@ -712,7 +712,7 @@
     .line 312
     .line 313
     .line 314
-    sget-object v1, Lcom/meth/music/sharedui/resources/String3_commonMainKt;->story_failed$delegate:Lkotlin/Lazy;
+    sget-object v1, Lcom/openmusic/app/sharedui/resources/String3_commonMainKt;->story_failed$delegate:Lkotlin/Lazy;
 
     .line 315
     .line 316
@@ -736,7 +736,7 @@
     move-result-object v1
 
     .line 326
-    iget-object v3, v13, Lcom/meth/music/ui/player/SongStoryActions;->onRetry:Ljava/lang/Object;
+    iget-object v3, v13, Lcom/openmusic/app/ui/player/SongStoryActions;->onRetry:Ljava/lang/Object;
 
     .line 327
     .line 328
@@ -744,7 +744,7 @@
 
     .line 329
     .line 330
-    invoke-static {v1, v3, v2, v7}, Lcom/meth/music/ui/player/SongStoryKt;->StoryMessage(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v1, v3, v2, v7}, Lcom/openmusic/app/ui/player/SongStoryKt;->StoryMessage(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V
 
     .line 331
     .line 332
@@ -771,7 +771,7 @@
 
     .line 341
     .line 342
-    check-cast v13, Lcom/meth/music/ui/player/CreditPerson;
+    check-cast v13, Lcom/openmusic/app/ui/player/CreditPerson;
 
     .line 343
     .line 344
@@ -839,7 +839,7 @@
 
     .line 374
     .line 375
-    iget-object v1, v13, Lcom/meth/music/ui/player/CreditPerson;->roles:Ljava/util/List;
+    iget-object v1, v13, Lcom/openmusic/app/ui/player/CreditPerson;->roles:Ljava/util/List;
 
     .line 376
     .line 377
@@ -899,7 +899,7 @@
 
     .line 403
     .line 404
-    sget-wide v17, Lcom/meth/music/ui/player/SongStoryKt;->InkSoft:J
+    sget-wide v17, Lcom/openmusic/app/ui/player/SongStoryKt;->InkSoft:J
 
     .line 405
     .line 406
@@ -1233,7 +1233,7 @@
 
     .line 567
     .line 568
-    check-cast v13, Lcom/meth/music/ui/player/PlayerArtwork;
+    check-cast v13, Lcom/openmusic/app/ui/player/PlayerArtwork;
 
     .line 569
     .line 570
@@ -1350,7 +1350,7 @@
 
     .line 621
     .line 622
-    iget-object v4, v13, Lcom/meth/music/ui/player/PlayerArtwork;->request$delegate:Landroidx/compose/runtime/DerivedSnapshotState;
+    iget-object v4, v13, Lcom/openmusic/app/ui/player/PlayerArtwork;->request$delegate:Landroidx/compose/runtime/DerivedSnapshotState;
 
     .line 623
     .line 624
@@ -1395,11 +1395,11 @@
     .line 643
     .line 644
     :cond_14
-    new-instance v6, Lcom/meth/music/ui/player/AutoMixCoverState$1;
+    new-instance v6, Lcom/openmusic/app/ui/player/AutoMixCoverState$1;
 
     .line 645
     .line 646
-    invoke-direct {v6, v13, v8}, Lcom/meth/music/ui/player/AutoMixCoverState$1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v6, v13, v8}, Lcom/openmusic/app/ui/player/AutoMixCoverState$1;-><init>(Ljava/lang/Object;I)V
 
     .line 647
     .line 648
@@ -1611,7 +1611,7 @@
 
     .line 749
     .line 750
-    check-cast v13, Lcom/meth/music/ui/components/HeldPosition;
+    check-cast v13, Lcom/openmusic/app/ui/components/HeldPosition;
 
     .line 751
     .line 752
@@ -1652,7 +1652,7 @@
     move-result-object v2
 
     .line 771
-    sget-object v3, Lcom/meth/music/ui/components/LongPressOrigin;->capturing$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    sget-object v3, Lcom/openmusic/app/ui/components/LongPressOrigin;->capturing$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 772
     .line 773
@@ -1672,7 +1672,7 @@
 
     .line 780
     .line 781
-    iget-object v4, v13, Lcom/meth/music/ui/components/HeldPosition;->center:Landroidx/compose/ui/geometry/Offset;
+    iget-object v4, v13, Lcom/openmusic/app/ui/components/HeldPosition;->center:Landroidx/compose/ui/geometry/Offset;
 
     .line 782
     .line 783
@@ -1700,7 +1700,7 @@
 
     .line 794
     .line 795
-    new-instance v3, Lcom/meth/music/ui/components/IosMenuKt$$ExternalSyntheticLambda4;
+    new-instance v3, Lcom/openmusic/app/ui/components/IosMenuKt$$ExternalSyntheticLambda4;
 
     .line 796
     .line 797
@@ -1708,7 +1708,7 @@
 
     .line 798
     .line 799
-    invoke-direct {v3, v4}, Lcom/meth/music/ui/components/IosMenuKt$$ExternalSyntheticLambda4;-><init>(I)V
+    invoke-direct {v3, v4}, Lcom/openmusic/app/ui/components/IosMenuKt$$ExternalSyntheticLambda4;-><init>(I)V
 
     .line 800
     .line 801
@@ -1837,7 +1837,7 @@
 
     .line 858
     .line 859
-    invoke-static {v13, v2, v7}, Lcom/meth/music/ui/components/CommonKt;->QueueSwipeBackground(Landroidx/compose/material3/SwipeToDismissBoxState;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v13, v2, v7}, Lcom/openmusic/app/ui/components/CommonKt;->QueueSwipeBackground(Landroidx/compose/material3/SwipeToDismissBoxState;Landroidx/compose/runtime/Composer;I)V
 
     .line 860
     .line 861
@@ -1864,7 +1864,7 @@
 
     .line 870
     .line 871
-    check-cast v13, Lcom/meth/music/auth/GoogleAccountSession;
+    check-cast v13, Lcom/openmusic/app/auth/GoogleAccountSession;
 
     .line 872
     .line 873
@@ -1944,7 +1944,7 @@
     .line 907
     .line 908
     .line 909
-    iget-object v1, v13, Lcom/meth/music/auth/GoogleAccountSession;->email:Ljava/lang/String;
+    iget-object v1, v13, Lcom/openmusic/app/auth/GoogleAccountSession;->email:Ljava/lang/String;
 
     .line 910
     .line 911
@@ -1970,7 +1970,7 @@
     .line 921
     .line 922
     .line 923
-    iget-object v1, v13, Lcom/meth/music/auth/GoogleAccountSession;->name:Ljava/lang/String;
+    iget-object v1, v13, Lcom/openmusic/app/auth/GoogleAccountSession;->name:Ljava/lang/String;
 
     .line 924
     .line 925
@@ -2490,7 +2490,7 @@
     .line 1171
     .line 1172
     :cond_25
-    new-instance v8, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;
+    new-instance v8, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;
 
     .line 1173
     .line 1174
@@ -2498,7 +2498,7 @@
 
     .line 1175
     .line 1176
-    invoke-direct {v8, v13, v4, v6}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v8, v13, v4, v6}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 1177
     .line 1178
@@ -2538,11 +2538,11 @@
     .line 1195
     .line 1196
     :cond_27
-    new-instance v9, Lcom/meth/music/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;
+    new-instance v9, Lcom/openmusic/app/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;
 
     .line 1197
     .line 1198
-    invoke-direct {v9, v3, v4, v12}, Lcom/meth/music/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;-><init>(Landroidx/compose/ui/unit/Density;Landroidx/compose/runtime/MutableState;I)V
+    invoke-direct {v9, v3, v4, v12}, Lcom/openmusic/app/ui/player/PlayerQueueKt$$ExternalSyntheticLambda3;-><init>(Landroidx/compose/ui/unit/Density;Landroidx/compose/runtime/MutableState;I)V
 
     .line 1199
     .line 1200
@@ -2561,14 +2561,14 @@
 
     .line 1207
     .line 1208
-    new-instance v3, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;
+    new-instance v3, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;
 
     .line 1209
     .line 1210
     const/4 v4, 0x5
 
     .line 1211
-    invoke-direct {v3, v8, v9, v4}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v3, v8, v9, v4}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 1212
     .line 1213

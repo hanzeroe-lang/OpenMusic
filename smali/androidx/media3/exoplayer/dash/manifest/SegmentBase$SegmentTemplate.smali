@@ -6,13 +6,13 @@
 # instance fields
 .field public final endNumber:J
 
-.field public final initializationTemplate:Lcom/meth/music/ui/replay/Fonts;
+.field public final initializationTemplate:Lcom/openmusic/app/ui/replay/Fonts;
 
-.field public final mediaTemplate:Lcom/meth/music/ui/replay/Fonts;
+.field public final mediaTemplate:Lcom/openmusic/app/ui/replay/Fonts;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/media3/exoplayer/dash/manifest/RangedUri;JJJJJLjava/util/List;JLcom/meth/music/ui/replay/Fonts;Lcom/meth/music/ui/replay/Fonts;JJ)V
+.method public constructor <init>(Landroidx/media3/exoplayer/dash/manifest/RangedUri;JJJJJLjava/util/List;JLcom/openmusic/app/ui/replay/Fonts;Lcom/openmusic/app/ui/replay/Fonts;JJ)V
     .locals 17
 
     .line 1
@@ -65,7 +65,7 @@
 
     .line 25
     .line 26
-    iput-object v1, v0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->initializationTemplate:Lcom/meth/music/ui/replay/Fonts;
+    iput-object v1, v0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->initializationTemplate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 27
     .line 28
@@ -73,7 +73,7 @@
 
     .line 29
     .line 30
-    iput-object v1, v0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->mediaTemplate:Lcom/meth/music/ui/replay/Fonts;
+    iput-object v1, v0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->mediaTemplate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 31
     .line 32
@@ -146,11 +146,11 @@
 
     .line 26
     .line 27
-    iget-object v5, v0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->initializationTemplate:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v5, v0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->initializationTemplate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 28
     .line 29
-    iget-object v6, v0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->mediaTemplate:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v6, v0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->mediaTemplate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 30
     .line 31
@@ -166,7 +166,7 @@
 
     .line 36
     .line 37
-    invoke-direct/range {v1 .. v21}, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;-><init>(Landroidx/media3/exoplayer/dash/manifest/RangedUri;JJJJJLjava/util/List;JLcom/meth/music/ui/replay/Fonts;Lcom/meth/music/ui/replay/Fonts;JJ)V
+    invoke-direct/range {v1 .. v21}, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;-><init>(Landroidx/media3/exoplayer/dash/manifest/RangedUri;JJJJJLjava/util/List;JLcom/openmusic/app/ui/replay/Fonts;Lcom/openmusic/app/ui/replay/Fonts;JJ)V
 
     .line 38
     .line 39
@@ -178,7 +178,7 @@
     .locals 13
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->initializationTemplate:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->initializationTemplate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 2
     .line 3
@@ -206,7 +206,7 @@
 
     .line 14
     .line 15
-    invoke-virtual/range {v0 .. v6}, Lcom/meth/music/ui/replay/Fonts;->buildUri(JILjava/lang/String;J)Ljava/lang/String;
+    invoke-virtual/range {v0 .. v6}, Lcom/openmusic/app/ui/replay/Fonts;->buildUri(JILjava/lang/String;J)Ljava/lang/String;
 
     .line 16
     .line 17
@@ -521,7 +521,7 @@
 
     .line 35
     .line 36
-    iget-object v3, v0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->mediaTemplate:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v3, v0, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->mediaTemplate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 37
     .line 38
@@ -529,7 +529,7 @@
 
     .line 39
     .line 40
-    invoke-virtual/range {v3 .. v9}, Lcom/meth/music/ui/replay/Fonts;->buildUri(JILjava/lang/String;J)Ljava/lang/String;
+    invoke-virtual/range {v3 .. v9}, Lcom/openmusic/app/ui/replay/Fonts;->buildUri(JILjava/lang/String;J)Ljava/lang/String;
 
     .line 41
     .line 42

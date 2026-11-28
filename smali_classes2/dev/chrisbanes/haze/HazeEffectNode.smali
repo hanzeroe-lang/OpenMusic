@@ -2113,7 +2113,7 @@
     .locals 8
 
     .line 1
-    new-instance v0, Lcom/meth/music/ui/player/PlayerQueueKt$InlineQueue$12$1$2$1;
+    new-instance v0, Lcom/openmusic/app/ui/player/PlayerQueueKt$InlineQueue$12$1$2$1;
 
     .line 2
     .line 3
@@ -2144,7 +2144,7 @@
     move-object v2, p0
 
     .line 16
-    invoke-direct/range {v0 .. v7}, Lcom/meth/music/ui/player/PlayerQueueKt$InlineQueue$12$1$2$1;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
+    invoke-direct/range {v0 .. v7}, Lcom/openmusic/app/ui/player/PlayerQueueKt$InlineQueue$12$1$2$1;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
 
     .line 17
     .line 18
@@ -3135,7 +3135,7 @@
 
     .line 146
     .line 147
-    invoke-static {v4, v5, v0}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(IILjava/util/List;)I
+    invoke-static {v4, v5, v0}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(IILjava/util/List;)I
 
     .line 148
     .line 149
@@ -3296,14 +3296,14 @@
 
     .line 225
     :goto_1
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda425;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda425;
 
     .line 226
     .line 227
     const/4 v1, 0x5
 
     .line 228
-    invoke-direct {v0, v3, p0, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda425;-><init>(ZLjava/lang/Object;I)V
+    invoke-direct {v0, v3, p0, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda425;-><init>(ZLjava/lang/Object;I)V
 
     .line 229
     .line 230

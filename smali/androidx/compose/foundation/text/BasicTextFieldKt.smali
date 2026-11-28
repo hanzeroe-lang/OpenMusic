@@ -1418,11 +1418,11 @@
 
     .line 22
     :cond_34
-    new-instance v6, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;
+    new-instance v6, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;
 
     const/4 v4, 0x7
 
-    invoke-direct {v6, v10, v12, v4}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v6, v10, v12, v4}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 23
     invoke-virtual {v5, v6}, Landroidx/compose/runtime/ComposerImpl;->updateRememberedValue(Ljava/lang/Object;)V
@@ -1530,11 +1530,11 @@
 
     .line 32
     :cond_3c
-    new-instance v7, Lcom/meth/music/auth/DiscordLoginScreenKt$$ExternalSyntheticLambda0;
+    new-instance v7, Lcom/openmusic/app/auth/DiscordLoginScreenKt$$ExternalSyntheticLambda0;
 
     const/4 v3, 0x1
 
-    invoke-direct {v7, v2, v12, v6, v3}, Lcom/meth/music/auth/DiscordLoginScreenKt$$ExternalSyntheticLambda0;-><init>(Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;I)V
+    invoke-direct {v7, v2, v12, v6, v3}, Lcom/openmusic/app/auth/DiscordLoginScreenKt$$ExternalSyntheticLambda0;-><init>(Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;I)V
 
     .line 33
     invoke-virtual {v5, v7}, Landroidx/compose/runtime/ComposerImpl;->updateRememberedValue(Ljava/lang/Object;)V

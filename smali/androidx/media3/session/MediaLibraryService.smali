@@ -895,7 +895,7 @@
     move-object p1, p0
 
     .line 50
-    check-cast p1, Lcom/meth/music/playback/PlaybackService;
+    check-cast p1, Lcom/openmusic/app/playback/PlaybackService;
 
     .line 51
     .line 52
@@ -908,7 +908,7 @@
     .line 55
     .line 56
     .line 57
-    iget-object p1, p1, Lcom/meth/music/playback/PlaybackService;->mediaSession:Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;
+    iget-object p1, p1, Lcom/openmusic/app/playback/PlaybackService;->mediaSession:Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;
 
     .line 58
     .line 59
@@ -1451,7 +1451,7 @@
     move-object v0, p0
 
     .line 115
-    check-cast v0, Lcom/meth/music/playback/PlaybackService;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService;
 
     .line 116
     .line 117
@@ -1464,7 +1464,7 @@
     .line 120
     .line 121
     .line 122
-    iget-object v3, v0, Lcom/meth/music/playback/PlaybackService;->mediaSession:Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;
+    iget-object v3, v0, Lcom/openmusic/app/playback/PlaybackService;->mediaSession:Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;
 
     .line 123
     .line 124
@@ -2394,14 +2394,14 @@
 
     .line 56
     .line 57
-    new-instance v1, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    new-instance v1, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 58
     .line 59
     const/4 v2, 0x7
 
     .line 60
-    invoke-direct {v1, p0, v2}, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 61
     .line 62

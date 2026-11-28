@@ -18,7 +18,7 @@
 
 .field public isRunning:Z
 
-.field public final mediaClock:Lcom/meth/music/ui/player/Camelot;
+.field public final mediaClock:Lcom/openmusic/app/ui/player/Camelot;
 
 .field public outputFormat:Landroidx/media3/common/Format;
 
@@ -30,7 +30,7 @@
 
 
 # direct methods
-.method public constructor <init>(ILcom/meth/music/ui/player/Camelot;Landroidx/media3/transformer/AssetLoader$Listener;)V
+.method public constructor <init>(ILcom/openmusic/app/ui/player/Camelot;Landroidx/media3/transformer/AssetLoader$Listener;)V
     .locals 0
 
     .line 1
@@ -39,7 +39,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p2, p0, Landroidx/media3/transformer/ExoAssetLoaderBaseRenderer;->mediaClock:Lcom/meth/music/ui/player/Camelot;
+    iput-object p2, p0, Landroidx/media3/transformer/ExoAssetLoaderBaseRenderer;->mediaClock:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 5
     .line 6
@@ -220,7 +220,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/transformer/ExoAssetLoaderBaseRenderer;->mediaClock:Lcom/meth/music/ui/player/Camelot;
+    iget-object v0, p0, Landroidx/media3/transformer/ExoAssetLoaderBaseRenderer;->mediaClock:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 2
     .line 3
@@ -270,11 +270,11 @@
 
     .line 4
     .line 5
-    iget-object p2, p0, Landroidx/media3/transformer/ExoAssetLoaderBaseRenderer;->mediaClock:Lcom/meth/music/ui/player/Camelot;
+    iget-object p2, p0, Landroidx/media3/transformer/ExoAssetLoaderBaseRenderer;->mediaClock:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 6
     .line 7
-    invoke-virtual {p2, p1, v0, v1}, Lcom/meth/music/ui/player/Camelot;->updateTimeForTrackType(IJ)V
+    invoke-virtual {p2, p1, v0, v1}, Lcom/openmusic/app/ui/player/Camelot;->updateTimeForTrackType(IJ)V
 
     .line 8
     .line 9
@@ -433,11 +433,11 @@
 
     .line 31
     .line 32
-    iget-object p1, p0, Landroidx/media3/transformer/ExoAssetLoaderBaseRenderer;->mediaClock:Lcom/meth/music/ui/player/Camelot;
+    iget-object p1, p0, Landroidx/media3/transformer/ExoAssetLoaderBaseRenderer;->mediaClock:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 33
     .line 34
-    invoke-virtual {p1, v0, v1, v2}, Lcom/meth/music/ui/player/Camelot;->updateTimeForTrackType(IJ)V
+    invoke-virtual {p1, v0, v1, v2}, Lcom/openmusic/app/ui/player/Camelot;->updateTimeForTrackType(IJ)V
 
     .line 35
     .line 36

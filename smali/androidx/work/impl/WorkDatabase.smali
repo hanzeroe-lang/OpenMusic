@@ -789,5 +789,5 @@
 .method public abstract workSpecDao()Landroidx/work/impl/model/WorkSpecDao_Impl;
 .end method
 
-.method public abstract workTagDao()Lcom/meth/music/ui/replay/Fonts;
+.method public abstract workTagDao()Lcom/openmusic/app/ui/replay/Fonts;
 .end method

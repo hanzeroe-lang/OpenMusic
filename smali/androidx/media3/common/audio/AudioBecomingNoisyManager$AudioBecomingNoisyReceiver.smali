@@ -111,7 +111,7 @@
 
     .line 27
     .line 28
-    invoke-static {p1, p2, v0}, Lcom/meth/music/ui/player/LyricFocusKt;->access$rememberAndroidAudioOutputs$lambda$7$0$refreshSoon(Landroid/media/AudioManager;Landroid/os/Handler;Landroidx/compose/runtime/MutableState;)V
+    invoke-static {p1, p2, v0}, Lcom/openmusic/app/ui/player/LyricFocusKt;->access$rememberAndroidAudioOutputs$lambda$7$0$refreshSoon(Landroid/media/AudioManager;Landroid/os/Handler;Landroidx/compose/runtime/MutableState;)V
 
     .line 29
     .line 30

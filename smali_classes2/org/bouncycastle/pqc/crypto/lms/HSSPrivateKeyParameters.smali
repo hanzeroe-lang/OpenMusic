@@ -229,7 +229,7 @@
     move-result-object v8
 
     .line 18
-    invoke-static {v9, v10, v11, v12, v8}, Lcom/meth/music/data/smb/SmbAuth;->generateKeys(Lorg/bouncycastle/pqc/crypto/lms/LMSigParameters;Lorg/bouncycastle/pqc/crypto/lms/LMOtsParameters;I[B[B)Lorg/bouncycastle/pqc/crypto/lms/LMSPrivateKeyParameters;
+    invoke-static {v9, v10, v11, v12, v8}, Lcom/openmusic/app/data/smb/SmbAuth;->generateKeys(Lorg/bouncycastle/pqc/crypto/lms/LMSigParameters;Lorg/bouncycastle/pqc/crypto/lms/LMOtsParameters;I[B[B)Lorg/bouncycastle/pqc/crypto/lms/LMSPrivateKeyParameters;
 
     move-result-object v8
 
@@ -434,7 +434,7 @@
 
     long-to-int v3, v3
 
-    invoke-static {v0, v2, v3, v14, v15}, Lcom/meth/music/data/smb/SmbAuth;->generateKeys(Lorg/bouncycastle/pqc/crypto/lms/LMSigParameters;Lorg/bouncycastle/pqc/crypto/lms/LMOtsParameters;I[B[B)Lorg/bouncycastle/pqc/crypto/lms/LMSPrivateKeyParameters;
+    invoke-static {v0, v2, v3, v14, v15}, Lcom/openmusic/app/data/smb/SmbAuth;->generateKeys(Lorg/bouncycastle/pqc/crypto/lms/LMSigParameters;Lorg/bouncycastle/pqc/crypto/lms/LMOtsParameters;I[B[B)Lorg/bouncycastle/pqc/crypto/lms/LMSPrivateKeyParameters;
 
     move-result-object v0
 
@@ -491,7 +491,7 @@
 
     long-to-int v3, v3
 
-    invoke-static {v0, v2, v3, v14, v15}, Lcom/meth/music/data/smb/SmbAuth;->generateKeys(Lorg/bouncycastle/pqc/crypto/lms/LMSigParameters;Lorg/bouncycastle/pqc/crypto/lms/LMOtsParameters;I[B[B)Lorg/bouncycastle/pqc/crypto/lms/LMSPrivateKeyParameters;
+    invoke-static {v0, v2, v3, v14, v15}, Lcom/openmusic/app/data/smb/SmbAuth;->generateKeys(Lorg/bouncycastle/pqc/crypto/lms/LMSigParameters;Lorg/bouncycastle/pqc/crypto/lms/LMOtsParameters;I[B[B)Lorg/bouncycastle/pqc/crypto/lms/LMSPrivateKeyParameters;
 
     move-result-object v0
 

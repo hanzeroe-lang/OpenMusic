@@ -111,11 +111,11 @@
 
     .line 38
     .line 39
-    check-cast p1, Lcom/meth/music/ui/player/CardLayout;
+    check-cast p1, Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 40
     .line 41
-    invoke-virtual {p1}, Lcom/meth/music/ui/player/CardLayout;->toString()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/openmusic/app/ui/player/CardLayout;->toString()Ljava/lang/String;
 
     .line 42
     .line 43
@@ -291,11 +291,11 @@
 
     .line 125
     .line 126
-    check-cast v5, Lcom/meth/music/ui/player/CardLayout;
+    check-cast v5, Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 127
     .line 128
-    invoke-virtual {v5}, Lcom/meth/music/ui/player/CardLayout;->getLength()I
+    invoke-virtual {v5}, Lcom/openmusic/app/ui/player/CardLayout;->getLength()I
 
     .line 129
     .line 130

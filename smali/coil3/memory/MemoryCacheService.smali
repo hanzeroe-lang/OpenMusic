@@ -70,7 +70,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 17
-    new-instance p1, Lcom/meth/music/data/sources/AddonSource$rows$1;
+    new-instance p1, Lcom/openmusic/app/data/sources/AddonSource$rows$1;
 
     const/4 v0, 0x0
 
@@ -81,7 +81,7 @@
     const/high16 v3, 0x3f800000    # 1.0f
 
     .line 18
-    invoke-direct {p1, v2, v3, v0, v1}, Lcom/meth/music/data/sources/AddonSource$rows$1;-><init>(IFZI)V
+    invoke-direct {p1, v2, v3, v0, v1}, Lcom/openmusic/app/data/sources/AddonSource$rows$1;-><init>(IFZI)V
 
     .line 19
     iput-object p1, p0, Lcoil3/memory/MemoryCacheService;->imageLoader:Ljava/lang/Object;
@@ -2366,11 +2366,11 @@
     invoke-direct {v2, v3}, Lcom/google/android/gms/cast/zzas;-><init>(I)V
 
     .line 13
-    new-instance v3, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v3, Lcom/openmusic/app/ui/replay/Fonts;
 
     const/16 v4, 0x12
 
-    invoke-direct {v3, v4, v0, v1, v2}, Lcom/meth/music/ui/replay/Fonts;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v4, v0, v1, v2}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v3
 
@@ -5401,7 +5401,7 @@
 
     .line 10
     .line 11
-    iget-object v1, v0, Landroidx/media3/exoplayer/audio/MediaCodecAudioRenderer;->loudnessCodecController:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v1, v0, Landroidx/media3/exoplayer/audio/MediaCodecAudioRenderer;->loudnessCodecController:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 12
     .line 13
@@ -5409,7 +5409,7 @@
 
     .line 14
     .line 15
-    invoke-virtual {v1, p1}, Lcom/meth/music/ui/replay/Fonts;->setAudioSessionId(I)V
+    invoke-virtual {v1, p1}, Lcom/openmusic/app/ui/replay/Fonts;->setAudioSessionId(I)V
 
     .line 16
     .line 17
@@ -5431,14 +5431,14 @@
 
     .line 25
     .line 26
-    new-instance v2, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda1;
+    new-instance v2, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda1;
 
     .line 27
     .line 28
     const/4 v3, 0x4
 
     .line 29
-    invoke-direct {v2, v0, p1, v3}, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v2, v0, p1, v3}, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;II)V
 
     .line 30
     .line 31
@@ -5849,12 +5849,12 @@
 
     move-result-object v2
 
-    invoke-static {v2}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/Object;)Landroid/media/metrics/MediaItemInfo;
+    invoke-static {v2}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/Object;)Landroid/media/metrics/MediaItemInfo;
 
     move-result-object v2
 
     .line 30
-    invoke-static {p2, v2}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;Landroid/media/metrics/MediaItemInfo;)V
+    invoke-static {p2, v2}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;Landroid/media/metrics/MediaItemInfo;)V
 
     add-int/lit8 v4, v4, 0x1
 
@@ -5869,7 +5869,7 @@
     invoke-static {p2, p1}, Landroidx/media3/transformer/EditingMetricsCollector$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;Landroid/media/metrics/MediaItemInfo;)V
 
     .line 32
-    invoke-static {p2}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;)Landroid/media/metrics/EditingEndedEvent;
+    invoke-static {p2}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;)Landroid/media/metrics/EditingEndedEvent;
 
     move-result-object p1
 
@@ -5883,7 +5883,7 @@
     if-eqz p2, :cond_5
 
     .line 34
-    invoke-static {p2, p1}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingSession;Landroid/media/metrics/EditingEndedEvent;)V
+    invoke-static {p2, p1}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingSession;Landroid/media/metrics/EditingEndedEvent;)V
 
     .line 35
     iput-boolean v8, v5, Landroidx/media3/transformer/EditingMetricsCollector$DefaultMetricsReporter;->metricsReported:Z

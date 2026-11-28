@@ -271,9 +271,9 @@
     iput v7, v0, Landroidx/compose/ui/text/platform/AndroidParagraphIntrinsics;->textDirectionHeuristic:I
 
     .line 34
-    new-instance v7, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda11;
+    new-instance v7, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda11;
 
-    invoke-direct {v7, v0, v5}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda11;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v7, v0, v5}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda11;-><init>(Ljava/lang/Object;I)V
 
     .line 35
     iget-object v1, v1, Landroidx/compose/ui/text/ParagraphStyle;->textMotion:Landroidx/compose/ui/text/style/TextMotion;
@@ -536,7 +536,7 @@
 
     .line 64
     :goto_e
-    iget-object v13, v7, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda11;->f$0:Ljava/lang/Object;
+    iget-object v13, v7, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda11;->f$0:Ljava/lang/Object;
 
     check-cast v13, Landroidx/compose/ui/text/platform/AndroidParagraphIntrinsics;
 
@@ -602,10 +602,10 @@
     sget-object v2, Landroidx/compose/ui/text/intl/LocaleList;->Empty:Landroidx/compose/ui/text/intl/LocaleList;
 
     .line 75
-    sget-object v2, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/meth/music/ui/replay/Fonts;
+    sget-object v2, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 76
-    invoke-virtual {v2}, Lcom/meth/music/ui/replay/Fonts;->getCurrent()Landroidx/compose/ui/text/intl/LocaleList;
+    invoke-virtual {v2}, Lcom/openmusic/app/ui/replay/Fonts;->getCurrent()Landroidx/compose/ui/text/intl/LocaleList;
 
     move-result-object v2
 
@@ -1865,13 +1865,13 @@
 
     .line 217
     :goto_36
-    new-instance v3, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;
+    new-instance v3, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;
 
     const/4 v6, 0x6
 
     move-object/from16 v7, p5
 
-    invoke-direct {v3, v9, v7, v6}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v3, v9, v7, v6}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 218
     invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
@@ -1946,7 +1946,7 @@
     move-result-object v1
 
     .line 230
-    invoke-virtual {v3, v6, v2, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v3, v6, v2, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_52
     move-object/from16 v23, v5
@@ -2122,7 +2122,7 @@
 
     move-result-object v2
 
-    invoke-virtual {v3, v15, v1, v2}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v3, v15, v1, v2}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_59
     move v6, v11

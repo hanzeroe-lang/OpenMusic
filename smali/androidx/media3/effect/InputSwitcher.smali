@@ -108,7 +108,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/meth/music/playback/AudioCache$$ExternalSyntheticLambda1;)V
+.method public constructor <init>(Lcom/openmusic/app/playback/AudioCache$$ExternalSyntheticLambda1;)V
     .locals 3
 
     .line 15
@@ -493,11 +493,11 @@
 
     .line 137
     .line 138
-    check-cast v2, Lcom/meth/music/playback/AudioCache$$ExternalSyntheticLambda1;
+    check-cast v2, Lcom/openmusic/app/playback/AudioCache$$ExternalSyntheticLambda1;
 
     .line 139
     .line 140
-    invoke-virtual {v2}, Lcom/meth/music/playback/AudioCache$$ExternalSyntheticLambda1;->createDataSource()Landroidx/media3/datasource/DataSource;
+    invoke-virtual {v2}, Lcom/openmusic/app/playback/AudioCache$$ExternalSyntheticLambda1;->createDataSource()Landroidx/media3/datasource/DataSource;
 
     .line 141
     .line 142

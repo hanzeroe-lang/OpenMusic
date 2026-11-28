@@ -7,11 +7,11 @@
 
 
 # instance fields
-.field public final synthetic f$0:Lcom/meth/music/ui/replay/Fonts;
+.field public final synthetic f$0:Lcom/openmusic/app/ui/replay/Fonts;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/meth/music/ui/replay/Fonts;)V
+.method public synthetic constructor <init>(Lcom/openmusic/app/ui/replay/Fonts;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/media3/exoplayer/ExoPlayerImpl$VirtualDeviceIdChangeListener$$ExternalSyntheticLambda2;->f$0:Lcom/meth/music/ui/replay/Fonts;
+    iput-object p1, p0, Landroidx/media3/exoplayer/ExoPlayerImpl$VirtualDeviceIdChangeListener$$ExternalSyntheticLambda2;->f$0:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 5
     .line 6
@@ -33,11 +33,11 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/exoplayer/ExoPlayerImpl$VirtualDeviceIdChangeListener$$ExternalSyntheticLambda2;->f$0:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/media3/exoplayer/ExoPlayerImpl$VirtualDeviceIdChangeListener$$ExternalSyntheticLambda2;->f$0:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 4
     .line 5

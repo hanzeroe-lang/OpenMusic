@@ -127,7 +127,7 @@
 
     .line 35
     .line 36
-    check-cast v0, Lcom/meth/music/playback/PlaybackService;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService;
 
     .line 37
     .line 38
@@ -385,7 +385,7 @@
 
     .line 154
     .line 155
-    check-cast v2, Lcom/meth/music/playback/PlaybackService$SessionPlayer;
+    check-cast v2, Lcom/openmusic/app/playback/PlaybackService$SessionPlayer;
 
     .line 156
     .line 157
@@ -2491,7 +2491,7 @@
 
     .line 1157
     .line 1158
-    check-cast v3, Lcom/meth/music/playback/audio/bitperfect/MixerTransport$$ExternalSyntheticLambda4;
+    check-cast v3, Lcom/openmusic/app/playback/audio/bitperfect/MixerTransport$$ExternalSyntheticLambda4;
 
     .line 1159
     .line 1160

@@ -44,14 +44,14 @@
 
     .line 16
     .line 17
-    new-instance v0, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda9;
+    new-instance v0, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda9;
 
     .line 18
     .line 19
     const/4 v1, 0x1
 
     .line 20
-    invoke-direct {v0, v1}, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda9;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda9;-><init>(I)V
 
     .line 21
     .line 22

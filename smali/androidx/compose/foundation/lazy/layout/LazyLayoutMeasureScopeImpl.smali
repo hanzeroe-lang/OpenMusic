@@ -34,11 +34,11 @@
 
     .line 7
     .line 8
-    iget-object p1, p1, Landroidx/compose/foundation/lazy/layout/LazyLayoutItemContentFactory;->itemProvider:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;
+    iget-object p1, p1, Landroidx/compose/foundation/lazy/layout/LazyLayoutItemContentFactory;->itemProvider:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;
 
     .line 9
     .line 10
-    invoke-virtual {p1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;->invoke()Ljava/lang/Object;
+    invoke-virtual {p1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;->invoke()Ljava/lang/Object;
 
     .line 11
     .line 12

@@ -650,14 +650,14 @@
 
     .line 12
     .line 13
-    new-instance p3, Lcom/meth/music/ui/screens/DiscordScreenKt$$ExternalSyntheticLambda6;
+    new-instance p3, Lcom/openmusic/app/ui/screens/DiscordScreenKt$$ExternalSyntheticLambda6;
 
     .line 14
     .line 15
     const/4 v0, 0x5
 
     .line 16
-    invoke-direct {p3, p2, v0}, Lcom/meth/music/ui/screens/DiscordScreenKt$$ExternalSyntheticLambda6;-><init>(Ljava/util/Map;I)V
+    invoke-direct {p3, p2, v0}, Lcom/openmusic/app/ui/screens/DiscordScreenKt$$ExternalSyntheticLambda6;-><init>(Ljava/util/Map;I)V
 
     .line 17
     .line 18

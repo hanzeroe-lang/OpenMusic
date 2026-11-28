@@ -185,7 +185,7 @@
 
     .line 30
     .line 31
-    new-instance v6, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;
+    new-instance v6, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;
 
     .line 32
     .line 33
@@ -196,7 +196,7 @@
 
     .line 35
     .line 36
-    invoke-direct {v6, v3, p1, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v6, v3, p1, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 37
     .line 38

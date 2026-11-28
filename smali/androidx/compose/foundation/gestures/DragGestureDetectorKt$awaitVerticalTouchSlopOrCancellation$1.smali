@@ -12,7 +12,7 @@
 
 .field public L$2:Lkotlin/jvm/internal/Ref$LongRef;
 
-.field public L$3:Lcom/meth/music/ui/player/Camelot;
+.field public L$3:Lcom/openmusic/app/ui/player/Camelot;
 
 .field public L$4:Landroidx/compose/ui/input/pointer/PointerInputChange;
 

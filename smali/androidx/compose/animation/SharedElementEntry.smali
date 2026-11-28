@@ -1080,7 +1080,7 @@
 
     .line 46
     .line 47
-    new-instance v5, Lcom/meth/music/data/stats/Backup$readFrom$2;
+    new-instance v5, Lcom/openmusic/app/data/stats/Backup$readFrom$2;
 
     .line 48
     .line 49
@@ -1090,7 +1090,7 @@
     const/4 v3, 0x1
 
     .line 51
-    invoke-direct {v5, v1, p0, v0, v3}, Lcom/meth/music/data/stats/Backup$readFrom$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v5, v1, p0, v0, v3}, Lcom/openmusic/app/data/stats/Backup$readFrom$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 52
     .line 53

@@ -336,7 +336,7 @@
 
     .line 134
     .line 135
-    sget v0, Lcom/meth/music/wear/WearCommandService;->$r8$clinit:I
+    sget v0, Lcom/openmusic/app/wear/WearCommandService;->$r8$clinit:I
 
     .line 136
     .line 137
@@ -353,15 +353,15 @@
 
     .line 143
     :pswitch_f
-    check-cast v3, Lcom/meth/music/wear/WearCommandService;
+    check-cast v3, Lcom/openmusic/app/wear/WearCommandService;
 
     .line 144
     .line 145
-    sget v0, Lcom/meth/music/wear/WearCommandService;->$r8$clinit:I
+    sget v0, Lcom/openmusic/app/wear/WearCommandService;->$r8$clinit:I
 
     .line 146
     .line 147
-    sget-object v0, Lcom/meth/music/wear/WearCommandService$Controllers;->main:Landroid/os/Handler;
+    sget-object v0, Lcom/openmusic/app/wear/WearCommandService$Controllers;->main:Landroid/os/Handler;
 
     .line 148
     .line 149
@@ -394,11 +394,11 @@
     .line 162
     .line 163
     .line 164
-    new-instance v4, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda7;
+    new-instance v4, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda7;
 
     .line 165
     .line 166
-    invoke-direct {v4, v2}, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda7;-><init>(I)V
+    invoke-direct {v4, v2}, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda7;-><init>(I)V
 
     .line 167
     .line 168
@@ -430,15 +430,15 @@
     .line 182
     .line 183
     .line 184
-    sget-object v2, Lcom/meth/music/wear/WearCommandService$Controllers;->main:Landroid/os/Handler;
+    sget-object v2, Lcom/openmusic/app/wear/WearCommandService$Controllers;->main:Landroid/os/Handler;
 
     .line 185
     .line 186
-    new-instance v5, Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda1;
+    new-instance v5, Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda1;
 
     .line 187
     .line 188
-    invoke-direct {v5, v0, v1, v4, v3}, Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda1;-><init>(Landroid/content/Context;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v5, v0, v1, v4, v3}, Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda1;-><init>(Landroid/content/Context;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 189
     .line 190
@@ -456,11 +456,11 @@
 
     .line 197
     :pswitch_10
-    check-cast v3, Lcom/meth/music/ui/screens/GenreFilter;
+    check-cast v3, Lcom/openmusic/app/ui/screens/GenreFilter;
 
     .line 198
     .line 199
-    iget-object v0, v3, Lcom/meth/music/ui/screens/GenreFilter;->onSelect:Ljava/lang/Object;
+    iget-object v0, v3, Lcom/openmusic/app/ui/screens/GenreFilter;->onSelect:Ljava/lang/Object;
 
     .line 200
     .line 201
@@ -484,11 +484,11 @@
 
     .line 210
     :pswitch_11
-    check-cast v3, Lcom/meth/music/download/DownloadState$Running;
+    check-cast v3, Lcom/openmusic/app/download/DownloadState$Running;
 
     .line 211
     .line 212
-    iget v0, v3, Lcom/meth/music/download/DownloadState$Running;->fraction:F
+    iget v0, v3, Lcom/openmusic/app/download/DownloadState$Running;->fraction:F
 
     .line 213
     .line 214
@@ -538,7 +538,7 @@
 
     .line 235
     :pswitch_14
-    check-cast v3, Lcom/meth/music/ui/screens/PlaylistSelect;
+    check-cast v3, Lcom/openmusic/app/ui/screens/PlaylistSelect;
 
     .line 236
     .line 237
@@ -554,7 +554,7 @@
     move-result-object v0
 
     .line 243
-    iget-object v1, v3, Lcom/meth/music/ui/screens/PlaylistSelect;->selectedIds$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    iget-object v1, v3, Lcom/openmusic/app/ui/screens/PlaylistSelect;->selectedIds$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 244
     .line 245
@@ -572,7 +572,7 @@
 
     .line 251
     :pswitch_15
-    check-cast v3, Lcom/meth/music/ui/screens/LocalFolderState;
+    check-cast v3, Lcom/openmusic/app/ui/screens/LocalFolderState;
 
     .line 252
     .line 253
@@ -588,7 +588,7 @@
     move-result-object v0
 
     .line 259
-    invoke-virtual {v3, v0}, Lcom/meth/music/ui/screens/LocalFolderState;->setSelectedIds(Ljava/util/Set;)V
+    invoke-virtual {v3, v0}, Lcom/openmusic/app/ui/screens/LocalFolderState;->setSelectedIds(Ljava/util/Set;)V
 
     .line 260
     .line 261
@@ -601,7 +601,7 @@
     move-result-object v0
 
     .line 266
-    iget-object v1, v3, Lcom/meth/music/ui/screens/LocalFolderState;->selectedGroups$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    iget-object v1, v3, Lcom/openmusic/app/ui/screens/LocalFolderState;->selectedGroups$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 267
     .line 268
@@ -619,11 +619,11 @@
 
     .line 274
     :pswitch_16
-    check-cast v3, Lcom/meth/music/ui/player/PlayerPlayPauseMotion;
+    check-cast v3, Lcom/openmusic/app/ui/player/PlayerPlayPauseMotion;
 
     .line 275
     .line 276
-    iget-object v0, v3, Lcom/meth/music/ui/player/PlayerPlayPauseMotion;->pulse:Landroidx/compose/animation/core/Animatable;
+    iget-object v0, v3, Lcom/openmusic/app/ui/player/PlayerPlayPauseMotion;->pulse:Landroidx/compose/animation/core/Animatable;
 
     .line 277
     .line 278
@@ -696,11 +696,11 @@
 
     .line 310
     :pswitch_17
-    check-cast v3, Lcom/meth/music/ui/player/PlayerDock;
+    check-cast v3, Lcom/openmusic/app/ui/player/PlayerDock;
 
     .line 311
     .line 312
-    iget-object v0, v3, Lcom/meth/music/ui/player/PlayerDock;->attached$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    iget-object v0, v3, Lcom/openmusic/app/ui/player/PlayerDock;->attached$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 313
     .line 314
@@ -728,7 +728,7 @@
 
     .line 325
     .line 326
-    invoke-virtual {v3}, Lcom/meth/music/ui/player/PlayerDock;->openFraction()F
+    invoke-virtual {v3}, Lcom/openmusic/app/ui/player/PlayerDock;->openFraction()F
 
     .line 327
     .line 328
@@ -767,11 +767,11 @@
 
     .line 342
     :pswitch_18
-    check-cast v3, Lcom/meth/music/ui/player/PlayerArtwork;
+    check-cast v3, Lcom/openmusic/app/ui/player/PlayerArtwork;
 
     .line 343
     .line 344
-    iget-object v0, v3, Lcom/meth/music/ui/player/PlayerArtwork;->attempt$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;
+    iget-object v0, v3, Lcom/openmusic/app/ui/player/PlayerArtwork;->attempt$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;
 
     .line 345
     .line 346
@@ -783,11 +783,11 @@
     move-result v0
 
     .line 350
-    iget-object v1, v3, Lcom/meth/music/ui/player/PlayerArtwork;->context:Landroid/content/Context;
+    iget-object v1, v3, Lcom/openmusic/app/ui/player/PlayerArtwork;->context:Landroid/content/Context;
 
     .line 351
     .line 352
-    iget-object v2, v3, Lcom/meth/music/ui/player/PlayerArtwork;->url:Ljava/lang/String;
+    iget-object v2, v3, Lcom/openmusic/app/ui/player/PlayerArtwork;->url:Ljava/lang/String;
 
     .line 353
     .line 354
@@ -835,7 +835,7 @@
     .line 376
     .line 377
     .line 378
-    iget-object v1, v3, Lcom/meth/music/ui/player/PlayerArtwork;->holdOver:Lcoil3/memory/MemoryCache$Key;
+    iget-object v1, v3, Lcom/openmusic/app/ui/player/PlayerArtwork;->holdOver:Lcoil3/memory/MemoryCache$Key;
 
     .line 379
     .line 380

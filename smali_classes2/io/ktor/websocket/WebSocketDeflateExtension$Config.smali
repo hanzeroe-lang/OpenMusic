@@ -563,7 +563,7 @@
 
     .line 7
     .line 8
-    new-instance v1, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda126;
+    new-instance v1, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda126;
 
     .line 9
     .line 10
@@ -571,7 +571,7 @@
 
     .line 11
     .line 12
-    invoke-direct {v1, p1, v0, v2}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda126;-><init>(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;I)V
+    invoke-direct {v1, p1, v0, v2}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda126;-><init>(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;I)V
 
     .line 13
     .line 14
@@ -587,14 +587,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda2;
+    new-instance v0, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda2;
 
     .line 2
     .line 3
     const/4 v1, 0x5
 
     .line 4
-    invoke-direct {v0, p1, v1}, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda2;-><init>(II)V
+    invoke-direct {v0, p1, v1}, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda2;-><init>(II)V
 
     .line 5
     .line 6
@@ -636,7 +636,7 @@
 
     .line 7
     .line 8
-    new-instance v1, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda126;
+    new-instance v1, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda126;
 
     .line 9
     .line 10
@@ -644,7 +644,7 @@
 
     .line 11
     .line 12
-    invoke-direct {v1, v0, p1, v2}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda126;-><init>(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;I)V
+    invoke-direct {v1, v0, p1, v2}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda126;-><init>(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;I)V
 
     .line 13
     .line 14

@@ -1103,11 +1103,11 @@
 
     .line 264
     .line 265
-    check-cast v0, Lcom/meth/music/ui/player/Camelot;
+    check-cast v0, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 266
     .line 267
-    iget-object v2, v0, Lcom/meth/music/ui/player/Camelot;->code:Ljava/lang/Object;
+    iget-object v2, v0, Lcom/openmusic/app/ui/player/Camelot;->code:Ljava/lang/Object;
 
     .line 268
     .line 269
@@ -1119,7 +1119,7 @@
 
     .line 272
     .line 273
-    iget-wide v3, v0, Lcom/meth/music/ui/player/Camelot;->color:J
+    iget-wide v3, v0, Lcom/openmusic/app/ui/player/Camelot;->color:J
 
     .line 274
     .line 275

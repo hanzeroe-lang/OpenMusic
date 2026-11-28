@@ -213,14 +213,14 @@
 
     .line 32
     .line 33
-    new-instance v1, Lcom/meth/music/playback/smart/AudioDecoder$$ExternalSyntheticLambda2;
+    new-instance v1, Lcom/openmusic/app/playback/smart/AudioDecoder$$ExternalSyntheticLambda2;
 
     .line 34
     .line 35
     const/4 p0, 0x0
 
     .line 36
-    invoke-direct {v1, p0}, Lcom/meth/music/playback/smart/AudioDecoder$$ExternalSyntheticLambda2;-><init>(I)V
+    invoke-direct {v1, p0}, Lcom/openmusic/app/playback/smart/AudioDecoder$$ExternalSyntheticLambda2;-><init>(I)V
 
     .line 37
     .line 38

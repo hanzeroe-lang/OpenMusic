@@ -327,11 +327,11 @@
     .line 16
     .line 17
     .line 18
-    new-instance v1, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v1, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 19
     .line 20
-    invoke-direct {v1, v0, p1}, Lcom/meth/music/ui/replay/Fonts;-><init>(Landroidx/mediarouter/media/GlobalMediaRouter;Lcom/caverock/androidsvg/SVG;)V
+    invoke-direct {v1, v0, p1}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(Landroidx/mediarouter/media/GlobalMediaRouter;Lcom/caverock/androidsvg/SVG;)V
 
     .line 21
     .line 22
@@ -344,7 +344,7 @@
 
     .line 25
     :goto_0
-    iget-object p1, v0, Landroidx/mediarouter/media/GlobalMediaRouter;->mMediaSession:Lcom/meth/music/ui/replay/Fonts;
+    iget-object p1, v0, Landroidx/mediarouter/media/GlobalMediaRouter;->mMediaSession:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 26
     .line 27
@@ -352,13 +352,13 @@
 
     .line 28
     .line 29
-    invoke-virtual {p1}, Lcom/meth/music/ui/replay/Fonts;->clearVolumeHandling()V
+    invoke-virtual {p1}, Lcom/openmusic/app/ui/replay/Fonts;->clearVolumeHandling()V
 
     .line 30
     .line 31
     .line 32
     :cond_1
-    iput-object v1, v0, Landroidx/mediarouter/media/GlobalMediaRouter;->mMediaSession:Lcom/meth/music/ui/replay/Fonts;
+    iput-object v1, v0, Landroidx/mediarouter/media/GlobalMediaRouter;->mMediaSession:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 33
     .line 34

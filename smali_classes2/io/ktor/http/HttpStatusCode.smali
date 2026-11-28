@@ -1365,7 +1365,7 @@
 
     .line 601
     .line 602
-    invoke-static {v1, v2, v0}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(IILjava/util/List;)I
+    invoke-static {v1, v2, v0}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(IILjava/util/List;)I
 
     .line 603
     .line 604

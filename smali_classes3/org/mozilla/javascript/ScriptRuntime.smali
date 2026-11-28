@@ -8960,7 +8960,7 @@
 
     .line 21
     .line 22
-    invoke-static {p1}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Ljava/math/BigInteger;)I
+    invoke-static {p1}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Ljava/math/BigInteger;)I
 
     .line 23
     .line 24
@@ -14956,7 +14956,7 @@
 
     .line 10
     .line 11
-    invoke-static {p1}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Ljava/math/BigInteger;)I
+    invoke-static {p1}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Ljava/math/BigInteger;)I
 
     .line 12
     .line 13
@@ -20206,7 +20206,7 @@
 
     .line 10
     .line 11
-    invoke-static {p1}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Ljava/math/BigInteger;)I
+    invoke-static {p1}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Ljava/math/BigInteger;)I
 
     .line 12
     .line 13

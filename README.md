@@ -1,15 +1,13 @@
 # OpenMusic
 
-OpenMusic is an independent, modified build of **METH v0.0.1** (GPL-3.0), repackaged as a standalone app named OpenMusic with a new icon.
+OpenMusic is a standalone Android music app, built from the GPL-3.0 METH v0.0.1 codebase and then fully detached from it.
 
-- Package: `com.openmusic.app` (separate from METH's `com.meth.music`)
-- Version: 1.0 (`versionCode 1`)
-- Label: **OpenMusic**
-- Icon: white note on Apple Music red, from the supplied SVG
-- No Discord link is required to use the app; Discord is only optional Rich Presence in the upstream METH build.
+- Package: `com.openmusic.app` — all internal class/resource namespaces were renamed from `com.meth.music`; no METH package references remain in the APK.
+- App name: **OpenMusic** everywhere (strings, UI text, Discord presence, metadata).
+- Version: 1.0 (`versionCode 1`), signed with a dedicated key (v2 + v3 schemes, 16 KB page alignment).
+- Icon: white note on Apple Music red, from the supplied SVG.
+- Discord is optional Rich Presence only; no Discord link is needed to use the app.
 
-## Attribution
+## Provenance / licence
 
-Based on [METH](https://github.com/Baraka-kileo/meth-releases) by Baraka-kileo (GPL-3.0), which is based on [BitChord](https://github.com/kushagrasinghx/BitChord) (GPL-3.0) and the other GPL/MIT projects credited in METH's release notes. This repository contains the decompiled smali/resources of the v0.0.1 binary with the rebranding changes applied, provided to satisfy the GPL source-availability requirement.
-
-Licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE). Not affiliated with YouTube, Google, Spotify, Apple, Discord or METH.
+Derived from METH (GPL-3.0), itself based on BitChord (GPL-3.0) and the other GPL/MIT projects credited upstream. This repository contains the modified decompiled source (smali + resources) so the GPL source-availability obligation is met. Licensed under GPL-3.0; see LICENSE. Not affiliated with YouTube, Google, Spotify, Apple, Discord or METH.

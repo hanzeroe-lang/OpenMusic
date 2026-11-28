@@ -1704,7 +1704,7 @@
     .line 353
     .line 354
     .line 355
-    invoke-static {v0, v5}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/Class;)Ljava/lang/String;
+    invoke-static {v0, v5}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/Class;)Ljava/lang/String;
 
     .line 356
     .line 357
@@ -1751,7 +1751,7 @@
     .line 376
     .line 377
     .line 378
-    invoke-static {v0, v4}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/Class;)Ljava/lang/String;
+    invoke-static {v0, v4}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/Class;)Ljava/lang/String;
 
     .line 379
     .line 380

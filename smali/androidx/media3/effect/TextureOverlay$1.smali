@@ -1622,11 +1622,11 @@
 
     .line 67
     .line 68
-    check-cast p1, Lcom/meth/music/ui/replay/Fonts;
+    check-cast p1, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 69
     .line 70
-    invoke-direct {v1, v0, p1}, Lcom/google/android/gms/auth/zzh;-><init>(Landroid/media/MediaCodec;Lcom/meth/music/ui/replay/Fonts;)V
+    invoke-direct {v1, v0, p1}, Lcom/google/android/gms/auth/zzh;-><init>(Landroid/media/MediaCodec;Lcom/openmusic/app/ui/replay/Fonts;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0

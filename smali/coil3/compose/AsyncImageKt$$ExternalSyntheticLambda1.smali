@@ -79,7 +79,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lcom/meth/music/data/model/HomeShelf;Lcom/meth/music/ui/theme/ArtworkPalette;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/foundation/layout/PaddingValuesImpl;Landroidx/compose/ui/Modifier;I)V
+.method public synthetic constructor <init>(Lcom/openmusic/app/data/model/HomeShelf;Lcom/openmusic/app/ui/theme/ArtworkPalette;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/foundation/layout/PaddingValuesImpl;Landroidx/compose/ui/Modifier;I)V
     .locals 1
 
     .line 3
@@ -298,7 +298,7 @@
     move-result v8
 
     .line 52
-    invoke-static/range {v1 .. v8}, Lcom/meth/music/ui/screens/KilexLibraryKt;->EditOrderSheet(Ljava/util/ArrayList;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;I)V
+    invoke-static/range {v1 .. v8}, Lcom/openmusic/app/ui/screens/KilexLibraryKt;->EditOrderSheet(Ljava/util/ArrayList;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;I)V
 
     .line 53
     .line 54
@@ -318,7 +318,7 @@
     move-object v1, v0
 
     .line 61
-    check-cast v1, Lcom/meth/music/data/model/HomeShelf;
+    check-cast v1, Lcom/openmusic/app/data/model/HomeShelf;
 
     .line 62
     .line 63
@@ -329,7 +329,7 @@
     move-object v2, v0
 
     .line 66
-    check-cast v2, Lcom/meth/music/ui/theme/ArtworkPalette;
+    check-cast v2, Lcom/openmusic/app/ui/theme/ArtworkPalette;
 
     .line 67
     .line 68
@@ -409,7 +409,7 @@
     move-result v8
 
     .line 104
-    invoke-static/range {v1 .. v8}, Lcom/meth/music/ui/screens/DetailScreenKt;->ArtistShelfGridPage(Lcom/meth/music/data/model/HomeShelf;Lcom/meth/music/ui/theme/ArtworkPalette;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/foundation/layout/PaddingValuesImpl;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
+    invoke-static/range {v1 .. v8}, Lcom/openmusic/app/ui/screens/DetailScreenKt;->ArtistShelfGridPage(Lcom/openmusic/app/data/model/HomeShelf;Lcom/openmusic/app/ui/theme/ArtworkPalette;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/foundation/layout/PaddingValuesImpl;Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V
 
     .line 105
     .line 106
@@ -520,7 +520,7 @@
 
     .line 155
     .line 156
-    invoke-static/range {v1 .. v9}, Lcom/meth/music/ui/components/ShelfRowKt;->ShelfRow(Landroidx/compose/foundation/layout/PaddingValuesImpl;Landroidx/compose/foundation/layout/Arrangement$SpacedAligned;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/lazy/LazyListState;Landroidx/compose/foundation/gestures/FlingBehavior;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+    invoke-static/range {v1 .. v9}, Lcom/openmusic/app/ui/components/ShelfRowKt;->ShelfRow(Landroidx/compose/foundation/layout/PaddingValuesImpl;Landroidx/compose/foundation/layout/Arrangement$SpacedAligned;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/lazy/LazyListState;Landroidx/compose/foundation/gestures/FlingBehavior;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
 
     .line 157
     .line 158
@@ -631,7 +631,7 @@
     move-result v8
 
     .line 208
-    invoke-static/range {v1 .. v8}, Lcom/meth/music/ui/components/AudioPopupCardKt;->AudioPopupCard(Ldev/chrisbanes/haze/HazeState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/internal/ComposableLambdaImpl;Landroidx/compose/runtime/Composer;I)V
+    invoke-static/range {v1 .. v8}, Lcom/openmusic/app/ui/components/AudioPopupCardKt;->AudioPopupCard(Ldev/chrisbanes/haze/HazeState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/internal/ComposableLambdaImpl;Landroidx/compose/runtime/Composer;I)V
 
     .line 209
     .line 210
@@ -743,7 +743,7 @@
 
     .line 260
     .line 261
-    invoke-static/range {v1 .. v9}, Lcom/meth/music/ui/components/AudioPipelineDialogKt;->PipelineSection(ILandroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Landroidx/compose/ui/layout/LayoutCoordinates;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/internal/ComposableLambdaImpl;Landroidx/compose/runtime/Composer;I)V
+    invoke-static/range {v1 .. v9}, Lcom/openmusic/app/ui/components/AudioPipelineDialogKt;->PipelineSection(ILandroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Landroidx/compose/ui/layout/LayoutCoordinates;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/internal/ComposableLambdaImpl;Landroidx/compose/runtime/Composer;I)V
 
     .line 262
     .line 263
@@ -854,7 +854,7 @@
     move-result v8
 
     .line 313
-    invoke-static/range {v1 .. v8}, Lcom/meth/music/ui/components/QrCodeKt;->ConfirmationAlert(Ldev/chrisbanes/haze/HazeState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V
+    invoke-static/range {v1 .. v8}, Lcom/openmusic/app/ui/components/QrCodeKt;->ConfirmationAlert(Ldev/chrisbanes/haze/HazeState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V
 
     .line 314
     .line 315

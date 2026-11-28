@@ -1519,7 +1519,7 @@
 
     .line 341
     .line 342
-    new-instance v5, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda10;
+    new-instance v5, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda10;
 
     .line 343
     .line 344
@@ -1527,7 +1527,7 @@
 
     .line 345
     .line 346
-    invoke-direct {v5, v7, v1, v6, v2}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda10;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v5, v7, v1, v6, v2}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda10;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 347
     .line 348

@@ -231,7 +231,7 @@
     return-void
 .end method
 
-.method public final playTo(Landroidx/compose/ui/node/UiApplier;Lcom/meth/music/ui/player/SongStoryActions;)V
+.method public final playTo(Landroidx/compose/ui/node/UiApplier;Lcom/openmusic/app/ui/player/SongStoryActions;)V
     .locals 10
 
     .line 1
@@ -314,7 +314,7 @@
 
     .line 36
     .line 37
-    iget-object v9, p2, Lcom/meth/music/ui/player/SongStoryActions;->onOpenArtist:Ljava/lang/Object;
+    iget-object v9, p2, Lcom/openmusic/app/ui/player/SongStoryActions;->onOpenArtist:Ljava/lang/Object;
 
     .line 38
     .line 39

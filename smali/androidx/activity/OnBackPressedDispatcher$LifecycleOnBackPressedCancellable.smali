@@ -229,7 +229,7 @@
     .line 51
     .line 52
     .line 53
-    new-instance v0, Lcom/meth/music/ui/MainViewModel$navigator$2;
+    new-instance v0, Lcom/openmusic/app/ui/MainViewModel$navigator$2;
 
     .line 54
     .line 55
@@ -256,7 +256,7 @@
     .line 64
     .line 65
     .line 66
-    invoke-direct/range {v0 .. v7}, Lcom/meth/music/ui/MainViewModel$navigator$2;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
+    invoke-direct/range {v0 .. v7}, Lcom/openmusic/app/ui/MainViewModel$navigator$2;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
 
     .line 67
     .line 68

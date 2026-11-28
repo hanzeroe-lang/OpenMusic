@@ -452,7 +452,7 @@
 
     .line 191
     .line 192
-    check-cast v0, Lcom/meth/music/wear/WatchSpeaker;
+    check-cast v0, Lcom/openmusic/app/wear/WatchSpeaker;
 
     .line 193
     .line 194
@@ -472,11 +472,11 @@
 
     .line 201
     .line 202
-    iget-object p1, v0, Lcom/meth/music/wear/WatchSpeaker;->main:Landroid/os/Handler;
+    iget-object p1, v0, Lcom/openmusic/app/wear/WatchSpeaker;->main:Landroid/os/Handler;
 
     .line 203
     .line 204
-    new-instance v1, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    new-instance v1, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 205
     .line 206
@@ -484,7 +484,7 @@
 
     .line 207
     .line 208
-    invoke-direct {v1, v0, v2}, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v2}, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 209
     .line 210
@@ -507,7 +507,7 @@
 
     .line 218
     .line 219
-    check-cast v0, Lcom/meth/music/ui/utils/IosOverscrollNode;
+    check-cast v0, Lcom/openmusic/app/ui/utils/IosOverscrollNode;
 
     .line 220
     .line 221
@@ -524,11 +524,11 @@
     .line 226
     .line 227
     .line 228
-    iget-object v1, v0, Lcom/meth/music/ui/utils/IosOverscrollNode;->offsetX:Lcom/meth/music/ui/utils/IosOverscrollEffect$$ExternalSyntheticLambda0;
+    iget-object v1, v0, Lcom/openmusic/app/ui/utils/IosOverscrollNode;->offsetX:Lcom/openmusic/app/ui/utils/IosOverscrollEffect$$ExternalSyntheticLambda0;
 
     .line 229
     .line 230
-    invoke-virtual {v1}, Lcom/meth/music/ui/utils/IosOverscrollEffect$$ExternalSyntheticLambda0;->invoke()Ljava/lang/Object;
+    invoke-virtual {v1}, Lcom/openmusic/app/ui/utils/IosOverscrollEffect$$ExternalSyntheticLambda0;->invoke()Ljava/lang/Object;
 
     .line 231
     .line 232
@@ -553,11 +553,11 @@
     .line 241
     .line 242
     .line 243
-    iget-object v0, v0, Lcom/meth/music/ui/utils/IosOverscrollNode;->offsetY:Lcom/meth/music/ui/utils/IosOverscrollEffect$$ExternalSyntheticLambda0;
+    iget-object v0, v0, Lcom/openmusic/app/ui/utils/IosOverscrollNode;->offsetY:Lcom/openmusic/app/ui/utils/IosOverscrollEffect$$ExternalSyntheticLambda0;
 
     .line 244
     .line 245
-    invoke-virtual {v0}, Lcom/meth/music/ui/utils/IosOverscrollEffect$$ExternalSyntheticLambda0;->invoke()Ljava/lang/Object;
+    invoke-virtual {v0}, Lcom/openmusic/app/ui/utils/IosOverscrollEffect$$ExternalSyntheticLambda0;->invoke()Ljava/lang/Object;
 
     .line 246
     .line 247
@@ -594,7 +594,7 @@
 
     .line 262
     .line 263
-    check-cast v0, Lcom/meth/music/ui/theme/ActivityOrientation;
+    check-cast v0, Lcom/openmusic/app/ui/theme/ActivityOrientation;
 
     .line 264
     .line 265
@@ -632,7 +632,7 @@
 
     .line 281
     .line 282
-    check-cast v0, Lcom/meth/music/AppIcon;
+    check-cast v0, Lcom/openmusic/app/AppIcon;
 
     .line 283
     .line 284
@@ -658,7 +658,7 @@
     .line 294
     .line 295
     .line 296
-    iget p1, v0, Lcom/meth/music/AppIcon;->iconRes:I
+    iget p1, v0, Lcom/openmusic/app/AppIcon;->iconRes:I
 
     .line 297
     .line 298
@@ -675,7 +675,7 @@
 
     .line 303
     .line 304
-    check-cast v0, Lcom/meth/music/ui/screens/ReplayYearBadge;
+    check-cast v0, Lcom/openmusic/app/ui/screens/ReplayYearBadge;
 
     .line 305
     .line 306
@@ -692,7 +692,7 @@
     .line 311
     .line 312
     .line 313
-    iget-object v0, v0, Lcom/meth/music/ui/screens/ReplayYearBadge;->contentDescription:Ljava/lang/String;
+    iget-object v0, v0, Lcom/openmusic/app/ui/screens/ReplayYearBadge;->contentDescription:Ljava/lang/String;
 
     .line 314
     .line 315
@@ -713,7 +713,7 @@
 
     .line 322
     .line 323
-    check-cast v0, Lcom/meth/music/ui/replay/year/YearClipPlayer;
+    check-cast v0, Lcom/openmusic/app/ui/replay/year/YearClipPlayer;
 
     .line 324
     .line 325
@@ -751,7 +751,7 @@
 
     .line 341
     .line 342
-    check-cast v0, Lcom/meth/music/ui/replay/year/SlideClock;
+    check-cast v0, Lcom/openmusic/app/ui/replay/year/SlideClock;
 
     .line 343
     .line 344
@@ -777,7 +777,7 @@
     .line 354
     .line 355
     .line 356
-    iget-boolean v1, v0, Lcom/meth/music/ui/replay/year/SlideClock;->reduceMotion:Z
+    iget-boolean v1, v0, Lcom/openmusic/app/ui/replay/year/SlideClock;->reduceMotion:Z
 
     .line 357
     .line 358
@@ -803,7 +803,7 @@
 
     .line 369
     :cond_1
-    iget-object v0, v0, Lcom/meth/music/ui/replay/year/SlideClock;->elapsed:Lkotlin/jvm/functions/Function0;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/year/SlideClock;->elapsed:Lkotlin/jvm/functions/Function0;
 
     .line 370
     .line 371
@@ -835,7 +835,7 @@
 
     .line 384
     .line 385
-    invoke-static {v5, v6, v3, v4, v0}, Lcom/meth/music/ui/replay/year/ReplayYearMotionKt;->window(JJF)F
+    invoke-static {v5, v6, v3, v4, v0}, Lcom/openmusic/app/ui/replay/year/ReplayYearMotionKt;->window(JJF)F
 
     .line 386
     .line 387
@@ -843,7 +843,7 @@
     move-result v0
 
     .line 389
-    invoke-static {v0}, Lcom/meth/music/ui/replay/year/ReplayYearMotionKt;->easeOutCubic(F)F
+    invoke-static {v0}, Lcom/openmusic/app/ui/replay/year/ReplayYearMotionKt;->easeOutCubic(F)F
 
     .line 390
     .line 391
@@ -897,7 +897,7 @@
     move-result v0
 
     .line 417
-    invoke-static {v0}, Lcom/meth/music/ui/replay/year/ReplayYearMotionKt;->easeOutCubic(F)F
+    invoke-static {v0}, Lcom/openmusic/app/ui/replay/year/ReplayYearMotionKt;->easeOutCubic(F)F
 
     .line 418
     .line 419
@@ -926,11 +926,11 @@
 
     .line 429
     .line 430
-    check-cast v0, Lcom/meth/music/ui/player/SongStoryActions;
+    check-cast v0, Lcom/openmusic/app/ui/player/SongStoryActions;
 
     .line 431
     .line 432
-    check-cast p1, Lcom/meth/music/data/model/ShelfItem;
+    check-cast p1, Lcom/openmusic/app/data/model/ShelfItem;
 
     .line 433
     .line 434
@@ -943,7 +943,7 @@
     .line 437
     .line 438
     .line 439
-    invoke-virtual {p1}, Lcom/meth/music/data/model/ShelfItem;->getVideoId()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/openmusic/app/data/model/ShelfItem;->getVideoId()Ljava/lang/String;
 
     .line 440
     .line 441
@@ -955,7 +955,7 @@
 
     .line 444
     .line 445
-    iget-object v0, v0, Lcom/meth/music/ui/player/SongStoryActions;->onSongMenu:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/player/SongStoryActions;->onSongMenu:Ljava/lang/Object;
 
     .line 446
     .line 447
@@ -981,7 +981,7 @@
 
     .line 456
     .line 457
-    check-cast v0, Lcom/meth/music/ui/player/SongInfoLayer;
+    check-cast v0, Lcom/openmusic/app/ui/player/SongInfoLayer;
 
     .line 458
     .line 459
@@ -998,7 +998,7 @@
     .line 464
     .line 465
     .line 466
-    iget-object v0, v0, Lcom/meth/music/ui/player/SongInfoLayer;->x$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableFloatState;
+    iget-object v0, v0, Lcom/openmusic/app/ui/player/SongInfoLayer;->x$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableFloatState;
 
     .line 467
     .line 468
@@ -1056,7 +1056,7 @@
 
     .line 492
     .line 493
-    check-cast v0, Lcom/meth/music/ui/player/QueueDrag;
+    check-cast v0, Lcom/openmusic/app/ui/player/QueueDrag;
 
     .line 494
     .line 495
@@ -1073,7 +1073,7 @@
     .line 500
     .line 501
     .line 502
-    iget-object p1, v0, Lcom/meth/music/ui/player/QueueDrag;->heldTop$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableFloatState;
+    iget-object p1, v0, Lcom/openmusic/app/ui/player/QueueDrag;->heldTop$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableFloatState;
 
     .line 503
     .line 504
@@ -1139,7 +1139,7 @@
 
     .line 532
     .line 533
-    check-cast v0, Lcom/meth/music/ui/player/DockFrame;
+    check-cast v0, Lcom/openmusic/app/ui/player/DockFrame;
 
     .line 534
     .line 535
@@ -1156,7 +1156,7 @@
     .line 540
     .line 541
     .line 542
-    iput-object p1, v0, Lcom/meth/music/ui/player/DockFrame;->landscapeArt:Landroidx/compose/ui/layout/LayoutCoordinates;
+    iput-object p1, v0, Lcom/openmusic/app/ui/player/DockFrame;->landscapeArt:Landroidx/compose/ui/layout/LayoutCoordinates;
 
     .line 543
     .line 544
@@ -1202,7 +1202,7 @@
 
     .line 563
     .line 564
-    check-cast v0, Lcom/meth/music/ui/player/ExpandedPlayPauseMotion;
+    check-cast v0, Lcom/openmusic/app/ui/player/ExpandedPlayPauseMotion;
 
     .line 565
     .line 566
@@ -1230,7 +1230,7 @@
     move-result p1
 
     .line 578
-    iput p1, v0, Lcom/meth/music/ui/player/ExpandedPlayPauseMotion;->carriedVelocity:F
+    iput p1, v0, Lcom/openmusic/app/ui/player/ExpandedPlayPauseMotion;->carriedVelocity:F
 
     .line 579
     .line 580

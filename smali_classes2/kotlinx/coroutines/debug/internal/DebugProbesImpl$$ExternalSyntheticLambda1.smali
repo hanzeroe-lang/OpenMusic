@@ -45,7 +45,7 @@
     .line 5
     .line 6
     .line 7
-    sget-object v0, Lcom/meth/music/wear/WearCommandService$Controllers;->future:Landroidx/media3/session/MediaControllerHolder;
+    sget-object v0, Lcom/openmusic/app/wear/WearCommandService$Controllers;->future:Landroidx/media3/session/MediaControllerHolder;
 
     .line 8
     .line 9
@@ -59,7 +59,7 @@
     .line 13
     .line 14
     :cond_0
-    sput-object v1, Lcom/meth/music/wear/WearCommandService$Controllers;->future:Landroidx/media3/session/MediaControllerHolder;
+    sput-object v1, Lcom/openmusic/app/wear/WearCommandService$Controllers;->future:Landroidx/media3/session/MediaControllerHolder;
 
     .line 15
     .line 16
@@ -67,7 +67,7 @@
 
     .line 17
     :pswitch_0
-    sget-object v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->pendingVolume:Ljava/util/concurrent/atomic/AtomicReference;
+    sget-object v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->pendingVolume:Ljava/util/concurrent/atomic/AtomicReference;
 
     .line 18
     .line 19
@@ -95,7 +95,7 @@
     move-result-wide v2
 
     .line 31
-    sget-object v0, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->INSTANCE:Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;
+    sget-object v0, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->INSTANCE:Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;
 
     .line 32
     .line 33
@@ -103,11 +103,11 @@
 
     .line 34
     :try_start_0
-    sget-object v4, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->active:Lcom/meth/music/playback/audio/bitperfect/BitPerfectTransport;
+    sget-object v4, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->active:Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectTransport;
 
     .line 35
     .line 36
-    instance-of v5, v4, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectTransport;
+    instance-of v5, v4, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectTransport;
 
     .line 37
     .line 38
@@ -118,7 +118,7 @@
     move-object v1, v4
 
     .line 41
-    check-cast v1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectTransport;
+    check-cast v1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectTransport;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -152,7 +152,7 @@
 
     .line 51
     .line 52
-    iget-object v0, v1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectTransport;->volumeControl:Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Volume;
+    iget-object v0, v1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectTransport;->volumeControl:Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Volume;
 
     .line 53
     .line 54
@@ -166,11 +166,11 @@
 
     .line 57
     :try_start_2
-    iget-object v4, v1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectTransport;->control:Landroidx/media3/transformer/Transformer$$ExternalSyntheticLambda0;
+    iget-object v4, v1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectTransport;->control:Landroidx/media3/transformer/Transformer$$ExternalSyntheticLambda0;
 
     .line 58
     .line 59
-    invoke-virtual {v0, v4, v2, v3}, Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Volume;->set(Lcom/meth/music/playback/audio/bitperfect/usb/UsbControl;D)Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Snapshot;
+    invoke-virtual {v0, v4, v2, v3}, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Volume;->set(Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbControl;D)Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Snapshot;
 
     .line 60
     .line 61
@@ -268,19 +268,19 @@
     move-object v2, v0
 
     .line 99
-    check-cast v2, Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Snapshot;
+    check-cast v2, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Snapshot;
 
     .line 100
     .line 101
-    sget-object v3, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectDevices;->INSTANCE:Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectDevices;
+    sget-object v3, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectDevices;->INSTANCE:Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectDevices;
 
     .line 102
     .line 103
-    iget v1, v1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectTransport;->usbDeviceId:I
+    iget v1, v1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectTransport;->usbDeviceId:I
 
     .line 104
     .line 105
-    iget-wide v4, v2, Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Snapshot;->currentDb:D
+    iget-wide v4, v2, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Snapshot;->currentDb:D
 
     .line 106
     .line 107
@@ -288,7 +288,7 @@
 
     .line 108
     :try_start_4
-    sget-object v6, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectDevices;->volumes:Ljava/util/HashMap;
+    sget-object v6, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectDevices;->volumes:Ljava/util/HashMap;
 
     .line 109
     .line 110
@@ -318,7 +318,7 @@
     monitor-exit v3
 
     .line 122
-    sget-object v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->pendingVolume:Ljava/util/concurrent/atomic/AtomicReference;
+    sget-object v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->pendingVolume:Ljava/util/concurrent/atomic/AtomicReference;
 
     .line 123
     .line 124
@@ -334,11 +334,11 @@
 
     .line 129
     .line 130
-    sget-object v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->INSTANCE:Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;
+    sget-object v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->INSTANCE:Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;
 
     .line 131
     .line 132
-    invoke-static {v2}, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->publishVolume(Lcom/meth/music/playback/audio/bitperfect/usb/UsbVolume$Snapshot;)V
+    invoke-static {v2}, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->publishVolume(Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbVolume$Snapshot;)V
 
     .line 133
     .line 134
@@ -347,7 +347,7 @@
 
     .line 136
     :cond_4
-    sget-object v1, Lcom/meth/music/playback/audio/bitperfect/BitPerfectOutput;->_hardwareVolume:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/playback/audio/bitperfect/BitPerfectOutput;->_hardwareVolume:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 137
     .line 138

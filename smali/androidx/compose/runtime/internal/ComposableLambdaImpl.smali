@@ -133,7 +133,7 @@
 
     if-eqz p1, :cond_1
 
-    new-instance v0, Lcom/meth/music/data/innertube/InnerTubeXResolver$init$2$1;
+    new-instance v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver$init$2$1;
 
     const/16 v6, 0x8
 
@@ -150,7 +150,7 @@
 
     move-object v2, p0
 
-    invoke-direct/range {v0 .. v7}, Lcom/meth/music/data/innertube/InnerTubeXResolver$init$2$1;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
+    invoke-direct/range {v0 .. v7}, Lcom/openmusic/app/data/innertube/InnerTubeXResolver$init$2$1;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
 
     .line 28
     iput-object v0, p1, Landroidx/compose/runtime/RecomposeScopeImpl;->block:Lkotlin/jvm/functions/Function2;
@@ -331,9 +331,9 @@
 
     if-eqz p3, :cond_1
 
-    new-instance v1, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;
+    new-instance v1, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;
 
-    invoke-direct {v1, p4, p0, p1, p2}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;-><init>(ILandroidx/compose/runtime/internal/ComposableLambdaImpl;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, p4, p0, p1, p2}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;-><init>(ILandroidx/compose/runtime/internal/ComposableLambdaImpl;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 44
     iput-object v1, p3, Landroidx/compose/runtime/RecomposeScopeImpl;->block:Lkotlin/jvm/functions/Function2;
@@ -443,7 +443,7 @@
 
     if-eqz v8, :cond_1
 
-    new-instance v0, Lcom/meth/music/ui/components/CommonKt$$ExternalSyntheticLambda28;
+    new-instance v0, Lcom/openmusic/app/ui/components/CommonKt$$ExternalSyntheticLambda28;
 
     const/4 v6, 0x1
 
@@ -457,7 +457,7 @@
 
     move v5, p5
 
-    invoke-direct/range {v0 .. v6}, Lcom/meth/music/ui/components/CommonKt$$ExternalSyntheticLambda28;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-direct/range {v0 .. v6}, Lcom/openmusic/app/ui/components/CommonKt$$ExternalSyntheticLambda28;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;II)V
 
     .line 54
     iput-object v0, v8, Landroidx/compose/runtime/RecomposeScopeImpl;->block:Lkotlin/jvm/functions/Function2;
@@ -569,7 +569,7 @@
 
     if-eqz v9, :cond_1
 
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda225;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda225;
 
     const/4 v7, 0x3
 
@@ -585,7 +585,7 @@
 
     move/from16 v6, p6
 
-    invoke-direct/range {v0 .. v7}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda225;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-direct/range {v0 .. v7}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda225;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;II)V
 
     .line 64
     iput-object v0, v9, Landroidx/compose/runtime/RecomposeScopeImpl;->block:Lkotlin/jvm/functions/Function2;
@@ -855,7 +855,7 @@
 
     if-eqz v9, :cond_1
 
-    new-instance v0, Lcom/meth/music/auth/YtMusicLoginScreenKt$$ExternalSyntheticLambda3;
+    new-instance v0, Lcom/openmusic/app/auth/YtMusicLoginScreenKt$$ExternalSyntheticLambda3;
 
     move-object v1, p0
 
@@ -873,7 +873,7 @@
 
     move/from16 v8, p8
 
-    invoke-direct/range {v0 .. v8}, Lcom/meth/music/auth/YtMusicLoginScreenKt$$ExternalSyntheticLambda3;-><init>(Landroidx/compose/runtime/internal/ComposableLambdaImpl;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v0 .. v8}, Lcom/openmusic/app/auth/YtMusicLoginScreenKt$$ExternalSyntheticLambda3;-><init>(Landroidx/compose/runtime/internal/ComposableLambdaImpl;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 84
     iput-object v0, v9, Landroidx/compose/runtime/RecomposeScopeImpl;->block:Lkotlin/jvm/functions/Function2;
@@ -1005,7 +1005,7 @@
 
     if-eqz v10, :cond_1
 
-    new-instance v0, Lcom/meth/music/ui/components/AccountAlertsKt$$ExternalSyntheticLambda9;
+    new-instance v0, Lcom/openmusic/app/ui/components/AccountAlertsKt$$ExternalSyntheticLambda9;
 
     move-object v1, p0
 
@@ -1025,7 +1025,7 @@
 
     move/from16 v9, p9
 
-    invoke-direct/range {v0 .. v9}, Lcom/meth/music/ui/components/AccountAlertsKt$$ExternalSyntheticLambda9;-><init>(Landroidx/compose/runtime/internal/ComposableLambdaImpl;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v0 .. v9}, Lcom/openmusic/app/ui/components/AccountAlertsKt$$ExternalSyntheticLambda9;-><init>(Landroidx/compose/runtime/internal/ComposableLambdaImpl;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 94
     iput-object v0, v10, Landroidx/compose/runtime/RecomposeScopeImpl;->block:Lkotlin/jvm/functions/Function2;
@@ -1503,7 +1503,7 @@
 
     if-eqz v13, :cond_1
 
-    new-instance v0, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda24;
+    new-instance v0, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda24;
 
     move-object/from16 v2, p1
 
@@ -1527,7 +1527,7 @@
 
     move/from16 v12, p12
 
-    invoke-direct/range {v0 .. v12}, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda24;-><init>(Landroidx/compose/runtime/internal/ComposableLambdaImpl;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v0 .. v12}, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda24;-><init>(Landroidx/compose/runtime/internal/ComposableLambdaImpl;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 124
     iput-object v0, v13, Landroidx/compose/runtime/RecomposeScopeImpl;->block:Lkotlin/jvm/functions/Function2;

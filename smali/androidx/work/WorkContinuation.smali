@@ -1099,7 +1099,7 @@
 
     .line 161
     .line 162
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;
 
     .line 163
     .line 164
@@ -1119,7 +1119,7 @@
     move v1, p4
 
     .line 170
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda448;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda448;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 171
     .line 172
@@ -2143,11 +2143,11 @@
     move-result-object v0
 
     .line 74
-    new-instance v1, Lcom/meth/music/ui/replay/ReplayScreenKt$$ExternalSyntheticLambda22;
+    new-instance v1, Lcom/openmusic/app/ui/replay/ReplayScreenKt$$ExternalSyntheticLambda22;
 
     .line 75
     .line 76
-    invoke-direct {v1, p3, p4}, Lcom/meth/music/ui/replay/ReplayScreenKt$$ExternalSyntheticLambda22;-><init>(Lkotlin/jvm/functions/Function0;Z)V
+    invoke-direct {v1, p3, p4}, Lcom/openmusic/app/ui/replay/ReplayScreenKt$$ExternalSyntheticLambda22;-><init>(Lkotlin/jvm/functions/Function0;Z)V
 
     .line 77
     .line 78
@@ -2187,11 +2187,11 @@
 
     .line 95
     .line 96
-    new-instance v0, Lcom/meth/music/ui/components/FrostedTopBarKt$$ExternalSyntheticLambda2;
+    new-instance v0, Lcom/openmusic/app/ui/components/FrostedTopBarKt$$ExternalSyntheticLambda2;
 
     .line 97
     .line 98
-    invoke-direct {v0, p2, p3, p4, p0}, Lcom/meth/music/ui/components/FrostedTopBarKt$$ExternalSyntheticLambda2;-><init>(Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;ZI)V
+    invoke-direct {v0, p2, p3, p4, p0}, Lcom/openmusic/app/ui/components/FrostedTopBarKt$$ExternalSyntheticLambda2;-><init>(Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;ZI)V
 
     .line 99
     .line 100

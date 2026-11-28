@@ -1456,11 +1456,11 @@
     .locals 0
 
     .line 1
-    new-instance p6, Lcom/meth/music/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;
+    new-instance p6, Lcom/openmusic/app/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;
 
     .line 2
     .line 3
-    invoke-direct {p6, p1, p0, p5, p3}, Lcom/meth/music/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;-><init>([Landroidx/compose/ui/layout/Placeable;Landroidx/compose/foundation/layout/RowMeasurePolicy;I[I)V
+    invoke-direct {p6, p1, p0, p5, p3}, Lcom/openmusic/app/ui/components/DacVolumeHudKt$$ExternalSyntheticLambda2;-><init>([Landroidx/compose/ui/layout/Placeable;Landroidx/compose/foundation/layout/RowMeasurePolicy;I[I)V
 
     .line 4
     .line 5

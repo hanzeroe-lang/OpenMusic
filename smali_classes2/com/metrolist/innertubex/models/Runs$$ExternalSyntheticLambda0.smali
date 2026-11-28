@@ -362,7 +362,7 @@
 
     .line 140
     :pswitch_19
-    sget v0, Lcom/meth/music/wear/WearCommandService;->$r8$clinit:I
+    sget v0, Lcom/openmusic/app/wear/WearCommandService;->$r8$clinit:I
 
     .line 141
     .line 142

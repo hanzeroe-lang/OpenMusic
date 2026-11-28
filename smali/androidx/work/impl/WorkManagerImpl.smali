@@ -380,7 +380,7 @@
     .line 151
     .line 152
     .line 153
-    new-instance v0, Lcom/meth/music/download/Downloads$run$2;
+    new-instance v0, Lcom/openmusic/app/download/Downloads$run$2;
 
     .line 154
     .line 155
@@ -391,7 +391,7 @@
     const/4 v4, 0x0
 
     .line 158
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/download/Downloads$run$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/download/Downloads$run$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 159
     .line 160
@@ -440,14 +440,14 @@
     move-result-object p2
 
     .line 183
-    new-instance p3, Lcom/meth/music/MainActivityKt$BitChordApp$3$1;
+    new-instance p3, Lcom/openmusic/app/MainActivityKt$BitChordApp$3$1;
 
     .line 184
     .line 185
     const/4 p4, 0x2
 
     .line 186
-    invoke-direct {p3, p1, v4, p4}, Lcom/meth/music/MainActivityKt$BitChordApp$3$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p3, p1, v4, p4}, Lcom/openmusic/app/MainActivityKt$BitChordApp$3$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 187
     .line 188
@@ -574,7 +574,7 @@
 
     .line 28
     .line 29
-    check-cast v1, Lcom/meth/music/BitChordApplication;
+    check-cast v1, Lcom/openmusic/app/BitChordApplication;
 
     .line 30
     .line 31

@@ -56,7 +56,7 @@
 
     .line 9
     .line 10
-    check-cast v1, Lcom/meth/music/data/backup/BackupFrequency;
+    check-cast v1, Lcom/openmusic/app/data/backup/BackupFrequency;
 
     .line 11
     .line 12
@@ -89,7 +89,7 @@
 
     .line 25
     .line 26
-    check-cast v2, Lcom/meth/music/data/discord/PresenceSettings;
+    check-cast v2, Lcom/openmusic/app/data/discord/PresenceSettings;
 
     .line 27
     .line 28
@@ -154,7 +154,7 @@
 
     .line 52
     .line 53
-    invoke-static/range {v2 .. v18}, Lcom/meth/music/data/discord/PresenceSettings;->copy$default(Lcom/meth/music/data/discord/PresenceSettings;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/data/discord/PresenceImage;Lcom/meth/music/data/discord/PresenceImage;Lcom/meth/music/data/discord/PresenceButton;Lcom/meth/music/data/discord/PresenceButton;ZIILjava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lcom/meth/music/data/discord/PresenceSettings;
+    invoke-static/range {v2 .. v18}, Lcom/openmusic/app/data/discord/PresenceSettings;->copy$default(Lcom/openmusic/app/data/discord/PresenceSettings;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/data/discord/PresenceImage;Lcom/openmusic/app/data/discord/PresenceImage;Lcom/openmusic/app/data/discord/PresenceButton;Lcom/openmusic/app/data/discord/PresenceButton;ZIILjava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lcom/openmusic/app/data/discord/PresenceSettings;
 
     .line 54
     .line 55
@@ -698,7 +698,7 @@
 
     .line 300
     .line 301
-    check-cast v2, Lcom/meth/music/dj/DjMemory$State;
+    check-cast v2, Lcom/openmusic/app/dj/DjMemory$State;
 
     .line 302
     .line 303
@@ -747,7 +747,7 @@
 
     .line 321
     .line 322
-    invoke-static/range {v2 .. v14}, Lcom/meth/music/dj/DjMemory$State;->copy$default(Lcom/meth/music/dj/DjMemory$State;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;IZILcom/meth/music/dj/DjMemory$LastMix;Ljava/util/Map;JILjava/lang/Object;)Lcom/meth/music/dj/DjMemory$State;
+    invoke-static/range {v2 .. v14}, Lcom/openmusic/app/dj/DjMemory$State;->copy$default(Lcom/openmusic/app/dj/DjMemory$State;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;IZILcom/openmusic/app/dj/DjMemory$LastMix;Ljava/util/Map;JILjava/lang/Object;)Lcom/openmusic/app/dj/DjMemory$State;
 
     .line 323
     .line 324
@@ -763,7 +763,7 @@
 
     .line 328
     .line 329
-    check-cast v2, Lcom/meth/music/data/backup/DriveBackup$Settings;
+    check-cast v2, Lcom/openmusic/app/data/backup/DriveBackup$Settings;
 
     .line 330
     .line 331
@@ -809,7 +809,7 @@
     const/4 v11, 0x0
 
     .line 349
-    invoke-static/range {v2 .. v13}, Lcom/meth/music/data/backup/DriveBackup$Settings;->copy$default(Lcom/meth/music/data/backup/DriveBackup$Settings;Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/data/backup/BackupFrequency;ZJLjava/lang/String;ZLcom/meth/music/data/backup/DeviceIdentity;Ljava/lang/String;I)Lcom/meth/music/data/backup/DriveBackup$Settings;
+    invoke-static/range {v2 .. v13}, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->copy$default(Lcom/openmusic/app/data/backup/DriveBackup$Settings;Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/data/backup/BackupFrequency;ZJLjava/lang/String;ZLcom/openmusic/app/data/backup/DeviceIdentity;Ljava/lang/String;I)Lcom/openmusic/app/data/backup/DriveBackup$Settings;
 
     .line 350
     .line 351

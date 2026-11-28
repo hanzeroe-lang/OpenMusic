@@ -2876,7 +2876,7 @@
 
     .line 157
     .line 158
-    invoke-static {}, Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;->builder()Lcom/meth/music/ui/replay/Fonts;
+    invoke-static {}, Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;->builder()Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 159
     .line 160
@@ -2888,7 +2888,7 @@
 
     .line 163
     .line 164
-    invoke-virtual {v5, v6}, Lcom/meth/music/ui/replay/Fonts;->setBackendName(Ljava/lang/String;)V
+    invoke-virtual {v5, v6}, Lcom/openmusic/app/ui/replay/Fonts;->setBackendName(Ljava/lang/String;)V
 
     .line 165
     .line 166
@@ -2897,7 +2897,7 @@
 
     .line 168
     .line 169
-    iput-object v6, v5, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iput-object v6, v5, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 170
     .line 171
@@ -2905,11 +2905,11 @@
 
     .line 172
     .line 173
-    iput-object v2, v5, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iput-object v2, v5, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 174
     .line 175
-    invoke-virtual {v5}, Lcom/meth/music/ui/replay/Fonts;->build()Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;
+    invoke-virtual {v5}, Lcom/openmusic/app/ui/replay/Fonts;->build()Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;
 
     .line 176
     .line 177

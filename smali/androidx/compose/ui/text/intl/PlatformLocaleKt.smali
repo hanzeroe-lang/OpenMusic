@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static final platformLocaleDelegate:Lcom/meth/music/ui/replay/Fonts;
+.field public static final platformLocaleDelegate:Lcom/openmusic/app/ui/replay/Fonts;
 
 
 # direct methods
@@ -12,19 +12,19 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 2
     .line 3
     const/4 v1, 0x5
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/meth/music/ui/replay/Fonts;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(I)V
 
     .line 5
     .line 6
     .line 7
-    sput-object v0, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/meth/music/ui/replay/Fonts;
+    sput-object v0, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 8
     .line 9

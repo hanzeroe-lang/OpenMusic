@@ -88,7 +88,7 @@
     move-result-object p1
 
     .line 18
-    check-cast p1, Lcom/meth/music/ui/player/ShareBackground;
+    check-cast p1, Lcom/openmusic/app/ui/player/ShareBackground;
 
     .line 19
     .line 20

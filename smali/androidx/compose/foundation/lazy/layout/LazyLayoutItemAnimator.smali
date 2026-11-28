@@ -4424,7 +4424,7 @@
 
     .line 88
     .line 89
-    new-instance v19, Lcom/meth/music/ui/MainViewModel$loadHome$1$1;
+    new-instance v19, Lcom/openmusic/app/ui/MainViewModel$loadHome$1$1;
 
     .line 90
     .line 91
@@ -4442,7 +4442,7 @@
 
     .line 96
     .line 97
-    invoke-direct/range {v5 .. v11}, Lcom/meth/music/ui/MainViewModel$loadHome$1$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;JLkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v5 .. v11}, Lcom/openmusic/app/ui/MainViewModel$loadHome$1$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;JLkotlin/coroutines/Continuation;I)V
 
     .line 98
     .line 99

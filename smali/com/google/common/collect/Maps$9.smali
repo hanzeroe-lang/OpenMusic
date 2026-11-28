@@ -179,7 +179,7 @@
     throw p1
 
     :cond_3
-    invoke-static {p2}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([[B)[[B
+    invoke-static {p2}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([[B)[[B
 
     move-result-object p1
 
@@ -1158,9 +1158,9 @@
 
     invoke-direct {v0, v1}, Lkotlin/jvm/internal/SpreadBuilder;-><init>(I)V
 
-    new-instance v1, Lcom/meth/music/playback/dsd/DsdExtractor;
+    new-instance v1, Lcom/openmusic/app/playback/dsd/DsdExtractor;
 
-    invoke-direct {v1}, Lcom/meth/music/playback/dsd/DsdExtractor;-><init>()V
+    invoke-direct {v1}, Lcom/openmusic/app/playback/dsd/DsdExtractor;-><init>()V
 
     invoke-virtual {v0, v1}, Lkotlin/jvm/internal/SpreadBuilder;->add(Ljava/lang/Object;)V
 
@@ -1207,9 +1207,9 @@
 
     invoke-direct {v0, v1}, Lkotlin/jvm/internal/SpreadBuilder;-><init>(I)V
 
-    new-instance v1, Lcom/meth/music/playback/dsd/DsdExtractor;
+    new-instance v1, Lcom/openmusic/app/playback/dsd/DsdExtractor;
 
-    invoke-direct {v1}, Lcom/meth/music/playback/dsd/DsdExtractor;-><init>()V
+    invoke-direct {v1}, Lcom/openmusic/app/playback/dsd/DsdExtractor;-><init>()V
 
     invoke-virtual {v0, v1}, Lkotlin/jvm/internal/SpreadBuilder;->add(Ljava/lang/Object;)V
 
@@ -1496,11 +1496,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/ui/replay/year/YearClipPlayer$Deck;
+    check-cast v0, Lcom/openmusic/app/ui/replay/year/YearClipPlayer$Deck;
 
     .line 4
     .line 5
-    iget-object v0, v0, Lcom/meth/music/ui/replay/year/YearClipPlayer$Deck;->fade:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/year/YearClipPlayer$Deck;->fade:Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -1961,11 +1961,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/ui/replay/year/YearClipPlayer$Deck;
+    check-cast v0, Lcom/openmusic/app/ui/replay/year/YearClipPlayer$Deck;
 
     .line 4
     .line 5
-    iget-object v0, v0, Lcom/meth/music/ui/replay/year/YearClipPlayer$Deck;->player:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/year/YearClipPlayer$Deck;->player:Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -1984,11 +1984,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/ui/replay/year/YearClipPlayer$Deck;
+    check-cast v0, Lcom/openmusic/app/ui/replay/year/YearClipPlayer$Deck;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lcom/meth/music/ui/replay/year/YearClipPlayer$Deck;->getSignature()[B
+    invoke-virtual {v0}, Lcom/openmusic/app/ui/replay/year/YearClipPlayer$Deck;->getSignature()[B
 
     .line 6
     .line 7
@@ -2016,11 +2016,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/PlaybackService;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService;
 
     .line 9
     .line 10
-    iget-object v0, v0, Lcom/meth/music/playback/PlaybackService;->activeFilter:Lcom/meth/music/playback/TransitionFilterProcessor;
+    iget-object v0, v0, Lcom/openmusic/app/playback/PlaybackService;->activeFilter:Lcom/openmusic/app/playback/TransitionFilterProcessor;
 
     .line 11
     .line 12
@@ -2046,7 +2046,7 @@
     move-result p1
 
     .line 24
-    iput p1, v0, Lcom/meth/music/playback/TransitionFilterProcessor;->targetLowPassHz:F
+    iput p1, v0, Lcom/openmusic/app/playback/TransitionFilterProcessor;->targetLowPassHz:F
 
     .line 25
     .line 26
@@ -2066,7 +2066,7 @@
     move-result p1
 
     .line 34
-    iput p1, v0, Lcom/meth/music/playback/TransitionFilterProcessor;->targetHighPassHz:F
+    iput p1, v0, Lcom/openmusic/app/playback/TransitionFilterProcessor;->targetHighPassHz:F
 
     .line 35
     .line 36
@@ -2078,15 +2078,15 @@
 
     .line 38
     .line 39
-    check-cast v0, Lcom/meth/music/playback/CrossfadeController;
+    check-cast v0, Lcom/openmusic/app/playback/CrossfadeController;
 
     .line 40
     .line 41
-    iget-object v1, v0, Lcom/meth/music/playback/CrossfadeController;->filters:Lcom/google/common/collect/Maps$9;
+    iget-object v1, v0, Lcom/openmusic/app/playback/CrossfadeController;->filters:Lcom/google/common/collect/Maps$9;
 
     .line 42
     .line 43
-    iget-boolean v2, v0, Lcom/meth/music/playback/CrossfadeController;->aimIncoming:Z
+    iget-boolean v2, v0, Lcom/openmusic/app/playback/CrossfadeController;->aimIncoming:Z
 
     .line 44
     .line 45
@@ -2098,7 +2098,7 @@
 
     .line 48
     :cond_0
-    iget-boolean v0, v0, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v0, v0, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     .line 49
     .line 50
@@ -2150,15 +2150,15 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/PlaybackService;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService;
 
     .line 9
     .line 10
-    iget-object v0, v0, Lcom/meth/music/playback/PlaybackService;->activeFilter:Lcom/meth/music/playback/TransitionFilterProcessor;
+    iget-object v0, v0, Lcom/openmusic/app/playback/PlaybackService;->activeFilter:Lcom/openmusic/app/playback/TransitionFilterProcessor;
 
     .line 11
     .line 12
-    iget-wide v0, v0, Lcom/meth/music/playback/TransitionFilterProcessor;->leadUs:J
+    iget-wide v0, v0, Lcom/openmusic/app/playback/TransitionFilterProcessor;->leadUs:J
 
     .line 13
     .line 14
@@ -2180,15 +2180,15 @@
 
     .line 20
     .line 21
-    check-cast v0, Lcom/meth/music/playback/CrossfadeController;
+    check-cast v0, Lcom/openmusic/app/playback/CrossfadeController;
 
     .line 22
     .line 23
-    iget-object v1, v0, Lcom/meth/music/playback/CrossfadeController;->filters:Lcom/google/common/collect/Maps$9;
+    iget-object v1, v0, Lcom/openmusic/app/playback/CrossfadeController;->filters:Lcom/google/common/collect/Maps$9;
 
     .line 24
     .line 25
-    iget-boolean v0, v0, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v0, v0, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     .line 26
     .line 27
@@ -2499,11 +2499,11 @@
 
     .line 2
     .line 3
-    sget-object v0, Lcom/meth/music/data/stats/PlaylistGenres;->INSTANCE:Lcom/meth/music/data/stats/PlaylistGenres;
+    sget-object v0, Lcom/openmusic/app/data/stats/PlaylistGenres;->INSTANCE:Lcom/openmusic/app/data/stats/PlaylistGenres;
 
     .line 4
     .line 5
-    invoke-static {p1}, Lcom/meth/music/data/stats/PlaylistGenres;->key(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/openmusic/app/data/stats/PlaylistGenres;->key(Ljava/lang/String;)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -2677,11 +2677,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/PlaybackService;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService;
 
     .line 9
     .line 10
-    iget-object v0, v0, Lcom/meth/music/playback/PlaybackService;->spareFilter:Lcom/meth/music/playback/TransitionFilterProcessor;
+    iget-object v0, v0, Lcom/openmusic/app/playback/PlaybackService;->spareFilter:Lcom/openmusic/app/playback/TransitionFilterProcessor;
 
     .line 11
     .line 12
@@ -2707,7 +2707,7 @@
     move-result p1
 
     .line 24
-    iput p1, v0, Lcom/meth/music/playback/TransitionFilterProcessor;->targetLowPassHz:F
+    iput p1, v0, Lcom/openmusic/app/playback/TransitionFilterProcessor;->targetLowPassHz:F
 
     .line 25
     .line 26
@@ -2727,7 +2727,7 @@
     move-result p1
 
     .line 34
-    iput p1, v0, Lcom/meth/music/playback/TransitionFilterProcessor;->targetHighPassHz:F
+    iput p1, v0, Lcom/openmusic/app/playback/TransitionFilterProcessor;->targetHighPassHz:F
 
     .line 35
     .line 36
@@ -2739,15 +2739,15 @@
 
     .line 38
     .line 39
-    check-cast v0, Lcom/meth/music/playback/CrossfadeController;
+    check-cast v0, Lcom/openmusic/app/playback/CrossfadeController;
 
     .line 40
     .line 41
-    iget-object v1, v0, Lcom/meth/music/playback/CrossfadeController;->filters:Lcom/google/common/collect/Maps$9;
+    iget-object v1, v0, Lcom/openmusic/app/playback/CrossfadeController;->filters:Lcom/google/common/collect/Maps$9;
 
     .line 42
     .line 43
-    iget-boolean v2, v0, Lcom/meth/music/playback/CrossfadeController;->aimOutgoing:Z
+    iget-boolean v2, v0, Lcom/openmusic/app/playback/CrossfadeController;->aimOutgoing:Z
 
     .line 44
     .line 45
@@ -2759,7 +2759,7 @@
 
     .line 48
     :cond_0
-    iget-boolean v0, v0, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v0, v0, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     .line 49
     .line 50
@@ -2811,15 +2811,15 @@
 
     .line 7
     .line 8
-    check-cast v0, Lcom/meth/music/playback/PlaybackService;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService;
 
     .line 9
     .line 10
-    iget-object v0, v0, Lcom/meth/music/playback/PlaybackService;->spareFilter:Lcom/meth/music/playback/TransitionFilterProcessor;
+    iget-object v0, v0, Lcom/openmusic/app/playback/PlaybackService;->spareFilter:Lcom/openmusic/app/playback/TransitionFilterProcessor;
 
     .line 11
     .line 12
-    iget-wide v0, v0, Lcom/meth/music/playback/TransitionFilterProcessor;->leadUs:J
+    iget-wide v0, v0, Lcom/openmusic/app/playback/TransitionFilterProcessor;->leadUs:J
 
     .line 13
     .line 14
@@ -2841,15 +2841,15 @@
 
     .line 20
     .line 21
-    check-cast v0, Lcom/meth/music/playback/CrossfadeController;
+    check-cast v0, Lcom/openmusic/app/playback/CrossfadeController;
 
     .line 22
     .line 23
-    iget-object v1, v0, Lcom/meth/music/playback/CrossfadeController;->filters:Lcom/google/common/collect/Maps$9;
+    iget-object v1, v0, Lcom/openmusic/app/playback/CrossfadeController;->filters:Lcom/google/common/collect/Maps$9;
 
     .line 24
     .line 25
-    iget-boolean v0, v0, Lcom/meth/music/playback/CrossfadeController;->handedOff:Z
+    iget-boolean v0, v0, Lcom/openmusic/app/playback/CrossfadeController;->handedOff:Z
 
     .line 26
     .line 27
@@ -2895,25 +2895,25 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/playback/PlaybackService;
+    check-cast v0, Lcom/openmusic/app/playback/PlaybackService;
 
     .line 4
     .line 5
-    iget-object v1, v0, Lcom/meth/music/playback/PlaybackService;->transitionFilterA:Lcom/meth/music/playback/TransitionFilterProcessor;
+    iget-object v1, v0, Lcom/openmusic/app/playback/PlaybackService;->transitionFilterA:Lcom/openmusic/app/playback/TransitionFilterProcessor;
 
     .line 6
     .line 7
     const/4 v2, 0x0
 
     .line 8
-    iput-boolean v2, v1, Lcom/meth/music/playback/TransitionFilterProcessor;->echoEngaged:Z
+    iput-boolean v2, v1, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoEngaged:Z
 
     .line 9
     .line 10
     const/4 v3, 0x0
 
     .line 11
-    iput v3, v1, Lcom/meth/music/playback/TransitionFilterProcessor;->echoTargetSend:F
+    iput v3, v1, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoTargetSend:F
 
     .line 12
     .line 13
@@ -2921,23 +2921,23 @@
 
     .line 14
     .line 15
-    iput v4, v1, Lcom/meth/music/playback/TransitionFilterProcessor;->echoTargetDry:F
+    iput v4, v1, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoTargetDry:F
 
     .line 16
     .line 17
-    iget-object v0, v0, Lcom/meth/music/playback/PlaybackService;->transitionFilterB:Lcom/meth/music/playback/TransitionFilterProcessor;
+    iget-object v0, v0, Lcom/openmusic/app/playback/PlaybackService;->transitionFilterB:Lcom/openmusic/app/playback/TransitionFilterProcessor;
 
     .line 18
     .line 19
-    iput-boolean v2, v0, Lcom/meth/music/playback/TransitionFilterProcessor;->echoEngaged:Z
+    iput-boolean v2, v0, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoEngaged:Z
 
     .line 20
     .line 21
-    iput v3, v0, Lcom/meth/music/playback/TransitionFilterProcessor;->echoTargetSend:F
+    iput v3, v0, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoTargetSend:F
 
     .line 22
     .line 23
-    iput v4, v0, Lcom/meth/music/playback/TransitionFilterProcessor;->echoTargetDry:F
+    iput v4, v0, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoTargetDry:F
 
     .line 24
     .line 25

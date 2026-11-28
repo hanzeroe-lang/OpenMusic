@@ -9270,7 +9270,7 @@
     move-object v3, v8
 
     .line 590
-    invoke-direct/range {v1 .. v7}, Lcoil3/ImageLoader$Builder;-><init>(Landroidx/media3/exoplayer/mediacodec/MediaCodecInfo;Landroid/media/MediaFormat;Landroidx/media3/common/Format;Landroid/view/Surface;Landroid/media/MediaCrypto;Lcom/meth/music/ui/replay/Fonts;)V
+    invoke-direct/range {v1 .. v7}, Lcoil3/ImageLoader$Builder;-><init>(Landroidx/media3/exoplayer/mediacodec/MediaCodecInfo;Landroid/media/MediaFormat;Landroidx/media3/common/Format;Landroid/view/Surface;Landroid/media/MediaCrypto;Lcom/openmusic/app/ui/replay/Fonts;)V
 
     .line 591
     .line 592

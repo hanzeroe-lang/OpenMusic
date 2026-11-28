@@ -63,7 +63,7 @@
     .line 11
     .line 12
     .line 13
-    check-cast v4, Lcom/meth/music/BitChordApplication;
+    check-cast v4, Lcom/openmusic/app/BitChordApplication;
 
     .line 14
     .line 15
@@ -72,11 +72,11 @@
     .line 16
     .line 17
     .line 18
-    sget-object p1, Lcom/meth/music/download/PlaylistSync;->INSTANCE:Lcom/meth/music/download/PlaylistSync;
+    sget-object p1, Lcom/openmusic/app/download/PlaylistSync;->INSTANCE:Lcom/openmusic/app/download/PlaylistSync;
 
     .line 19
     .line 20
-    sget-object p1, Lcom/meth/music/data/settings/AppSettings;->syncDownloadedPlaylists:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object p1, Lcom/openmusic/app/data/settings/AppSettings;->syncDownloadedPlaylists:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 21
     .line 22
@@ -104,7 +104,7 @@
 
     .line 33
     .line 34
-    sget-object p1, Lcom/meth/music/data/settings/AppSettings;->downloadLikedSongs:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object p1, Lcom/openmusic/app/data/settings/AppSettings;->downloadLikedSongs:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 35
     .line 36
@@ -181,7 +181,7 @@
 
     .line 71
     .line 72
-    invoke-static {v4, v5}, Lcom/meth/music/download/PlaylistSync;->checkNow(Landroid/content/Context;Z)V
+    invoke-static {v4, v5}, Lcom/openmusic/app/download/PlaylistSync;->checkNow(Landroid/content/Context;Z)V
 
     .line 73
     .line 74
@@ -196,7 +196,7 @@
     .line 77
     .line 78
     .line 79
-    sget-object p1, Lcom/meth/music/data/backup/DriveBackup;->_settings:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object p1, Lcom/openmusic/app/data/backup/DriveBackup;->_settings:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 80
     .line 81
@@ -208,11 +208,11 @@
     move-result-object p1
 
     .line 85
-    check-cast p1, Lcom/meth/music/data/backup/DriveBackup$Settings;
+    check-cast p1, Lcom/openmusic/app/data/backup/DriveBackup$Settings;
 
     .line 86
     .line 87
-    iget-object v0, p1, Lcom/meth/music/data/backup/DriveBackup$Settings;->account:Ljava/lang/String;
+    iget-object v0, p1, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->account:Ljava/lang/String;
 
     .line 88
     .line 89
@@ -220,7 +220,7 @@
 
     .line 90
     .line 91
-    invoke-virtual {p1}, Lcom/meth/music/data/backup/DriveBackup$Settings;->getNeedsDevice()Z
+    invoke-virtual {p1}, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->getNeedsDevice()Z
 
     .line 92
     .line 93
@@ -232,7 +232,7 @@
 
     .line 96
     .line 97
-    iget-boolean v0, p1, Lcom/meth/music/data/backup/DriveBackup$Settings;->needsSignIn:Z
+    iget-boolean v0, p1, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->needsSignIn:Z
 
     .line 98
     .line 99
@@ -253,7 +253,7 @@
     move-result-wide v6
 
     .line 107
-    sget-object v0, Lcom/meth/music/data/backup/DriveBackup;->prefs:Landroid/content/SharedPreferences;
+    sget-object v0, Lcom/openmusic/app/data/backup/DriveBackup;->prefs:Landroid/content/SharedPreferences;
 
     .line 108
     .line 109
@@ -289,7 +289,7 @@
     sub-long/2addr v6, v0
 
     .line 124
-    sget-wide v0, Lcom/meth/music/data/backup/DriveBackup;->CATCH_UP_MILLIS:J
+    sget-wide v0, Lcom/openmusic/app/data/backup/DriveBackup;->CATCH_UP_MILLIS:J
 
     .line 125
     .line 126
@@ -314,7 +314,7 @@
     .line 134
     .line 135
     .line 136
-    const-class v2, Lcom/meth/music/data/backup/DriveBackupWorker;
+    const-class v2, Lcom/openmusic/app/data/backup/DriveBackupWorker;
 
     .line 137
     .line 138
@@ -328,15 +328,15 @@
     .line 142
     .line 143
     .line 144
-    sget-object v1, Lcom/meth/music/data/backup/DriveBackup;->INSTANCE:Lcom/meth/music/data/backup/DriveBackup;
+    sget-object v1, Lcom/openmusic/app/data/backup/DriveBackup;->INSTANCE:Lcom/openmusic/app/data/backup/DriveBackup;
 
     .line 145
     .line 146
-    iget-boolean p1, p1, Lcom/meth/music/data/backup/DriveBackup$Settings;->overCellular:Z
+    iget-boolean p1, p1, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->overCellular:Z
 
     .line 147
     .line 148
-    invoke-static {p1}, Lcom/meth/music/data/backup/DriveBackup;->constraints(Z)Landroidx/work/Constraints;
+    invoke-static {p1}, Lcom/openmusic/app/data/backup/DriveBackup;->constraints(Z)Landroidx/work/Constraints;
 
     .line 149
     .line 150
@@ -450,7 +450,7 @@
 
     .line 205
     .line 206
-    check-cast v4, Lcom/meth/music/BitChordApplication;
+    check-cast v4, Lcom/openmusic/app/BitChordApplication;
 
     .line 207
     .line 208

@@ -81,15 +81,15 @@
     .line 15
     .line 16
     .line 17
-    sget-object v1, Lcom/meth/music/data/listentogether/ListenTogether;->json:Lkotlinx/serialization/json/Json;
+    sget-object v1, Lcom/openmusic/app/data/listentogether/ListenTogether;->json:Lkotlinx/serialization/json/Json;
 
     .line 18
     .line 19
-    sget-object v2, Lcom/meth/music/data/listentogether/PartyTrack;->Companion:Lcom/meth/music/data/listentogether/PartyTrack$Companion;
+    sget-object v2, Lcom/openmusic/app/data/listentogether/PartyTrack;->Companion:Lcom/openmusic/app/data/listentogether/PartyTrack$Companion;
 
     .line 20
     .line 21
-    invoke-virtual {v2}, Lcom/meth/music/data/listentogether/PartyTrack$Companion;->serializer()Lkotlinx/serialization/KSerializer;
+    invoke-virtual {v2}, Lcom/openmusic/app/data/listentogether/PartyTrack$Companion;->serializer()Lkotlinx/serialization/KSerializer;
 
     .line 22
     .line 23

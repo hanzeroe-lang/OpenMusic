@@ -133,7 +133,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Landroidx/media3/exoplayer/mediacodec/MediaCodecInfo;Landroid/media/MediaFormat;Landroidx/media3/common/Format;Landroid/view/Surface;Landroid/media/MediaCrypto;Lcom/meth/music/ui/replay/Fonts;)V
+.method public constructor <init>(Landroidx/media3/exoplayer/mediacodec/MediaCodecInfo;Landroid/media/MediaFormat;Landroidx/media3/common/Format;Landroid/view/Surface;Landroid/media/MediaCrypto;Lcom/openmusic/app/ui/replay/Fonts;)V
     .locals 0
 
     .line 29
@@ -160,11 +160,11 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/meth/music/playback/SpatialAudioProcessor;Lcom/meth/music/playback/EqualizerProcessor;Lcom/meth/music/playback/TransitionFilterProcessor;Lcom/meth/music/playback/LoudnessProcessor;)V
+.method public constructor <init>(Lcom/openmusic/app/playback/SpatialAudioProcessor;Lcom/openmusic/app/playback/EqualizerProcessor;Lcom/openmusic/app/playback/TransitionFilterProcessor;Lcom/openmusic/app/playback/LoudnessProcessor;)V
     .locals 3
 
     .line 1
-    new-instance v0, Lcom/meth/music/playback/audio/ReverbProcessor;
+    new-instance v0, Lcom/openmusic/app/playback/audio/ReverbProcessor;
 
     .line 2
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
@@ -174,17 +174,17 @@
     .line 3
     new-array v2, v1, [[Landroidx/compose/ui/scrollcapture/RelativeScroller;
 
-    iput-object v2, v0, Lcom/meth/music/playback/audio/ReverbProcessor;->combs:[[Landroidx/compose/ui/scrollcapture/RelativeScroller;
+    iput-object v2, v0, Lcom/openmusic/app/playback/audio/ReverbProcessor;->combs:[[Landroidx/compose/ui/scrollcapture/RelativeScroller;
 
     .line 4
     new-array v1, v1, [[Lcoil3/memory/RealWeakMemoryCache;
 
-    iput-object v1, v0, Lcom/meth/music/playback/audio/ReverbProcessor;->allPasses:[[Lcoil3/memory/RealWeakMemoryCache;
+    iput-object v1, v0, Lcom/openmusic/app/playback/audio/ReverbProcessor;->allPasses:[[Lcoil3/memory/RealWeakMemoryCache;
 
     .line 5
-    new-instance v1, Lcom/meth/music/playback/audio/VocalProcessor;
+    new-instance v1, Lcom/openmusic/app/playback/audio/VocalProcessor;
 
-    invoke-direct {v1}, Lcom/meth/music/playback/audio/VocalProcessor;-><init>()V
+    invoke-direct {v1}, Lcom/openmusic/app/playback/audio/VocalProcessor;-><init>()V
 
     .line 6
     const-string v2, "spatial"
@@ -1470,7 +1470,7 @@
 
     .line 17
     .line 18
-    check-cast v3, Lcom/meth/music/playback/audio/VocalProcessor;
+    check-cast v3, Lcom/openmusic/app/playback/audio/VocalProcessor;
 
     .line 19
     .line 20
@@ -1484,7 +1484,7 @@
     .line 24
     .line 25
     .line 26
-    sget v4, Lcom/meth/music/playback/audio/VocalProcessor;->vocals:F
+    sget v4, Lcom/openmusic/app/playback/audio/VocalProcessor;->vocals:F
 
     .line 27
     .line 28
@@ -1533,7 +1533,7 @@
 
     .line 48
     .line 49
-    iget v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->channels:I
+    iget v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->channels:I
 
     .line 50
     .line 51
@@ -1541,7 +1541,7 @@
 
     .line 52
     .line 53
-    iget v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->sampleRate:I
+    iget v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->sampleRate:I
 
     .line 54
     .line 55
@@ -1553,7 +1553,7 @@
 
     .line 58
     :cond_1
-    sget-object v7, Lcom/meth/music/playback/audio/VocalProcessor;->engine:Lcom/meth/music/playback/audio/VocalProcessor$Engine;
+    sget-object v7, Lcom/openmusic/app/playback/audio/VocalProcessor;->engine:Lcom/openmusic/app/playback/audio/VocalProcessor$Engine;
 
     .line 59
     .line 60
@@ -1565,7 +1565,7 @@
 
     .line 63
     .line 64
-    iget v14, v3, Lcom/meth/music/playback/audio/VocalProcessor;->current:F
+    iget v14, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->current:F
 
     .line 65
     .line 66
@@ -1582,11 +1582,11 @@
 
     .line 72
     .line 73
-    iput v6, v3, Lcom/meth/music/playback/audio/VocalProcessor;->current:F
+    iput v6, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->current:F
 
     .line 74
     .line 75
-    iput-boolean v12, v3, Lcom/meth/music/playback/audio/VocalProcessor;->spectralOn:Z
+    iput-boolean v12, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->spectralOn:Z
 
     .line 76
     .line 77
@@ -1605,7 +1605,7 @@
     .line 82
     .line 83
     :cond_3
-    sget-object v14, Lcom/meth/music/playback/audio/VocalProcessor$Engine;->AI:Lcom/meth/music/playback/audio/VocalProcessor$Engine;
+    sget-object v14, Lcom/openmusic/app/playback/audio/VocalProcessor$Engine;->AI:Lcom/openmusic/app/playback/audio/VocalProcessor$Engine;
 
     .line 84
     .line 85
@@ -1613,7 +1613,7 @@
 
     .line 86
     .line 87
-    iget-boolean v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->spectralOn:Z
+    iget-boolean v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->spectralOn:Z
 
     .line 88
     .line 89
@@ -1625,7 +1625,7 @@
 
     .line 92
     .line 93
-    iget-object v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->inL:[F
+    iget-object v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->inL:[F
 
     .line 94
     .line 95
@@ -1634,7 +1634,7 @@
     .line 96
     .line 97
     .line 98
-    iget-object v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->inR:[F
+    iget-object v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->inR:[F
 
     .line 99
     .line 100
@@ -1643,7 +1643,7 @@
     .line 101
     .line 102
     .line 103
-    iget-object v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->outL:[F
+    iget-object v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->outL:[F
 
     .line 104
     .line 105
@@ -1652,7 +1652,7 @@
     .line 106
     .line 107
     .line 108
-    iget-object v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->outR:[F
+    iget-object v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->outR:[F
 
     .line 109
     .line 110
@@ -1661,7 +1661,7 @@
     .line 111
     .line 112
     .line 113
-    iget-object v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->accL:[F
+    iget-object v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->accL:[F
 
     .line 114
     .line 115
@@ -1670,7 +1670,7 @@
     .line 116
     .line 117
     .line 118
-    iget-object v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->accR:[F
+    iget-object v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->accR:[F
 
     .line 119
     .line 120
@@ -1679,7 +1679,7 @@
     .line 121
     .line 122
     .line 123
-    iget-object v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->gains:[F
+    iget-object v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->gains:[F
 
     .line 124
     .line 125
@@ -1688,19 +1688,19 @@
     .line 126
     .line 127
     .line 128
-    iput v14, v3, Lcom/meth/music/playback/audio/VocalProcessor;->rover:I
+    iput v14, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->rover:I
 
     .line 129
     .line 130
-    iget v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->current:F
+    iget v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->current:F
 
     .line 131
     .line 132
-    iput v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->spectralCurrent:F
+    iput v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->spectralCurrent:F
 
     .line 133
     .line 134
-    iput-boolean v13, v3, Lcom/meth/music/playback/audio/VocalProcessor;->spectralOn:Z
+    iput-boolean v13, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->spectralOn:Z
 
     .line 135
     .line 136
@@ -1709,7 +1709,7 @@
 
     .line 137
     .line 138
-    iget-wide v10, v3, Lcom/meth/music/playback/audio/VocalProcessor;->trackTimeUs:J
+    iget-wide v10, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->trackTimeUs:J
 
     .line 139
     .line 140
@@ -1728,11 +1728,11 @@
 
     .line 148
     .line 149
-    sget-object v20, Lcom/meth/music/playback/AiSing;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v20, Lcom/openmusic/app/playback/AiSing;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 150
     .line 151
-    sput-wide v10, Lcom/meth/music/playback/AiSing;->playheadUs:J
+    sput-wide v10, Lcom/openmusic/app/playback/AiSing;->playheadUs:J
 
     .line 152
     .line 153
@@ -1765,7 +1765,7 @@
 
     .line 165
     .line 166
-    iget-object v5, v3, Lcom/meth/music/playback/audio/VocalProcessor;->inL:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->inL:[F
 
     .line 167
     .line 168
@@ -1773,7 +1773,7 @@
 
     .line 169
     .line 170
-    iget v6, v3, Lcom/meth/music/playback/audio/VocalProcessor;->rover:I
+    iget v6, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->rover:I
 
     .line 171
     .line 172
@@ -1785,7 +1785,7 @@
 
     .line 175
     .line 176
-    iget-object v5, v3, Lcom/meth/music/playback/audio/VocalProcessor;->inR:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->inR:[F
 
     .line 177
     .line 178
@@ -1801,7 +1801,7 @@
 
     .line 183
     .line 184
-    iget-object v5, v3, Lcom/meth/music/playback/audio/VocalProcessor;->outL:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->outL:[F
 
     .line 185
     .line 186
@@ -1817,7 +1817,7 @@
 
     .line 191
     .line 192
-    iget-object v5, v3, Lcom/meth/music/playback/audio/VocalProcessor;->outR:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->outR:[F
 
     .line 193
     .line 194
@@ -1833,7 +1833,7 @@
 
     .line 199
     .line 200
-    iput v6, v3, Lcom/meth/music/playback/audio/VocalProcessor;->rover:I
+    iput v6, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->rover:I
 
     .line 201
     .line 202
@@ -1845,11 +1845,11 @@
 
     .line 205
     .line 206
-    iput v14, v3, Lcom/meth/music/playback/audio/VocalProcessor;->rover:I
+    iput v14, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->rover:I
 
     .line 207
     .line 208
-    iget v6, v3, Lcom/meth/music/playback/audio/VocalProcessor;->spectralCurrent:F
+    iget v6, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->spectralCurrent:F
 
     .line 209
     .line 210
@@ -1861,7 +1861,7 @@
     move-result v6
 
     .line 214
-    iput v6, v3, Lcom/meth/music/playback/audio/VocalProcessor;->spectralCurrent:F
+    iput v6, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->spectralCurrent:F
 
     .line 215
     .line 216
@@ -1913,7 +1913,7 @@
 
     .line 238
     .line 239
-    iget v12, v3, Lcom/meth/music/playback/audio/VocalProcessor;->sampleRate:I
+    iget v12, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->sampleRate:I
 
     .line 240
     .line 241
@@ -1943,11 +1943,11 @@
 
     .line 250
     .line 251
-    iget-object v14, v3, Lcom/meth/music/playback/audio/VocalProcessor;->re:[F
+    iget-object v14, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->re:[F
 
     .line 252
     .line 253
-    iget-object v15, v3, Lcom/meth/music/playback/audio/VocalProcessor;->inL:[F
+    iget-object v15, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->inL:[F
 
     .line 254
     .line 255
@@ -1955,7 +1955,7 @@
 
     .line 256
     .line 257
-    iget-object v5, v3, Lcom/meth/music/playback/audio/VocalProcessor;->window:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->window:[F
 
     .line 258
     .line 259
@@ -1971,11 +1971,11 @@
 
     .line 264
     .line 265
-    iget-object v14, v3, Lcom/meth/music/playback/audio/VocalProcessor;->im:[F
+    iget-object v14, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->im:[F
 
     .line 266
     .line 267
-    iget-object v15, v3, Lcom/meth/music/playback/audio/VocalProcessor;->inR:[F
+    iget-object v15, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->inR:[F
 
     .line 268
     .line 269
@@ -2006,27 +2006,27 @@
 
     .line 281
     :cond_7
-    iget-object v5, v3, Lcom/meth/music/playback/audio/VocalProcessor;->re:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->re:[F
 
     .line 282
     .line 283
-    iget-object v12, v3, Lcom/meth/music/playback/audio/VocalProcessor;->im:[F
+    iget-object v12, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->im:[F
 
     .line 284
     .line 285
     const/4 v14, 0x0
 
     .line 286
-    invoke-static {v5, v12, v14}, Lcom/meth/music/playback/audio/VocalProcessor;->fft([F[FZ)V
+    invoke-static {v5, v12, v14}, Lcom/openmusic/app/playback/audio/VocalProcessor;->fft([F[FZ)V
 
     .line 287
     .line 288
     .line 289
-    sget-object v5, Lcom/meth/music/playback/AiSing;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v5, Lcom/openmusic/app/playback/AiSing;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 290
     .line 291
-    sget-object v5, Lcom/meth/music/playback/AiSing;->current:Lcom/meth/music/playback/AiSing$Mask;
+    sget-object v5, Lcom/openmusic/app/playback/AiSing;->current:Lcom/openmusic/app/playback/AiSing$Mask;
 
     .line 292
     .line 293
@@ -2034,7 +2034,7 @@
 
     .line 294
     .line 295
-    iget-object v12, v3, Lcom/meth/music/playback/audio/VocalProcessor;->staleMask:Lcom/meth/music/playback/AiSing$Mask;
+    iget-object v12, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->staleMask:Lcom/openmusic/app/playback/AiSing$Mask;
 
     .line 296
     .line 297
@@ -2087,11 +2087,11 @@
     div-double/2addr v8, v14
 
     .line 320
-    sget-object v12, Lcom/meth/music/playback/smart/VocalSpectrogram;->bins$delegate:Lkotlin/Lazy;
+    sget-object v12, Lcom/openmusic/app/playback/smart/VocalSpectrogram;->bins$delegate:Lkotlin/Lazy;
 
     .line 321
     .line 322
-    invoke-static {}, Lcom/meth/music/playback/smart/VocalSpectrogram;->getFrameRate()D
+    invoke-static {}, Lcom/openmusic/app/playback/smart/VocalSpectrogram;->getFrameRate()D
 
     .line 323
     .line 324
@@ -2109,7 +2109,7 @@
 
     .line 329
     .line 330
-    iget v12, v5, Lcom/meth/music/playback/AiSing$Mask;->frames:I
+    iget v12, v5, Lcom/openmusic/app/playback/AiSing$Mask;->frames:I
 
     .line 331
     .line 332
@@ -2117,7 +2117,7 @@
 
     .line 333
     .line 334
-    iget-object v12, v5, Lcom/meth/music/playback/AiSing$Mask;->known:[Z
+    iget-object v12, v5, Lcom/openmusic/app/playback/AiSing$Mask;->known:[Z
 
     .line 335
     .line 336
@@ -2173,7 +2173,7 @@
 
     .line 355
     :goto_6
-    iget-object v14, v3, Lcom/meth/music/playback/audio/VocalProcessor;->binBand:[I
+    iget-object v14, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->binBand:[I
 
     .line 356
     .line 357
@@ -2193,7 +2193,7 @@
 
     .line 364
     .line 365
-    iget-object v15, v5, Lcom/meth/music/playback/AiSing$Mask;->values:[B
+    iget-object v15, v5, Lcom/openmusic/app/playback/AiSing$Mask;->values:[B
 
     .line 366
     .line 367
@@ -2294,7 +2294,7 @@
 
     .line 410
     .line 411
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->binVoice:[Z
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->binVoice:[Z
 
     .line 412
     .line 413
@@ -2335,7 +2335,7 @@
 
     .line 428
     :goto_8
-    iget-object v14, v3, Lcom/meth/music/playback/audio/VocalProcessor;->re:[F
+    iget-object v14, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->re:[F
 
     .line 429
     .line 430
@@ -2359,7 +2359,7 @@
 
     .line 439
     .line 440
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->im:[F
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->im:[F
 
     .line 441
     .line 442
@@ -2523,7 +2523,7 @@
 
     .line 515
     .line 516
-    iget-object v14, v3, Lcom/meth/music/playback/audio/VocalProcessor;->gains:[F
+    iget-object v14, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->gains:[F
 
     .line 517
     .line 518
@@ -2585,7 +2585,7 @@
 
     .line 546
     :goto_a
-    iget-object v5, v3, Lcom/meth/music/playback/audio/VocalProcessor;->gains:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->gains:[F
 
     .line 547
     .line 548
@@ -2593,7 +2593,7 @@
 
     .line 549
     .line 550
-    iget-object v6, v3, Lcom/meth/music/playback/audio/VocalProcessor;->re:[F
+    iget-object v6, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->re:[F
 
     .line 551
     .line 552
@@ -2608,7 +2608,7 @@
 
     .line 556
     .line 557
-    iget-object v7, v3, Lcom/meth/music/playback/audio/VocalProcessor;->im:[F
+    iget-object v7, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->im:[F
 
     .line 558
     .line 559
@@ -2689,7 +2689,7 @@
     const/4 v4, 0x1
 
     .line 594
-    invoke-static {v6, v7, v4}, Lcom/meth/music/playback/audio/VocalProcessor;->fft([F[FZ)V
+    invoke-static {v6, v7, v4}, Lcom/openmusic/app/playback/audio/VocalProcessor;->fft([F[FZ)V
 
     .line 595
     .line 596
@@ -2713,7 +2713,7 @@
 
     .line 604
     .line 605
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->accL:[F
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->accL:[F
 
     .line 606
     .line 607
@@ -2721,7 +2721,7 @@
 
     .line 608
     .line 609
-    iget-object v8, v3, Lcom/meth/music/playback/audio/VocalProcessor;->re:[F
+    iget-object v8, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->re:[F
 
     .line 610
     .line 611
@@ -2729,7 +2729,7 @@
 
     .line 612
     .line 613
-    iget-object v12, v3, Lcom/meth/music/playback/audio/VocalProcessor;->window:[F
+    iget-object v12, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->window:[F
 
     .line 614
     .line 615
@@ -2750,7 +2750,7 @@
 
     .line 621
     .line 622
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->accR:[F
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->accR:[F
 
     .line 623
     .line 624
@@ -2758,7 +2758,7 @@
 
     .line 625
     .line 626
-    iget-object v8, v3, Lcom/meth/music/playback/audio/VocalProcessor;->im:[F
+    iget-object v8, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->im:[F
 
     .line 627
     .line 628
@@ -2795,11 +2795,11 @@
 
     .line 642
     :cond_11
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->accL:[F
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->accL:[F
 
     .line 643
     .line 644
-    iget-object v5, v3, Lcom/meth/music/playback/audio/VocalProcessor;->outL:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->outL:[F
 
     .line 645
     .line 646
@@ -2815,11 +2815,11 @@
     .line 650
     .line 651
     .line 652
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->accR:[F
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->accR:[F
 
     .line 653
     .line 654
-    iget-object v5, v3, Lcom/meth/music/playback/audio/VocalProcessor;->outR:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->outR:[F
 
     .line 655
     .line 656
@@ -2828,7 +2828,7 @@
     .line 657
     .line 658
     .line 659
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->accL:[F
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->accL:[F
 
     .line 660
     .line 661
@@ -2841,7 +2841,7 @@
     .line 664
     .line 665
     .line 666
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->accR:[F
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->accR:[F
 
     .line 667
     .line 668
@@ -2850,7 +2850,7 @@
     .line 669
     .line 670
     .line 671
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->accL:[F
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->accL:[F
 
     .line 672
     .line 673
@@ -2863,7 +2863,7 @@
     .line 676
     .line 677
     .line 678
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->accR:[F
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->accR:[F
 
     .line 679
     .line 680
@@ -2872,7 +2872,7 @@
     .line 681
     .line 682
     .line 683
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->inL:[F
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->inL:[F
 
     .line 684
     .line 685
@@ -2881,7 +2881,7 @@
     .line 686
     .line 687
     .line 688
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->inR:[F
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->inR:[F
 
     .line 689
     .line 690
@@ -2968,11 +2968,11 @@
     move v14, v12
 
     .line 726
-    iget v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->spectralCurrent:F
+    iget v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->spectralCurrent:F
 
     .line 727
     .line 728
-    iput v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->current:F
+    iput v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->current:F
 
     .line 729
     .line 730
@@ -2996,7 +2996,7 @@
 
     .line 738
     .line 739
-    iput-boolean v14, v3, Lcom/meth/music/playback/audio/VocalProcessor;->spectralOn:Z
+    iput-boolean v14, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->spectralOn:Z
 
     .line 740
     .line 741
@@ -3020,7 +3020,7 @@
 
     .line 749
     .line 750
-    iget v8, v3, Lcom/meth/music/playback/audio/VocalProcessor;->current:F
+    iget v8, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->current:F
 
     .line 751
     .line 752
@@ -3028,7 +3028,7 @@
 
     .line 753
     .line 754
-    iget v10, v3, Lcom/meth/music/playback/audio/VocalProcessor;->glide:F
+    iget v10, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->glide:F
 
     .line 755
     .line 756
@@ -3038,7 +3038,7 @@
     add-float/2addr v9, v8
 
     .line 758
-    iput v9, v3, Lcom/meth/music/playback/audio/VocalProcessor;->current:F
+    iput v9, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->current:F
 
     .line 759
     .line 760
@@ -3132,11 +3132,11 @@
     .line 801
     :cond_16
     :goto_e
-    iget-object v12, v3, Lcom/meth/music/playback/audio/VocalProcessor;->midFilters:[Lcom/meth/music/playback/audio/VocalProcessor$Biquad;
+    iget-object v12, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->midFilters:[Lcom/openmusic/app/playback/audio/VocalProcessor$Biquad;
 
     .line 802
     .line 803
-    invoke-static {v12, v13}, Lcom/meth/music/playback/audio/VocalProcessor;->band([Lcom/meth/music/playback/audio/VocalProcessor$Biquad;F)F
+    invoke-static {v12, v13}, Lcom/openmusic/app/playback/audio/VocalProcessor;->band([Lcom/openmusic/app/playback/audio/VocalProcessor$Biquad;F)F
 
     .line 804
     .line 805
@@ -3144,11 +3144,11 @@
     move-result v12
 
     .line 807
-    iget-object v14, v3, Lcom/meth/music/playback/audio/VocalProcessor;->sideFilters:[Lcom/meth/music/playback/audio/VocalProcessor$Biquad;
+    iget-object v14, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->sideFilters:[Lcom/openmusic/app/playback/audio/VocalProcessor$Biquad;
 
     .line 808
     .line 809
-    invoke-static {v14, v10}, Lcom/meth/music/playback/audio/VocalProcessor;->band([Lcom/meth/music/playback/audio/VocalProcessor$Biquad;F)F
+    invoke-static {v14, v10}, Lcom/openmusic/app/playback/audio/VocalProcessor;->band([Lcom/openmusic/app/playback/audio/VocalProcessor$Biquad;F)F
 
     .line 810
     .line 811
@@ -3156,7 +3156,7 @@
     move-result v14
 
     .line 813
-    iget v15, v3, Lcom/meth/music/playback/audio/VocalProcessor;->midEnergy:F
+    iget v15, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->midEnergy:F
 
     .line 814
     .line 815
@@ -3172,7 +3172,7 @@
 
     .line 820
     .line 821
-    iget v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->envelope:F
+    iget v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->envelope:F
 
     .line 822
     .line 823
@@ -3184,7 +3184,7 @@
 
     .line 826
     .line 827
-    iput v15, v3, Lcom/meth/music/playback/audio/VocalProcessor;->midEnergy:F
+    iput v15, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->midEnergy:F
 
     .line 828
     .line 829
@@ -3192,7 +3192,7 @@
 
     .line 830
     .line 831
-    iget v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->sideEnergy:F
+    iget v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->sideEnergy:F
 
     .line 832
     .line 833
@@ -3212,7 +3212,7 @@
 
     .line 840
     .line 841
-    iput v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->sideEnergy:F
+    iput v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->sideEnergy:F
 
     .line 842
     .line 843
@@ -3263,14 +3263,14 @@
     move-result v15
 
     .line 866
-    iget v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->presence:F
+    iget v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->presence:F
 
     .line 867
     .line 868
     sub-float/2addr v15, v4
 
     .line 869
-    iget v5, v3, Lcom/meth/music/playback/audio/VocalProcessor;->envelope:F
+    iget v5, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->envelope:F
 
     .line 870
     .line 871
@@ -3280,7 +3280,7 @@
     add-float/2addr v15, v4
 
     .line 873
-    iput v15, v3, Lcom/meth/music/playback/audio/VocalProcessor;->presence:F
+    iput v15, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->presence:F
 
     .line 874
     .line 875
@@ -3325,11 +3325,11 @@
     .line 891
     .line 892
     .line 893
-    iget-object v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->midFilters:[Lcom/meth/music/playback/audio/VocalProcessor$Biquad;
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->midFilters:[Lcom/openmusic/app/playback/audio/VocalProcessor$Biquad;
 
     .line 894
     .line 895
-    invoke-static {v4, v13}, Lcom/meth/music/playback/audio/VocalProcessor;->band([Lcom/meth/music/playback/audio/VocalProcessor$Biquad;F)F
+    invoke-static {v4, v13}, Lcom/openmusic/app/playback/audio/VocalProcessor;->band([Lcom/openmusic/app/playback/audio/VocalProcessor$Biquad;F)F
 
     .line 896
     .line 897
@@ -3360,7 +3360,7 @@
     .line 907
     .line 908
     .line 909
-    iget v4, v3, Lcom/meth/music/playback/audio/VocalProcessor;->current:F
+    iget v4, v3, Lcom/openmusic/app/playback/audio/VocalProcessor;->current:F
 
     .line 910
     .line 911
@@ -3405,7 +3405,7 @@
 
     .line 928
     .line 929
-    check-cast v3, Lcom/meth/music/playback/SpatialAudioProcessor;
+    check-cast v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;
 
     .line 930
     .line 931
@@ -3419,7 +3419,7 @@
     .line 935
     .line 936
     .line 937
-    iget-boolean v4, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->enabled:Z
+    iget-boolean v4, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->enabled:Z
 
     .line 938
     .line 939
@@ -3455,7 +3455,7 @@
 
     .line 953
     :cond_1b
-    iget-object v5, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->delayLeft:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->delayLeft:[F
 
     .line 954
     .line 955
@@ -3473,15 +3473,15 @@
     mul-int/2addr v4, v14
 
     .line 960
-    iget v6, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->delayIndex:I
+    iget v6, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->delayIndex:I
 
     .line 961
     .line 962
-    iget v7, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->lowpassLeft:F
+    iget v7, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->lowpassLeft:F
 
     .line 963
     .line 964
-    iget v8, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->lowpassRight:F
+    iget v8, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->lowpassRight:F
 
     .line 965
     .line 966
@@ -3533,7 +3533,7 @@
 
     .line 988
     .line 989
-    iget v4, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->widthGain:F
+    iget v4, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->widthGain:F
 
     .line 990
     .line 991
@@ -3547,7 +3547,7 @@
     sub-float/2addr v14, v15
 
     .line 995
-    iget-object v15, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->delayRight:[F
+    iget-object v15, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->delayRight:[F
 
     .line 996
     .line 997
@@ -3563,7 +3563,7 @@
 
     .line 1002
     .line 1003
-    iget-object v5, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->delayLeft:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->delayLeft:[F
 
     .line 1004
     .line 1005
@@ -3579,7 +3579,7 @@
 
     .line 1010
     .line 1011
-    iget v9, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->lowpassCoeff:F
+    iget v9, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->lowpassCoeff:F
 
     .line 1012
     .line 1013
@@ -3599,7 +3599,7 @@
     move-result v8
 
     .line 1021
-    iget v4, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->crossfeedGain:F
+    iget v4, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->crossfeedGain:F
 
     .line 1022
     .line 1023
@@ -3633,7 +3633,7 @@
 
     .line 1036
     .line 1037
-    iget v9, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->outputGain:F
+    iget v9, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->outputGain:F
 
     .line 1038
     .line 1039
@@ -3667,15 +3667,15 @@
 
     .line 1052
     :cond_1d
-    iput v6, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->delayIndex:I
+    iput v6, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->delayIndex:I
 
     .line 1053
     .line 1054
-    iput v7, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->lowpassLeft:F
+    iput v7, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->lowpassLeft:F
 
     .line 1055
     .line 1056
-    iput v8, v3, Lcom/meth/music/playback/SpatialAudioProcessor;->lowpassRight:F
+    iput v8, v3, Lcom/openmusic/app/playback/SpatialAudioProcessor;->lowpassRight:F
 
     .line 1057
     .line 1058
@@ -3685,7 +3685,7 @@
 
     .line 1059
     .line 1060
-    check-cast v3, Lcom/meth/music/playback/EqualizerProcessor;
+    check-cast v3, Lcom/openmusic/app/playback/EqualizerProcessor;
 
     .line 1061
     .line 1062
@@ -3711,7 +3711,7 @@
 
     .line 1073
     .line 1074
-    iget v6, v3, Lcom/meth/music/playback/EqualizerProcessor;->channelCount:I
+    iget v6, v3, Lcom/openmusic/app/playback/EqualizerProcessor;->channelCount:I
 
     .line 1075
     .line 1076
@@ -3722,7 +3722,7 @@
 
     .line 1078
     .line 1079
-    iget v6, v3, Lcom/meth/music/playback/EqualizerProcessor;->sampleRate:I
+    iget v6, v3, Lcom/openmusic/app/playback/EqualizerProcessor;->sampleRate:I
 
     .line 1080
     .line 1081
@@ -3735,11 +3735,11 @@
     .line 1084
     .line 1085
     :cond_1f
-    iget-object v6, v3, Lcom/meth/music/playback/EqualizerProcessor;->target:Lcom/meth/music/playback/EqualizerProcessor$Tuning;
+    iget-object v6, v3, Lcom/openmusic/app/playback/EqualizerProcessor;->target:Lcom/openmusic/app/playback/EqualizerProcessor$Tuning;
 
     .line 1086
     .line 1087
-    invoke-static {v6}, Lcom/meth/music/playback/EqualizerProcessor;->isFlat(Lcom/meth/music/playback/EqualizerProcessor$Tuning;)Z
+    invoke-static {v6}, Lcom/openmusic/app/playback/EqualizerProcessor;->isFlat(Lcom/openmusic/app/playback/EqualizerProcessor$Tuning;)Z
 
     .line 1088
     .line 1089
@@ -3751,7 +3751,7 @@
 
     .line 1092
     .line 1093
-    invoke-virtual {v3, v6}, Lcom/meth/music/playback/EqualizerProcessor;->isSettled(Lcom/meth/music/playback/EqualizerProcessor$Tuning;)Z
+    invoke-virtual {v3, v6}, Lcom/openmusic/app/playback/EqualizerProcessor;->isSettled(Lcom/openmusic/app/playback/EqualizerProcessor$Tuning;)Z
 
     .line 1094
     .line 1095
@@ -3766,7 +3766,7 @@
     const/4 v14, 0x0
 
     .line 1100
-    iput-boolean v14, v3, Lcom/meth/music/playback/EqualizerProcessor;->isShaping:Z
+    iput-boolean v14, v3, Lcom/openmusic/app/playback/EqualizerProcessor;->isShaping:Z
 
     .line 1101
     .line 1102
@@ -3777,7 +3777,7 @@
     const/4 v14, 0x1
 
     .line 1104
-    iput-boolean v14, v3, Lcom/meth/music/playback/EqualizerProcessor;->isShaping:Z
+    iput-boolean v14, v3, Lcom/openmusic/app/playback/EqualizerProcessor;->isShaping:Z
 
     .line 1105
     .line 1106
@@ -3797,12 +3797,12 @@
     move-result v8
 
     .line 1113
-    invoke-virtual {v3, v6}, Lcom/meth/music/playback/EqualizerProcessor;->glideTowards(Lcom/meth/music/playback/EqualizerProcessor$Tuning;)V
+    invoke-virtual {v3, v6}, Lcom/openmusic/app/playback/EqualizerProcessor;->glideTowards(Lcom/openmusic/app/playback/EqualizerProcessor$Tuning;)V
 
     .line 1114
     .line 1115
     .line 1116
-    invoke-virtual {v3}, Lcom/meth/music/playback/EqualizerProcessor;->prepareSections()I
+    invoke-virtual {v3}, Lcom/openmusic/app/playback/EqualizerProcessor;->prepareSections()I
 
     .line 1117
     .line 1118
@@ -3810,7 +3810,7 @@
     move-result v9
 
     .line 1120
-    invoke-virtual {v3}, Lcom/meth/music/playback/EqualizerProcessor;->prepareChannelGains()V
+    invoke-virtual {v3}, Lcom/openmusic/app/playback/EqualizerProcessor;->prepareChannelGains()V
 
     .line 1121
     .line 1122
@@ -3827,7 +3827,7 @@
 
     .line 1127
     .line 1128
-    iget v12, v3, Lcom/meth/music/playback/EqualizerProcessor;->channelCount:I
+    iget v12, v3, Lcom/openmusic/app/playback/EqualizerProcessor;->channelCount:I
 
     .line 1129
     .line 1130
@@ -3870,7 +3870,7 @@
 
     .line 1146
     .line 1147
-    iget-object v4, v3, Lcom/meth/music/playback/EqualizerProcessor;->activeSlots:[I
+    iget-object v4, v3, Lcom/openmusic/app/playback/EqualizerProcessor;->activeSlots:[I
 
     .line 1148
     .line 1149
@@ -3878,7 +3878,7 @@
 
     .line 1150
     .line 1151
-    invoke-virtual {v3, v14, v4, v13}, Lcom/meth/music/playback/EqualizerProcessor;->section(FII)F
+    invoke-virtual {v3, v14, v4, v13}, Lcom/openmusic/app/playback/EqualizerProcessor;->section(FII)F
 
     .line 1152
     .line 1153
@@ -3910,7 +3910,7 @@
 
     .line 1165
     .line 1166
-    iget-object v5, v3, Lcom/meth/music/playback/EqualizerProcessor;->channelGain:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/EqualizerProcessor;->channelGain:[F
 
     .line 1167
     .line 1168
@@ -3961,7 +3961,7 @@
 
     .line 1188
     .line 1189
-    invoke-virtual {v3, v9}, Lcom/meth/music/playback/EqualizerProcessor;->flushDenormals(I)V
+    invoke-virtual {v3, v9}, Lcom/openmusic/app/playback/EqualizerProcessor;->flushDenormals(I)V
 
     .line 1190
     .line 1191
@@ -3986,7 +3986,7 @@
 
     .line 1199
     .line 1200
-    check-cast v3, Lcom/meth/music/playback/audio/ReverbProcessor;
+    check-cast v3, Lcom/openmusic/app/playback/audio/ReverbProcessor;
 
     .line 1201
     .line 1202
@@ -4000,7 +4000,7 @@
     .line 1206
     .line 1207
     .line 1208
-    sget v4, Lcom/meth/music/playback/audio/ReverbProcessor;->amount:F
+    sget v4, Lcom/openmusic/app/playback/audio/ReverbProcessor;->amount:F
 
     .line 1209
     .line 1210
@@ -4024,7 +4024,7 @@
 
     .line 1219
     .line 1220
-    iget-object v6, v3, Lcom/meth/music/playback/audio/ReverbProcessor;->combs:[[Landroidx/compose/ui/scrollcapture/RelativeScroller;
+    iget-object v6, v3, Lcom/openmusic/app/playback/audio/ReverbProcessor;->combs:[[Landroidx/compose/ui/scrollcapture/RelativeScroller;
 
     .line 1221
     .line 1222
@@ -4044,7 +4044,7 @@
 
     .line 1228
     .line 1229
-    iget v7, v3, Lcom/meth/music/playback/audio/ReverbProcessor;->channels:I
+    iget v7, v3, Lcom/openmusic/app/playback/audio/ReverbProcessor;->channels:I
 
     .line 1230
     .line 1231
@@ -4149,7 +4149,7 @@
 
     .line 1274
     .line 1275
-    iget-object v13, v3, Lcom/meth/music/playback/audio/ReverbProcessor;->combs:[[Landroidx/compose/ui/scrollcapture/RelativeScroller;
+    iget-object v13, v3, Lcom/openmusic/app/playback/audio/ReverbProcessor;->combs:[[Landroidx/compose/ui/scrollcapture/RelativeScroller;
 
     .line 1276
     .line 1277
@@ -4330,7 +4330,7 @@
 
     .line 1358
     .line 1359
-    iget-object v4, v3, Lcom/meth/music/playback/audio/ReverbProcessor;->allPasses:[[Lcoil3/memory/RealWeakMemoryCache;
+    iget-object v4, v3, Lcom/openmusic/app/playback/audio/ReverbProcessor;->allPasses:[[Lcoil3/memory/RealWeakMemoryCache;
 
     .line 1360
     .line 1361
@@ -4502,7 +4502,7 @@
 
     .line 1438
     .line 1439
-    check-cast v3, Lcom/meth/music/playback/TransitionFilterProcessor;
+    check-cast v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;
 
     .line 1440
     .line 1441
@@ -4524,7 +4524,7 @@
 
     .line 1450
     .line 1451
-    iget v5, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->channelCount:I
+    iget v5, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->channelCount:I
 
     .line 1452
     .line 1453
@@ -4535,7 +4535,7 @@
 
     .line 1455
     .line 1456
-    iget v5, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->sampleRate:I
+    iget v5, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->sampleRate:I
 
     .line 1457
     .line 1458
@@ -4548,11 +4548,11 @@
     .line 1461
     .line 1462
     :cond_2e
-    iget v5, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->targetLowPassHz:F
+    iget v5, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->targetLowPassHz:F
 
     .line 1463
     .line 1464
-    iget v6, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->targetHighPassHz:F
+    iget v6, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->targetHighPassHz:F
 
     .line 1465
     .line 1466
@@ -4590,7 +4590,7 @@
 
     .line 1483
     .line 1484
-    iget v7, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->currentLowPassHz:F
+    iget v7, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->currentLowPassHz:F
 
     .line 1485
     .line 1486
@@ -4602,7 +4602,7 @@
 
     .line 1489
     .line 1490
-    iget v7, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->currentHighPassHz:F
+    iget v7, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->currentHighPassHz:F
 
     .line 1491
     .line 1492
@@ -4614,7 +4614,7 @@
 
     .line 1495
     .line 1496
-    invoke-virtual {v3}, Lcom/meth/music/playback/TransitionFilterProcessor;->clearStateIfNeeded()V
+    invoke-virtual {v3}, Lcom/openmusic/app/playback/TransitionFilterProcessor;->clearStateIfNeeded()V
 
     .line 1497
     .line 1498
@@ -4627,7 +4627,7 @@
     const/4 v14, 0x1
 
     .line 1502
-    iput-boolean v14, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->filterStateDirty:Z
+    iput-boolean v14, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->filterStateDirty:Z
 
     .line 1503
     .line 1504
@@ -4654,11 +4654,11 @@
     move-result v12
 
     .line 1514
-    iget v13, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->currentLowPassHz:F
+    iget v13, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->currentLowPassHz:F
 
     .line 1515
     .line 1516
-    invoke-static {v13, v5}, Lcom/meth/music/playback/TransitionFilterProcessor;->glide(FF)F
+    invoke-static {v13, v5}, Lcom/openmusic/app/playback/TransitionFilterProcessor;->glide(FF)F
 
     .line 1517
     .line 1518
@@ -4666,15 +4666,15 @@
     move-result v13
 
     .line 1520
-    iput v13, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->currentLowPassHz:F
+    iput v13, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->currentLowPassHz:F
 
     .line 1521
     .line 1522
-    iget v13, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->currentHighPassHz:F
+    iget v13, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->currentHighPassHz:F
 
     .line 1523
     .line 1524
-    invoke-static {v13, v6}, Lcom/meth/music/playback/TransitionFilterProcessor;->glide(FF)F
+    invoke-static {v13, v6}, Lcom/openmusic/app/playback/TransitionFilterProcessor;->glide(FF)F
 
     .line 1525
     .line 1526
@@ -4682,11 +4682,11 @@
     move-result v13
 
     .line 1528
-    iput v13, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->currentHighPassHz:F
+    iput v13, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->currentHighPassHz:F
 
     .line 1529
     .line 1530
-    iget v14, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->currentLowPassHz:F
+    iget v14, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->currentLowPassHz:F
 
     .line 1531
     .line 1532
@@ -4732,7 +4732,7 @@
 
     .line 1547
     .line 1548
-    invoke-virtual {v3}, Lcom/meth/music/playback/TransitionFilterProcessor;->updateLowCoefficients()V
+    invoke-virtual {v3}, Lcom/openmusic/app/playback/TransitionFilterProcessor;->updateLowCoefficients()V
 
     .line 1549
     .line 1550
@@ -4742,7 +4742,7 @@
 
     .line 1552
     .line 1553
-    invoke-virtual {v3}, Lcom/meth/music/playback/TransitionFilterProcessor;->updateHighCoefficients()V
+    invoke-virtual {v3}, Lcom/openmusic/app/playback/TransitionFilterProcessor;->updateHighCoefficients()V
 
     .line 1554
     .line 1555
@@ -4760,7 +4760,7 @@
 
     .line 1560
     .line 1561
-    iget v8, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->channelCount:I
+    iget v8, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->channelCount:I
 
     .line 1562
     .line 1563
@@ -4796,7 +4796,7 @@
 
     .line 1577
     .line 1578
-    invoke-virtual {v3, v11, v9}, Lcom/meth/music/playback/TransitionFilterProcessor;->lowPass(FI)F
+    invoke-virtual {v3, v11, v9}, Lcom/openmusic/app/playback/TransitionFilterProcessor;->lowPass(FI)F
 
     .line 1579
     .line 1580
@@ -4809,7 +4809,7 @@
 
     .line 1583
     .line 1584
-    invoke-virtual {v3, v11, v9}, Lcom/meth/music/playback/TransitionFilterProcessor;->highPass(FI)F
+    invoke-virtual {v3, v11, v9}, Lcom/openmusic/app/playback/TransitionFilterProcessor;->highPass(FI)F
 
     .line 1585
     .line 1586
@@ -4899,7 +4899,7 @@
     .line 1625
     :cond_38
     :goto_23
-    iget-boolean v5, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoEngaged:Z
+    iget-boolean v5, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoEngaged:Z
 
     .line 1626
     .line 1627
@@ -4907,11 +4907,11 @@
 
     .line 1628
     .line 1629
-    iget v5, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoSeenGeneration:I
+    iget v5, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoSeenGeneration:I
 
     .line 1630
     .line 1631
-    iget v6, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoGeneration:I
+    iget v6, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoGeneration:I
 
     .line 1632
     .line 1633
@@ -4919,15 +4919,15 @@
 
     .line 1634
     .line 1635
-    iget v5, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoGeneration:I
+    iget v5, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoGeneration:I
 
     .line 1636
     .line 1637
-    iput v5, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoSeenGeneration:I
+    iput v5, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoSeenGeneration:I
 
     .line 1638
     .line 1639
-    iget-object v5, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->pendingEchoRing:[F
+    iget-object v5, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->pendingEchoRing:[F
 
     .line 1640
     .line 1641
@@ -4935,14 +4935,14 @@
 
     .line 1642
     .line 1643
-    iput-object v5, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoRing:[F
+    iput-object v5, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoRing:[F
 
     .line 1644
     .line 1645
     const/4 v5, 0x0
 
     .line 1646
-    iput-object v5, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->pendingEchoRing:[F
+    iput-object v5, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->pendingEchoRing:[F
 
     .line 1647
     .line 1648
@@ -4954,7 +4954,7 @@
 
     .line 1650
     :goto_24
-    iget v6, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->channelCount:I
+    iget v6, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->channelCount:I
 
     .line 1651
     .line 1652
@@ -4969,11 +4969,11 @@
     move-result v6
 
     .line 1657
-    iget v7, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoSeconds:F
+    iget v7, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoSeconds:F
 
     .line 1658
     .line 1659
-    iget v8, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->sampleRate:I
+    iget v8, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->sampleRate:I
 
     .line 1660
     .line 1661
@@ -4986,7 +4986,7 @@
     float-to-int v7, v7
 
     .line 1664
-    iget-object v8, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoRing:[F
+    iget-object v8, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoRing:[F
 
     .line 1665
     .line 1666
@@ -5007,11 +5007,11 @@
     move-result v7
 
     .line 1673
-    iput v7, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoDelayFrames:I
+    iput v7, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoDelayFrames:I
 
     .line 1674
     .line 1675
-    iget-object v8, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoRing:[F
+    iget-object v8, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoRing:[F
 
     .line 1676
     .line 1677
@@ -5023,7 +5023,7 @@
     .line 1679
     .line 1680
     .line 1681
-    iget-object v6, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoLow:[F
+    iget-object v6, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoLow:[F
 
     .line 1682
     .line 1683
@@ -5035,7 +5035,7 @@
     .line 1685
     .line 1686
     .line 1687
-    iget-object v6, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoHigh:[F
+    iget-object v6, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoHigh:[F
 
     .line 1688
     .line 1689
@@ -5044,11 +5044,11 @@
     .line 1690
     .line 1691
     .line 1692
-    iput v14, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoPosition:I
+    iput v14, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoPosition:I
 
     .line 1693
     .line 1694
-    iput v7, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoSend:F
+    iput v7, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoSend:F
 
     .line 1695
     .line 1696
@@ -5056,7 +5056,7 @@
 
     .line 1697
     .line 1698
-    iput v14, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoDry:F
+    iput v14, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoDry:F
 
     .line 1699
     .line 1700
@@ -5068,15 +5068,15 @@
 
     .line 1702
     :goto_25
-    iget v6, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->channelCount:I
+    iget v6, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->channelCount:I
 
     .line 1703
     .line 1704
-    iget v7, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoDelayFrames:I
+    iget v7, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoDelayFrames:I
 
     .line 1705
     .line 1706
-    iget-object v8, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoRing:[F
+    iget-object v8, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoRing:[F
 
     .line 1707
     .line 1708
@@ -5088,15 +5088,15 @@
 
     .line 1711
     .line 1712
-    iget v10, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoTargetSend:F
+    iget v10, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoTargetSend:F
 
     .line 1713
     .line 1714
-    iget v11, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoTargetDry:F
+    iget v11, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoTargetDry:F
 
     .line 1715
     .line 1716
-    iget v12, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoSend:F
+    iget v12, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoSend:F
 
     .line 1717
     .line 1718
@@ -5110,7 +5110,7 @@
     div-float/2addr v13, v14
 
     .line 1722
-    iget v15, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoDry:F
+    iget v15, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoDry:F
 
     .line 1723
     .line 1724
@@ -5181,11 +5181,11 @@
 
     .line 1753
     :cond_3c
-    iput v10, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoSend:F
+    iput v10, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoSend:F
 
     .line 1754
     .line 1755
-    iput v11, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoDry:F
+    iput v11, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoDry:F
 
     .line 1756
     .line 1757
@@ -5194,11 +5194,11 @@
     .line 1758
     .line 1759
     :cond_3d
-    iget v14, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoLowCoefficient:F
+    iget v14, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoLowCoefficient:F
 
     .line 1760
     .line 1761
-    iget v5, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoHighCoefficient:F
+    iget v5, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoHighCoefficient:F
 
     .line 1762
     .line 1763
@@ -5206,7 +5206,7 @@
 
     .line 1764
     .line 1765
-    iget-object v8, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoLow:[F
+    iget-object v8, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoLow:[F
 
     .line 1766
     .line 1767
@@ -5214,7 +5214,7 @@
 
     .line 1768
     .line 1769
-    iget-object v8, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoHigh:[F
+    iget-object v8, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoHigh:[F
 
     .line 1770
     .line 1771
@@ -5222,7 +5222,7 @@
 
     .line 1772
     .line 1773
-    iget v8, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoPosition:I
+    iget v8, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoPosition:I
 
     .line 1774
     .line 1775
@@ -5445,15 +5445,15 @@
 
     .line 1878
     :cond_40
-    iput v8, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoPosition:I
+    iput v8, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoPosition:I
 
     .line 1879
     .line 1880
-    iput v10, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoSend:F
+    iput v10, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoSend:F
 
     .line 1881
     .line 1882
-    iput v11, v3, Lcom/meth/music/playback/TransitionFilterProcessor;->echoDry:F
+    iput v11, v3, Lcom/openmusic/app/playback/TransitionFilterProcessor;->echoDry:F
 
     .line 1883
     .line 1884
@@ -5463,7 +5463,7 @@
 
     .line 1885
     .line 1886
-    check-cast v3, Lcom/meth/music/playback/LoudnessProcessor;
+    check-cast v3, Lcom/openmusic/app/playback/LoudnessProcessor;
 
     .line 1887
     .line 1888
@@ -5471,11 +5471,11 @@
 
     .line 1889
     .line 1890
-    check-cast v4, Lcom/meth/music/playback/EqualizerProcessor;
+    check-cast v4, Lcom/openmusic/app/playback/EqualizerProcessor;
 
     .line 1891
     .line 1892
-    iget-boolean v4, v4, Lcom/meth/music/playback/EqualizerProcessor;->isShaping:Z
+    iget-boolean v4, v4, Lcom/openmusic/app/playback/EqualizerProcessor;->isShaping:Z
 
     .line 1893
     .line 1894
@@ -5487,11 +5487,11 @@
 
     .line 1897
     .line 1898
-    check-cast v4, Lcom/meth/music/playback/SpatialAudioProcessor;
+    check-cast v4, Lcom/openmusic/app/playback/SpatialAudioProcessor;
 
     .line 1899
     .line 1900
-    iget-boolean v4, v4, Lcom/meth/music/playback/SpatialAudioProcessor;->enabled:Z
+    iget-boolean v4, v4, Lcom/openmusic/app/playback/SpatialAudioProcessor;->enabled:Z
 
     .line 1901
     .line 1902
@@ -5503,7 +5503,7 @@
 
     .line 1905
     .line 1906
-    check-cast v4, Lcom/meth/music/playback/audio/ReverbProcessor;
+    check-cast v4, Lcom/openmusic/app/playback/audio/ReverbProcessor;
 
     .line 1907
     .line 1908
@@ -5512,7 +5512,7 @@
     .line 1909
     .line 1910
     .line 1911
-    sget v4, Lcom/meth/music/playback/audio/ReverbProcessor;->amount:F
+    sget v4, Lcom/openmusic/app/playback/audio/ReverbProcessor;->amount:F
 
     .line 1912
     .line 1913
@@ -5536,11 +5536,11 @@
 
     .line 1921
     .line 1922
-    check-cast v4, Lcom/meth/music/playback/audio/VocalProcessor;
+    check-cast v4, Lcom/openmusic/app/playback/audio/VocalProcessor;
 
     .line 1923
     .line 1924
-    sget v5, Lcom/meth/music/playback/audio/VocalProcessor;->vocals:F
+    sget v5, Lcom/openmusic/app/playback/audio/VocalProcessor;->vocals:F
 
     .line 1925
     .line 1926
@@ -5556,7 +5556,7 @@
 
     .line 1931
     .line 1932
-    iget v4, v4, Lcom/meth/music/playback/audio/VocalProcessor;->current:F
+    iget v4, v4, Lcom/openmusic/app/playback/audio/VocalProcessor;->current:F
 
     .line 1933
     .line 1934
@@ -5597,7 +5597,7 @@
 
     .line 1948
     :goto_2d
-    iput-boolean v14, v3, Lcom/meth/music/playback/LoudnessProcessor;->holdLimiter:Z
+    iput-boolean v14, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->holdLimiter:Z
 
     .line 1949
     .line 1950
@@ -5605,7 +5605,7 @@
 
     .line 1951
     .line 1952
-    check-cast v3, Lcom/meth/music/playback/LoudnessProcessor;
+    check-cast v3, Lcom/openmusic/app/playback/LoudnessProcessor;
 
     .line 1953
     .line 1954
@@ -5623,7 +5623,7 @@
 
     .line 1961
     .line 1962
-    iget v5, v3, Lcom/meth/music/playback/LoudnessProcessor;->channelCount:I
+    iget v5, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->channelCount:I
 
     .line 1963
     .line 1964
@@ -5638,7 +5638,7 @@
 
     .line 1968
     .line 1969
-    iget v0, v3, Lcom/meth/music/playback/LoudnessProcessor;->sampleRate:I
+    iget v0, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->sampleRate:I
 
     .line 1970
     .line 1971
@@ -5651,7 +5651,7 @@
     .line 1974
     .line 1975
     :cond_46
-    iget-object v0, v3, Lcom/meth/music/playback/LoudnessProcessor;->mediaId:Ljava/lang/String;
+    iget-object v0, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->mediaId:Ljava/lang/String;
 
     .line 1976
     .line 1977
@@ -5664,7 +5664,7 @@
 
     .line 1980
     .line 1981
-    iget-object v6, v3, Lcom/meth/music/playback/LoudnessProcessor;->gainFor:Lkotlin/jvm/functions/Function1;
+    iget-object v6, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->gainFor:Lkotlin/jvm/functions/Function1;
 
     .line 1982
     .line 1983
@@ -5785,11 +5785,11 @@
     .line 2033
     .line 2034
     :goto_30
-    iget v0, v3, Lcom/meth/music/playback/LoudnessProcessor;->trimTarget:F
+    iget v0, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->trimTarget:F
 
     .line 2035
     .line 2036
-    iget-boolean v6, v3, Lcom/meth/music/playback/LoudnessProcessor;->snap:Z
+    iget-boolean v6, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->snap:Z
 
     .line 2037
     .line 2038
@@ -5797,18 +5797,18 @@
 
     .line 2039
     .line 2040
-    iput v14, v3, Lcom/meth/music/playback/LoudnessProcessor;->currentGain:F
+    iput v14, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->currentGain:F
 
     .line 2041
     .line 2042
-    iput v0, v3, Lcom/meth/music/playback/LoudnessProcessor;->currentTrim:F
+    iput v0, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->currentTrim:F
 
     .line 2043
     .line 2044
     const/4 v6, 0x0
 
     .line 2045
-    iput-boolean v6, v3, Lcom/meth/music/playback/LoudnessProcessor;->snap:Z
+    iput-boolean v6, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->snap:Z
 
     .line 2046
     .line 2047
@@ -5820,7 +5820,7 @@
 
     .line 2049
     :goto_31
-    iget-boolean v7, v3, Lcom/meth/music/playback/LoudnessProcessor;->holdLimiter:Z
+    iget-boolean v7, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->holdLimiter:Z
 
     .line 2050
     .line 2051
@@ -5848,7 +5848,7 @@
 
     .line 2062
     .line 2063
-    iget v7, v3, Lcom/meth/music/playback/LoudnessProcessor;->currentGain:F
+    iget v7, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->currentGain:F
 
     .line 2064
     .line 2065
@@ -5877,7 +5877,7 @@
 
     .line 2077
     .line 2078
-    iget v7, v3, Lcom/meth/music/playback/LoudnessProcessor;->currentTrim:F
+    iget v7, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->currentTrim:F
 
     .line 2079
     .line 2080
@@ -5894,7 +5894,7 @@
 
     .line 2086
     .line 2087
-    iget v7, v3, Lcom/meth/music/playback/LoudnessProcessor;->reduction:F
+    iget v7, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->reduction:F
 
     .line 2088
     .line 2089
@@ -5915,15 +5915,15 @@
 
     .line 2097
     .line 2098
-    iput v7, v3, Lcom/meth/music/playback/LoudnessProcessor;->currentGain:F
+    iput v7, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->currentGain:F
 
     .line 2099
     .line 2100
-    iput v7, v3, Lcom/meth/music/playback/LoudnessProcessor;->currentTrim:F
+    iput v7, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->currentTrim:F
 
     .line 2101
     .line 2102
-    iput v7, v3, Lcom/meth/music/playback/LoudnessProcessor;->reduction:F
+    iput v7, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->reduction:F
 
     .line 2103
     .line 2104
@@ -5953,15 +5953,15 @@
 
     .line 2114
     .line 2115
-    iget v8, v3, Lcom/meth/music/playback/LoudnessProcessor;->currentGain:F
+    iget v8, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->currentGain:F
 
     .line 2116
     .line 2117
-    iget v9, v3, Lcom/meth/music/playback/LoudnessProcessor;->currentTrim:F
+    iget v9, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->currentTrim:F
 
     .line 2118
     .line 2119
-    iget v10, v3, Lcom/meth/music/playback/LoudnessProcessor;->reduction:F
+    iget v10, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->reduction:F
 
     .line 2120
     .line 2121
@@ -5980,7 +5980,7 @@
 
     .line 2126
     .line 2127
-    iget v15, v3, Lcom/meth/music/playback/LoudnessProcessor;->glideCoef:F
+    iget v15, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->glideCoef:F
 
     .line 2128
     .line 2129
@@ -6094,7 +6094,7 @@
     sub-float/2addr v6, v10
 
     .line 2176
-    iget v15, v3, Lcom/meth/music/playback/LoudnessProcessor;->releaseCoef:F
+    iget v15, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->releaseCoef:F
 
     .line 2177
     .line 2178
@@ -6157,15 +6157,15 @@
 
     .line 2201
     :cond_51
-    iput v8, v3, Lcom/meth/music/playback/LoudnessProcessor;->currentGain:F
+    iput v8, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->currentGain:F
 
     .line 2202
     .line 2203
-    iput v9, v3, Lcom/meth/music/playback/LoudnessProcessor;->currentTrim:F
+    iput v9, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->currentTrim:F
 
     .line 2204
     .line 2205
-    iput v10, v3, Lcom/meth/music/playback/LoudnessProcessor;->reduction:F
+    iput v10, v3, Lcom/openmusic/app/playback/LoudnessProcessor;->reduction:F
 
     .line 2206
     .line 2207

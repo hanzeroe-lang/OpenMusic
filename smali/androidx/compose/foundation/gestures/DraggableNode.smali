@@ -92,7 +92,7 @@
 
     .line 6
     .line 7
-    sget-object v1, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStarted:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object v1, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStarted:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 8
     .line 9
@@ -124,7 +124,7 @@
 
     .line 21
     .line 22
-    new-instance v4, Lcom/meth/music/download/LyricsTag$forTrack$found$1;
+    new-instance v4, Lcom/openmusic/app/download/LyricsTag$forTrack$found$1;
 
     .line 23
     .line 24
@@ -140,7 +140,7 @@
     move-wide v6, p1
 
     .line 28
-    invoke-direct/range {v4 .. v9}, Lcom/meth/music/download/LyricsTag$forTrack$found$1;-><init>(Ljava/lang/Object;JLkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v4 .. v9}, Lcom/openmusic/app/download/LyricsTag$forTrack$found$1;-><init>(Ljava/lang/Object;JLkotlin/coroutines/Continuation;I)V
 
     .line 29
     .line 30
@@ -180,7 +180,7 @@
 
     .line 6
     .line 7
-    sget-object v1, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStopped:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object v1, Landroidx/compose/foundation/gestures/DraggableKt;->NoOpOnDragStopped:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 8
     .line 9

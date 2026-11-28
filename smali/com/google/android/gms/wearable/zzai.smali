@@ -10,7 +10,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/wear/WearCommandService;)V
+.method public constructor <init>(Lcom/openmusic/app/wear/WearCommandService;)V
     .locals 1
 
     .line 1
@@ -585,7 +585,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, v0}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/meth/music/wear/WearCommandService;
+    invoke-virtual {p0, v0}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/openmusic/app/wear/WearCommandService;
 
     .line 4
     .line 5
@@ -620,7 +620,7 @@
 
     .line 18
     .line 19
-    iget-object v1, v0, Lcom/meth/music/wear/WearCommandService;->zza:Landroid/content/ComponentName;
+    iget-object v1, v0, Lcom/openmusic/app/wear/WearCommandService;->zza:Landroid/content/ComponentName;
 
     .line 20
     .line 21
@@ -630,7 +630,7 @@
     .line 23
     .line 24
     :cond_1
-    invoke-virtual {p0, v0}, Lcom/google/android/gms/wearable/zzai;->zzu(Lcom/meth/music/wear/WearCommandService;)Z
+    invoke-virtual {p0, v0}, Lcom/google/android/gms/wearable/zzai;->zzu(Lcom/openmusic/app/wear/WearCommandService;)Z
 
     .line 25
     .line 26
@@ -664,7 +664,7 @@
     .line 38
     .line 39
     .line 40
-    iget-object v0, v0, Lcom/meth/music/wear/WearCommandService;->zzc:Lcom/google/android/gms/wearable/zzai;
+    iget-object v0, v0, Lcom/openmusic/app/wear/WearCommandService;->zzc:Lcom/google/android/gms/wearable/zzai;
 
     .line 41
     .line 42
@@ -762,7 +762,7 @@
     return p1
 .end method
 
-.method public final zzs(Ljava/lang/String;)Lcom/meth/music/wear/WearCommandService;
+.method public final zzs(Ljava/lang/String;)Lcom/openmusic/app/wear/WearCommandService;
     .locals 3
 
     .line 1
@@ -778,7 +778,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lcom/meth/music/wear/WearCommandService;
+    check-cast v0, Lcom/openmusic/app/wear/WearCommandService;
 
     .line 8
     .line 9
@@ -880,7 +880,7 @@
     move-result-object v0
 
     .line 29
-    invoke-virtual {p0, v0}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/meth/music/wear/WearCommandService;
+    invoke-virtual {p0, v0}, Lcom/google/android/gms/wearable/zzai;->zzs(Ljava/lang/String;)Lcom/openmusic/app/wear/WearCommandService;
 
     .line 30
     .line 31
@@ -918,7 +918,7 @@
 
     .line 45
     .line 46
-    iget-object v2, v0, Lcom/meth/music/wear/WearCommandService;->zza:Landroid/content/ComponentName;
+    iget-object v2, v0, Lcom/openmusic/app/wear/WearCommandService;->zza:Landroid/content/ComponentName;
 
     .line 47
     .line 48
@@ -940,7 +940,7 @@
     .line 56
     .line 57
     :cond_1
-    invoke-virtual {p0, v0}, Lcom/google/android/gms/wearable/zzai;->zzu(Lcom/meth/music/wear/WearCommandService;)Z
+    invoke-virtual {p0, v0}, Lcom/google/android/gms/wearable/zzai;->zzu(Lcom/openmusic/app/wear/WearCommandService;)Z
 
     .line 58
     .line 59
@@ -957,7 +957,7 @@
 
     .line 64
     :cond_2
-    iget-object p2, v0, Lcom/meth/music/wear/WearCommandService;->zzf:Ljava/lang/Object;
+    iget-object p2, v0, Lcom/openmusic/app/wear/WearCommandService;->zzf:Ljava/lang/Object;
 
     .line 65
     .line 66
@@ -965,7 +965,7 @@
 
     .line 67
     :try_start_0
-    iget-boolean p3, v0, Lcom/meth/music/wear/WearCommandService;->zzg:Z
+    iget-boolean p3, v0, Lcom/openmusic/app/wear/WearCommandService;->zzg:Z
 
     .line 68
     .line 69
@@ -987,7 +987,7 @@
 
     .line 75
     :cond_3
-    iget-object p3, v0, Lcom/meth/music/wear/WearCommandService;->zzb:Lcom/google/android/gms/wearable/zzv;
+    iget-object p3, v0, Lcom/openmusic/app/wear/WearCommandService;->zzb:Lcom/google/android/gms/wearable/zzv;
 
     .line 76
     .line 77
@@ -1014,7 +1014,7 @@
     throw p1
 .end method
 
-.method public final zzu(Lcom/meth/music/wear/WearCommandService;)Z
+.method public final zzu(Lcom/openmusic/app/wear/WearCommandService;)Z
     .locals 3
 
     .line 1

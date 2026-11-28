@@ -399,7 +399,7 @@
 
     .line 38
     :cond_0
-    new-instance v4, Lcom/meth/music/playback/dsd/DsdRawSource;
+    new-instance v4, Lcom/openmusic/app/playback/dsd/DsdRawSource;
 
     .line 39
     .line 40
@@ -412,7 +412,7 @@
 
     .line 44
     .line 45
-    iput-wide v5, v4, Lcom/meth/music/playback/dsd/DsdRawSource;->bytePosition:J
+    iput-wide v5, v4, Lcom/openmusic/app/playback/dsd/DsdRawSource;->bytePosition:J
 
     .line 46
     .line 47
@@ -420,7 +420,7 @@
 
     .line 48
     .line 49
-    iput-object v7, v4, Lcom/meth/music/playback/dsd/DsdRawSource;->format:Ljava/lang/Object;
+    iput-object v7, v4, Lcom/openmusic/app/playback/dsd/DsdRawSource;->format:Ljava/lang/Object;
 
     .line 50
     .line 51
@@ -428,7 +428,7 @@
 
     .line 52
     .line 53
-    iput-object p1, v4, Lcom/meth/music/playback/dsd/DsdRawSource;->normalized:Ljava/lang/Object;
+    iput-object p1, v4, Lcom/openmusic/app/playback/dsd/DsdRawSource;->normalized:Ljava/lang/Object;
 
     .line 54
     .line 55
@@ -440,11 +440,11 @@
     move-result-wide v5
 
     .line 59
-    iput-wide v5, v4, Lcom/meth/music/playback/dsd/DsdRawSource;->bytePosition:J
+    iput-wide v5, v4, Lcom/openmusic/app/playback/dsd/DsdRawSource;->bytePosition:J
 
     .line 60
     .line 61
-    invoke-virtual {v4}, Lcom/meth/music/playback/dsd/DsdRawSource;->build()Landroidx/media3/common/audio/AudioProcessor$StreamMetadata;
+    invoke-virtual {v4}, Lcom/openmusic/app/playback/dsd/DsdRawSource;->build()Landroidx/media3/common/audio/AudioProcessor$StreamMetadata;
 
     .line 62
     .line 63

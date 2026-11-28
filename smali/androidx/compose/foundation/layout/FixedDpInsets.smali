@@ -19,7 +19,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lcom/meth/music/ui/components/FloatingBottomBarKt;->PILL_INSET:F
+    sget v0, Lcom/openmusic/app/ui/components/FloatingBottomBarKt;->PILL_INSET:F
 
     .line 2
     .line 3
@@ -133,7 +133,7 @@
 
     .line 40
     .line 41
-    sget p1, Lcom/meth/music/ui/components/FloatingBottomBarKt;->GESTURE_BAR_FLOOR:F
+    sget p1, Lcom/openmusic/app/ui/components/FloatingBottomBarKt;->GESTURE_BAR_FLOOR:F
 
     .line 42
     .line 43
@@ -168,7 +168,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lcom/meth/music/ui/components/FloatingBottomBarKt;->GESTURE_BAR_FLOOR:F
+    sget v0, Lcom/openmusic/app/ui/components/FloatingBottomBarKt;->GESTURE_BAR_FLOOR:F
 
     .line 2
     .line 3
@@ -287,7 +287,7 @@
     move-result v0
 
     .line 22
-    sget v1, Lcom/meth/music/ui/components/FloatingBottomBarKt;->GESTURE_BAR_FLOOR:F
+    sget v1, Lcom/openmusic/app/ui/components/FloatingBottomBarKt;->GESTURE_BAR_FLOOR:F
 
     .line 23
     .line 24
@@ -400,7 +400,7 @@
     .line 48
     .line 49
     .line 50
-    sget v1, Lcom/meth/music/ui/components/FloatingBottomBarKt;->GESTURE_BAR_FLOOR:F
+    sget v1, Lcom/openmusic/app/ui/components/FloatingBottomBarKt;->GESTURE_BAR_FLOOR:F
 
     .line 51
     .line 52

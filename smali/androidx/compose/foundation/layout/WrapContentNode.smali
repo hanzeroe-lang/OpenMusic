@@ -213,7 +213,7 @@
     move-result v6
 
     .line 91
-    new-instance v2, Lcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda140;
+    new-instance v2, Lcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda140;
 
     .line 92
     .line 93
@@ -223,7 +223,7 @@
     move-object v7, p1
 
     .line 95
-    invoke-direct/range {v2 .. v7}, Lcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda140;-><init>(Landroidx/compose/foundation/layout/WrapContentNode;ILandroidx/compose/ui/layout/Placeable;ILandroidx/compose/ui/layout/MeasureScope;)V
+    invoke-direct/range {v2 .. v7}, Lcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda140;-><init>(Landroidx/compose/foundation/layout/WrapContentNode;ILandroidx/compose/ui/layout/Placeable;ILandroidx/compose/ui/layout/MeasureScope;)V
 
     .line 96
     .line 97

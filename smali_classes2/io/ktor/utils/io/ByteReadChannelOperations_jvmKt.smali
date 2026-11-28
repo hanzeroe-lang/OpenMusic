@@ -631,11 +631,11 @@
     .line 214
     .line 215
     .line 216
-    new-instance v2, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda6;
+    new-instance v2, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda6;
 
     .line 217
     .line 218
-    invoke-direct {v2, p2, p3, p4, p1}, Lcom/meth/music/dj/DjMemory$$ExternalSyntheticLambda6;-><init>(JLkotlin/jvm/internal/Ref$LongRef;Ljava/nio/channels/WritableByteChannel;)V
+    invoke-direct {v2, p2, p3, p4, p1}, Lcom/openmusic/app/dj/DjMemory$$ExternalSyntheticLambda6;-><init>(JLkotlin/jvm/internal/Ref$LongRef;Ljava/nio/channels/WritableByteChannel;)V
 
     .line 219
     .line 220

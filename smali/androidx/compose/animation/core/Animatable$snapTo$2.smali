@@ -541,7 +541,7 @@
     .line 14
     .line 15
     .line 16
-    sget-object p1, Lcom/meth/music/data/canvas/CommunityCanvas;->INSTANCE:Lcom/meth/music/data/canvas/CommunityCanvas;
+    sget-object p1, Lcom/openmusic/app/data/canvas/CommunityCanvas;->INSTANCE:Lcom/openmusic/app/data/canvas/CommunityCanvas;
 
     .line 17
     .line 18
@@ -553,7 +553,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {p1, v2, v1}, Lcom/meth/music/data/canvas/CommunityCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/meth/music/data/canvas/CanvasArtwork;
+    invoke-virtual {p1, v2, v1}, Lcom/openmusic/app/data/canvas/CommunityCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/openmusic/app/data/canvas/CanvasArtwork;
 
     .line 23
     .line 24
@@ -570,7 +570,7 @@
     .line 28
     .line 29
     .line 30
-    sget-object p1, Lcom/meth/music/data/canvas/TidalCanvas;->json:Lkotlinx/serialization/json/Json;
+    sget-object p1, Lcom/openmusic/app/data/canvas/TidalCanvas;->json:Lkotlinx/serialization/json/Json;
 
     .line 31
     .line 32
@@ -582,7 +582,7 @@
 
     .line 35
     .line 36
-    invoke-static {v2, v1}, Lcom/meth/music/data/canvas/TidalCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/meth/music/data/canvas/CanvasArtwork;
+    invoke-static {v2, v1}, Lcom/openmusic/app/data/canvas/TidalCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/openmusic/app/data/canvas/CanvasArtwork;
 
     .line 37
     .line 38
@@ -599,7 +599,7 @@
     .line 42
     .line 43
     .line 44
-    sget-object p1, Lcom/meth/music/data/canvas/AppleMusicCanvas;->INSTANCE:Lcom/meth/music/data/canvas/AppleMusicCanvas;
+    sget-object p1, Lcom/openmusic/app/data/canvas/AppleMusicCanvas;->INSTANCE:Lcom/openmusic/app/data/canvas/AppleMusicCanvas;
 
     .line 45
     .line 46
@@ -611,7 +611,7 @@
 
     .line 49
     .line 50
-    invoke-virtual {p1, v2, v1}, Lcom/meth/music/data/canvas/AppleMusicCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/meth/music/data/canvas/CanvasArtwork;
+    invoke-virtual {p1, v2, v1}, Lcom/openmusic/app/data/canvas/AppleMusicCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/openmusic/app/data/canvas/CanvasArtwork;
 
     .line 51
     .line 52
@@ -628,7 +628,7 @@
     .line 56
     .line 57
     .line 58
-    sget-object p1, Lcom/meth/music/data/canvas/CommunityCanvas;->INSTANCE:Lcom/meth/music/data/canvas/CommunityCanvas;
+    sget-object p1, Lcom/openmusic/app/data/canvas/CommunityCanvas;->INSTANCE:Lcom/openmusic/app/data/canvas/CommunityCanvas;
 
     .line 59
     .line 60
@@ -640,7 +640,7 @@
 
     .line 63
     .line 64
-    invoke-virtual {p1, v2, v1}, Lcom/meth/music/data/canvas/CommunityCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/meth/music/data/canvas/CanvasArtwork;
+    invoke-virtual {p1, v2, v1}, Lcom/openmusic/app/data/canvas/CommunityCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/openmusic/app/data/canvas/CanvasArtwork;
 
     .line 65
     .line 66
@@ -657,7 +657,7 @@
     .line 70
     .line 71
     .line 72
-    sget-object p1, Lcom/meth/music/data/canvas/TidalCanvas;->json:Lkotlinx/serialization/json/Json;
+    sget-object p1, Lcom/openmusic/app/data/canvas/TidalCanvas;->json:Lkotlinx/serialization/json/Json;
 
     .line 73
     .line 74
@@ -669,7 +669,7 @@
 
     .line 77
     .line 78
-    invoke-static {v2, v1}, Lcom/meth/music/data/canvas/TidalCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/meth/music/data/canvas/CanvasArtwork;
+    invoke-static {v2, v1}, Lcom/openmusic/app/data/canvas/TidalCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/openmusic/app/data/canvas/CanvasArtwork;
 
     .line 79
     .line 80
@@ -686,7 +686,7 @@
     .line 84
     .line 85
     .line 86
-    sget-object p1, Lcom/meth/music/data/canvas/AppleMusicCanvas;->INSTANCE:Lcom/meth/music/data/canvas/AppleMusicCanvas;
+    sget-object p1, Lcom/openmusic/app/data/canvas/AppleMusicCanvas;->INSTANCE:Lcom/openmusic/app/data/canvas/AppleMusicCanvas;
 
     .line 87
     .line 88
@@ -698,7 +698,7 @@
 
     .line 91
     .line 92
-    invoke-virtual {p1, v2, v1}, Lcom/meth/music/data/canvas/AppleMusicCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/meth/music/data/canvas/CanvasArtwork;
+    invoke-virtual {p1, v2, v1}, Lcom/openmusic/app/data/canvas/AppleMusicCanvas;->searchAlbum(Ljava/lang/String;Ljava/lang/String;)Lcom/openmusic/app/data/canvas/CanvasArtwork;
 
     .line 93
     .line 94

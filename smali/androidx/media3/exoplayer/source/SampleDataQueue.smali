@@ -490,7 +490,7 @@
     return-object p0
 .end method
 
-.method public static readSampleData(Lcoil3/memory/RealStrongMemoryCache$cache$1;Landroidx/media3/decoder/DecoderInputBuffer;Lcom/meth/music/playback/LastPlayed$Snapshot;Landroidx/media3/common/util/ParsableByteArray;)Lcoil3/memory/RealStrongMemoryCache$cache$1;
+.method public static readSampleData(Lcoil3/memory/RealStrongMemoryCache$cache$1;Landroidx/media3/decoder/DecoderInputBuffer;Lcom/openmusic/app/playback/LastPlayed$Snapshot;Landroidx/media3/common/util/ParsableByteArray;)Lcoil3/memory/RealStrongMemoryCache$cache$1;
     .locals 12
 
     .line 1
@@ -510,7 +510,7 @@
 
     .line 8
     .line 9
-    iget-wide v0, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iget-wide v0, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 10
     .line 11
@@ -786,11 +786,11 @@
 
     .line 135
     .line 136
-    iget v5, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->index:I
+    iget v5, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->index:I
 
     .line 137
     .line 138
-    iget-wide v8, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iget-wide v8, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 139
     .line 140
@@ -809,7 +809,7 @@
     .line 145
     .line 146
     :cond_8
-    iget-object v4, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->songs:Ljava/lang/Object;
+    iget-object v4, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->songs:Ljava/lang/Object;
 
     .line 147
     .line 148
@@ -936,7 +936,7 @@
     .line 209
     .line 210
     .line 211
-    iget-wide v2, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iget-wide v2, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 212
     .line 213
@@ -952,18 +952,18 @@
     add-long/2addr v2, v4
 
     .line 217
-    iput-wide v2, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iput-wide v2, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 218
     .line 219
-    iget v1, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->index:I
+    iget v1, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->index:I
 
     .line 220
     .line 221
     sub-int/2addr v1, v0
 
     .line 222
-    iput v1, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->index:I
+    iput v1, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->index:I
 
     .line 223
     .line 224
@@ -992,7 +992,7 @@
     .line 234
     .line 235
     .line 236
-    iget-wide v1, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iget-wide v1, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 237
     .line 238
@@ -1016,7 +1016,7 @@
     move-result p3
 
     .line 248
-    iget-wide v1, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iget-wide v1, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 249
     .line 250
@@ -1027,18 +1027,18 @@
     add-long/2addr v1, v3
 
     .line 253
-    iput-wide v1, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iput-wide v1, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 254
     .line 255
-    iget v1, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->index:I
+    iget v1, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->index:I
 
     .line 256
     .line 257
     sub-int/2addr v1, v0
 
     .line 258
-    iput v1, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->index:I
+    iput v1, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->index:I
 
     .line 259
     .line 260
@@ -1047,7 +1047,7 @@
     .line 261
     .line 262
     .line 263
-    iget-wide v0, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iget-wide v0, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 264
     .line 265
@@ -1063,7 +1063,7 @@
     move-result-object p0
 
     .line 271
-    iget-wide v0, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iget-wide v0, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 272
     .line 273
@@ -1073,18 +1073,18 @@
     add-long/2addr v0, v2
 
     .line 275
-    iput-wide v0, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iput-wide v0, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 276
     .line 277
-    iget v0, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->index:I
+    iget v0, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->index:I
 
     .line 278
     .line 279
     sub-int/2addr v0, p3
 
     .line 280
-    iput v0, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->index:I
+    iput v0, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->index:I
 
     .line 281
     .line 282
@@ -1139,7 +1139,7 @@
     .line 304
     .line 305
     :goto_4
-    iget-wide v0, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iget-wide v0, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 306
     .line 307
@@ -1147,7 +1147,7 @@
 
     .line 308
     .line 309
-    iget p2, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->index:I
+    iget p2, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->index:I
 
     .line 310
     .line 311
@@ -1163,7 +1163,7 @@
 
     .line 316
     :cond_c
-    iget p3, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->index:I
+    iget p3, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->index:I
 
     .line 317
     .line 318
@@ -1172,7 +1172,7 @@
     .line 319
     .line 320
     .line 321
-    iget-wide v0, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->positionMs:J
+    iget-wide v0, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->positionMs:J
 
     .line 322
     .line 323
@@ -1180,7 +1180,7 @@
 
     .line 324
     .line 325
-    iget p2, p2, Lcom/meth/music/playback/LastPlayed$Snapshot;->index:I
+    iget p2, p2, Lcom/openmusic/app/playback/LastPlayed$Snapshot;->index:I
 
     .line 326
     .line 327

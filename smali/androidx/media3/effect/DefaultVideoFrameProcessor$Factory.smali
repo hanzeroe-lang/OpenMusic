@@ -141,7 +141,7 @@
     return-object v0
 .end method
 
-.method public final bridge synthetic create(Landroid/content/Context;Landroidx/media3/common/DebugViewProvider$$ExternalSyntheticLambda0;Landroidx/media3/common/ColorInfo;ZLcom/meth/music/ui/player/Camelot;)Landroidx/media3/common/VideoFrameProcessor;
+.method public final bridge synthetic create(Landroid/content/Context;Landroidx/media3/common/DebugViewProvider$$ExternalSyntheticLambda0;Landroidx/media3/common/ColorInfo;ZLcom/openmusic/app/ui/player/Camelot;)Landroidx/media3/common/VideoFrameProcessor;
     .locals 7
 
     sget-object v5, Lcom/google/common/util/concurrent/DirectExecutor;->INSTANCE:Lcom/google/common/util/concurrent/DirectExecutor;

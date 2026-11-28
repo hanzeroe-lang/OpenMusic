@@ -832,7 +832,7 @@
 
     .line 55
     .line 56
-    new-instance v1, Lcom/meth/music/ui/MainViewModel$loadHome$1$2;
+    new-instance v1, Lcom/openmusic/app/ui/MainViewModel$loadHome$1$2;
 
     .line 57
     .line 58
@@ -845,7 +845,7 @@
     move-wide v5, p1
 
     .line 61
-    invoke-direct/range {v1 .. v7}, Lcom/meth/music/ui/MainViewModel$loadHome$1$2;-><init>(Landroidx/compose/foundation/gestures/ContentInViewNode;Landroidx/compose/foundation/gestures/UpdatableAnimationState;Landroidx/compose/foundation/gestures/BringIntoViewSpec;JLkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v1 .. v7}, Lcom/openmusic/app/ui/MainViewModel$loadHome$1$2;-><init>(Landroidx/compose/foundation/gestures/ContentInViewNode;Landroidx/compose/foundation/gestures/UpdatableAnimationState;Landroidx/compose/foundation/gestures/BringIntoViewSpec;JLkotlin/coroutines/Continuation;)V
 
     .line 62
     .line 63

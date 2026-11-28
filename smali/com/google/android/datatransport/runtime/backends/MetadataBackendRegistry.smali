@@ -8,11 +8,11 @@
 
 .field public final backends:Ljava/util/HashMap;
 
-.field public final creationContextFactory:Lcom/meth/music/ui/replay/Fonts;
+.field public final creationContextFactory:Lcom/openmusic/app/ui/replay/Fonts;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lcom/meth/music/ui/replay/Fonts;)V
+.method public constructor <init>(Landroid/content/Context;Lcom/openmusic/app/ui/replay/Fonts;)V
     .locals 2
 
     .line 1
@@ -51,7 +51,7 @@
 
     .line 19
     .line 20
-    iput-object p2, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry;->creationContextFactory:Lcom/meth/music/ui/replay/Fonts;
+    iput-object p2, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry;->creationContextFactory:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 21
     .line 22
@@ -146,11 +146,11 @@
     .line 33
     :cond_1
     :try_start_2
-    iget-object v1, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry;->creationContextFactory:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v1, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry;->creationContextFactory:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 34
     .line 35
-    iget-object v2, v1, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object v2, v1, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 36
     .line 37
@@ -158,7 +158,7 @@
 
     .line 38
     .line 39
-    iget-object v3, v1, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iget-object v3, v1, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 40
     .line 41
@@ -166,7 +166,7 @@
 
     .line 42
     .line 43
-    iget-object v1, v1, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iget-object v1, v1, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 44
     .line 45

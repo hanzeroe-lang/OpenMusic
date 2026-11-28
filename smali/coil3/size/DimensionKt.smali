@@ -743,19 +743,19 @@
 
     .line 301
     .line 302
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;
 
     .line 303
     .line 304
     const/4 v7, 0x5
 
     .line 305
-    invoke-direct {v0, v1, v6, v7}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v0, v1, v6, v7}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 306
     .line 307
     .line 308
-    invoke-direct {v4, v0}, Landroidx/compose/foundation/lazy/grid/GridSlotCache;-><init>(Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;)V
+    invoke-direct {v4, v0}, Landroidx/compose/foundation/lazy/grid/GridSlotCache;-><init>(Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;)V
 
     .line 309
     .line 310
@@ -906,7 +906,7 @@
 
     .line 375
     .line 376
-    new-instance v0, Lcom/meth/music/ui/screens/SourcesScreenKt$$ExternalSyntheticLambda35;
+    new-instance v0, Lcom/openmusic/app/ui/screens/SourcesScreenKt$$ExternalSyntheticLambda35;
 
     .line 377
     .line 378
@@ -938,7 +938,7 @@
 
     .line 391
     .line 392
-    invoke-direct/range {v0 .. v12}, Lcom/meth/music/ui/screens/SourcesScreenKt$$ExternalSyntheticLambda35;-><init>(Landroidx/compose/foundation/lazy/grid/GridCells$Fixed;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/lazy/grid/LazyGridState;Landroidx/compose/foundation/layout/PaddingValuesImpl;Landroidx/compose/foundation/layout/Arrangement$Vertical;Landroidx/compose/foundation/layout/Arrangement$Horizontal;Landroidx/compose/foundation/gestures/FlingBehavior;ZLandroidx/compose/foundation/OverscrollEffect;Lkotlin/jvm/functions/Function1;II)V
+    invoke-direct/range {v0 .. v12}, Lcom/openmusic/app/ui/screens/SourcesScreenKt$$ExternalSyntheticLambda35;-><init>(Landroidx/compose/foundation/lazy/grid/GridCells$Fixed;Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/lazy/grid/LazyGridState;Landroidx/compose/foundation/layout/PaddingValuesImpl;Landroidx/compose/foundation/layout/Arrangement$Vertical;Landroidx/compose/foundation/layout/Arrangement$Horizontal;Landroidx/compose/foundation/gestures/FlingBehavior;ZLandroidx/compose/foundation/OverscrollEffect;Lkotlin/jvm/functions/Function1;II)V
 
     .line 393
     .line 394

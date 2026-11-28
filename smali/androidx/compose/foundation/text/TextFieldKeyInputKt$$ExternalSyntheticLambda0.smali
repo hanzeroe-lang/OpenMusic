@@ -274,7 +274,7 @@
     .line 98
     .line 99
     :cond_2
-    new-instance v14, Lcom/meth/music/MainActivityKt$BitChordApp$28$33$2$1;
+    new-instance v14, Lcom/openmusic/app/MainActivityKt$BitChordApp$28$33$2$1;
 
     .line 100
     .line 101
@@ -305,7 +305,7 @@
 
     .line 113
     .line 114
-    invoke-direct/range {v14 .. v21}, Lcom/meth/music/MainActivityKt$BitChordApp$28$33$2$1;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
+    invoke-direct/range {v14 .. v21}, Lcom/openmusic/app/MainActivityKt$BitChordApp$28$33$2$1;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
 
     .line 115
     .line 116

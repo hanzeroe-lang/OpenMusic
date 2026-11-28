@@ -79,11 +79,11 @@
 
     move-object p2, p4
 
-    new-instance p4, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda128;
+    new-instance p4, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda128;
 
     const/4 p3, 0x1
 
-    invoke-direct {p4, p3, p2}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda128;-><init>(ILkotlin/jvm/functions/Function2;)V
+    invoke-direct {p4, p3, p2}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda128;-><init>(ILkotlin/jvm/functions/Function2;)V
 
     const-wide/high16 p2, -0x8000000000000000L
 
@@ -250,7 +250,7 @@
     move-result v6
 
     .line 8
-    new-instance v0, Lcom/meth/music/ui/screens/TopPicksShelfKt$$ExternalSyntheticLambda22;
+    new-instance v0, Lcom/openmusic/app/ui/screens/TopPicksShelfKt$$ExternalSyntheticLambda22;
     :try_end_1
     .catch Ljava/util/concurrent/CancellationException; {:try_start_1 .. :try_end_1} :catch_3
 
@@ -263,7 +263,7 @@
     move-object/from16 v4, v16
 
     :try_start_2
-    invoke-direct/range {v0 .. v7}, Lcom/meth/music/ui/screens/TopPicksShelfKt$$ExternalSyntheticLambda22;-><init>(Lkotlin/jvm/internal/Ref$ObjectRef;Ljava/lang/Object;Landroidx/compose/animation/core/Animation;Landroidx/compose/animation/core/AnimationVector;Landroidx/compose/animation/core/AnimationState;FLkotlin/jvm/functions/Function1;)V
+    invoke-direct/range {v0 .. v7}, Lcom/openmusic/app/ui/screens/TopPicksShelfKt$$ExternalSyntheticLambda22;-><init>(Lkotlin/jvm/internal/Ref$ObjectRef;Ljava/lang/Object;Landroidx/compose/animation/core/Animation;Landroidx/compose/animation/core/AnimationVector;Landroidx/compose/animation/core/AnimationState;FLkotlin/jvm/functions/Function1;)V
     :try_end_2
     .catch Ljava/util/concurrent/CancellationException; {:try_start_2 .. :try_end_2} :catch_2
 

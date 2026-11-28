@@ -165,7 +165,7 @@
     .line 41
     .line 42
     .line 43
-    new-instance v10, Lcom/meth/music/data/hub/Hub$$ExternalSyntheticLambda3;
+    new-instance v10, Lcom/openmusic/app/data/hub/Hub$$ExternalSyntheticLambda3;
 
     .line 44
     .line 45
@@ -173,7 +173,7 @@
 
     .line 46
     .line 47
-    invoke-direct {v10, v5, p1}, Lcom/meth/music/data/hub/Hub$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v10, v5, p1}, Lcom/openmusic/app/data/hub/Hub$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;I)V
 
     .line 48
     .line 49

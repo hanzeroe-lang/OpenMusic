@@ -10,7 +10,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/MainActivity;)V
+.method public constructor <init>(Lcom/openmusic/app/MainActivity;)V
     .locals 0
 
     .line 1

@@ -1286,20 +1286,20 @@
     .line 274
     .line 275
     :cond_f
-    new-instance v0, Lcom/meth/music/playback/dsd/DsdRawSource;
+    new-instance v0, Lcom/openmusic/app/playback/dsd/DsdRawSource;
 
     .line 276
     .line 277
-    invoke-direct {v0}, Lcom/meth/music/playback/dsd/DsdRawSource;-><init>()V
+    invoke-direct {v0}, Lcom/openmusic/app/playback/dsd/DsdRawSource;-><init>()V
 
     .line 278
     .line 279
     .line 280
-    iput-wide v7, v0, Lcom/meth/music/playback/dsd/DsdRawSource;->bytePosition:J
+    iput-wide v7, v0, Lcom/openmusic/app/playback/dsd/DsdRawSource;->bytePosition:J
 
     .line 281
     .line 282
-    invoke-virtual {v0}, Lcom/meth/music/playback/dsd/DsdRawSource;->build()Landroidx/media3/common/audio/AudioProcessor$StreamMetadata;
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/dsd/DsdRawSource;->build()Landroidx/media3/common/audio/AudioProcessor$StreamMetadata;
 
     .line 283
     .line 284

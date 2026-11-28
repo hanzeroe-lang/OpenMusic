@@ -5,7 +5,7 @@
 # interfaces
 .implements Landroidx/media3/common/util/ListenerSet$Event;
 .implements Landroidx/media3/common/util/Consumer;
-.implements Lcom/meth/music/playback/audio/bitperfect/usb/UsbControl;
+.implements Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbControl;
 
 
 # instance fields
@@ -118,7 +118,7 @@
     .line 4
     .line 5
     .line 6
-    sget-object v1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectNative;->INSTANCE:Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectNative;
+    sget-object v1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectNative;->INSTANCE:Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectNative;
 
     .line 7
     .line 8
@@ -141,7 +141,7 @@
     move v7, p5
 
     .line 15
-    invoke-virtual/range {v1 .. v8}, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDirectNative;->control(JZIII[B)[B
+    invoke-virtual/range {v1 .. v8}, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDirectNative;->control(JZIII[B)[B
 
     .line 16
     .line 17

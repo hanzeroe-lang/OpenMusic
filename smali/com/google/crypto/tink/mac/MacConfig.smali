@@ -128,7 +128,7 @@
     .line 58
     .line 59
     .line 60
-    invoke-static {v1, v4}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/Class;)Ljava/lang/String;
+    invoke-static {v1, v4}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m(Ljava/lang/StringBuilder;Ljava/lang/Class;)Ljava/lang/String;
 
     .line 61
     .line 62

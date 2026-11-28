@@ -7,11 +7,11 @@
 
 
 # instance fields
-.field public final synthetic this$0:Lcom/meth/music/MainActivity;
+.field public final synthetic this$0:Lcom/openmusic/app/MainActivity;
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/MainActivity;)V
+.method public constructor <init>(Lcom/openmusic/app/MainActivity;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/appcompat/app/AppCompatActivity$2;->this$0:Lcom/meth/music/MainActivity;
+    iput-object p1, p0, Landroidx/appcompat/app/AppCompatActivity$2;->this$0:Lcom/openmusic/app/MainActivity;
 
     .line 5
     .line 6
@@ -33,7 +33,7 @@
     .locals 4
 
     .line 1
-    iget-object p1, p0, Landroidx/appcompat/app/AppCompatActivity$2;->this$0:Lcom/meth/music/MainActivity;
+    iget-object p1, p0, Landroidx/appcompat/app/AppCompatActivity$2;->this$0:Lcom/openmusic/app/MainActivity;
 
     .line 2
     .line 3

@@ -73,15 +73,15 @@
 
     .line 18
     :pswitch_0
-    sget-object v0, Lcom/meth/music/playback/QueueVibe;->INSTANCE:Lcom/meth/music/playback/QueueVibe;
+    sget-object v0, Lcom/openmusic/app/playback/QueueVibe;->INSTANCE:Lcom/openmusic/app/playback/QueueVibe;
 
     .line 19
     .line 20
-    check-cast v1, Lcom/meth/music/data/model/RadioChip;
+    check-cast v1, Lcom/openmusic/app/data/model/RadioChip;
 
     .line 21
     .line 22
-    iget-boolean v0, v1, Lcom/meth/music/data/model/RadioChip;->isDefault:Z
+    iget-boolean v0, v1, Lcom/openmusic/app/data/model/RadioChip;->isDefault:Z
 
     .line 23
     .line 24
@@ -96,12 +96,12 @@
 
     .line 28
     :cond_0
-    iget-object v0, v1, Lcom/meth/music/data/model/RadioChip;->title:Ljava/lang/String;
+    iget-object v0, v1, Lcom/openmusic/app/data/model/RadioChip;->title:Ljava/lang/String;
 
     .line 29
     .line 30
     :goto_0
-    sget-object v1, Lcom/meth/music/playback/QueueVibe;->_selected:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v1, Lcom/openmusic/app/playback/QueueVibe;->_selected:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 31
     .line 32
@@ -129,7 +129,7 @@
 
     .line 43
     :cond_1
-    sget-object v2, Lcom/meth/music/playback/QueueVibe;->_loading:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v2, Lcom/openmusic/app/playback/QueueVibe;->_loading:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 44
     .line 45
@@ -156,19 +156,19 @@
 
     .line 56
     :pswitch_1
-    sget-object v0, Lcom/meth/music/download/Downloads;->INSTANCE:Lcom/meth/music/download/Downloads;
+    sget-object v0, Lcom/openmusic/app/download/Downloads;->INSTANCE:Lcom/openmusic/app/download/Downloads;
 
     .line 57
     .line 58
-    check-cast v1, Lcom/meth/music/download/DownloadSession$Item;
+    check-cast v1, Lcom/openmusic/app/download/DownloadSession$Item;
 
     .line 59
     .line 60
-    iget-object v0, v1, Lcom/meth/music/download/DownloadSession$Item;->videoId:Ljava/lang/String;
+    iget-object v0, v1, Lcom/openmusic/app/download/DownloadSession$Item;->videoId:Ljava/lang/String;
 
     .line 61
     .line 62
-    invoke-static {v0}, Lcom/meth/music/download/Downloads;->cancel(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/openmusic/app/download/Downloads;->cancel(Ljava/lang/String;)V
 
     .line 63
     .line 64

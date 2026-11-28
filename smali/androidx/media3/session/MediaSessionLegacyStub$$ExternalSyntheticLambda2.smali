@@ -302,7 +302,7 @@
 
     .line 127
     :cond_1
-    iget-object v1, v0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v1, v0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 128
     .line 129

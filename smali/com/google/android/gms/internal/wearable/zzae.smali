@@ -1,3 +1,3 @@
 .class public final Lcom/google/android/gms/internal/wearable/zzae;
-.super Lcom/meth/music/ui/replay/Fonts;
+.super Lcom/openmusic/app/ui/replay/Fonts;
 .source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"

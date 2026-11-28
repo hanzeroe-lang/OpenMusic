@@ -136,7 +136,7 @@
     .locals 6
 
     .line 1
-    new-instance v2, Lcom/meth/music/data/SongInfoRepository$load$2$credits$1$1;
+    new-instance v2, Lcom/openmusic/app/data/SongInfoRepository$load$2$credits$1$1;
 
     .line 2
     .line 3
@@ -146,7 +146,7 @@
     const/4 v4, 0x0
 
     .line 5
-    invoke-direct {v2, p0, v4, v0}, Lcom/meth/music/data/SongInfoRepository$load$2$credits$1$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v2, p0, v4, v0}, Lcom/openmusic/app/data/SongInfoRepository$load$2$credits$1$1;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 6
     .line 7

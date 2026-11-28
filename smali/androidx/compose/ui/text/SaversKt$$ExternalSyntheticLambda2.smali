@@ -3121,7 +3121,7 @@
 
     .line 1469
     .line 1470
-    sget-object v3, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/meth/music/ui/replay/Fonts;
+    sget-object v3, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 1471
     .line 1472

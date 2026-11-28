@@ -8,11 +8,11 @@
 # instance fields
 .field public _bitStream:Lorg/bouncycastle/asn1/ConstructedBitStream;
 
-.field public final parser:Lcom/meth/music/ui/player/CardLayout;
+.field public final parser:Lcom/openmusic/app/ui/player/CardLayout;
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/ui/player/CardLayout;)V
+.method public constructor <init>(Lcom/openmusic/app/ui/player/CardLayout;)V
     .locals 0
 
     .line 1
@@ -21,14 +21,14 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lorg/bouncycastle/asn1/BERBitStringParser;->parser:Lcom/meth/music/ui/player/CardLayout;
+    iput-object p1, p0, Lorg/bouncycastle/asn1/BERBitStringParser;->parser:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 5
     .line 6
     return-void
 .end method
 
-.method public static parse(Lcom/meth/music/ui/player/CardLayout;)Lorg/bouncycastle/asn1/BERBitString;
+.method public static parse(Lcom/openmusic/app/ui/player/CardLayout;)Lorg/bouncycastle/asn1/BERBitString;
     .locals 2
 
     .line 1
@@ -36,7 +36,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Lorg/bouncycastle/asn1/ConstructedBitStream;-><init>(Lcom/meth/music/ui/player/CardLayout;)V
+    invoke-direct {v0, p0}, Lorg/bouncycastle/asn1/ConstructedBitStream;-><init>(Lcom/openmusic/app/ui/player/CardLayout;)V
 
     .line 4
     .line 5
@@ -75,11 +75,11 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Lorg/bouncycastle/asn1/BERBitStringParser;->parser:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v1, p0, Lorg/bouncycastle/asn1/BERBitStringParser;->parser:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lorg/bouncycastle/asn1/ConstructedBitStream;-><init>(Lcom/meth/music/ui/player/CardLayout;)V
+    invoke-direct {v0, v1}, Lorg/bouncycastle/asn1/ConstructedBitStream;-><init>(Lcom/openmusic/app/ui/player/CardLayout;)V
 
     .line 6
     .line 7
@@ -95,11 +95,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/bouncycastle/asn1/BERBitStringParser;->parser:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v0, p0, Lorg/bouncycastle/asn1/BERBitStringParser;->parser:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 2
     .line 3
-    invoke-static {v0}, Lorg/bouncycastle/asn1/BERBitStringParser;->parse(Lcom/meth/music/ui/player/CardLayout;)Lorg/bouncycastle/asn1/BERBitString;
+    invoke-static {v0}, Lorg/bouncycastle/asn1/BERBitStringParser;->parse(Lcom/openmusic/app/ui/player/CardLayout;)Lorg/bouncycastle/asn1/BERBitString;
 
     .line 4
     .line 5
@@ -130,11 +130,11 @@
 
     .line 1
     :try_start_0
-    iget-object v0, p0, Lorg/bouncycastle/asn1/BERBitStringParser;->parser:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v0, p0, Lorg/bouncycastle/asn1/BERBitStringParser;->parser:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 2
     .line 3
-    invoke-static {v0}, Lorg/bouncycastle/asn1/BERBitStringParser;->parse(Lcom/meth/music/ui/player/CardLayout;)Lorg/bouncycastle/asn1/BERBitString;
+    invoke-static {v0}, Lorg/bouncycastle/asn1/BERBitStringParser;->parse(Lcom/openmusic/app/ui/player/CardLayout;)Lorg/bouncycastle/asn1/BERBitString;
 
     .line 4
     .line 5

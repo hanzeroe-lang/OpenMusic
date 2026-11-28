@@ -301,7 +301,7 @@
     .line 32
     .line 33
     .line 34
-    sget-object p1, Lcom/meth/music/data/listentogether/ListenTogether;->INSTANCE:Lcom/meth/music/data/listentogether/ListenTogether;
+    sget-object p1, Lcom/openmusic/app/data/listentogether/ListenTogether;->INSTANCE:Lcom/openmusic/app/data/listentogether/ListenTogether;
 
     .line 35
     .line 36
@@ -309,7 +309,7 @@
 
     .line 37
     .line 38
-    invoke-static {v1, p0}, Lcom/meth/music/data/listentogether/ListenTogether;->access$reportLoop(Lio/ktor/client/plugins/websocket/DefaultClientWebSocketSession;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static {v1, p0}, Lcom/openmusic/app/data/listentogether/ListenTogether;->access$reportLoop(Lio/ktor/client/plugins/websocket/DefaultClientWebSocketSession;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 39
     .line 40
@@ -382,7 +382,7 @@
     .line 69
     .line 70
     .line 71
-    sget-object p1, Lcom/meth/music/data/listentogether/ListenTogether;->INSTANCE:Lcom/meth/music/data/listentogether/ListenTogether;
+    sget-object p1, Lcom/openmusic/app/data/listentogether/ListenTogether;->INSTANCE:Lcom/openmusic/app/data/listentogether/ListenTogether;
 
     .line 72
     .line 73
@@ -390,7 +390,7 @@
 
     .line 74
     .line 75
-    invoke-static {v1, p0}, Lcom/meth/music/data/listentogether/ListenTogether;->access$pingLoop(Lio/ktor/client/plugins/websocket/DefaultClientWebSocketSession;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static {v1, p0}, Lcom/openmusic/app/data/listentogether/ListenTogether;->access$pingLoop(Lio/ktor/client/plugins/websocket/DefaultClientWebSocketSession;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 76
     .line 77

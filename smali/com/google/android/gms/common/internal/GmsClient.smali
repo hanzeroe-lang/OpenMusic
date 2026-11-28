@@ -643,7 +643,7 @@
 
     .line 40
     :cond_2
-    invoke-static {v4}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/content/AttributionSource;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/content/AttributionSource;)Ljava/lang/String;
 
     .line 41
     .line 42
@@ -663,7 +663,7 @@
 
     .line 49
     :cond_3
-    invoke-static {v4}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/content/AttributionSource;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/content/AttributionSource;)Ljava/lang/String;
 
     .line 50
     .line 51

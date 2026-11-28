@@ -36,7 +36,7 @@
 
 
 # virtual methods
-.method public final execute(Landroidx/compose/ui/text/input/GapBuffer;Landroidx/compose/runtime/Applier;Landroidx/compose/runtime/SlotWriter;Lcom/meth/music/ui/player/SongStoryActions;Landroidx/compose/runtime/changelist/OperationErrorContext;)V
+.method public final execute(Landroidx/compose/ui/text/input/GapBuffer;Landroidx/compose/runtime/Applier;Landroidx/compose/runtime/SlotWriter;Lcom/openmusic/app/ui/player/SongStoryActions;Landroidx/compose/runtime/changelist/OperationErrorContext;)V
     .locals 0
 
     .line 1
@@ -44,7 +44,7 @@
 
     .line 2
     .line 3
-    new-instance p2, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+    new-instance p2, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
     .line 4
     .line 5
@@ -52,7 +52,7 @@
 
     .line 6
     .line 7
-    invoke-direct {p2, p4, p5}, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p4, p5}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;I)V
 
     .line 8
     .line 9

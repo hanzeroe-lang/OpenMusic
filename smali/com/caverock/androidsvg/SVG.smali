@@ -500,11 +500,11 @@
     iput-object v0, p0, Lcom/caverock/androidsvg/SVG;->cssRules:Ljava/lang/Object;
 
     .line 17
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;
 
     const/16 v1, 0x10
 
-    invoke-direct {v0, p0, p1, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, p1, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     iput-object v0, p0, Lcom/caverock/androidsvg/SVG;->idToElementMap:Ljava/lang/Object;
 
@@ -807,14 +807,14 @@
     .line 8
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     const/16 v1, 0x16
 
     const/4 v2, 0x0
 
     .line 9
-    invoke-direct {v0, v1, v2}, Lcom/meth/music/ui/replay/Fonts;-><init>(IZ)V
+    invoke-direct {v0, v1, v2}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(IZ)V
 
     .line 10
     iput-object v0, p0, Lcom/caverock/androidsvg/SVG;->cssRules:Ljava/lang/Object;
@@ -7014,7 +7014,7 @@
     return-object v0
 .end method
 
-.method public runCached(Landroidx/compose/ui/text/font/Font;Lcom/google/android/gms/wearable/internal/zzke;Lcom/meth/music/data/YtMusicRepository$rate$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+.method public runCached(Landroidx/compose/ui/text/font/Font;Lcom/google/android/gms/wearable/internal/zzke;Lcom/openmusic/app/data/YtMusicRepository$rate$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
     .locals 5
 
     .line 1
@@ -7249,7 +7249,7 @@
 
     .line 105
     .line 106
-    invoke-virtual {p3, v0}, Lcom/meth/music/data/YtMusicRepository$rate$2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p3, v0}, Lcom/openmusic/app/data/YtMusicRepository$rate$2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 107
     .line 108
@@ -7786,15 +7786,15 @@
 
     .line 44
     .line 45
-    check-cast v1, Lcom/meth/music/ui/replay/Fonts;
+    check-cast v1, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 46
     .line 47
-    iget-object v1, v1, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iget-object v1, v1, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 48
     .line 49
-    check-cast v1, Lcom/meth/music/ui/replay/Fonts;
+    check-cast v1, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 50
     .line 51
@@ -7807,7 +7807,7 @@
 
     .line 54
     .line 55
-    iget-object v3, v1, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iget-object v3, v1, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 56
     .line 57
@@ -7816,7 +7816,7 @@
     .line 58
     .line 59
     .line 60
-    iget-object v2, v1, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object v2, v1, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 61
     .line 62
@@ -7913,11 +7913,11 @@
     .line 107
     .line 108
     :goto_1
-    iget-object v1, v1, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iget-object v1, v1, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 109
     .line 110
-    check-cast v1, Lcom/meth/music/ui/replay/Fonts;
+    check-cast v1, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 111
     .line 112
@@ -8063,28 +8063,28 @@
     .locals 3
 
     .line 4
-    new-instance v0, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     const/16 v1, 0x16
 
     const/4 v2, 0x0
 
     .line 5
-    invoke-direct {v0, v1, v2}, Lcom/meth/music/ui/replay/Fonts;-><init>(IZ)V
+    invoke-direct {v0, v1, v2}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(IZ)V
 
     .line 6
     iget-object v1, p0, Lcom/caverock/androidsvg/SVG;->idToElementMap:Ljava/lang/Object;
 
-    check-cast v1, Lcom/meth/music/ui/replay/Fonts;
+    check-cast v1, Lcom/openmusic/app/ui/replay/Fonts;
 
-    iput-object v0, v1, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iput-object v0, v1, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     iput-object v0, p0, Lcom/caverock/androidsvg/SVG;->idToElementMap:Ljava/lang/Object;
 
-    iput-object p1, v0, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iput-object p1, v0, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 7
-    iput-object p2, v0, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iput-object p2, v0, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     return-void
 .end method

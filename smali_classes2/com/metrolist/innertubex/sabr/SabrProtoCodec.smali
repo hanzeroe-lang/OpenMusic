@@ -5650,7 +5650,7 @@
     .line 188
     .line 189
     .line 190
-    new-instance v1, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda5;
+    new-instance v1, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda5;
 
     .line 191
     .line 192
@@ -5670,7 +5670,7 @@
     move-object v6, v8
 
     .line 198
-    invoke-direct/range {v1 .. v6}, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda5;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v1 .. v6}, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda5;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 199
     .line 200

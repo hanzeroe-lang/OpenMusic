@@ -501,7 +501,7 @@
     goto :goto_1
 .end method
 
-.method public static final awaitHorizontalPointerSlopOrCancellation-gDDlDlE(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;JILcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
+.method public static final awaitHorizontalPointerSlopOrCancellation-gDDlDlE(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;JILcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
     .locals 21
 
     .line 1
@@ -614,7 +614,7 @@
 
     .line 51
     .line 52
-    iget-object v5, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitHorizontalPointerSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iget-object v5, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitHorizontalPointerSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 53
     .line 54
@@ -700,7 +700,7 @@
 
     .line 90
     .line 91
-    iget-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitHorizontalPointerSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iget-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitHorizontalPointerSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 92
     .line 93
@@ -811,14 +811,14 @@
 
     .line 145
     .line 146
-    new-instance v0, Lcom/meth/music/ui/player/Camelot;
+    new-instance v0, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 147
     .line 148
     const/4 v1, 0x1
 
     .line 149
-    invoke-direct {v0, v2, v6, v7, v1}, Lcom/meth/music/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
+    invoke-direct {v0, v2, v6, v7, v1}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
 
     .line 150
     .line 151
@@ -843,7 +843,7 @@
 
     .line 160
     .line 161
-    iput-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitHorizontalPointerSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iput-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitHorizontalPointerSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 162
     .line 163
@@ -1160,7 +1160,7 @@
 
     .line 305
     .line 306
-    invoke-virtual/range {p0 .. p5}, Lcom/meth/music/ui/player/Camelot;->addPositions-akrDWew(JJF)J
+    invoke-virtual/range {p0 .. p5}, Lcom/openmusic/app/ui/player/Camelot;->addPositions-akrDWew(JJF)J
 
     .line 307
     .line 308
@@ -1252,7 +1252,7 @@
 
     .line 352
     .line 353
-    iput-wide v0, v2, Lcom/meth/music/ui/player/Camelot;->color:J
+    iput-wide v0, v2, Lcom/openmusic/app/ui/player/Camelot;->color:J
 
     .line 354
     .line 355
@@ -1311,7 +1311,7 @@
 
     .line 376
     .line 377
-    iput-object v2, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitHorizontalPointerSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iput-object v2, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitHorizontalPointerSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 378
     .line 379
@@ -1911,7 +1911,7 @@
 
     .line 51
     .line 52
-    iget-object v5, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitTouchSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iget-object v5, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitTouchSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 53
     .line 54
@@ -1976,7 +1976,7 @@
 
     .line 80
     .line 81
-    iget-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitTouchSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iget-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitTouchSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 82
     .line 83
@@ -2075,14 +2075,14 @@
 
     .line 128
     .line 129
-    new-instance v0, Lcom/meth/music/ui/player/Camelot;
+    new-instance v0, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 130
     .line 131
     const/4 v1, 0x1
 
     .line 132
-    invoke-direct {v0, v10, v6, v7, v1}, Lcom/meth/music/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
+    invoke-direct {v0, v10, v6, v7, v1}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
 
     .line 133
     .line 134
@@ -2107,7 +2107,7 @@
 
     .line 143
     .line 144
-    iput-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitTouchSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iput-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitTouchSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 145
     .line 146
@@ -2393,7 +2393,7 @@
 
     .line 271
     .line 272
-    invoke-virtual/range {v13 .. v18}, Lcom/meth/music/ui/player/Camelot;->addPositions-akrDWew(JJF)J
+    invoke-virtual/range {v13 .. v18}, Lcom/openmusic/app/ui/player/Camelot;->addPositions-akrDWew(JJF)J
 
     .line 273
     .line 274
@@ -2460,7 +2460,7 @@
 
     .line 308
     :cond_e
-    iput-wide v6, v13, Lcom/meth/music/ui/player/Camelot;->color:J
+    iput-wide v6, v13, Lcom/openmusic/app/ui/player/Camelot;->color:J
 
     .line 309
     .line 310
@@ -2508,7 +2508,7 @@
 
     .line 326
     .line 327
-    iput-object v13, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitTouchSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iput-object v13, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitTouchSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 328
     .line 329
@@ -2585,7 +2585,7 @@
     goto :goto_9
 .end method
 
-.method public static final awaitVerticalPointerSlopOrCancellation-gDDlDlE(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;JILcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
+.method public static final awaitVerticalPointerSlopOrCancellation-gDDlDlE(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;JILcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
     .locals 21
 
     .line 1
@@ -2698,7 +2698,7 @@
 
     .line 51
     .line 52
-    iget-object v5, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalPointerSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iget-object v5, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalPointerSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 53
     .line 54
@@ -2784,7 +2784,7 @@
 
     .line 90
     .line 91
-    iget-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalPointerSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iget-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalPointerSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 92
     .line 93
@@ -2895,14 +2895,14 @@
 
     .line 145
     .line 146
-    new-instance v0, Lcom/meth/music/ui/player/Camelot;
+    new-instance v0, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 147
     .line 148
     const/4 v1, 0x1
 
     .line 149
-    invoke-direct {v0, v2, v6, v7, v1}, Lcom/meth/music/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
+    invoke-direct {v0, v2, v6, v7, v1}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
 
     .line 150
     .line 151
@@ -2927,7 +2927,7 @@
 
     .line 160
     .line 161
-    iput-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalPointerSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iput-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalPointerSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 162
     .line 163
@@ -3244,7 +3244,7 @@
 
     .line 305
     .line 306
-    invoke-virtual/range {p0 .. p5}, Lcom/meth/music/ui/player/Camelot;->addPositions-akrDWew(JJF)J
+    invoke-virtual/range {p0 .. p5}, Lcom/openmusic/app/ui/player/Camelot;->addPositions-akrDWew(JJF)J
 
     .line 307
     .line 308
@@ -3339,7 +3339,7 @@
 
     .line 355
     .line 356
-    iput-wide v0, v2, Lcom/meth/music/ui/player/Camelot;->color:J
+    iput-wide v0, v2, Lcom/openmusic/app/ui/player/Camelot;->color:J
 
     .line 357
     .line 358
@@ -3398,7 +3398,7 @@
 
     .line 379
     .line 380
-    iput-object v2, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalPointerSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iput-object v2, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalPointerSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 381
     .line 382
@@ -3601,7 +3601,7 @@
 
     .line 51
     .line 52
-    iget-object v5, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalTouchSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iget-object v5, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalTouchSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 53
     .line 54
@@ -3672,7 +3672,7 @@
 
     .line 84
     .line 85
-    iget-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalTouchSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iget-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalTouchSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 86
     .line 87
@@ -3785,14 +3785,14 @@
 
     .line 138
     .line 139
-    new-instance v0, Lcom/meth/music/ui/player/Camelot;
+    new-instance v0, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 140
     .line 141
     const/4 v1, 0x1
 
     .line 142
-    invoke-direct {v0, v2, v6, v7, v1}, Lcom/meth/music/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
+    invoke-direct {v0, v2, v6, v7, v1}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
 
     .line 143
     .line 144
@@ -3817,7 +3817,7 @@
 
     .line 153
     .line 154
-    iput-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalTouchSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iput-object v1, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalTouchSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 155
     .line 156
@@ -4111,7 +4111,7 @@
 
     .line 287
     .line 288
-    invoke-virtual/range {v13 .. v18}, Lcom/meth/music/ui/player/Camelot;->addPositions-akrDWew(JJF)J
+    invoke-virtual/range {v13 .. v18}, Lcom/openmusic/app/ui/player/Camelot;->addPositions-akrDWew(JJF)J
 
     .line 289
     .line 290
@@ -4198,7 +4198,7 @@
 
     .line 334
     :cond_e
-    iput-wide v6, v13, Lcom/meth/music/ui/player/Camelot;->color:J
+    iput-wide v6, v13, Lcom/openmusic/app/ui/player/Camelot;->color:J
 
     .line 335
     .line 336
@@ -4235,7 +4235,7 @@
 
     .line 349
     .line 350
-    iput-object v13, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalTouchSlopOrCancellation$1;->L$3:Lcom/meth/music/ui/player/Camelot;
+    iput-object v13, v3, Landroidx/compose/foundation/gestures/DragGestureDetectorKt$awaitVerticalTouchSlopOrCancellation$1;->L$3:Lcom/openmusic/app/ui/player/Camelot;
 
     .line 351
     .line 352
@@ -4301,14 +4301,14 @@
     .line 5
     .line 6
     .line 7
-    new-instance v7, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;
+    new-instance v7, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;
 
     .line 8
     .line 9
     const/4 p1, 0x1
 
     .line 10
-    invoke-direct {v7, p2, p1}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;-><init>(Lkotlin/jvm/functions/Function0;I)V
+    invoke-direct {v7, p2, p1}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda13;-><init>(Lkotlin/jvm/functions/Function0;I)V
 
     .line 11
     .line 12
@@ -4411,7 +4411,7 @@
     .locals 6
 
     .line 1
-    new-instance v0, Lcom/meth/music/ui/player/ThinSliderKt$ThinSlider$3$1$1;
+    new-instance v0, Lcom/openmusic/app/ui/player/ThinSliderKt$ThinSlider$3$1$1;
 
     .line 2
     .line 3
@@ -4430,7 +4430,7 @@
     move-object v5, p4
 
     .line 8
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/ui/player/ThinSliderKt$ThinSlider$3$1$1;-><init>(Lkotlin/coroutines/Continuation;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/ui/player/ThinSliderKt$ThinSlider$3$1$1;-><init>(Lkotlin/coroutines/Continuation;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;)V
 
     .line 9
     .line 10
@@ -4832,7 +4832,7 @@
     goto :goto_1
 .end method
 
-.method public static final horizontalDrag-jO51t88(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;JLcom/meth/music/MainActivityKt$$ExternalSyntheticLambda128;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
+.method public static final horizontalDrag-jO51t88(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;JLcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda128;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
     .locals 17
 
     .line 1

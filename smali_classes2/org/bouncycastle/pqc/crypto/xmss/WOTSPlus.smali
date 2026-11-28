@@ -1836,7 +1836,7 @@
 
     .line 61
     .line 62
-    invoke-static {v7, v5, v6}, Lcom/meth/music/download/Mp4Sidx;->toBytesBigEndian(IJ)[B
+    invoke-static {v7, v5, v6}, Lcom/openmusic/app/download/Mp4Sidx;->toBytesBigEndian(IJ)[B
 
     .line 63
     .line 64

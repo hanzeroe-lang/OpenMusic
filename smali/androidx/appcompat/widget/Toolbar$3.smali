@@ -405,7 +405,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 10
-    new-instance v0, Lcom/meth/music/playback/PeakLimiter;
+    new-instance v0, Lcom/openmusic/app/playback/PeakLimiter;
 
     .line 11
     sget v1, Landroidx/compose/animation/SplineBasedFloatDecayAnimationSpec_androidKt;->platformFlingScrollFriction:F
@@ -413,7 +413,7 @@
     .line 12
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput v1, v0, Lcom/meth/music/playback/PeakLimiter;->releaseCoef:F
+    iput v1, v0, Lcom/openmusic/app/playback/PeakLimiter;->releaseCoef:F
 
     .line 13
     invoke-interface {p1}, Landroidx/compose/ui/unit/Density;->getDensity()F
@@ -435,7 +435,7 @@
     mul-float/2addr p1, v1
 
     .line 14
-    iput p1, v0, Lcom/meth/music/playback/PeakLimiter;->reduction:F
+    iput p1, v0, Lcom/openmusic/app/playback/PeakLimiter;->reduction:F
 
     .line 15
     iput-object v0, p0, Landroidx/appcompat/widget/Toolbar$3;->this$0:Ljava/lang/Object;

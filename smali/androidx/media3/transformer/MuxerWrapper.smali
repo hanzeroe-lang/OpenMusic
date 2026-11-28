@@ -2523,7 +2523,7 @@
 
     .line 235
     .line 236
-    new-instance v5, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    new-instance v5, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 237
     .line 238
@@ -2531,7 +2531,7 @@
 
     .line 239
     .line 240
-    invoke-direct {v5, v3, v6}, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v5, v3, v6}, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 241
     .line 242

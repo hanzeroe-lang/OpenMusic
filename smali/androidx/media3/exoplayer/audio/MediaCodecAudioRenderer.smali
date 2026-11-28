@@ -37,7 +37,7 @@
 
 .field public isStarted:Z
 
-.field public final loudnessCodecController:Lcom/meth/music/ui/replay/Fonts;
+.field public final loudnessCodecController:Lcom/openmusic/app/ui/replay/Fonts;
 
 .field public nextBufferToWritePresentationTimeUs:J
 
@@ -61,7 +61,7 @@
 
     .line 6
     .line 7
-    new-instance v0, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 8
     .line 9
@@ -69,7 +69,7 @@
 
     .line 10
     .line 11
-    invoke-direct {v0, v1}, Lcom/meth/music/ui/replay/Fonts;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(I)V
 
     .line 12
     .line 13
@@ -114,7 +114,7 @@
 
     .line 31
     .line 32
-    iput-object v0, p0, Landroidx/media3/exoplayer/audio/MediaCodecAudioRenderer;->loudnessCodecController:Lcom/meth/music/ui/replay/Fonts;
+    iput-object v0, p0, Landroidx/media3/exoplayer/audio/MediaCodecAudioRenderer;->loudnessCodecController:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 33
     .line 34
@@ -1639,7 +1639,7 @@
     const/4 v5, 0x0
 
     .line 391
-    iget-object v7, v0, Landroidx/media3/exoplayer/audio/MediaCodecAudioRenderer;->loudnessCodecController:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v7, v0, Landroidx/media3/exoplayer/audio/MediaCodecAudioRenderer;->loudnessCodecController:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 392
     .line 393
@@ -1650,7 +1650,7 @@
 
     .line 395
     .line 396
-    invoke-direct/range {v1 .. v7}, Lcoil3/ImageLoader$Builder;-><init>(Landroidx/media3/exoplayer/mediacodec/MediaCodecInfo;Landroid/media/MediaFormat;Landroidx/media3/common/Format;Landroid/view/Surface;Landroid/media/MediaCrypto;Lcom/meth/music/ui/replay/Fonts;)V
+    invoke-direct/range {v1 .. v7}, Lcoil3/ImageLoader$Builder;-><init>(Landroidx/media3/exoplayer/mediacodec/MediaCodecInfo;Landroid/media/MediaFormat;Landroidx/media3/common/Format;Landroid/view/Surface;Landroid/media/MediaCrypto;Lcom/openmusic/app/ui/replay/Fonts;)V
 
     .line 397
     .line 398
@@ -2022,7 +2022,7 @@
 
     .line 79
     .line 80
-    iget-object p2, p0, Landroidx/media3/exoplayer/audio/MediaCodecAudioRenderer;->loudnessCodecController:Lcom/meth/music/ui/replay/Fonts;
+    iget-object p2, p0, Landroidx/media3/exoplayer/audio/MediaCodecAudioRenderer;->loudnessCodecController:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 81
     .line 82
@@ -2030,7 +2030,7 @@
 
     .line 83
     .line 84
-    invoke-virtual {p2, p1}, Lcom/meth/music/ui/replay/Fonts;->setAudioSessionId(I)V
+    invoke-virtual {p2, p1}, Lcom/openmusic/app/ui/replay/Fonts;->setAudioSessionId(I)V
 
     .line 85
     .line 86
@@ -3679,7 +3679,7 @@
 
     .line 11
     .line 12
-    iget-object v0, p0, Landroidx/media3/exoplayer/audio/MediaCodecAudioRenderer;->loudnessCodecController:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/media3/exoplayer/audio/MediaCodecAudioRenderer;->loudnessCodecController:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 13
     .line 14
@@ -3687,7 +3687,7 @@
 
     .line 15
     .line 16
-    iget-object v1, v0, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object v1, v0, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 17
     .line 18
@@ -3700,7 +3700,7 @@
     .line 21
     .line 22
     .line 23
-    iget-object v0, v0, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 24
     .line 25

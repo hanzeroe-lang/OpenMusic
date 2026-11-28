@@ -273,7 +273,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    check-cast v0, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 4
     .line 5
@@ -285,7 +285,7 @@
 
     .line 8
     .line 9
-    iget-object v2, v0, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;->artists:Ljava/lang/Object;
+    iget-object v2, v0, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;->artists:Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -293,7 +293,7 @@
 
     .line 12
     .line 13
-    iget-object v0, v0, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;->trackDays:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;->trackDays:Ljava/lang/Object;
 
     .line 14
     .line 15

@@ -420,7 +420,7 @@
 
     .line 111
     :cond_4
-    iget-object v0, p1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v0, p1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 112
     .line 113
@@ -428,7 +428,7 @@
 
     .line 114
     .line 115
-    invoke-virtual {v0, v1, v3}, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->onPlaybackResumption(Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-virtual {v0, v1, v3}, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->onPlaybackResumption(Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     .line 116
     .line 117

@@ -137,7 +137,7 @@
 
 
 # virtual methods
-.method public addListener(Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda0;)Lcom/google/android/gms/tasks/zzw;
+.method public addListener(Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda0;)Lcom/google/android/gms/tasks/zzw;
     .locals 5
 
     .line 1
@@ -244,7 +244,7 @@
 
     .line 53
     .line 54
-    invoke-direct {v3, p1, v1}, Lcom/google/android/gms/wearable/internal/zzai;-><init>(Lcom/meth/music/wear/WearBridge$$ExternalSyntheticLambda0;Ljava/lang/String;)V
+    invoke-direct {v3, p1, v1}, Lcom/google/android/gms/wearable/internal/zzai;-><init>(Lcom/openmusic/app/wear/WearBridge$$ExternalSyntheticLambda0;Ljava/lang/String;)V
 
     .line 55
     .line 56

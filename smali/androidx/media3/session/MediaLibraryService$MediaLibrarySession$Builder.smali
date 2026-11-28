@@ -12,7 +12,7 @@
 
 .field public buildCalled:Z
 
-.field public final callback:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+.field public final callback:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
 .field public final commandButtonsForMediaItems:Lcom/google/common/collect/RegularImmutableList;
 
@@ -30,7 +30,7 @@
 
 .field public final playIfSuppressed:Z
 
-.field public final player:Lcom/meth/music/playback/PlaybackService$SessionPlayer;
+.field public final player:Lcom/openmusic/app/playback/PlaybackService$SessionPlayer;
 
 .field public sessionActivity:Landroid/app/PendingIntent;
 
@@ -63,7 +63,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/meth/music/playback/PlaybackService;Lcom/meth/music/playback/PlaybackService$SessionPlayer;Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;)V
+.method public constructor <init>(Lcom/openmusic/app/playback/PlaybackService;Lcom/openmusic/app/playback/PlaybackService$SessionPlayer;Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;)V
     .locals 0
 
     .line 1
@@ -89,7 +89,7 @@
 
     .line 12
     .line 13
-    iput-object p2, p0, Landroidx/media3/session/MediaLibraryService$MediaLibrarySession$Builder;->player:Lcom/meth/music/playback/PlaybackService$SessionPlayer;
+    iput-object p2, p0, Landroidx/media3/session/MediaLibraryService$MediaLibrarySession$Builder;->player:Lcom/openmusic/app/playback/PlaybackService$SessionPlayer;
 
     .line 14
     .line 15
@@ -118,7 +118,7 @@
 
     .line 27
     .line 28
-    iput-object p3, p0, Landroidx/media3/session/MediaLibraryService$MediaLibrarySession$Builder;->callback:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iput-object p3, p0, Landroidx/media3/session/MediaLibraryService$MediaLibrarySession$Builder;->callback:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 29
     .line 30

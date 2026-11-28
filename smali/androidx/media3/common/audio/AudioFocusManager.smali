@@ -350,7 +350,7 @@
 
     .line 25
     .line 26
-    new-instance p2, Lcom/meth/music/ui/screens/SettingsSearch;
+    new-instance p2, Lcom/openmusic/app/ui/screens/SettingsSearch;
 
     .line 27
     .line 28
@@ -363,11 +363,11 @@
 
     .line 32
     .line 33
-    iput-object v4, p2, Lcom/meth/music/ui/screens/SettingsSearch;->needle:Ljava/lang/Object;
+    iput-object v4, p2, Lcom/openmusic/app/ui/screens/SettingsSearch;->needle:Ljava/lang/Object;
 
     .line 34
     .line 35
-    iput p1, p2, Lcom/meth/music/ui/screens/SettingsSearch;->groupsDrawn:I
+    iput p1, p2, Lcom/openmusic/app/ui/screens/SettingsSearch;->groupsDrawn:I
 
     .line 36
     .line 37
@@ -375,7 +375,7 @@
 
     .line 38
     :cond_2
-    new-instance p1, Lcom/meth/music/ui/screens/SettingsSearch;
+    new-instance p1, Lcom/openmusic/app/ui/screens/SettingsSearch;
 
     .line 39
     .line 40
@@ -388,7 +388,7 @@
 
     .line 44
     .line 45
-    iput v4, p1, Lcom/meth/music/ui/screens/SettingsSearch;->groupsDrawn:I
+    iput v4, p1, Lcom/openmusic/app/ui/screens/SettingsSearch;->groupsDrawn:I
 
     .line 46
     .line 47
@@ -396,7 +396,7 @@
 
     .line 48
     .line 49
-    iput-object v4, p1, Lcom/meth/music/ui/screens/SettingsSearch;->needle:Ljava/lang/Object;
+    iput-object v4, p1, Lcom/openmusic/app/ui/screens/SettingsSearch;->needle:Ljava/lang/Object;
 
     .line 50
     .line 51
@@ -404,7 +404,7 @@
 
     .line 52
     .line 53
-    iput-boolean p2, p1, Lcom/meth/music/ui/screens/SettingsSearch;->inPage:Z
+    iput-boolean p2, p1, Lcom/openmusic/app/ui/screens/SettingsSearch;->inPage:Z
 
     .line 54
     .line 55
@@ -437,15 +437,15 @@
     .line 66
     .line 67
     .line 68
-    iput-object p1, p2, Lcom/meth/music/ui/screens/SettingsSearch;->needle:Ljava/lang/Object;
+    iput-object p1, p2, Lcom/openmusic/app/ui/screens/SettingsSearch;->needle:Ljava/lang/Object;
 
     .line 69
     .line 70
-    iput-boolean v0, p2, Lcom/meth/music/ui/screens/SettingsSearch;->inPage:Z
+    iput-boolean v0, p2, Lcom/openmusic/app/ui/screens/SettingsSearch;->inPage:Z
 
     .line 71
     .line 72
-    iput-boolean v1, p2, Lcom/meth/music/ui/screens/SettingsSearch;->anyMatch:Z
+    iput-boolean v1, p2, Lcom/openmusic/app/ui/screens/SettingsSearch;->anyMatch:Z
 
     .line 73
     .line 74
@@ -471,11 +471,11 @@
 
     .line 85
     .line 86
-    iget v5, p2, Lcom/meth/music/ui/screens/SettingsSearch;->groupsDrawn:I
+    iget v5, p2, Lcom/openmusic/app/ui/screens/SettingsSearch;->groupsDrawn:I
 
     .line 87
     .line 88
-    iget-object p1, p2, Lcom/meth/music/ui/screens/SettingsSearch;->needle:Ljava/lang/Object;
+    iget-object p1, p2, Lcom/openmusic/app/ui/screens/SettingsSearch;->needle:Ljava/lang/Object;
 
     .line 89
     .line 90
@@ -486,11 +486,11 @@
 
     .line 92
     .line 93
-    iget-boolean v9, p2, Lcom/meth/music/ui/screens/SettingsSearch;->inPage:Z
+    iget-boolean v9, p2, Lcom/openmusic/app/ui/screens/SettingsSearch;->inPage:Z
 
     .line 94
     .line 95
-    iget-boolean v10, p2, Lcom/meth/music/ui/screens/SettingsSearch;->anyMatch:Z
+    iget-boolean v10, p2, Lcom/openmusic/app/ui/screens/SettingsSearch;->anyMatch:Z
 
     .line 96
     .line 97

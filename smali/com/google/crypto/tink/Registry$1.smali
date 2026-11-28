@@ -274,7 +274,7 @@
     return-void
 .end method
 
-.method public static final access$render(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;ILcom/meth/music/widget/MediaWidgetSnapshot;Ljava/lang/String;ILkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+.method public static final access$render(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;ILcom/openmusic/app/widget/MediaWidgetSnapshot;Ljava/lang/String;ILkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
     .locals 20
 
     move-object/from16 v2, p0
@@ -289,18 +289,18 @@
 
     move-object/from16 v0, p6
 
-    sget-object v1, Lcom/meth/music/widget/MediaWidget;->PROVIDERS:Ljava/util/List;
+    sget-object v1, Lcom/openmusic/app/widget/MediaWidget;->PROVIDERS:Ljava/util/List;
 
     .line 1
-    instance-of v1, v0, Lcom/meth/music/widget/MediaWidget$Companion$render$3;
+    instance-of v1, v0, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;
 
     if-eqz v1, :cond_0
 
     move-object v1, v0
 
-    check-cast v1, Lcom/meth/music/widget/MediaWidget$Companion$render$3;
+    check-cast v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;
 
-    iget v3, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->label:I
+    iget v3, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->label:I
 
     const/high16 v4, -0x80000000
 
@@ -310,7 +310,7 @@
 
     sub-int/2addr v3, v4
 
-    iput v3, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->label:I
+    iput v3, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->label:I
 
     :goto_0
     move-object v9, v1
@@ -318,7 +318,7 @@
     goto :goto_1
 
     :cond_0
-    new-instance v1, Lcom/meth/music/widget/MediaWidget$Companion$render$3;
+    new-instance v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;
 
     .line 2
     invoke-direct {v1, v0}, Lkotlin/coroutines/jvm/internal/ContinuationImpl;-><init>(Lkotlin/coroutines/Continuation;)V
@@ -327,14 +327,14 @@
 
     .line 3
     :goto_1
-    iget-object v0, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->result:Ljava/lang/Object;
+    iget-object v0, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->result:Ljava/lang/Object;
 
     invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
 
     move-result-object v13
 
     .line 4
-    iget v1, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->label:I
+    iget v1, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->label:I
 
     const/4 v3, 0x1
 
@@ -342,23 +342,23 @@
 
     if-ne v1, v3, :cond_1
 
-    iget v1, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->I$0:I
+    iget v1, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->I$0:I
 
-    iget-object v2, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$5:Ljava/lang/Object;
+    iget-object v2, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$5:Ljava/lang/Object;
 
     check-cast v2, Landroid/graphics/Bitmap;
 
-    iget-object v2, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$4:Landroidx/media3/container/VorbisUtil$Mode;
+    iget-object v2, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$4:Landroidx/media3/container/VorbisUtil$Mode;
 
-    iget-object v3, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$3:Ljava/lang/Object;
+    iget-object v3, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$3:Ljava/lang/Object;
 
     check-cast v3, Ljava/lang/String;
 
-    iget-object v3, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$2:Lcom/meth/music/widget/MediaWidgetSnapshot;
+    iget-object v3, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$2:Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
-    iget-object v4, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$1:Landroid/appwidget/AppWidgetManager;
+    iget-object v4, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$1:Landroid/appwidget/AppWidgetManager;
 
-    iget-object v5, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$0:Landroid/content/Context;
+    iget-object v5, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$0:Landroid/content/Context;
 
     invoke-static {v0}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
 
@@ -661,14 +661,14 @@
     move/from16 v6, v18
 
     .line 23
-    sget-object v1, Lcom/meth/music/widget/MediaWidgetArt;->INSTANCE:Lcom/meth/music/widget/MediaWidgetArt;
+    sget-object v1, Lcom/openmusic/app/widget/MediaWidgetArt;->INSTANCE:Lcom/openmusic/app/widget/MediaWidgetArt;
 
     if-eqz v7, :cond_e
 
     .line 24
-    sget-object v8, Lcom/meth/music/widget/MediaWidgetArt;->composites:Lcom/meth/music/widget/MediaWidgetArt$composites$1;
+    sget-object v8, Lcom/openmusic/app/widget/MediaWidgetArt;->composites:Lcom/openmusic/app/widget/MediaWidgetArt$composites$1;
 
-    invoke-static {v4, v5, v6, v7}, Lcom/meth/music/widget/MediaWidgetArt;->cacheKey(IIILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v5, v6, v7}, Lcom/openmusic/app/widget/MediaWidgetArt;->cacheKey(IIILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v15
 
@@ -695,7 +695,7 @@
     if-nez v8, :cond_f
 
     .line 25
-    sget-object v0, Lcom/meth/music/widget/MediaWidget;->lastArt:Ljava/util/concurrent/ConcurrentHashMap;
+    sget-object v0, Lcom/openmusic/app/widget/MediaWidget;->lastArt:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 26
     invoke-static {v11}, Lkotlin/coroutines/jvm/internal/Boxing;->boxInt(I)Ljava/lang/Integer;
@@ -708,7 +708,7 @@
 
     check-cast v0, Landroid/graphics/Bitmap;
 
-    invoke-static {v2, v12, v14, v0}, Lcom/google/crypto/tink/Registry$1;->views(Landroid/content/Context;Lcom/meth/music/widget/MediaWidgetSnapshot;Landroidx/media3/container/VorbisUtil$Mode;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
+    invoke-static {v2, v12, v14, v0}, Lcom/google/crypto/tink/Registry$1;->views(Landroid/content/Context;Lcom/openmusic/app/widget/MediaWidgetSnapshot;Landroidx/media3/container/VorbisUtil$Mode;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
 
     move-result-object v0
 
@@ -740,38 +740,38 @@
     if-nez v8, :cond_11
 
     .line 28
-    iget-object v0, v12, Lcom/meth/music/widget/MediaWidgetSnapshot;->artworkUrl:Ljava/lang/String;
+    iget-object v0, v12, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->artworkUrl:Ljava/lang/String;
 
     .line 29
-    iput-object v2, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$0:Landroid/content/Context;
+    iput-object v2, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$0:Landroid/content/Context;
 
-    iput-object v10, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$1:Landroid/appwidget/AppWidgetManager;
+    iput-object v10, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$1:Landroid/appwidget/AppWidgetManager;
 
-    iput-object v12, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$2:Lcom/meth/music/widget/MediaWidgetSnapshot;
+    iput-object v12, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$2:Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
     invoke-static {v7}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v15
 
-    iput-object v15, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$3:Ljava/lang/Object;
+    iput-object v15, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$3:Ljava/lang/Object;
 
-    iput-object v14, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$4:Landroidx/media3/container/VorbisUtil$Mode;
+    iput-object v14, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$4:Landroidx/media3/container/VorbisUtil$Mode;
 
     invoke-static {v8}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v8
 
-    iput-object v8, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->L$5:Ljava/lang/Object;
+    iput-object v8, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->L$5:Ljava/lang/Object;
 
-    iput v11, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->I$0:I
+    iput v11, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->I$0:I
 
-    iput v3, v9, Lcom/meth/music/widget/MediaWidget$Companion$render$3;->label:I
+    iput v3, v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$3;->label:I
 
     move-object v3, v0
 
     move/from16 v8, v19
 
-    invoke-virtual/range {v1 .. v9}, Lcom/meth/music/widget/MediaWidgetArt;->render(Landroid/content/Context;Ljava/lang/String;IIILjava/lang/String;FLkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual/range {v1 .. v9}, Lcom/openmusic/app/widget/MediaWidgetArt;->render(Landroid/content/Context;Ljava/lang/String;IIILjava/lang/String;FLkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -799,7 +799,7 @@
 
     .line 31
     :goto_10
-    sget-object v0, Lcom/meth/music/widget/MediaWidget;->lastArt:Ljava/util/concurrent/ConcurrentHashMap;
+    sget-object v0, Lcom/openmusic/app/widget/MediaWidget;->lastArt:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 32
     invoke-static {v11}, Lkotlin/coroutines/jvm/internal/Boxing;->boxInt(I)Ljava/lang/Integer;
@@ -809,7 +809,7 @@
     invoke-virtual {v0, v1, v8}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 33
-    invoke-static {v5, v12, v14, v8}, Lcom/google/crypto/tink/Registry$1;->views(Landroid/content/Context;Lcom/meth/music/widget/MediaWidgetSnapshot;Landroidx/media3/container/VorbisUtil$Mode;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
+    invoke-static {v5, v12, v14, v8}, Lcom/google/crypto/tink/Registry$1;->views(Landroid/content/Context;Lcom/openmusic/app/widget/MediaWidgetSnapshot;Landroidx/media3/container/VorbisUtil$Mode;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
 
     move-result-object v0
 
@@ -851,18 +851,18 @@
 
     move-object/from16 v0, p4
 
-    sget-object v1, Lcom/meth/music/widget/MediaWidget;->PROVIDERS:Ljava/util/List;
+    sget-object v1, Lcom/openmusic/app/widget/MediaWidget;->PROVIDERS:Ljava/util/List;
 
     .line 36
-    instance-of v1, v0, Lcom/meth/music/widget/MediaWidget$Companion$render$1;
+    instance-of v1, v0, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;
 
     if-eqz v1, :cond_0
 
     move-object v1, v0
 
-    check-cast v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;
+    check-cast v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;
 
-    iget v2, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->label:I
+    iget v2, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->label:I
 
     const/high16 v3, -0x80000000
 
@@ -872,26 +872,26 @@
 
     sub-int/2addr v2, v3
 
-    iput v2, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->label:I
+    iput v2, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->label:I
 
     goto :goto_0
 
     :cond_0
-    new-instance v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;
+    new-instance v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;
 
     .line 37
     invoke-direct {v1, v0}, Lkotlin/coroutines/jvm/internal/ContinuationImpl;-><init>(Lkotlin/coroutines/Continuation;)V
 
     .line 38
     :goto_0
-    iget-object v0, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->result:Ljava/lang/Object;
+    iget-object v0, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->result:Ljava/lang/Object;
 
     invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
 
     move-result-object v2
 
     .line 39
-    iget v3, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->label:I
+    iget v3, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->label:I
 
     const/4 v4, 0x1
 
@@ -899,23 +899,23 @@
 
     if-ne v3, v4, :cond_1
 
-    iget v3, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->I$2:I
+    iget v3, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->I$2:I
 
-    iget v5, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->I$1:I
+    iget v5, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->I$1:I
 
-    iget v6, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->I$0:I
+    iget v6, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->I$0:I
 
-    iget-object v7, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$5:Ljava/lang/String;
+    iget-object v7, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$5:Ljava/lang/String;
 
-    iget-object v8, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$4:Lcom/meth/music/widget/MediaWidgetSnapshot;
+    iget-object v8, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$4:Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
-    iget-object v9, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$3:Landroid/appwidget/AppWidgetManager;
+    iget-object v9, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$3:Landroid/appwidget/AppWidgetManager;
 
-    iget-object v10, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$2:Ljava/lang/Long;
+    iget-object v10, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$2:Ljava/lang/Long;
 
-    iget-object v11, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$1:[I
+    iget-object v11, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$1:[I
 
-    iget-object v12, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$0:Landroid/content/Context;
+    iget-object v12, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$0:Landroid/content/Context;
 
     invoke-static {v0}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
 
@@ -1002,14 +1002,14 @@
 
     .line 41
     :cond_4
-    sget-object v3, Lcom/meth/music/widget/MediaWidgetSnapshot;->EMPTY:Lcom/meth/music/widget/MediaWidgetSnapshot;
+    sget-object v3, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->EMPTY:Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
-    invoke-static/range {p0 .. p0}, Lcom/google/crypto/tink/shaded/protobuf/Utf8$SafeProcessor;->load(Landroid/content/Context;)Lcom/meth/music/widget/MediaWidgetSnapshot;
+    invoke-static/range {p0 .. p0}, Lcom/google/crypto/tink/shaded/protobuf/Utf8$SafeProcessor;->load(Landroid/content/Context;)Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
     move-result-object v3
 
     .line 42
-    iget-object v5, v3, Lcom/meth/music/widget/MediaWidgetSnapshot;->artworkUrl:Ljava/lang/String;
+    iget-object v5, v3, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->artworkUrl:Ljava/lang/String;
 
     if-nez v5, :cond_5
 
@@ -1085,35 +1085,35 @@
 
     .line 47
     :cond_7
-    new-instance v9, Lcom/meth/music/widget/MediaWidget$Companion$render$2;
+    new-instance v9, Lcom/openmusic/app/widget/MediaWidget$Companion$render$2;
 
     const/16 v16, 0x0
 
-    invoke-direct/range {v9 .. v16}, Lcom/meth/music/widget/MediaWidget$Companion$render$2;-><init>(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;ILcom/meth/music/widget/MediaWidgetSnapshot;Ljava/lang/String;ILkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v9 .. v16}, Lcom/openmusic/app/widget/MediaWidget$Companion$render$2;-><init>(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;ILcom/openmusic/app/widget/MediaWidgetSnapshot;Ljava/lang/String;ILkotlin/coroutines/Continuation;)V
 
-    iput-object v10, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$0:Landroid/content/Context;
+    iput-object v10, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$0:Landroid/content/Context;
 
-    iput-object v6, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$1:[I
+    iput-object v6, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$1:[I
 
-    iput-object v0, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$2:Ljava/lang/Long;
+    iput-object v0, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$2:Ljava/lang/Long;
 
-    iput-object v11, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$3:Landroid/appwidget/AppWidgetManager;
+    iput-object v11, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$3:Landroid/appwidget/AppWidgetManager;
 
-    iput-object v13, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$4:Lcom/meth/music/widget/MediaWidgetSnapshot;
+    iput-object v13, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$4:Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
-    iput-object v14, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->L$5:Ljava/lang/String;
+    iput-object v14, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->L$5:Ljava/lang/String;
 
-    iput v15, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->I$0:I
+    iput v15, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->I$0:I
 
     move/from16 v4, p0
 
-    iput v4, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->I$1:I
+    iput v4, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->I$1:I
 
-    iput v3, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->I$2:I
+    iput v3, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->I$2:I
 
     const/4 v5, 0x1
 
-    iput v5, v1, Lcom/meth/music/widget/MediaWidget$Companion$render$1;->label:I
+    iput v5, v1, Lcom/openmusic/app/widget/MediaWidget$Companion$render$1;->label:I
 
     invoke-static {v7, v8, v9, v1}, Lkotlinx/coroutines/TimeoutKt;->withTimeoutOrNull(JLkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
@@ -1148,18 +1148,18 @@
 
     move-object/from16 v0, p2
 
-    sget-object v1, Lcom/meth/music/widget/MediaWidgetPill;->ACTIONS:Ljava/util/List;
+    sget-object v1, Lcom/openmusic/app/widget/MediaWidgetPill;->ACTIONS:Ljava/util/List;
 
     .line 49
-    instance-of v1, v0, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;
+    instance-of v1, v0, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;
 
     if-eqz v1, :cond_0
 
     move-object v1, v0
 
-    check-cast v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;
+    check-cast v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;
 
-    iget v2, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->label:I
+    iget v2, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->label:I
 
     const/high16 v3, -0x80000000
 
@@ -1169,26 +1169,26 @@
 
     sub-int/2addr v2, v3
 
-    iput v2, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->label:I
+    iput v2, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->label:I
 
     goto :goto_0
 
     :cond_0
-    new-instance v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;
+    new-instance v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;
 
     .line 50
     invoke-direct {v1, v0}, Lkotlin/coroutines/jvm/internal/ContinuationImpl;-><init>(Lkotlin/coroutines/Continuation;)V
 
     .line 51
     :goto_0
-    iget-object v0, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->result:Ljava/lang/Object;
+    iget-object v0, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->result:Ljava/lang/Object;
 
     invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
 
     move-result-object v2
 
     .line 52
-    iget v3, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->label:I
+    iget v3, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->label:I
 
     const/4 v6, 0x1
 
@@ -1196,37 +1196,37 @@
 
     if-ne v3, v6, :cond_1
 
-    iget v3, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->I$4:I
+    iget v3, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->I$4:I
 
-    iget v7, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->I$3:I
+    iget v7, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->I$3:I
 
-    iget v8, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->I$2:I
+    iget v8, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->I$2:I
 
-    iget v9, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->I$1:I
+    iget v9, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->I$1:I
 
-    iget v10, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->I$0:I
+    iget v10, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->I$0:I
 
-    iget-object v11, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$7:Ljava/lang/Object;
-
-    check-cast v11, Landroid/graphics/Bitmap;
-
-    iget-object v11, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$6:Ljava/lang/Object;
+    iget-object v11, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$7:Ljava/lang/Object;
 
     check-cast v11, Landroid/graphics/Bitmap;
 
-    iget-object v11, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$5:Ljava/lang/Object;
+    iget-object v11, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$6:Ljava/lang/Object;
+
+    check-cast v11, Landroid/graphics/Bitmap;
+
+    iget-object v11, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$5:Ljava/lang/Object;
 
     check-cast v11, Landroid/content/res/Resources;
 
-    iget-object v12, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$4:Ljava/lang/String;
+    iget-object v12, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$4:Ljava/lang/String;
 
-    iget-object v13, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$3:Lcom/meth/music/widget/MediaWidgetSnapshot;
+    iget-object v13, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$3:Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
-    iget-object v14, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$2:Landroid/appwidget/AppWidgetManager;
+    iget-object v14, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$2:Landroid/appwidget/AppWidgetManager;
 
-    iget-object v15, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$1:[I
+    iget-object v15, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$1:[I
 
-    iget-object v4, v1, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$0:Landroid/content/Context;
+    iget-object v4, v1, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$0:Landroid/content/Context;
 
     invoke-static {v0}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
 
@@ -1313,14 +1313,14 @@
 
     .line 54
     :cond_4
-    sget-object v3, Lcom/meth/music/widget/MediaWidgetSnapshot;->EMPTY:Lcom/meth/music/widget/MediaWidgetSnapshot;
+    sget-object v3, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->EMPTY:Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
-    invoke-static/range {p0 .. p0}, Lcom/google/crypto/tink/shaded/protobuf/Utf8$SafeProcessor;->load(Landroid/content/Context;)Lcom/meth/music/widget/MediaWidgetSnapshot;
+    invoke-static/range {p0 .. p0}, Lcom/google/crypto/tink/shaded/protobuf/Utf8$SafeProcessor;->load(Landroid/content/Context;)Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
     move-result-object v3
 
     .line 55
-    iget-object v4, v3, Lcom/meth/music/widget/MediaWidgetSnapshot;->artworkUrl:Ljava/lang/String;
+    iget-object v4, v3, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->artworkUrl:Ljava/lang/String;
 
     .line 56
     invoke-virtual/range {p0 .. p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
@@ -1509,12 +1509,12 @@
 
     if-eqz v14, :cond_a
 
-    sget-object v16, Lcom/meth/music/widget/MediaWidgetArt;->INSTANCE:Lcom/meth/music/widget/MediaWidgetArt;
+    sget-object v16, Lcom/openmusic/app/widget/MediaWidgetArt;->INSTANCE:Lcom/openmusic/app/widget/MediaWidgetArt;
 
     invoke-static {v14, v15}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 66
-    sget-object v6, Lcom/meth/music/widget/MediaWidgetArt;->composites:Lcom/meth/music/widget/MediaWidgetArt$composites$1;
+    sget-object v6, Lcom/openmusic/app/widget/MediaWidgetArt;->composites:Lcom/openmusic/app/widget/MediaWidgetArt$composites$1;
 
     move-object/from16 v24, v2
 
@@ -1566,12 +1566,12 @@
     if-eqz v14, :cond_d
 
     .line 69
-    sget-object v6, Lcom/meth/music/widget/MediaWidgetArt;->INSTANCE:Lcom/meth/music/widget/MediaWidgetArt;
+    sget-object v6, Lcom/openmusic/app/widget/MediaWidgetArt;->INSTANCE:Lcom/openmusic/app/widget/MediaWidgetArt;
 
     invoke-static {v14, v15}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 70
-    sget-object v6, Lcom/meth/music/widget/MediaWidgetArt;->composites:Lcom/meth/music/widget/MediaWidgetArt$composites$1;
+    sget-object v6, Lcom/openmusic/app/widget/MediaWidgetArt;->composites:Lcom/openmusic/app/widget/MediaWidgetArt$composites$1;
 
     .line 71
     const-string v7, "pill|"
@@ -1634,7 +1634,7 @@
     if-nez v2, :cond_10
 
     .line 75
-    sget-object v0, Lcom/meth/music/widget/MediaWidgetPill;->lastDisc:Landroid/graphics/Bitmap;
+    sget-object v0, Lcom/openmusic/app/widget/MediaWidgetPill;->lastDisc:Landroid/graphics/Bitmap;
 
     goto :goto_d
 
@@ -1645,7 +1645,7 @@
     if-nez v15, :cond_11
 
     .line 76
-    sget-object v6, Lcom/meth/music/widget/MediaWidgetPill;->lastBody:Ljava/util/concurrent/ConcurrentHashMap;
+    sget-object v6, Lcom/openmusic/app/widget/MediaWidgetPill;->lastBody:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 77
     invoke-static {v13}, Lkotlin/coroutines/jvm/internal/Boxing;->boxInt(I)Ljava/lang/Integer;
@@ -1664,7 +1664,7 @@
     move-object v6, v15
 
     :goto_e
-    invoke-static {v1, v4, v0, v6}, Lcom/google/crypto/tink/Registry$1;->views(Landroid/content/Context;Lcom/meth/music/widget/MediaWidgetSnapshot;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
+    invoke-static {v1, v4, v0, v6}, Lcom/google/crypto/tink/Registry$1;->views(Landroid/content/Context;Lcom/openmusic/app/widget/MediaWidgetSnapshot;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
 
     move-result-object v0
 
@@ -1695,7 +1695,7 @@
 
     .line 79
     :goto_f
-    new-instance v12, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$drawn$1;
+    new-instance v12, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$drawn$1;
 
     const/16 v21, 0x0
 
@@ -1713,7 +1713,7 @@
 
     move-object v13, v2
 
-    invoke-direct/range {v12 .. v21}, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$drawn$1;-><init>(Landroid/graphics/Bitmap;Ljava/lang/String;Landroid/graphics/Bitmap;Landroid/content/Context;Lcom/meth/music/widget/MediaWidgetSnapshot;IIILkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v12 .. v21}, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$drawn$1;-><init>(Landroid/graphics/Bitmap;Ljava/lang/String;Landroid/graphics/Bitmap;Landroid/content/Context;Lcom/openmusic/app/widget/MediaWidgetSnapshot;IIILkotlin/coroutines/Continuation;)V
 
     move-object v5, v13
 
@@ -1725,49 +1725,49 @@
 
     move/from16 v2, v20
 
-    iput-object v4, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$0:Landroid/content/Context;
+    iput-object v4, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$0:Landroid/content/Context;
 
-    iput-object v10, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$1:[I
+    iput-object v10, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$1:[I
 
-    iput-object v6, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$2:Landroid/appwidget/AppWidgetManager;
+    iput-object v6, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$2:Landroid/appwidget/AppWidgetManager;
 
-    iput-object v13, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$3:Lcom/meth/music/widget/MediaWidgetSnapshot;
+    iput-object v13, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$3:Lcom/openmusic/app/widget/MediaWidgetSnapshot;
 
-    iput-object v14, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$4:Ljava/lang/String;
+    iput-object v14, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$4:Ljava/lang/String;
 
     invoke-static/range {v22 .. v22}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
-    iput-object v0, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$5:Ljava/lang/Object;
+    iput-object v0, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$5:Ljava/lang/Object;
 
     invoke-static {v5}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
-    iput-object v0, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$6:Ljava/lang/Object;
+    iput-object v0, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$6:Ljava/lang/Object;
 
     invoke-static {v15}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
-    iput-object v0, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->L$7:Ljava/lang/Object;
+    iput-object v0, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->L$7:Ljava/lang/Object;
 
-    iput v2, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->I$0:I
+    iput v2, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->I$0:I
 
-    iput v9, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->I$1:I
+    iput v9, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->I$1:I
 
-    iput v8, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->I$2:I
+    iput v8, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->I$2:I
 
     move/from16 v11, p0
 
-    iput v11, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->I$3:I
+    iput v11, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->I$3:I
 
-    iput v1, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->I$4:I
+    iput v1, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->I$4:I
 
     const/4 v5, 0x1
 
-    iput v5, v3, Lcom/meth/music/widget/MediaWidgetPill$Companion$render$1;->label:I
+    iput v5, v3, Lcom/openmusic/app/widget/MediaWidgetPill$Companion$render$1;->label:I
 
     move v5, v1
 
@@ -1823,10 +1823,10 @@
     check-cast v0, Landroid/graphics/Bitmap;
 
     .line 81
-    sput-object v5, Lcom/meth/music/widget/MediaWidgetPill;->lastDisc:Landroid/graphics/Bitmap;
+    sput-object v5, Lcom/openmusic/app/widget/MediaWidgetPill;->lastDisc:Landroid/graphics/Bitmap;
 
     .line 82
-    sget-object v6, Lcom/meth/music/widget/MediaWidgetPill;->lastBody:Ljava/util/concurrent/ConcurrentHashMap;
+    sget-object v6, Lcom/openmusic/app/widget/MediaWidgetPill;->lastBody:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 83
     invoke-static {v3}, Lkotlin/coroutines/jvm/internal/Boxing;->boxInt(I)Ljava/lang/Integer;
@@ -1836,7 +1836,7 @@
     invoke-virtual {v6, v15, v0}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 84
-    invoke-static {v4, v13, v5, v0}, Lcom/google/crypto/tink/Registry$1;->views(Landroid/content/Context;Lcom/meth/music/widget/MediaWidgetSnapshot;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
+    invoke-static {v4, v13, v5, v0}, Lcom/google/crypto/tink/Registry$1;->views(Landroid/content/Context;Lcom/openmusic/app/widget/MediaWidgetSnapshot;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
 
     move-result-object v0
 
@@ -2104,7 +2104,7 @@
     return v0
 .end method
 
-.method public static probe(Landroid/content/Context;)Lcom/meth/music/ui/haptics/HapticDevice;
+.method public static probe(Landroid/content/Context;)Lcom/openmusic/app/ui/haptics/HapticDevice;
     .locals 9
 
     .line 1
@@ -2123,7 +2123,7 @@
 
     .line 7
     .line 8
-    invoke-static {}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m()Ljava/lang/Class;
+    invoke-static {}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m()Ljava/lang/Class;
 
     .line 9
     .line 10
@@ -2139,7 +2139,7 @@
     move-result-object v1
 
     .line 16
-    invoke-static {v1}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/Object;)Landroid/os/VibratorManager;
+    invoke-static {v1}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/Object;)Landroid/os/VibratorManager;
 
     .line 17
     .line 18
@@ -2151,7 +2151,7 @@
 
     .line 21
     .line 22
-    invoke-static {v1}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/os/VibratorManager;)Landroid/os/Vibrator;
+    invoke-static {v1}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/os/VibratorManager;)Landroid/os/Vibrator;
 
     .line 23
     .line 24
@@ -2265,7 +2265,7 @@
 
     .line 72
     :goto_1
-    new-instance v2, Lcom/meth/music/ui/haptics/HapticDevice;
+    new-instance v2, Lcom/openmusic/app/ui/haptics/HapticDevice;
 
     .line 73
     .line 74
@@ -2326,11 +2326,11 @@
     .line 99
     .line 100
     .line 101
-    new-instance v4, Lcom/meth/music/ui/haptics/HapticDevice$Companion$systemHapticsWatcher$observer$1;
+    new-instance v4, Lcom/openmusic/app/ui/haptics/HapticDevice$Companion$systemHapticsWatcher$observer$1;
 
     .line 102
     .line 103
-    invoke-direct {v4, v8, p0}, Lcom/meth/music/ui/haptics/HapticDevice$Companion$systemHapticsWatcher$observer$1;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/content/ContentResolver;)V
+    invoke-direct {v4, v8, p0}, Lcom/openmusic/app/ui/haptics/HapticDevice$Companion$systemHapticsWatcher$observer$1;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/content/ContentResolver;)V
 
     .line 104
     .line 105
@@ -2394,7 +2394,7 @@
     .line 132
     .line 133
     .line 134
-    invoke-direct {v2, v1, v0, v5, p0}, Lcom/meth/music/ui/haptics/HapticDevice;-><init>(Landroid/os/Vibrator;ZZLcoil3/svg/SvgDecoder$$ExternalSyntheticLambda0;)V
+    invoke-direct {v2, v1, v0, v5, p0}, Lcom/openmusic/app/ui/haptics/HapticDevice;-><init>(Landroid/os/Vibrator;ZZLcoil3/svg/SvgDecoder$$ExternalSyntheticLambda0;)V
 
     .line 135
     .line 136
@@ -2404,7 +2404,7 @@
     return-object v2
 .end method
 
-.method public static refresh(Lcom/meth/music/playback/PlaybackService;)V
+.method public static refresh(Lcom/openmusic/app/playback/PlaybackService;)V
     .locals 14
 
     .line 1
@@ -2425,7 +2425,7 @@
     move-result-object p0
 
     .line 10
-    sget-object v1, Lcom/meth/music/widget/MediaWidgetPill;->ACTIONS:Ljava/util/List;
+    sget-object v1, Lcom/openmusic/app/widget/MediaWidgetPill;->ACTIONS:Ljava/util/List;
 
     .line 11
     .line 12
@@ -2447,18 +2447,18 @@
     move-result-object v0
 
     .line 22
-    sget-object v1, Lcom/meth/music/widget/MediaWidgetPill;->scope:Lkotlinx/coroutines/CoroutineScope;
+    sget-object v1, Lcom/openmusic/app/widget/MediaWidgetPill;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 23
     .line 24
-    new-instance v4, Lcom/meth/music/widget/MediaWidgetPill$renderAsync$1;
+    new-instance v4, Lcom/openmusic/app/widget/MediaWidgetPill$renderAsync$1;
 
     .line 25
     .line 26
     const/4 v7, 0x0
 
     .line 27
-    invoke-direct {v4, v0, v7}, Lcom/meth/music/widget/MediaWidgetPill$renderAsync$1;-><init>(Landroid/content/Context;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v4, v0, v7}, Lcom/openmusic/app/widget/MediaWidgetPill$renderAsync$1;-><init>(Landroid/content/Context;Lkotlin/coroutines/Continuation;)V
 
     .line 28
     .line 29
@@ -2480,15 +2480,15 @@
     .line 35
     .line 36
     .line 37
-    sget-object v8, Lcom/meth/music/widget/MediaWidget;->scope:Lkotlinx/coroutines/CoroutineScope;
+    sget-object v8, Lcom/openmusic/app/widget/MediaWidget;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 38
     .line 39
-    new-instance v11, Lcom/meth/music/widget/MediaWidget$Companion$refresh$1;
+    new-instance v11, Lcom/openmusic/app/widget/MediaWidget$Companion$refresh$1;
 
     .line 40
     .line 41
-    invoke-direct {v11, p0, v7}, Lcom/meth/music/widget/MediaWidget$Companion$refresh$1;-><init>(Landroid/content/Context;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v11, p0, v7}, Lcom/openmusic/app/widget/MediaWidget$Companion$refresh$1;-><init>(Landroid/content/Context;Lkotlin/coroutines/Continuation;)V
 
     .line 42
     .line 43
@@ -2513,7 +2513,7 @@
     return-void
 .end method
 
-.method public static views(Landroid/content/Context;Lcom/meth/music/widget/MediaWidgetSnapshot;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
+.method public static views(Landroid/content/Context;Lcom/openmusic/app/widget/MediaWidgetSnapshot;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
     .locals 7
 
     .line 1
@@ -2552,19 +2552,19 @@
 
     .line 6
     :cond_1
-    invoke-virtual {p1}, Lcom/meth/music/widget/MediaWidgetSnapshot;->getHasTrack()Z
+    invoke-virtual {p1}, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->getHasTrack()Z
 
     move-result p3
 
-    iget-boolean v2, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->shuffleEnabled:Z
+    iget-boolean v2, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->shuffleEnabled:Z
 
-    iget-boolean v3, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->isLiked:Z
+    iget-boolean v3, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->isLiked:Z
 
-    iget-boolean v4, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->isPlaying:Z
+    iget-boolean v4, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->isPlaying:Z
 
-    iget-object v5, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->title:Ljava/lang/String;
+    iget-object v5, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->title:Ljava/lang/String;
 
-    iget-object v6, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->artist:Ljava/lang/String;
+    iget-object v6, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->artist:Ljava/lang/String;
 
     if-nez p3, :cond_2
 
@@ -2635,7 +2635,7 @@
     invoke-virtual {v0, v5, p3}, Landroid/widget/RemoteViews;->setContentDescription(ILjava/lang/CharSequence;)V
 
     .line 14
-    iget-boolean p3, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->canLike:Z
+    iget-boolean p3, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->canLike:Z
 
     if-eqz p3, :cond_6
 
@@ -2719,7 +2719,7 @@
     .line 22
     new-instance p2, Landroid/content/Intent;
 
-    const-class p3, Lcom/meth/music/MainActivity;
+    const-class p3, Lcom/openmusic/app/MainActivity;
 
     invoke-direct {p2, p0, p3}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
@@ -2760,7 +2760,7 @@
     invoke-virtual {v0, p3, p2}, Landroid/widget/RemoteViews;->setOnClickPendingIntent(ILandroid/app/PendingIntent;)V
 
     .line 27
-    invoke-virtual {p1}, Lcom/meth/music/widget/MediaWidgetSnapshot;->getHasTrack()Z
+    invoke-virtual {p1}, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->getHasTrack()Z
 
     move-result p3
 
@@ -2782,7 +2782,7 @@
     invoke-virtual {v0, v3, v2, p2}, Landroid/widget/RemoteViews;->setInt(ILjava/lang/String;I)V
 
     .line 31
-    iget-boolean p3, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->hasPrevious:Z
+    iget-boolean p3, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->hasPrevious:Z
 
     if-eqz p3, :cond_b
 
@@ -2800,7 +2800,7 @@
     invoke-virtual {v0, v3, v2, p3}, Landroid/widget/RemoteViews;->setInt(ILjava/lang/String;I)V
 
     .line 33
-    iget-boolean p1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->hasNext:Z
+    iget-boolean p1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->hasNext:Z
 
     if-eqz p1, :cond_c
 
@@ -2813,7 +2813,7 @@
     invoke-virtual {v0, p1, v2, v1}, Landroid/widget/RemoteViews;->setInt(ILjava/lang/String;I)V
 
     .line 35
-    sget-object p1, Lcom/meth/music/widget/MediaWidgetPill;->ACTIONS:Ljava/util/List;
+    sget-object p1, Lcom/openmusic/app/widget/MediaWidgetPill;->ACTIONS:Ljava/util/List;
 
     .line 36
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
@@ -2850,7 +2850,7 @@
     check-cast p2, Ljava/lang/String;
 
     .line 37
-    sget-object v1, Lcom/meth/music/widget/MediaWidgetActions;->ACTIONS:Ljava/util/List;
+    sget-object v1, Lcom/openmusic/app/widget/MediaWidgetActions;->ACTIONS:Ljava/util/List;
 
     invoke-static {p0, p2}, Lorg/bouncycastle/pqc/crypto/cmce/GF12;->pendingIntent(Landroid/content/Context;Ljava/lang/String;)Landroid/app/PendingIntent;
 
@@ -2862,7 +2862,7 @@
 
     .line 38
     :cond_d
-    sget-object p0, Lcom/meth/music/widget/MediaWidgetPill;->ACTIONS:Ljava/util/List;
+    sget-object p0, Lcom/openmusic/app/widget/MediaWidgetPill;->ACTIONS:Ljava/util/List;
 
     .line 39
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
@@ -2904,7 +2904,7 @@
     return-object v0
 .end method
 
-.method public static views(Landroid/content/Context;Lcom/meth/music/widget/MediaWidgetSnapshot;Landroidx/media3/container/VorbisUtil$Mode;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
+.method public static views(Landroid/content/Context;Lcom/openmusic/app/widget/MediaWidgetSnapshot;Landroidx/media3/container/VorbisUtil$Mode;Landroid/graphics/Bitmap;)Landroid/widget/RemoteViews;
     .locals 5
 
     .line 42
@@ -2938,18 +2938,18 @@
 
     .line 45
     :cond_1
-    invoke-virtual {p1}, Lcom/meth/music/widget/MediaWidgetSnapshot;->getHasTrack()Z
+    invoke-virtual {p1}, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->getHasTrack()Z
 
     move-result p3
 
-    iget-boolean v0, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->isPlaying:Z
+    iget-boolean v0, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->isPlaying:Z
 
-    iget-object v2, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->artist:Ljava/lang/String;
+    iget-object v2, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->artist:Ljava/lang/String;
 
     if-eqz p3, :cond_2
 
     .line 46
-    iget-object p3, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->title:Ljava/lang/String;
+    iget-object p3, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->title:Ljava/lang/String;
 
     goto :goto_1
 
@@ -3037,7 +3037,7 @@
     .line 57
     new-instance p2, Landroid/content/Intent;
 
-    const-class v0, Lcom/meth/music/MainActivity;
+    const-class v0, Lcom/openmusic/app/MainActivity;
 
     invoke-direct {p2, p0, v0}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
@@ -3078,7 +3078,7 @@
     invoke-virtual {v1, v0, p2}, Landroid/widget/RemoteViews;->setOnClickPendingIntent(ILandroid/app/PendingIntent;)V
 
     .line 62
-    invoke-virtual {p1}, Lcom/meth/music/widget/MediaWidgetSnapshot;->getHasTrack()Z
+    invoke-virtual {p1}, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->getHasTrack()Z
 
     move-result v0
 
@@ -3094,7 +3094,7 @@
     invoke-virtual {v1, v2, v4, p2}, Landroid/widget/RemoteViews;->setInt(ILjava/lang/String;I)V
 
     .line 64
-    iget-boolean p3, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->hasPrevious:Z
+    iget-boolean p3, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->hasPrevious:Z
 
     if-eqz p3, :cond_7
 
@@ -3112,7 +3112,7 @@
     invoke-virtual {v1, v0, v4, p3}, Landroid/widget/RemoteViews;->setInt(ILjava/lang/String;I)V
 
     .line 66
-    iget-boolean p1, p1, Lcom/meth/music/widget/MediaWidgetSnapshot;->hasNext:Z
+    iget-boolean p1, p1, Lcom/openmusic/app/widget/MediaWidgetSnapshot;->hasNext:Z
 
     if-eqz p1, :cond_8
 
@@ -3125,9 +3125,9 @@
     invoke-virtual {v1, p1, v4, v3}, Landroid/widget/RemoteViews;->setInt(ILjava/lang/String;I)V
 
     .line 68
-    sget-object p2, Lcom/meth/music/widget/MediaWidgetActions;->ACTIONS:Ljava/util/List;
+    sget-object p2, Lcom/openmusic/app/widget/MediaWidgetActions;->ACTIONS:Ljava/util/List;
 
-    const-string p2, "com.meth.music.widget.TOGGLE"
+    const-string p2, "com.openmusic.app.widget.TOGGLE"
 
     invoke-static {p0, p2}, Lorg/bouncycastle/pqc/crypto/cmce/GF12;->pendingIntent(Landroid/content/Context;Ljava/lang/String;)Landroid/app/PendingIntent;
 
@@ -3137,7 +3137,7 @@
     invoke-virtual {v1, v2, p2}, Landroid/widget/RemoteViews;->setOnClickPendingIntent(ILandroid/app/PendingIntent;)V
 
     .line 70
-    const-string p2, "com.meth.music.widget.PREVIOUS"
+    const-string p2, "com.openmusic.app.widget.PREVIOUS"
 
     invoke-static {p0, p2}, Lorg/bouncycastle/pqc/crypto/cmce/GF12;->pendingIntent(Landroid/content/Context;Ljava/lang/String;)Landroid/app/PendingIntent;
 
@@ -3147,7 +3147,7 @@
     invoke-virtual {v1, v0, p2}, Landroid/widget/RemoteViews;->setOnClickPendingIntent(ILandroid/app/PendingIntent;)V
 
     .line 72
-    const-string p2, "com.meth.music.widget.NEXT"
+    const-string p2, "com.openmusic.app.widget.NEXT"
 
     invoke-static {p0, p2}, Lorg/bouncycastle/pqc/crypto/cmce/GF12;->pendingIntent(Landroid/content/Context;Ljava/lang/String;)Landroid/app/PendingIntent;
 
@@ -3160,7 +3160,7 @@
 
     .line 74
     :cond_9
-    sget-object p0, Lcom/meth/music/widget/MediaWidget;->TRANSPORT:[I
+    sget-object p0, Lcom/openmusic/app/widget/MediaWidget;->TRANSPORT:[I
 
     .line 75
     array-length p1, p0
@@ -3190,7 +3190,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->poTokens:Lcoil3/memory/RealStrongMemoryCache;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->poTokens:Lcoil3/memory/RealStrongMemoryCache;
 
     .line 2
     .line 3
@@ -3317,7 +3317,7 @@
     .locals 5
 
     .line 1
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
 
     .line 2
     .line 3
@@ -3409,7 +3409,7 @@
     .locals 4
 
     .line 1
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
 
     .line 2
     .line 3
@@ -3469,7 +3469,7 @@
     .locals 4
 
     .line 1
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
 
     .line 2
     .line 3
@@ -3529,7 +3529,7 @@
     .locals 4
 
     .line 1
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
 
     .line 2
     .line 3
@@ -3589,7 +3589,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->poTokens:Lcoil3/memory/RealStrongMemoryCache;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->poTokens:Lcoil3/memory/RealStrongMemoryCache;
 
     .line 2
     .line 3
@@ -3656,7 +3656,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
 
     .line 2
     .line 3
@@ -3910,7 +3910,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->poTokens:Lcoil3/memory/RealStrongMemoryCache;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->poTokens:Lcoil3/memory/RealStrongMemoryCache;
 
     .line 2
     .line 3
@@ -3964,7 +3964,7 @@
     .line 6
     .line 7
     .line 8
-    sget-object p1, Lcom/meth/music/playback/cast/CastController;->watched:Lcom/google/android/gms/cast/framework/CastSession;
+    sget-object p1, Lcom/openmusic/app/playback/cast/CastController;->watched:Lcom/google/android/gms/cast/framework/CastSession;
 
     .line 9
     .line 10
@@ -3972,7 +3972,7 @@
 
     .line 11
     .line 12
-    sget-object p2, Lcom/meth/music/playback/cast/CastController;->volumeListener:Lcom/meth/music/playback/cast/CastController$volumeListener$1;
+    sget-object p2, Lcom/openmusic/app/playback/cast/CastController;->volumeListener:Lcom/openmusic/app/playback/cast/CastController$volumeListener$1;
 
     .line 13
     .line 14
@@ -3998,11 +3998,11 @@
     const/4 p1, 0x0
 
     .line 25
-    sput-object p1, Lcom/meth/music/playback/cast/CastController;->watched:Lcom/google/android/gms/cast/framework/CastSession;
+    sput-object p1, Lcom/openmusic/app/playback/cast/CastController;->watched:Lcom/google/android/gms/cast/framework/CastSession;
 
     .line 26
     .line 27
-    sget-object p2, Lcom/meth/music/playback/cast/CastController;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object p2, Lcom/openmusic/app/playback/cast/CastController;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 28
     .line 29
@@ -4014,7 +4014,7 @@
     move-result-object v0
 
     .line 33
-    check-cast v0, Lcom/meth/music/playback/cast/CastController$State;
+    check-cast v0, Lcom/openmusic/app/playback/cast/CastController$State;
 
     .line 34
     .line 35
@@ -4024,7 +4024,7 @@
     const/4 v2, 0x0
 
     .line 37
-    invoke-static {v0, p1, p1, v2, v1}, Lcom/meth/music/playback/cast/CastController$State;->copy$default(Lcom/meth/music/playback/cast/CastController$State;Ljava/util/List;Ljava/lang/String;ZI)Lcom/meth/music/playback/cast/CastController$State;
+    invoke-static {v0, p1, p1, v2, v1}, Lcom/openmusic/app/playback/cast/CastController$State;->copy$default(Lcom/openmusic/app/playback/cast/CastController$State;Ljava/util/List;Ljava/lang/String;ZI)Lcom/openmusic/app/playback/cast/CastController$State;
 
     .line 38
     .line 39
@@ -4037,7 +4037,7 @@
     .line 42
     .line 43
     .line 44
-    sget-object p1, Lcom/meth/music/playback/cast/CastController;->playback:Lcom/meth/music/playback/cast/CastPlayback;
+    sget-object p1, Lcom/openmusic/app/playback/cast/CastController;->playback:Lcom/openmusic/app/playback/cast/CastPlayback;
 
     .line 45
     .line 46
@@ -4045,7 +4045,7 @@
 
     .line 47
     .line 48
-    iget-boolean p2, p1, Lcom/meth/music/playback/cast/CastPlayback;->active:Z
+    iget-boolean p2, p1, Lcom/openmusic/app/playback/cast/CastPlayback;->active:Z
 
     .line 49
     .line 50
@@ -4057,7 +4057,7 @@
 
     .line 53
     :cond_1
-    iget-boolean p2, p1, Lcom/meth/music/playback/cast/CastPlayback;->resumeHereOnEnd:Z
+    iget-boolean p2, p1, Lcom/openmusic/app/playback/cast/CastPlayback;->resumeHereOnEnd:Z
 
     .line 54
     .line 55
@@ -4068,7 +4068,7 @@
 
     .line 57
     .line 58
-    iget-boolean p2, p1, Lcom/meth/music/playback/cast/CastPlayback;->endWasPlaying:Z
+    iget-boolean p2, p1, Lcom/openmusic/app/playback/cast/CastPlayback;->endWasPlaying:Z
 
     .line 59
     .line 60
@@ -4087,24 +4087,24 @@
 
     .line 65
     :goto_0
-    iput-boolean v2, p1, Lcom/meth/music/playback/cast/CastPlayback;->resumeHereOnEnd:Z
+    iput-boolean v2, p1, Lcom/openmusic/app/playback/cast/CastPlayback;->resumeHereOnEnd:Z
 
     .line 66
     .line 67
-    invoke-virtual {p1}, Lcom/meth/music/playback/cast/CastPlayback;->release()V
+    invoke-virtual {p1}, Lcom/openmusic/app/playback/cast/CastPlayback;->release()V
 
     .line 68
     .line 69
     .line 70
-    iget-object v1, p1, Lcom/meth/music/playback/cast/CastPlayback;->localPlayer:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;
+    iget-object v1, p1, Lcom/openmusic/app/playback/cast/CastPlayback;->localPlayer:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;
 
     .line 71
     .line 72
-    iget-object v1, v1, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda2;->f$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v1, v1, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda2;->f$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 73
     .line 74
-    iget-object v1, v1, Lcom/meth/music/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v1, v1, Lcom/openmusic/app/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
 
     .line 75
     .line 76
@@ -4123,11 +4123,11 @@
 
     .line 82
     .line 83
-    iget-object v3, p1, Lcom/meth/music/playback/cast/CastPlayback;->endMediaId:Ljava/lang/String;
+    iget-object v3, p1, Lcom/openmusic/app/playback/cast/CastPlayback;->endMediaId:Ljava/lang/String;
 
     .line 84
     .line 85
-    invoke-static {v2, v3}, Lcom/meth/music/playback/cast/CastPlayback;->indexOfMediaId(Landroidx/media3/common/Player;Ljava/lang/String;)Ljava/lang/Integer;
+    invoke-static {v2, v3}, Lcom/openmusic/app/playback/cast/CastPlayback;->indexOfMediaId(Landroidx/media3/common/Player;Ljava/lang/String;)Ljava/lang/Integer;
 
     .line 86
     .line 87
@@ -4147,7 +4147,7 @@
     move-result v2
 
     .line 95
-    iget-wide v3, p1, Lcom/meth/music/playback/cast/CastPlayback;->endPositionMs:J
+    iget-wide v3, p1, Lcom/openmusic/app/playback/cast/CastPlayback;->endPositionMs:J
 
     .line 96
     .line 97
@@ -4160,7 +4160,7 @@
 
     .line 101
     :cond_3
-    iget-wide v2, p1, Lcom/meth/music/playback/cast/CastPlayback;->endPositionMs:J
+    iget-wide v2, p1, Lcom/openmusic/app/playback/cast/CastPlayback;->endPositionMs:J
 
     .line 102
     .line 103
@@ -4210,7 +4210,7 @@
     .line 125
     .line 126
     :cond_5
-    iget-object p2, p1, Lcom/meth/music/playback/cast/CastPlayback;->sink:Lcom/meth/music/playback/PlaybackService$SessionPlayer;
+    iget-object p2, p1, Lcom/openmusic/app/playback/cast/CastPlayback;->sink:Lcom/openmusic/app/playback/PlaybackService$SessionPlayer;
 
     .line 127
     .line 128
@@ -4218,13 +4218,13 @@
 
     .line 129
     .line 130
-    invoke-virtual {p2}, Lcom/meth/music/playback/PlaybackService$SessionPlayer;->onRemoteRouteChanged()V
+    invoke-virtual {p2}, Lcom/openmusic/app/playback/PlaybackService$SessionPlayer;->onRemoteRouteChanged()V
 
     .line 131
     .line 132
     .line 133
     :cond_6
-    iget-object p1, p1, Lcom/meth/music/playback/cast/CastPlayback;->sink:Lcom/meth/music/playback/PlaybackService$SessionPlayer;
+    iget-object p1, p1, Lcom/openmusic/app/playback/cast/CastPlayback;->sink:Lcom/openmusic/app/playback/PlaybackService$SessionPlayer;
 
     .line 134
     .line 135
@@ -4232,14 +4232,14 @@
 
     .line 136
     .line 137
-    invoke-virtual {p1}, Lcom/meth/music/playback/PlaybackService$SessionPlayer;->onRemotePlaybackChanged()V
+    invoke-virtual {p1}, Lcom/openmusic/app/playback/PlaybackService$SessionPlayer;->onRemotePlaybackChanged()V
 
     .line 138
     .line 139
     .line 140
     :cond_7
     :goto_2
-    invoke-static {}, Lcom/meth/music/playback/cast/CastController;->publishDevices()V
+    invoke-static {}, Lcom/openmusic/app/playback/cast/CastController;->publishDevices()V
 
     .line 141
     .line 142
@@ -4264,7 +4264,7 @@
     .line 6
     .line 7
     .line 8
-    sget-object v0, Lcom/meth/music/playback/cast/CastController;->playback:Lcom/meth/music/playback/cast/CastPlayback;
+    sget-object v0, Lcom/openmusic/app/playback/cast/CastController;->playback:Lcom/openmusic/app/playback/cast/CastPlayback;
 
     .line 9
     .line 10
@@ -4299,7 +4299,7 @@
 
     .line 26
     .line 27
-    iget-object p1, v0, Lcom/meth/music/playback/cast/CastPlayback;->client:Lcom/google/android/gms/cast/framework/media/RemoteMediaClient;
+    iget-object p1, v0, Lcom/openmusic/app/playback/cast/CastPlayback;->client:Lcom/google/android/gms/cast/framework/media/RemoteMediaClient;
 
     .line 28
     .line 29
@@ -4331,7 +4331,7 @@
     move-result-wide v1
 
     .line 42
-    iput-wide v1, v0, Lcom/meth/music/playback/cast/CastPlayback;->endPositionMs:J
+    iput-wide v1, v0, Lcom/openmusic/app/playback/cast/CastPlayback;->endPositionMs:J
 
     .line 43
     .line 44
@@ -4427,7 +4427,7 @@
 
     .line 86
     .line 87
-    invoke-static {v4}, Lcom/meth/music/playback/cast/CastPlayback;->mediaId(Lcom/google/android/gms/cast/MediaQueueItem;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/openmusic/app/playback/cast/CastPlayback;->mediaId(Lcom/google/android/gms/cast/MediaQueueItem;)Ljava/lang/String;
 
     .line 88
     .line 89
@@ -4436,11 +4436,11 @@
 
     .line 91
     :cond_3
-    iput-object v2, v0, Lcom/meth/music/playback/cast/CastPlayback;->endMediaId:Ljava/lang/String;
+    iput-object v2, v0, Lcom/openmusic/app/playback/cast/CastPlayback;->endMediaId:Ljava/lang/String;
 
     .line 92
     .line 93
-    iget-boolean v1, v0, Lcom/meth/music/playback/cast/CastPlayback;->wantsPlay:Z
+    iget-boolean v1, v0, Lcom/openmusic/app/playback/cast/CastPlayback;->wantsPlay:Z
 
     .line 94
     .line 95
@@ -4482,7 +4482,7 @@
 
     .line 111
     :goto_1
-    iput-boolean p1, v0, Lcom/meth/music/playback/cast/CastPlayback;->endWasPlaying:Z
+    iput-boolean p1, v0, Lcom/openmusic/app/playback/cast/CastPlayback;->endWasPlaying:Z
 
     .line 112
     .line 113
@@ -4508,7 +4508,7 @@
     .line 6
     .line 7
     .line 8
-    sget-object p1, Lcom/meth/music/playback/cast/CastController;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object p1, Lcom/openmusic/app/playback/cast/CastController;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 9
     .line 10
@@ -4520,7 +4520,7 @@
     move-result-object p2
 
     .line 14
-    check-cast p2, Lcom/meth/music/playback/cast/CastController$State;
+    check-cast p2, Lcom/openmusic/app/playback/cast/CastController$State;
 
     .line 15
     .line 16
@@ -4533,7 +4533,7 @@
     const/4 v2, 0x0
 
     .line 19
-    invoke-static {p2, v2, v2, v0, v1}, Lcom/meth/music/playback/cast/CastController$State;->copy$default(Lcom/meth/music/playback/cast/CastController$State;Ljava/util/List;Ljava/lang/String;ZI)Lcom/meth/music/playback/cast/CastController$State;
+    invoke-static {p2, v2, v2, v0, v1}, Lcom/openmusic/app/playback/cast/CastController$State;->copy$default(Lcom/openmusic/app/playback/cast/CastController$State;Ljava/util/List;Ljava/lang/String;ZI)Lcom/openmusic/app/playback/cast/CastController$State;
 
     .line 20
     .line 21
@@ -4569,7 +4569,7 @@
     const/4 p2, 0x1
 
     .line 9
-    invoke-static {p1, p2}, Lcom/meth/music/playback/cast/CastController;->began(Lcom/google/android/gms/cast/framework/CastSession;Z)V
+    invoke-static {p1, p2}, Lcom/openmusic/app/playback/cast/CastController;->began(Lcom/google/android/gms/cast/framework/CastSession;Z)V
 
     .line 10
     .line 11
@@ -4603,7 +4603,7 @@
     .line 11
     .line 12
     .line 13
-    sget-object p1, Lcom/meth/music/playback/cast/CastController;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object p1, Lcom/openmusic/app/playback/cast/CastController;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 14
     .line 15
@@ -4615,7 +4615,7 @@
     move-result-object p2
 
     .line 19
-    check-cast p2, Lcom/meth/music/playback/cast/CastController$State;
+    check-cast p2, Lcom/openmusic/app/playback/cast/CastController$State;
 
     .line 20
     .line 21
@@ -4628,7 +4628,7 @@
     const/4 v2, 0x0
 
     .line 24
-    invoke-static {p2, v2, v2, v0, v1}, Lcom/meth/music/playback/cast/CastController$State;->copy$default(Lcom/meth/music/playback/cast/CastController$State;Ljava/util/List;Ljava/lang/String;ZI)Lcom/meth/music/playback/cast/CastController$State;
+    invoke-static {p2, v2, v2, v0, v1}, Lcom/openmusic/app/playback/cast/CastController$State;->copy$default(Lcom/openmusic/app/playback/cast/CastController$State;Ljava/util/List;Ljava/lang/String;ZI)Lcom/openmusic/app/playback/cast/CastController$State;
 
     .line 25
     .line 26
@@ -4661,7 +4661,7 @@
     .line 6
     .line 7
     .line 8
-    sget-object p1, Lcom/meth/music/playback/cast/CastController;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object p1, Lcom/openmusic/app/playback/cast/CastController;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 9
     .line 10
@@ -4673,7 +4673,7 @@
     move-result-object p2
 
     .line 14
-    check-cast p2, Lcom/meth/music/playback/cast/CastController$State;
+    check-cast p2, Lcom/openmusic/app/playback/cast/CastController$State;
 
     .line 15
     .line 16
@@ -4686,7 +4686,7 @@
     const/4 v2, 0x0
 
     .line 19
-    invoke-static {p2, v2, v2, v0, v1}, Lcom/meth/music/playback/cast/CastController$State;->copy$default(Lcom/meth/music/playback/cast/CastController$State;Ljava/util/List;Ljava/lang/String;ZI)Lcom/meth/music/playback/cast/CastController$State;
+    invoke-static {p2, v2, v2, v0, v1}, Lcom/openmusic/app/playback/cast/CastController$State;->copy$default(Lcom/openmusic/app/playback/cast/CastController$State;Ljava/util/List;Ljava/lang/String;ZI)Lcom/openmusic/app/playback/cast/CastController$State;
 
     .line 20
     .line 21
@@ -4699,7 +4699,7 @@
     .line 24
     .line 25
     .line 26
-    sget-object p1, Lcom/meth/music/playback/cast/CastController;->playback:Lcom/meth/music/playback/cast/CastPlayback;
+    sget-object p1, Lcom/openmusic/app/playback/cast/CastController;->playback:Lcom/openmusic/app/playback/cast/CastPlayback;
 
     .line 27
     .line 28
@@ -4707,7 +4707,7 @@
 
     .line 29
     .line 30
-    iget-object p1, p1, Lcom/meth/music/playback/cast/CastPlayback;->say:Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;
+    iget-object p1, p1, Lcom/openmusic/app/playback/cast/CastPlayback;->say:Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;
 
     .line 31
     .line 32
@@ -4724,7 +4724,7 @@
     move-result-object p2
 
     .line 39
-    invoke-virtual {p1, p2}, Lcom/meth/music/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lcom/openmusic/app/playback/PlaybackService$$ExternalSyntheticLambda7;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 40
     .line 41
@@ -4762,7 +4762,7 @@
     const/4 p2, 0x0
 
     .line 14
-    invoke-static {p1, p2}, Lcom/meth/music/playback/cast/CastController;->began(Lcom/google/android/gms/cast/framework/CastSession;Z)V
+    invoke-static {p1, p2}, Lcom/openmusic/app/playback/cast/CastController;->began(Lcom/google/android/gms/cast/framework/CastSession;Z)V
 
     .line 15
     .line 16
@@ -4787,7 +4787,7 @@
     .line 6
     .line 7
     .line 8
-    sget-object p1, Lcom/meth/music/playback/cast/CastController;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object p1, Lcom/openmusic/app/playback/cast/CastController;->_state:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 9
     .line 10
@@ -4799,7 +4799,7 @@
     move-result-object v0
 
     .line 14
-    check-cast v0, Lcom/meth/music/playback/cast/CastController$State;
+    check-cast v0, Lcom/openmusic/app/playback/cast/CastController$State;
 
     .line 15
     .line 16
@@ -4812,7 +4812,7 @@
     const/4 v3, 0x0
 
     .line 19
-    invoke-static {v0, v3, v3, v1, v2}, Lcom/meth/music/playback/cast/CastController$State;->copy$default(Lcom/meth/music/playback/cast/CastController$State;Ljava/util/List;Ljava/lang/String;ZI)Lcom/meth/music/playback/cast/CastController$State;
+    invoke-static {v0, v3, v3, v1, v2}, Lcom/openmusic/app/playback/cast/CastController$State;->copy$default(Lcom/openmusic/app/playback/cast/CastController$State;Ljava/util/List;Ljava/lang/String;ZI)Lcom/openmusic/app/playback/cast/CastController$State;
 
     .line 20
     .line 21
@@ -4852,7 +4852,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
 
     .line 2
     .line 3
@@ -4920,7 +4920,7 @@
     .line 5
     .line 6
     .line 7
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
 
     .line 8
     .line 9
@@ -4955,7 +4955,7 @@
     .line 5
     .line 6
     .line 7
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
 
     .line 8
     .line 9
@@ -4990,7 +4990,7 @@
     .line 5
     .line 6
     .line 7
-    sget-object v0, Lcom/meth/music/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
+    sget-object v0, Lcom/openmusic/app/data/innertube/InnerTubeXResolver;->prefs:Lcom/google/android/gms/cast/zzbd;
 
     .line 8
     .line 9

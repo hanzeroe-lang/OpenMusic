@@ -4,5 +4,5 @@
 
 
 # virtual methods
-.method public abstract create(Landroid/content/Context;Landroidx/media3/common/DebugViewProvider$$ExternalSyntheticLambda0;Landroidx/media3/common/ColorInfo;ZLcom/meth/music/ui/player/Camelot;)Landroidx/media3/common/VideoFrameProcessor;
+.method public abstract create(Landroid/content/Context;Landroidx/media3/common/DebugViewProvider$$ExternalSyntheticLambda0;Landroidx/media3/common/ColorInfo;ZLcom/openmusic/app/ui/player/Camelot;)Landroidx/media3/common/VideoFrameProcessor;
 .end method

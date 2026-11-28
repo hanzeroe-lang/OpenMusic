@@ -1994,11 +1994,11 @@
 
     .line 347
     .line 348
-    new-instance v5, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    new-instance v5, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 349
     .line 350
-    invoke-direct {v5, v1, v3}, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v5, v1, v3}, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 351
     .line 352

@@ -136,7 +136,7 @@
     move-object v3, p1
 
     .line 35
-    check-cast v3, Lcom/meth/music/data/sources/module/ModuleManager;
+    check-cast v3, Lcom/openmusic/app/data/sources/module/ModuleManager;
 
     .line 36
     .line 37
@@ -147,7 +147,7 @@
     move-object v4, p1
 
     .line 40
-    check-cast v4, Lcom/meth/music/data/sources/module/SpineModule;
+    check-cast v4, Lcom/openmusic/app/data/sources/module/SpineModule;
 
     .line 41
     .line 42
@@ -188,7 +188,7 @@
     move-object v3, p1
 
     .line 58
-    check-cast v3, Lcom/meth/music/data/sources/MusicSource;
+    check-cast v3, Lcom/openmusic/app/data/sources/MusicSource;
 
     .line 59
     .line 60
@@ -210,7 +210,7 @@
     move-object v5, p1
 
     .line 68
-    check-cast v5, Lcom/meth/music/data/sources/StreamRequest;
+    check-cast v5, Lcom/openmusic/app/data/sources/StreamRequest;
 
     .line 69
     .line 70
@@ -245,7 +245,7 @@
 
     .line 83
     .line 84
-    check-cast v1, Lcom/meth/music/data/model/SearchFilter;
+    check-cast v1, Lcom/openmusic/app/data/model/SearchFilter;
 
     .line 85
     .line 86
@@ -321,7 +321,7 @@
     move-object v4, p1
 
     .line 118
-    check-cast v4, Lcom/meth/music/data/model/PlaylistPrivacy;
+    check-cast v4, Lcom/openmusic/app/data/model/PlaylistPrivacy;
 
     .line 119
     .line 120
@@ -418,7 +418,7 @@
     move-object v4, p1
 
     .line 161
-    check-cast v4, Lcom/meth/music/data/SongInfoRepository$load$2$credits$1$1;
+    check-cast v4, Lcom/openmusic/app/data/SongInfoRepository$load$2$credits$1$1;
 
     .line 162
     .line 163
@@ -863,11 +863,11 @@
 
     .line 72
     .line 73
-    sget-object v4, Lcom/meth/music/data/webdav/WebDavRepository;->INSTANCE:Lcom/meth/music/data/webdav/WebDavRepository;
+    sget-object v4, Lcom/openmusic/app/data/webdav/WebDavRepository;->INSTANCE:Lcom/openmusic/app/data/webdav/WebDavRepository;
 
     .line 74
     .line 75
-    invoke-virtual {v4, v1, v2, v3, p0}, Lcom/meth/music/data/webdav/WebDavRepository;->testConnection-BWLJW6A(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {v4, v1, v2, v3, p0}, Lcom/openmusic/app/data/webdav/WebDavRepository;->testConnection-BWLJW6A(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 76
     .line 77
@@ -966,11 +966,11 @@
 
     .line 119
     .line 120
-    check-cast v1, Lcom/meth/music/data/sources/module/ModuleManager;
+    check-cast v1, Lcom/openmusic/app/data/sources/module/ModuleManager;
 
     .line 121
     .line 122
-    check-cast v3, Lcom/meth/music/data/sources/module/SpineModule;
+    check-cast v3, Lcom/openmusic/app/data/sources/module/SpineModule;
 
     .line 123
     .line 124
@@ -982,7 +982,7 @@
 
     .line 127
     .line 128
-    invoke-static {v1, v3, v8, p0}, Lcom/meth/music/data/sources/module/ModuleManager;->access$loadModuleNow-0E7RQCE(Lcom/meth/music/data/sources/module/ModuleManager;Lcom/meth/music/data/sources/module/SpineModule;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static {v1, v3, v8, p0}, Lcom/openmusic/app/data/sources/module/ModuleManager;->access$loadModuleNow-0E7RQCE(Lcom/openmusic/app/data/sources/module/ModuleManager;Lcom/openmusic/app/data/sources/module/SpineModule;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 129
     .line 130
@@ -1069,7 +1069,7 @@
 
     .line 166
     .line 167
-    check-cast v1, Lcom/meth/music/data/sources/MusicSource;
+    check-cast v1, Lcom/openmusic/app/data/sources/MusicSource;
 
     .line 168
     .line 169
@@ -1077,7 +1077,7 @@
 
     .line 170
     .line 171
-    check-cast v8, Lcom/meth/music/data/sources/StreamRequest;
+    check-cast v8, Lcom/openmusic/app/data/sources/StreamRequest;
 
     .line 172
     .line 173
@@ -1085,7 +1085,7 @@
 
     .line 174
     .line 175
-    invoke-interface {v1, v3, v8, p0}, Lcom/meth/music/data/sources/MusicSource;->stream(Ljava/lang/String;Lcom/meth/music/data/sources/StreamRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-interface {v1, v3, v8, p0}, Lcom/openmusic/app/data/sources/MusicSource;->stream(Ljava/lang/String;Lcom/openmusic/app/data/sources/StreamRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 176
     .line 177
@@ -1133,7 +1133,7 @@
 
     .line 195
     .line 196
-    check-cast v0, Lcom/meth/music/data/innertube/InnertubeParser;
+    check-cast v0, Lcom/openmusic/app/data/innertube/InnertubeParser;
 
     .line 197
     .line 198
@@ -1170,11 +1170,11 @@
     .line 211
     .line 212
     .line 213
-    sget-object v11, Lcom/meth/music/data/innertube/InnertubeParser;->INSTANCE:Lcom/meth/music/data/innertube/InnertubeParser;
+    sget-object v11, Lcom/openmusic/app/data/innertube/InnertubeParser;->INSTANCE:Lcom/openmusic/app/data/innertube/InnertubeParser;
 
     .line 214
     .line 215
-    sget-object v0, Lcom/meth/music/data/innertube/Innertube;->INSTANCE:Lcom/meth/music/data/innertube/Innertube;
+    sget-object v0, Lcom/openmusic/app/data/innertube/Innertube;->INSTANCE:Lcom/openmusic/app/data/innertube/Innertube;
 
     .line 216
     .line 217
@@ -1247,7 +1247,7 @@
     move-result-object v2
 
     .line 252
-    invoke-static {}, Lcom/meth/music/data/innertube/Innertube;->getSearchRegion()Ljava/lang/String;
+    invoke-static {}, Lcom/openmusic/app/data/innertube/Innertube;->getSearchRegion()Ljava/lang/String;
 
     .line 253
     .line 254
@@ -1285,7 +1285,7 @@
     move-object v6, p0
 
     .line 270
-    invoke-static/range {v0 .. v7}, Lcom/meth/music/data/innertube/Innertube;->postMusic$default(Lcom/meth/music/data/innertube/Innertube;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;I)Ljava/lang/Object;
+    invoke-static/range {v0 .. v7}, Lcom/openmusic/app/data/innertube/Innertube;->postMusic$default(Lcom/openmusic/app/data/innertube/Innertube;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;I)Ljava/lang/Object;
 
     .line 271
     .line 272
@@ -1306,11 +1306,11 @@
 
     .line 278
     .line 279
-    check-cast v8, Lcom/meth/music/data/model/SearchFilter;
+    check-cast v8, Lcom/openmusic/app/data/model/SearchFilter;
 
     .line 280
     .line 281
-    sget-object v1, Lcom/meth/music/data/model/SearchFilter;->VIDEOS:Lcom/meth/music/data/model/SearchFilter;
+    sget-object v1, Lcom/openmusic/app/data/model/SearchFilter;->VIDEOS:Lcom/openmusic/app/data/model/SearchFilter;
 
     .line 282
     .line 283
@@ -1331,7 +1331,7 @@
     .line 288
     .line 289
     .line 290
-    invoke-static {v0, v9}, Lcom/meth/music/data/innertube/InnertubeParser;->parseSearchPage(Lkotlinx/serialization/json/JsonObject;Z)Lcom/meth/music/data/innertube/InnertubeParser$SearchPage;
+    invoke-static {v0, v9}, Lcom/openmusic/app/data/innertube/InnertubeParser;->parseSearchPage(Lkotlinx/serialization/json/JsonObject;Z)Lcom/openmusic/app/data/innertube/InnertubeParser$SearchPage;
 
     .line 291
     .line 292
@@ -1339,7 +1339,7 @@
     move-result-object v0
 
     .line 294
-    iget-object v1, v0, Lcom/meth/music/data/innertube/InnertubeParser$SearchPage;->rows:Ljava/util/List;
+    iget-object v1, v0, Lcom/openmusic/app/data/innertube/InnertubeParser$SearchPage;->rows:Ljava/util/List;
 
     .line 295
     .line 296
@@ -1394,11 +1394,11 @@
     move-object v5, v4
 
     .line 321
-    check-cast v5, Lcom/meth/music/data/model/SearchResult;
+    check-cast v5, Lcom/openmusic/app/data/model/SearchResult;
 
     .line 322
     .line 323
-    invoke-static {v5}, Lcom/meth/music/data/YtMusicRepository;->access$identityKey(Lcom/meth/music/data/model/SearchResult;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/openmusic/app/data/YtMusicRepository;->access$identityKey(Lcom/openmusic/app/data/model/SearchResult;)Ljava/lang/String;
 
     .line 324
     .line 325
@@ -1427,15 +1427,15 @@
 
     .line 337
     :cond_e
-    iget-object v0, v0, Lcom/meth/music/data/innertube/InnertubeParser$SearchPage;->continuation:Ljava/lang/String;
+    iget-object v0, v0, Lcom/openmusic/app/data/innertube/InnertubeParser$SearchPage;->continuation:Ljava/lang/String;
 
     .line 338
     .line 339
-    new-instance v10, Lcom/meth/music/data/YtMusicRepository$SearchPage;
+    new-instance v10, Lcom/openmusic/app/data/YtMusicRepository$SearchPage;
 
     .line 340
     .line 341
-    invoke-direct {v10, v3, v0}, Lcom/meth/music/data/YtMusicRepository$SearchPage;-><init>(Ljava/util/ArrayList;Ljava/lang/String;)V
+    invoke-direct {v10, v3, v0}, Lcom/openmusic/app/data/YtMusicRepository$SearchPage;-><init>(Ljava/util/ArrayList;Ljava/lang/String;)V
 
     .line 342
     .line 343
@@ -1469,7 +1469,7 @@
 
     .line 356
     .line 357
-    check-cast v0, Lcom/meth/music/data/innertube/InnertubeParser;
+    check-cast v0, Lcom/openmusic/app/data/innertube/InnertubeParser;
 
     .line 358
     .line 359
@@ -1503,11 +1503,11 @@
     .line 371
     .line 372
     .line 373
-    sget-object v1, Lcom/meth/music/data/innertube/InnertubeParser;->INSTANCE:Lcom/meth/music/data/innertube/InnertubeParser;
+    sget-object v1, Lcom/openmusic/app/data/innertube/InnertubeParser;->INSTANCE:Lcom/openmusic/app/data/innertube/InnertubeParser;
 
     .line 374
     .line 375
-    sget-object v2, Lcom/meth/music/data/innertube/Innertube;->INSTANCE:Lcom/meth/music/data/innertube/Innertube;
+    sget-object v2, Lcom/openmusic/app/data/innertube/Innertube;->INSTANCE:Lcom/openmusic/app/data/innertube/Innertube;
 
     .line 376
     .line 377
@@ -1530,7 +1530,7 @@
     const/4 v2, 0x4
 
     .line 386
-    invoke-static {v3, v8, p0, v2}, Lcom/meth/music/data/innertube/Innertube;->browse$default(Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)Ljava/lang/Object;
+    invoke-static {v3, v8, p0, v2}, Lcom/openmusic/app/data/innertube/Innertube;->browse$default(Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)Ljava/lang/Object;
 
     .line 387
     .line 388
@@ -1559,7 +1559,7 @@
     .line 397
     .line 398
     .line 399
-    invoke-static {v2}, Lcom/meth/music/data/innertube/InnertubeParser;->parseHome(Lkotlinx/serialization/json/JsonObject;)Ljava/util/ArrayList;
+    invoke-static {v2}, Lcom/openmusic/app/data/innertube/InnertubeParser;->parseHome(Lkotlinx/serialization/json/JsonObject;)Ljava/util/ArrayList;
 
     .line 400
     .line 401
@@ -1622,7 +1622,7 @@
     .line 426
     .line 427
     .line 428
-    sget-object v1, Lcom/meth/music/data/innertube/Innertube;->INSTANCE:Lcom/meth/music/data/innertube/Innertube;
+    sget-object v1, Lcom/openmusic/app/data/innertube/Innertube;->INSTANCE:Lcom/openmusic/app/data/innertube/Innertube;
 
     .line 429
     .line 430
@@ -1634,7 +1634,7 @@
 
     .line 433
     .line 434
-    check-cast v3, Lcom/meth/music/data/model/PlaylistPrivacy;
+    check-cast v3, Lcom/openmusic/app/data/model/PlaylistPrivacy;
 
     .line 435
     .line 436
@@ -1646,7 +1646,7 @@
 
     .line 439
     .line 440
-    invoke-virtual {v1, v2, v3, v8, p0}, Lcom/meth/music/data/innertube/Innertube;->createPlaylist(Ljava/lang/String;Lcom/meth/music/data/model/PlaylistPrivacy;Ljava/util/List;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {v1, v2, v3, v8, p0}, Lcom/openmusic/app/data/innertube/Innertube;->createPlaylist(Ljava/lang/String;Lcom/openmusic/app/data/model/PlaylistPrivacy;Ljava/util/List;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 441
     .line 442
@@ -1790,7 +1790,7 @@
 
     .line 506
     .line 507
-    check-cast v3, Lcom/meth/music/data/SongInfoRepository$load$2$credits$1$1;
+    check-cast v3, Lcom/openmusic/app/data/SongInfoRepository$load$2$credits$1$1;
 
     .line 508
     .line 509
@@ -1869,7 +1869,7 @@
     .line 541
     .line 542
     :try_start_1
-    new-instance v4, Lcom/meth/music/data/stats/Backup$writeTo$2;
+    new-instance v4, Lcom/openmusic/app/data/stats/Backup$writeTo$2;
 
     .line 543
     .line 544
@@ -1877,7 +1877,7 @@
 
     .line 545
     .line 546
-    invoke-direct {v4, v3, v1, v7}, Lcom/meth/music/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v4, v3, v1, v7}, Lcom/openmusic/app/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 547
     .line 548

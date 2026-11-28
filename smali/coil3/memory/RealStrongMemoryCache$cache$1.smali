@@ -54,7 +54,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/meth/music/data/remote/EmbeddedArt$Reader;)V
+.method public constructor <init>(Lcom/openmusic/app/data/remote/EmbeddedArt$Reader;)V
     .locals 1
 
     const-string v0, "reader"
@@ -107,7 +107,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/data/remote/EmbeddedArt$Reader;
+    check-cast v0, Lcom/openmusic/app/data/remote/EmbeddedArt$Reader;
 
     .line 4
     .line 5
@@ -232,7 +232,7 @@
     long-to-int v1, v1
 
     .line 63
-    invoke-interface {v0, v1, v3, v4}, Lcom/meth/music/data/remote/EmbeddedArt$Reader;->read(IJ)[B
+    invoke-interface {v0, v1, v3, v4}, Lcom/openmusic/app/data/remote/EmbeddedArt$Reader;->read(IJ)[B
 
     .line 64
     .line 65

@@ -75,7 +75,7 @@
     .line 11
     .line 12
     .line 13
-    new-instance v3, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda57;
+    new-instance v3, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda57;
 
     .line 14
     .line 15
@@ -86,12 +86,12 @@
 
     .line 17
     .line 18
-    invoke-direct {v3, v1, v0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda57;-><init>(Landroidx/compose/runtime/MutableState;I)V
+    invoke-direct {v3, v1, v0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda57;-><init>(Landroidx/compose/runtime/MutableState;I)V
 
     .line 19
     .line 20
     .line 21
-    sget-object v0, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/meth/music/ui/MainViewModel$1$1;
+    sget-object v0, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->NoPressGesture:Lcom/openmusic/app/ui/MainViewModel$1$1;
 
     .line 22
     .line 23

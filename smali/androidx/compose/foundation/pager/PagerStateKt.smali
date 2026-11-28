@@ -393,14 +393,14 @@
     .line 46
     .line 47
     :cond_1
-    new-instance v3, Lcom/meth/music/ui/player/MusicVideoLayoutKt$$ExternalSyntheticLambda8;
+    new-instance v3, Lcom/openmusic/app/ui/player/MusicVideoLayoutKt$$ExternalSyntheticLambda8;
 
     .line 48
     .line 49
     const/4 v2, 0x1
 
     .line 50
-    invoke-direct {v3, p0, v2, p1}, Lcom/meth/music/ui/player/MusicVideoLayoutKt$$ExternalSyntheticLambda8;-><init>(IILkotlin/jvm/functions/Function0;)V
+    invoke-direct {v3, p0, v2, p1}, Lcom/openmusic/app/ui/player/MusicVideoLayoutKt$$ExternalSyntheticLambda8;-><init>(IILkotlin/jvm/functions/Function0;)V
 
     .line 51
     .line 52

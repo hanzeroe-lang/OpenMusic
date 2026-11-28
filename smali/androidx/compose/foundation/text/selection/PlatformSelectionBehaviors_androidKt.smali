@@ -6,7 +6,7 @@
 # static fields
 .field public static final LocalTextClassifierCoroutineContext:Landroidx/compose/runtime/StaticProvidableCompositionLocal;
 
-.field public static final PlatformSelectionBehaviorsFactory:Lcom/meth/music/ui/player/ComposableSingletons$SongStoryKt$$ExternalSyntheticLambda2;
+.field public static final PlatformSelectionBehaviorsFactory:Lcom/openmusic/app/ui/player/ComposableSingletons$SongStoryKt$$ExternalSyntheticLambda2;
 
 
 # direct methods
@@ -40,19 +40,19 @@
 
     .line 14
     .line 15
-    new-instance v0, Lcom/meth/music/ui/player/ComposableSingletons$SongStoryKt$$ExternalSyntheticLambda2;
+    new-instance v0, Lcom/openmusic/app/ui/player/ComposableSingletons$SongStoryKt$$ExternalSyntheticLambda2;
 
     .line 16
     .line 17
     const/4 v1, 0x1
 
     .line 18
-    invoke-direct {v0, v1}, Lcom/meth/music/ui/player/ComposableSingletons$SongStoryKt$$ExternalSyntheticLambda2;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/ui/player/ComposableSingletons$SongStoryKt$$ExternalSyntheticLambda2;-><init>(I)V
 
     .line 19
     .line 20
     .line 21
-    sput-object v0, Landroidx/compose/foundation/text/selection/PlatformSelectionBehaviors_androidKt;->PlatformSelectionBehaviorsFactory:Lcom/meth/music/ui/player/ComposableSingletons$SongStoryKt$$ExternalSyntheticLambda2;
+    sput-object v0, Landroidx/compose/foundation/text/selection/PlatformSelectionBehaviors_androidKt;->PlatformSelectionBehaviorsFactory:Lcom/openmusic/app/ui/player/ComposableSingletons$SongStoryKt$$ExternalSyntheticLambda2;
 
     .line 22
     .line 23

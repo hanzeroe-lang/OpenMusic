@@ -2144,7 +2144,7 @@
 
     .line 12
     .line 13
-    check-cast v4, Lcom/meth/music/data/sources/AddonSource$rows$1;
+    check-cast v4, Lcom/openmusic/app/data/sources/AddonSource$rows$1;
 
     .line 14
     .line 15
@@ -2168,7 +2168,7 @@
 
     .line 24
     .line 25
-    check-cast v3, Lcom/meth/music/data/sources/AddonSource$rows$1;
+    check-cast v3, Lcom/openmusic/app/data/sources/AddonSource$rows$1;
 
     .line 26
     .line 27

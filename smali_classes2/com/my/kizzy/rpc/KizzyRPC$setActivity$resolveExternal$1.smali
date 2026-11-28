@@ -19,7 +19,7 @@
 
 
 # direct methods
-.method public constructor <init>(ILcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;Lkotlin/coroutines/Continuation;)V
+.method public constructor <init>(ILcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;Lkotlin/coroutines/Continuation;)V
     .locals 1
 
     const/4 v0, 0x3
@@ -61,7 +61,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/io/File;Lcom/meth/music/ui/player/LyricsShareRequest;ILkotlin/coroutines/Continuation;)V
+.method public constructor <init>(Ljava/io/File;Lcom/openmusic/app/ui/player/LyricsShareRequest;ILkotlin/coroutines/Continuation;)V
     .locals 1
 
     const/4 v0, 0x5
@@ -286,7 +286,7 @@
 
     .line 70
     .line 71
-    check-cast v0, Lcom/meth/music/data/sources/AddonSource;
+    check-cast v0, Lcom/openmusic/app/data/sources/AddonSource;
 
     .line 72
     .line 73
@@ -318,7 +318,7 @@
 
     .line 85
     .line 86
-    check-cast v0, Lcom/meth/music/data/sources/MusicSource;
+    check-cast v0, Lcom/openmusic/app/data/sources/MusicSource;
 
     .line 87
     .line 88
@@ -350,7 +350,7 @@
 
     .line 100
     .line 101
-    check-cast v0, Lcom/meth/music/data/sources/SourceConfig;
+    check-cast v0, Lcom/openmusic/app/data/sources/SourceConfig;
 
     .line 102
     .line 103
@@ -435,7 +435,7 @@
 
     .line 139
     .line 140
-    check-cast v0, Lcom/meth/music/ui/screens/LibraryKind;
+    check-cast v0, Lcom/openmusic/app/ui/screens/LibraryKind;
 
     .line 141
     .line 142
@@ -467,7 +467,7 @@
 
     .line 154
     .line 155
-    check-cast p2, Lcom/meth/music/data/stats/ReplayPeriod;
+    check-cast p2, Lcom/openmusic/app/data/stats/ReplayPeriod;
 
     .line 156
     .line 157
@@ -506,7 +506,7 @@
     move-object v6, p1
 
     .line 173
-    check-cast v6, Lcom/meth/music/ui/player/QueueTrack;
+    check-cast v6, Lcom/openmusic/app/ui/player/QueueTrack;
 
     .line 174
     .line 175
@@ -517,7 +517,7 @@
     move-object v7, p1
 
     .line 178
-    check-cast v7, Lcom/meth/music/ui/player/QueueSwipeAction;
+    check-cast v7, Lcom/openmusic/app/ui/player/QueueSwipeAction;
 
     .line 179
     .line 180
@@ -684,7 +684,7 @@
 
     .line 254
     .line 255
-    check-cast v1, Lcom/meth/music/ui/player/LyricsShareRequest;
+    check-cast v1, Lcom/openmusic/app/ui/player/LyricsShareRequest;
 
     .line 256
     .line 257
@@ -692,7 +692,7 @@
 
     .line 258
     .line 259
-    invoke-direct {p2, v0, v1, v2, v9}, Lcom/my/kizzy/rpc/KizzyRPC$setActivity$resolveExternal$1;-><init>(Ljava/io/File;Lcom/meth/music/ui/player/LyricsShareRequest;ILkotlin/coroutines/Continuation;)V
+    invoke-direct {p2, v0, v1, v2, v9}, Lcom/my/kizzy/rpc/KizzyRPC$setActivity$resolveExternal$1;-><init>(Ljava/io/File;Lcom/openmusic/app/ui/player/LyricsShareRequest;ILkotlin/coroutines/Continuation;)V
 
     .line 260
     .line 261
@@ -730,7 +730,7 @@
     move-object v7, p1
 
     .line 276
-    check-cast v7, Lcom/meth/music/dj/CustomMix$Seed;
+    check-cast v7, Lcom/openmusic/app/dj/CustomMix$Seed;
 
     .line 277
     .line 278
@@ -775,7 +775,7 @@
     move-object v7, p1
 
     .line 296
-    check-cast v7, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;
+    check-cast v7, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;
 
     .line 297
     .line 298
@@ -804,7 +804,7 @@
     move-object v9, p1
 
     .line 309
-    invoke-direct/range {v5 .. v10}, Lcom/my/kizzy/rpc/KizzyRPC$setActivity$resolveExternal$1;-><init>(ILcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v5 .. v10}, Lcom/my/kizzy/rpc/KizzyRPC$setActivity$resolveExternal$1;-><init>(ILcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;Lkotlin/coroutines/Continuation;)V
 
     .line 310
     .line 311
@@ -876,7 +876,7 @@
 
     .line 340
     .line 341
-    check-cast p2, Lcom/meth/music/data/model/Song;
+    check-cast p2, Lcom/openmusic/app/data/model/Song;
 
     .line 342
     .line 343
@@ -1947,7 +1947,7 @@
 
     .line 115
     .line 116
-    invoke-static {v2, v3, v0, p0}, Lcom/meth/music/data/smb/SmbAuth;->access$loadStringArray(Lorg/jetbrains/compose/resources/StringArrayResource;Lorg/jetbrains/compose/resources/DefaultAndroidResourceReader;Lorg/jetbrains/compose/resources/ResourceEnvironment;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static {v2, v3, v0, p0}, Lcom/openmusic/app/data/smb/SmbAuth;->access$loadStringArray(Lorg/jetbrains/compose/resources/StringArrayResource;Lorg/jetbrains/compose/resources/DefaultAndroidResourceReader;Lorg/jetbrains/compose/resources/ResourceEnvironment;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 117
     .line 118
@@ -2048,7 +2048,7 @@
     move-result-object v1
 
     .line 164
-    new-instance v2, Lcom/meth/music/playback/PartySync$start$1$2;
+    new-instance v2, Lcom/openmusic/app/playback/PartySync$start$1$2;
 
     .line 165
     .line 166
@@ -2063,7 +2063,7 @@
     const/4 v5, 0x5
 
     .line 171
-    invoke-direct {v2, v3, v5}, Lcom/meth/music/playback/PartySync$start$1$2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v3, v5}, Lcom/openmusic/app/playback/PartySync$start$1$2;-><init>(Ljava/lang/Object;I)V
 
     .line 172
     .line 173
@@ -2178,7 +2178,7 @@
 
     .line 221
     .line 222
-    check-cast v2, Lcom/meth/music/data/sources/AddonSource;
+    check-cast v2, Lcom/openmusic/app/data/sources/AddonSource;
 
     .line 223
     .line 224
@@ -2215,7 +2215,7 @@
 
     .line 239
     .line 240
-    invoke-virtual {v2, p0}, Lcom/meth/music/data/sources/AddonSource;->manifestName(Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {v2, p0}, Lcom/openmusic/app/data/sources/AddonSource;->manifestName(Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 241
     .line 242
@@ -2379,7 +2379,7 @@
 
     .line 309
     .line 310
-    check-cast v2, Lcom/meth/music/data/sources/MusicSource;
+    check-cast v2, Lcom/openmusic/app/data/sources/MusicSource;
 
     .line 311
     .line 312
@@ -2416,7 +2416,7 @@
 
     .line 327
     .line 328
-    invoke-interface {v2, p0}, Lcom/meth/music/data/sources/MusicSource;->health(Lkotlin/coroutines/jvm/internal/SuspendLambda;)Ljava/lang/Object;
+    invoke-interface {v2, p0}, Lcom/openmusic/app/data/sources/MusicSource;->health(Lkotlin/coroutines/jvm/internal/SuspendLambda;)Ljava/lang/Object;
 
     .line 329
     .line 330
@@ -2433,7 +2433,7 @@
     .line 335
     :cond_f
     :goto_9
-    check-cast v0, Lcom/meth/music/data/sources/SourceHealth;
+    check-cast v0, Lcom/openmusic/app/data/sources/SourceHealth;
 
     .line 336
     .line 337
@@ -2492,7 +2492,7 @@
 
     .line 360
     :cond_10
-    new-instance v0, Lcom/meth/music/data/sources/SourceHealth$Unreachable;
+    new-instance v0, Lcom/openmusic/app/data/sources/SourceHealth$Unreachable;
 
     .line 361
     .line 362
@@ -2516,7 +2516,7 @@
 
     .line 370
     :goto_d
-    invoke-direct {v0, v5}, Lcom/meth/music/data/sources/SourceHealth$Unreachable;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v5}, Lcom/openmusic/app/data/sources/SourceHealth$Unreachable;-><init>(Ljava/lang/String;)V
 
     .line 371
     .line 372
@@ -2609,7 +2609,7 @@
 
     .line 410
     .line 411
-    check-cast v2, Lcom/meth/music/data/sources/SourceConfig;
+    check-cast v2, Lcom/openmusic/app/data/sources/SourceConfig;
 
     .line 412
     .line 413
@@ -2618,7 +2618,7 @@
 
     .line 414
     .line 415
-    sget-object v3, Lcom/meth/music/data/sources/SourceRegistry;->INSTANCE:Lcom/meth/music/data/sources/SourceRegistry;
+    sget-object v3, Lcom/openmusic/app/data/sources/SourceRegistry;->INSTANCE:Lcom/openmusic/app/data/sources/SourceRegistry;
 
     .line 416
     .line 417
@@ -2650,7 +2650,7 @@
 
     .line 430
     .line 431
-    invoke-static {v2}, Lcom/meth/music/data/sources/SourceRegistry;->build(Lcom/meth/music/data/sources/SourceConfig;)Lcom/meth/music/data/sources/MusicSource;
+    invoke-static {v2}, Lcom/openmusic/app/data/sources/SourceRegistry;->build(Lcom/openmusic/app/data/sources/SourceConfig;)Lcom/openmusic/app/data/sources/MusicSource;
 
     .line 432
     .line 433
@@ -2658,7 +2658,7 @@
     move-result-object v0
 
     .line 435
-    invoke-interface {v0, p0}, Lcom/meth/music/data/sources/MusicSource;->health(Lkotlin/coroutines/jvm/internal/SuspendLambda;)Ljava/lang/Object;
+    invoke-interface {v0, p0}, Lcom/openmusic/app/data/sources/MusicSource;->health(Lkotlin/coroutines/jvm/internal/SuspendLambda;)Ljava/lang/Object;
 
     .line 436
     .line 437
@@ -2675,7 +2675,7 @@
     .line 442
     :cond_14
     :goto_f
-    check-cast v0, Lcom/meth/music/data/sources/SourceHealth;
+    check-cast v0, Lcom/openmusic/app/data/sources/SourceHealth;
 
     .line 443
     .line 444
@@ -2734,7 +2734,7 @@
 
     .line 467
     :cond_15
-    new-instance v0, Lcom/meth/music/data/sources/SourceHealth$Unreachable;
+    new-instance v0, Lcom/openmusic/app/data/sources/SourceHealth$Unreachable;
 
     .line 468
     .line 469
@@ -2758,7 +2758,7 @@
 
     .line 477
     :goto_13
-    invoke-direct {v0, v5}, Lcom/meth/music/data/sources/SourceHealth$Unreachable;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v5}, Lcom/openmusic/app/data/sources/SourceHealth$Unreachable;-><init>(Ljava/lang/String;)V
 
     .line 478
     .line 479
@@ -2818,7 +2818,7 @@
     .line 503
     .line 504
     .line 505
-    sget-object v1, Lcom/meth/music/data/listentogether/ListenTogether;->INSTANCE:Lcom/meth/music/data/listentogether/ListenTogether;
+    sget-object v1, Lcom/openmusic/app/data/listentogether/ListenTogether;->INSTANCE:Lcom/openmusic/app/data/listentogether/ListenTogether;
 
     .line 506
     .line 507
@@ -2830,7 +2830,7 @@
 
     .line 510
     .line 511
-    invoke-virtual {v1, v2, p0}, Lcom/meth/music/data/listentogether/ListenTogether;->setCustomServerUrl(Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {v1, v2, p0}, Lcom/openmusic/app/data/listentogether/ListenTogether;->setCustomServerUrl(Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 512
     .line 513
@@ -2855,7 +2855,7 @@
 
     .line 521
     .line 522
-    invoke-static {v0, v7}, Lcom/meth/music/ui/screens/LosslessCardKt;->PartyServerEditor$lambda$10(Landroidx/compose/runtime/MutableState;Z)V
+    invoke-static {v0, v7}, Lcom/openmusic/app/ui/screens/LosslessCardKt;->PartyServerEditor$lambda$10(Landroidx/compose/runtime/MutableState;Z)V
 
     .line 523
     .line 524
@@ -2986,11 +2986,11 @@
 
     .line 586
     .line 587
-    check-cast v2, Lcom/meth/music/ui/screens/LibraryKind;
+    check-cast v2, Lcom/openmusic/app/ui/screens/LibraryKind;
 
     .line 588
     .line 589
-    sget-object v3, Lcom/meth/music/ui/screens/LibraryKind;->DOWNLOADED:Lcom/meth/music/ui/screens/LibraryKind;
+    sget-object v3, Lcom/openmusic/app/ui/screens/LibraryKind;->DOWNLOADED:Lcom/openmusic/app/ui/screens/LibraryKind;
 
     .line 590
     .line 591
@@ -2998,7 +2998,7 @@
 
     .line 592
     .line 593
-    sget-object v2, Lcom/meth/music/ui/AppUi;->installed:Lcom/meth/music/ui/AndroidAppUiHost;
+    sget-object v2, Lcom/openmusic/app/ui/AppUi;->installed:Lcom/openmusic/app/ui/AndroidAppUiHost;
 
     .line 594
     .line 595
@@ -3026,7 +3026,7 @@
 
     .line 606
     .line 607
-    invoke-virtual {v2, p0}, Lcom/meth/music/ui/AndroidAppUiHost;->downloadedSongs(Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {v2, p0}, Lcom/openmusic/app/ui/AndroidAppUiHost;->downloadedSongs(Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 608
     .line 609
@@ -3195,7 +3195,7 @@
 
     .line 683
     .line 684
-    sget-object v2, Lcom/meth/music/data/stats/ListeningStats;->INSTANCE:Lcom/meth/music/data/stats/ListeningStats;
+    sget-object v2, Lcom/openmusic/app/data/stats/ListeningStats;->INSTANCE:Lcom/openmusic/app/data/stats/ListeningStats;
 
     .line 685
     .line 686
@@ -3203,7 +3203,7 @@
 
     .line 687
     .line 688
-    check-cast v2, Lcom/meth/music/data/stats/ReplayPeriod;
+    check-cast v2, Lcom/openmusic/app/data/stats/ReplayPeriod;
 
     .line 689
     .line 690
@@ -3215,7 +3215,7 @@
 
     .line 693
     .line 694
-    invoke-static {v2, p0}, Lcom/meth/music/data/stats/ListeningStats;->summary(Lcom/meth/music/data/stats/ReplayPeriod;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static {v2, p0}, Lcom/openmusic/app/data/stats/ListeningStats;->summary(Lcom/openmusic/app/data/stats/ReplayPeriod;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 695
     .line 696
@@ -3235,7 +3235,7 @@
 
     .line 702
     :goto_1b
-    check-cast v2, Lcom/meth/music/data/stats/ReplaySummary;
+    check-cast v2, Lcom/openmusic/app/data/stats/ReplaySummary;
 
     .line 703
     .line 704
@@ -3324,7 +3324,7 @@
 
     .line 744
     .line 745
-    check-cast v2, Lcom/meth/music/ui/player/QueueTrack;
+    check-cast v2, Lcom/openmusic/app/ui/player/QueueTrack;
 
     .line 746
     .line 747
@@ -3332,7 +3332,7 @@
 
     .line 748
     .line 749
-    check-cast v3, Lcom/meth/music/ui/player/QueueSwipeAction;
+    check-cast v3, Lcom/openmusic/app/ui/player/QueueSwipeAction;
 
     .line 750
     .line 751
@@ -3429,7 +3429,7 @@
 
     .line 793
     .line 794
-    sget v5, Lcom/meth/music/ui/player/NowPlayingScreenKt;->THUMB_SIZE:F
+    sget v5, Lcom/openmusic/app/ui/player/NowPlayingScreenKt;->THUMB_SIZE:F
 
     .line 795
     .line 796
@@ -3581,11 +3581,11 @@
     move v7, v3
 
     .line 863
-    new-instance v3, Lcom/meth/music/ui/player/PlayerLyricsKt$LyricsPanel$8$1$$ExternalSyntheticLambda0;
+    new-instance v3, Lcom/openmusic/app/ui/player/PlayerLyricsKt$LyricsPanel$8$1$$ExternalSyntheticLambda0;
 
     .line 864
     .line 865
-    invoke-direct {v3, v0, v2}, Lcom/meth/music/ui/player/PlayerLyricsKt$LyricsPanel$8$1$$ExternalSyntheticLambda0;-><init>(Landroidx/compose/runtime/ParcelableSnapshotMutableFloatState;I)V
+    invoke-direct {v3, v0, v2}, Lcom/openmusic/app/ui/player/PlayerLyricsKt$LyricsPanel$8$1$$ExternalSyntheticLambda0;-><init>(Landroidx/compose/runtime/ParcelableSnapshotMutableFloatState;I)V
 
     .line 866
     .line 867
@@ -3710,7 +3710,7 @@
 
     .line 921
     :cond_2f
-    invoke-static {v2}, Lcom/meth/music/ui/player/LyricFocusKt;->isLikelyBlackFrame(Landroidx/compose/ui/graphics/AndroidImageBitmap;)Z
+    invoke-static {v2}, Lcom/openmusic/app/ui/player/LyricFocusKt;->isLikelyBlackFrame(Landroidx/compose/ui/graphics/AndroidImageBitmap;)Z
 
     .line 922
     .line 923
@@ -3738,11 +3738,11 @@
     move-result-object v3
 
     .line 934
-    new-instance v5, Lcom/meth/music/ui/player/MixViewPopupKt$rememberWaveColors$1$1$colors$1;
+    new-instance v5, Lcom/openmusic/app/ui/player/MixViewPopupKt$rememberWaveColors$1$1$colors$1;
 
     .line 935
     .line 936
-    invoke-direct {v5, v2, v9, v1}, Lcom/meth/music/ui/player/MixViewPopupKt$rememberWaveColors$1$1$colors$1;-><init>(Landroidx/compose/ui/graphics/AndroidImageBitmap;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v5, v2, v9, v1}, Lcom/openmusic/app/ui/player/MixViewPopupKt$rememberWaveColors$1$1$colors$1;-><init>(Landroidx/compose/ui/graphics/AndroidImageBitmap;Lkotlin/coroutines/Continuation;I)V
 
     .line 937
     .line 938
@@ -3792,16 +3792,16 @@
 
     .line 959
     .line 960
-    new-instance v2, Lcom/meth/music/ui/player/MeshPalette;
+    new-instance v2, Lcom/openmusic/app/ui/player/MeshPalette;
 
     .line 961
     .line 962
-    invoke-direct {v2, v1}, Lcom/meth/music/ui/player/MeshPalette;-><init>(Ljava/util/List;)V
+    invoke-direct {v2, v1}, Lcom/openmusic/app/ui/player/MeshPalette;-><init>(Ljava/util/List;)V
 
     .line 963
     .line 964
     .line 965
-    sget-object v1, Lcom/meth/music/ui/player/MeshGradientKt;->FallbackColors:Ljava/util/List;
+    sget-object v1, Lcom/openmusic/app/ui/player/MeshGradientKt;->FallbackColors:Ljava/util/List;
 
     .line 966
     .line 967
@@ -3925,7 +3925,7 @@
     .line 1021
     .line 1022
     :try_start_7
-    new-instance v3, Lcom/meth/music/wear/WatchInstaller$refresh$1$2$1;
+    new-instance v3, Lcom/openmusic/app/wear/WatchInstaller$refresh$1$2$1;
 
     .line 1023
     .line 1024
@@ -3937,7 +3937,7 @@
 
     .line 1027
     .line 1028
-    invoke-direct {v3, v1, v5, v9, v2}, Lcom/meth/music/wear/WatchInstaller$refresh$1$2$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v3, v1, v5, v9, v2}, Lcom/openmusic/app/wear/WatchInstaller$refresh$1$2$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 1029
     .line 1030
@@ -4029,7 +4029,7 @@
 
     .line 1070
     .line 1071
-    check-cast v1, Lcom/meth/music/ui/player/LyricsShareRequest;
+    check-cast v1, Lcom/openmusic/app/ui/player/LyricsShareRequest;
 
     .line 1072
     .line 1073
@@ -4098,14 +4098,14 @@
     .line 1105
     .line 1106
     .line 1107
-    iget-object v1, v1, Lcom/meth/music/ui/player/LyricsShareRequest;->backdrop:Landroidx/compose/ui/graphics/AndroidImageBitmap;
+    iget-object v1, v1, Lcom/openmusic/app/ui/player/LyricsShareRequest;->backdrop:Landroidx/compose/ui/graphics/AndroidImageBitmap;
 
     .line 1108
     .line 1109
     int-to-float v2, v2
 
     .line 1110
-    invoke-static {v5, v1, v2}, Lcom/meth/music/ui/player/LyricsShareCardKt;->drawPlayerBackdrop(Landroid/graphics/Canvas;Landroidx/compose/ui/graphics/AndroidImageBitmap;F)V
+    invoke-static {v5, v1, v2}, Lcom/openmusic/app/ui/player/LyricsShareCardKt;->drawPlayerBackdrop(Landroid/graphics/Canvas;Landroidx/compose/ui/graphics/AndroidImageBitmap;F)V
 
     .line 1111
     .line 1112
@@ -4241,7 +4241,7 @@
 
     .line 1163
     .line 1164
-    check-cast v0, Lcom/meth/music/dj/CustomMix$Seed;
+    check-cast v0, Lcom/openmusic/app/dj/CustomMix$Seed;
 
     .line 1165
     .line 1166
@@ -4349,7 +4349,7 @@
     :cond_39
     :goto_2b
     :try_start_e
-    sget-object v3, Lcom/meth/music/dj/CustomMix;->INSTANCE:Lcom/meth/music/dj/CustomMix;
+    sget-object v3, Lcom/openmusic/app/dj/CustomMix;->INSTANCE:Lcom/openmusic/app/dj/CustomMix;
 
     .line 1213
     .line 1214
@@ -4357,7 +4357,7 @@
 
     .line 1215
     .line 1216
-    invoke-virtual {v3, v0, p0}, Lcom/meth/music/dj/CustomMix;->picture(Lcom/meth/music/dj/CustomMix$Seed;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {v3, v0, p0}, Lcom/openmusic/app/dj/CustomMix;->picture(Lcom/openmusic/app/dj/CustomMix$Seed;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 1217
     .line 1218
@@ -4374,7 +4374,7 @@
     .line 1223
     :cond_3a
     :goto_2c
-    check-cast v3, Lcom/meth/music/dj/CustomMix$Seed;
+    check-cast v3, Lcom/openmusic/app/dj/CustomMix$Seed;
 
     .line 1224
     .line 1225
@@ -4406,7 +4406,7 @@
 
     .line 1236
     .line 1237
-    sget-object v5, Lcom/meth/music/ui/library/MixBuilderKt;->FILTER_LABELS:Ljava/util/Map;
+    sget-object v5, Lcom/openmusic/app/ui/library/MixBuilderKt;->FILTER_LABELS:Ljava/util/Map;
 
     .line 1238
     .line 1239
@@ -4468,11 +4468,11 @@
     move-result-object v6
 
     .line 1268
-    check-cast v6, Lcom/meth/music/dj/CustomMix$Seed;
+    check-cast v6, Lcom/openmusic/app/dj/CustomMix$Seed;
 
     .line 1269
     .line 1270
-    invoke-virtual {v6}, Lcom/meth/music/dj/CustomMix$Seed;->getKey()Ljava/lang/String;
+    invoke-virtual {v6}, Lcom/openmusic/app/dj/CustomMix$Seed;->getKey()Ljava/lang/String;
 
     .line 1271
     .line 1272
@@ -4480,7 +4480,7 @@
     move-result-object v8
 
     .line 1274
-    invoke-virtual {v0}, Lcom/meth/music/dj/CustomMix$Seed;->getKey()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/dj/CustomMix$Seed;->getKey()Ljava/lang/String;
 
     .line 1275
     .line 1276
@@ -4547,7 +4547,7 @@
 
     .line 1303
     .line 1304
-    check-cast v0, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;
+    check-cast v0, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;
 
     .line 1305
     .line 1306
@@ -4589,7 +4589,7 @@
 
     .line 1325
     .line 1326
-    invoke-virtual {v0, v2}, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->snapTo(I)V
+    invoke-virtual {v0, v2}, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->snapTo(I)V
 
     .line 1327
     .line 1328
@@ -4598,7 +4598,7 @@
 
     .line 1330
     :cond_3e
-    iget v3, v0, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->index:I
+    iget v3, v0, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->index:I
 
     .line 1331
     .line 1332
@@ -4610,7 +4610,7 @@
 
     .line 1335
     :cond_3f
-    iget-boolean v3, v0, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->reduceMotion:Z
+    iget-boolean v3, v0, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->reduceMotion:Z
 
     .line 1336
     .line 1337
@@ -4618,7 +4618,7 @@
 
     .line 1338
     .line 1339
-    invoke-virtual {v0, v2}, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->snapTo(I)V
+    invoke-virtual {v0, v2}, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->snapTo(I)V
 
     .line 1340
     .line 1341
@@ -4627,30 +4627,30 @@
 
     .line 1343
     :cond_40
-    iput v2, v0, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->index:I
+    iput v2, v0, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->index:I
 
     .line 1344
     .line 1345
-    iput-boolean v11, v0, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->travelActive:Z
+    iput-boolean v11, v0, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->travelActive:Z
 
     .line 1346
     .line 1347
-    iput-boolean v11, v0, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->lifted:Z
+    iput-boolean v11, v0, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->lifted:Z
 
     .line 1348
     .line 1349
-    iget-wide v5, v0, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->travelPos:D
+    iget-wide v5, v0, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->travelPos:D
 
     .line 1350
     .line 1351
-    iput-wide v5, v0, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->travelFrom:D
+    iput-wide v5, v0, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->travelFrom:D
 
     .line 1352
     .line 1353
     int-to-double v7, v2
 
     .line 1354
-    iput-wide v7, v0, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->travelTarget:D
+    iput-wide v7, v0, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->travelTarget:D
 
     .line 1355
     .line 1356
@@ -4697,11 +4697,11 @@
 
     .line 1377
     :goto_30
-    iput-wide v5, v0, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->travelSign:D
+    iput-wide v5, v0, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->travelSign:D
 
     .line 1378
     .line 1379
-    iget-object v3, v0, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->isFlat$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    iget-object v3, v0, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->isFlat$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 1380
     .line 1381
@@ -4714,7 +4714,7 @@
     .line 1384
     .line 1385
     .line 1386
-    invoke-virtual {v0}, Lcom/meth/music/ui/components/floatingtabbar/GlassPillMotion;->start()V
+    invoke-virtual {v0}, Lcom/openmusic/app/ui/components/floatingtabbar/GlassPillMotion;->start()V
 
     .line 1387
     .line 1388
@@ -4840,7 +4840,7 @@
 
     .line 1445
     .line 1446
-    sget v2, Lcom/meth/music/ui/components/DacVolumeHudKt;->HUD_HEIGHT:F
+    sget v2, Lcom/openmusic/app/ui/components/DacVolumeHudKt;->HUD_HEIGHT:F
 
     .line 1447
     .line 1448
@@ -4952,7 +4952,7 @@
 
     .line 1496
     .line 1497
-    sget v1, Lcom/meth/music/ui/components/DacVolumeHudKt;->HUD_HEIGHT:F
+    sget v1, Lcom/openmusic/app/ui/components/DacVolumeHudKt;->HUD_HEIGHT:F
 
     .line 1498
     .line 1499
@@ -4986,7 +4986,7 @@
 
     .line 1512
     .line 1513
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 1514
     .line 1515
@@ -5052,7 +5052,7 @@
 
     .line 1544
     .line 1545
-    invoke-static {v1, v3}, Lcom/meth/music/data/model/ModelsKt;->artworkAt(Lcom/meth/music/data/model/Song;I)Ljava/lang/String;
+    invoke-static {v1, v3}, Lcom/openmusic/app/data/model/ModelsKt;->artworkAt(Lcom/openmusic/app/data/model/Song;I)Ljava/lang/String;
 
     .line 1546
     .line 1547
@@ -5064,7 +5064,7 @@
 
     .line 1550
     .line 1551
-    iget-object v3, v1, Lcom/meth/music/data/model/Song;->thumbnailUrl:Ljava/lang/String;
+    iget-object v3, v1, Lcom/openmusic/app/data/model/Song;->thumbnailUrl:Ljava/lang/String;
 
     .line 1552
     .line 1553
@@ -5081,11 +5081,11 @@
     move-result-object v5
 
     .line 1559
-    new-instance v6, Lcom/meth/music/ui/components/CoverArtSaverKt$saveCoverArt$1$saved$1;
+    new-instance v6, Lcom/openmusic/app/ui/components/CoverArtSaverKt$saveCoverArt$1$saved$1;
 
     .line 1560
     .line 1561
-    invoke-direct {v6, v3, v0, v1, v9}, Lcom/meth/music/ui/components/CoverArtSaverKt$saveCoverArt$1$saved$1;-><init>(Ljava/lang/String;Landroid/content/Context;Lcom/meth/music/data/model/Song;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v6, v3, v0, v1, v9}, Lcom/openmusic/app/ui/components/CoverArtSaverKt$saveCoverArt$1$saved$1;-><init>(Ljava/lang/String;Landroid/content/Context;Lcom/openmusic/app/data/model/Song;Lkotlin/coroutines/Continuation;)V
 
     .line 1562
     .line 1563

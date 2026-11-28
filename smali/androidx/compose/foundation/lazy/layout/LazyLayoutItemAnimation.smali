@@ -386,7 +386,7 @@
     .line 40
     .line 41
     :cond_2
-    new-instance v0, Lcom/meth/music/ui/MainViewModel$toggleLibrary$2;
+    new-instance v0, Lcom/openmusic/app/ui/MainViewModel$toggleLibrary$2;
 
     .line 42
     .line 43
@@ -399,7 +399,7 @@
     move-object v2, p0
 
     .line 46
-    invoke-direct/range {v0 .. v6}, Lcom/meth/music/ui/MainViewModel$toggleLibrary$2;-><init>(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v0 .. v6}, Lcom/openmusic/app/ui/MainViewModel$toggleLibrary$2;-><init>(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 47
     .line 48

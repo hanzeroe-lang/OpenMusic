@@ -45,7 +45,7 @@
 
 
 # virtual methods
-.method public final getOrFetch(Ljava/lang/String;Lcom/meth/music/data/YtMusicRepository$rate$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+.method public final getOrFetch(Ljava/lang/String;Lcom/openmusic/app/data/YtMusicRepository$rate$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
     .locals 5
 
     .line 1
@@ -211,7 +211,7 @@
 
     .line 78
     .line 79
-    invoke-virtual {p2, v0}, Lcom/meth/music/data/YtMusicRepository$rate$2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Lcom/openmusic/app/data/YtMusicRepository$rate$2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 80
     .line 81

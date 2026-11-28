@@ -25,7 +25,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingSession;)V
+    invoke-static {v0}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingSession;)V
 
     .line 6
     .line 7

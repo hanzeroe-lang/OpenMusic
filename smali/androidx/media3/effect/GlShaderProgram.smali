@@ -22,7 +22,7 @@
 .method public abstract setInputListener(Landroidx/media3/effect/GlShaderProgram$InputListener;)V
 .end method
 
-.method public abstract setOutputListener(Lcom/meth/music/ui/replay/Fonts;)V
+.method public abstract setOutputListener(Lcom/openmusic/app/ui/replay/Fonts;)V
 .end method
 
 .method public abstract signalEndOfCurrentInputStream()V

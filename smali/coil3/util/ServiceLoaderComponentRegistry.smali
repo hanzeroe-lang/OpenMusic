@@ -14,14 +14,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda3;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda3;
 
     .line 2
     .line 3
     const/4 v1, 0x2
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda3;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda3;-><init>(I)V
 
     .line 5
     .line 6
@@ -38,14 +38,14 @@
 
     .line 12
     .line 13
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda3;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda3;
 
     .line 14
     .line 15
     const/4 v1, 0x3
 
     .line 16
-    invoke-direct {v0, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda3;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda3;-><init>(I)V
 
     .line 17
     .line 18

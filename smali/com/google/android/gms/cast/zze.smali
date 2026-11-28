@@ -159,7 +159,7 @@
 
     .line 57
     .line 58
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda240;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda240;
 
     .line 59
     .line 60
@@ -167,7 +167,7 @@
 
     .line 61
     .line 62
-    invoke-direct {v0, p2, v1, p0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda240;-><init>(IIZ)V
+    invoke-direct {v0, p2, v1, p0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda240;-><init>(IIZ)V
 
     .line 63
     .line 64
@@ -205,7 +205,7 @@
 
     .line 79
     .line 80
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda240;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda240;
 
     .line 81
     .line 82
@@ -213,7 +213,7 @@
 
     .line 83
     .line 84
-    invoke-direct {v0, p2, v1, p0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda240;-><init>(IIZ)V
+    invoke-direct {v0, p2, v1, p0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda240;-><init>(IIZ)V
 
     .line 85
     .line 86
@@ -285,7 +285,7 @@
     .line 116
     .line 117
     :cond_5
-    new-instance v2, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda5;
+    new-instance v2, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda5;
 
     .line 118
     .line 119
@@ -293,7 +293,7 @@
 
     .line 120
     .line 121
-    invoke-direct {v2, p0, v3, v1, v0}, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda5;-><init>(ZLjava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3, v1, v0}, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda5;-><init>(ZLjava/lang/Object;Ljava/lang/Object;I)V
 
     .line 122
     .line 123
@@ -335,7 +335,7 @@
 
     .line 141
     .line 142
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda240;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda240;
 
     .line 143
     .line 144
@@ -343,7 +343,7 @@
 
     .line 145
     .line 146
-    invoke-direct {v0, p2, v1, p0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda240;-><init>(IIZ)V
+    invoke-direct {v0, p2, v1, p0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda240;-><init>(IIZ)V
 
     .line 147
     .line 148
@@ -451,7 +451,7 @@
 
     .line 44
     .line 45
-    new-instance v0, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;
+    new-instance v0, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;
 
     .line 46
     .line 47
@@ -459,7 +459,7 @@
 
     .line 48
     .line 49
-    invoke-direct {v0, p1, v1}, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;-><init>(II)V
+    invoke-direct {v0, p1, v1}, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;-><init>(II)V
 
     .line 50
     .line 51
@@ -497,7 +497,7 @@
 
     .line 66
     .line 67
-    new-instance v0, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;
+    new-instance v0, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;
 
     .line 68
     .line 69
@@ -505,7 +505,7 @@
 
     .line 70
     .line 71
-    invoke-direct {v0, p1, v1}, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;-><init>(II)V
+    invoke-direct {v0, p1, v1}, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;-><init>(II)V
 
     .line 72
     .line 73
@@ -608,7 +608,7 @@
 
     .line 120
     .line 121
-    new-instance v0, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;
+    new-instance v0, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;
 
     .line 122
     .line 123
@@ -616,7 +616,7 @@
 
     .line 124
     .line 125
-    invoke-direct {v0, p1, v1}, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;-><init>(II)V
+    invoke-direct {v0, p1, v1}, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;-><init>(II)V
 
     .line 126
     .line 127
@@ -2837,11 +2837,11 @@
     move-result-object v1
 
     .line 29
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 30
     .line 31
-    invoke-static {v1}, Lorg/bouncycastle/math/raw/Bits;->contextEntryKey(Lcom/meth/music/data/model/Song;)Ljava/lang/String;
+    invoke-static {v1}, Lorg/bouncycastle/math/raw/Bits;->contextEntryKey(Lcom/openmusic/app/data/model/Song;)Ljava/lang/String;
 
     .line 32
     .line 33
@@ -4359,11 +4359,11 @@
     move-result-object v1
 
     .line 34
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 35
     .line 36
-    invoke-static {v1}, Lorg/bouncycastle/math/raw/Bits;->contextEntryKey(Lcom/meth/music/data/model/Song;)Ljava/lang/String;
+    invoke-static {v1}, Lorg/bouncycastle/math/raw/Bits;->contextEntryKey(Lcom/openmusic/app/data/model/Song;)Ljava/lang/String;
 
     .line 37
     .line 38
@@ -4419,11 +4419,11 @@
     move-result-object v1
 
     .line 63
-    check-cast v1, Lcom/meth/music/data/model/Song;
+    check-cast v1, Lcom/openmusic/app/data/model/Song;
 
     .line 64
     .line 65
-    invoke-static {v1}, Lorg/bouncycastle/math/raw/Bits;->contextEntryKey(Lcom/meth/music/data/model/Song;)Ljava/lang/String;
+    invoke-static {v1}, Lorg/bouncycastle/math/raw/Bits;->contextEntryKey(Lcom/openmusic/app/data/model/Song;)Ljava/lang/String;
 
     .line 66
     .line 67

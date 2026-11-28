@@ -1020,7 +1020,7 @@
 
     .line 20
     :goto_0
-    invoke-static {v1, v1, v0, p0}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m$3(IIII)I
+    invoke-static {v1, v1, v0, p0}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m$3(IIII)I
 
     move-result p0
 
@@ -1071,7 +1071,7 @@
     move-result v1
 
     .line 28
-    invoke-static {v1, v1, v0, p0}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m$3(IIII)I
+    invoke-static {v1, v1, v0, p0}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m$3(IIII)I
 
     move-result p0
 

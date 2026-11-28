@@ -377,11 +377,11 @@
 
     .line 144
     .line 145
-    new-instance v5, Lcom/meth/music/data/LocalGroups$albumsOf$$inlined$thenBy$1;
+    new-instance v5, Lcom/openmusic/app/data/LocalGroups$albumsOf$$inlined$thenBy$1;
 
     .line 146
     .line 147
-    invoke-direct {v5, v0, v3}, Lcom/meth/music/data/LocalGroups$albumsOf$$inlined$thenBy$1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v5, v0, v3}, Lcom/openmusic/app/data/LocalGroups$albumsOf$$inlined$thenBy$1;-><init>(Ljava/lang/Object;I)V
 
     .line 148
     .line 149

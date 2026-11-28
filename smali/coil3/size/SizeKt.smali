@@ -913,14 +913,14 @@
 
     .line 356
     .line 357
-    new-instance v10, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;
+    new-instance v10, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;
 
     .line 358
     .line 359
     const/4 v5, 0x2
 
     .line 360
-    invoke-direct {v10, v11, v5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;-><init>(Landroidx/compose/runtime/MutableState;I)V
+    invoke-direct {v10, v11, v5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;-><init>(Landroidx/compose/runtime/MutableState;I)V
 
     .line 361
     .line 362
@@ -938,14 +938,14 @@
     .line 368
     .line 369
     .line 370
-    new-instance v10, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;
+    new-instance v10, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;
 
     .line 371
     .line 372
     const/4 v11, 0x4
 
     .line 373
-    invoke-direct {v10, v5, v3, v11}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v10, v5, v3, v11}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 374
     .line 375
@@ -2076,7 +2076,7 @@
 
     .line 886
     .line 887
-    new-instance v0, Lcom/meth/music/ui/screens/SourcesScreenKt$$ExternalSyntheticLambda35;
+    new-instance v0, Lcom/openmusic/app/ui/screens/SourcesScreenKt$$ExternalSyntheticLambda35;
 
     .line 888
     .line 889
@@ -2122,7 +2122,7 @@
 
     .line 908
     .line 909
-    invoke-direct/range {v0 .. v12}, Lcom/meth/music/ui/screens/SourcesScreenKt$$ExternalSyntheticLambda35;-><init>(Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/lazy/grid/LazyGridState;Landroidx/compose/foundation/lazy/grid/GridSlotCache;Landroidx/compose/foundation/layout/PaddingValuesImpl;Landroidx/compose/foundation/gestures/FlingBehavior;ZLandroidx/compose/foundation/OverscrollEffect;Landroidx/compose/foundation/layout/Arrangement$Vertical;Landroidx/compose/foundation/layout/Arrangement$Horizontal;Lkotlin/jvm/functions/Function1;II)V
+    invoke-direct/range {v0 .. v12}, Lcom/openmusic/app/ui/screens/SourcesScreenKt$$ExternalSyntheticLambda35;-><init>(Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/lazy/grid/LazyGridState;Landroidx/compose/foundation/lazy/grid/GridSlotCache;Landroidx/compose/foundation/layout/PaddingValuesImpl;Landroidx/compose/foundation/gestures/FlingBehavior;ZLandroidx/compose/foundation/OverscrollEffect;Landroidx/compose/foundation/layout/Arrangement$Vertical;Landroidx/compose/foundation/layout/Arrangement$Horizontal;Lkotlin/jvm/functions/Function1;II)V
 
     .line 910
     .line 911
@@ -2429,14 +2429,14 @@
 
     .line 26
     .line 27
-    new-instance v0, Lcom/meth/music/ui/screens/LocalFolderKt$$ExternalSyntheticLambda29;
+    new-instance v0, Lcom/openmusic/app/ui/screens/LocalFolderKt$$ExternalSyntheticLambda29;
 
     .line 28
     .line 29
     const/4 v13, 0x1
 
     .line 30
-    invoke-direct {v0, v1, v2, v13}, Lcom/meth/music/ui/screens/LocalFolderKt$$ExternalSyntheticLambda29;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v0, v1, v2, v13}, Lcom/openmusic/app/ui/screens/LocalFolderKt$$ExternalSyntheticLambda29;-><init>(Ljava/lang/Object;II)V
 
     .line 31
     .line 32

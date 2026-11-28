@@ -270,7 +270,7 @@
 
 
 # virtual methods
-.method public final anchoredDrag(Landroidx/compose/foundation/MutatePriority;Lcom/meth/music/ui/replay/ReplayStoriesKt$Stage$1$1$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+.method public final anchoredDrag(Landroidx/compose/foundation/MutatePriority;Lcom/openmusic/app/ui/replay/ReplayStoriesKt$Stage$1$1$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
     .locals 7
 
     instance-of v0, p3, Landroidx/compose/material3/internal/AnchoredDraggableState$anchoredDrag$1;
@@ -348,13 +348,13 @@
     :try_start_1
     iget-object p3, p0, Landroidx/compose/material3/internal/AnchoredDraggableState;->dragMutex:Landroidx/compose/material3/internal/InternalMutatorMutex;
 
-    new-instance v2, Lcom/meth/music/data/YtMusicRepository$rate$2;
+    new-instance v2, Lcom/openmusic/app/data/YtMusicRepository$rate$2;
 
     const/4 v5, 0x3
 
     const/4 v6, 0x0
 
-    invoke-direct {v2, p0, p2, v6, v5}, Lcom/meth/music/data/YtMusicRepository$rate$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v2, p0, p2, v6, v5}, Lcom/openmusic/app/data/YtMusicRepository$rate$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     iput-object p0, v0, Landroidx/compose/material3/internal/AnchoredDraggableState$anchoredDrag$1;->L$0:Landroidx/compose/material3/internal/AnchoredDraggableState;
 

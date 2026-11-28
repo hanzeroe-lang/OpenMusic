@@ -28,7 +28,7 @@
     .locals 2
 
     .line 1
-    invoke-static {p0, p1}, Lcom/meth/music/download/Mp4Sidx;->isFinite(D)Z
+    invoke-static {p0, p1}, Lcom/openmusic/app/download/Mp4Sidx;->isFinite(D)Z
 
     .line 2
     .line 3
@@ -52,7 +52,7 @@
 
     .line 12
     .line 13
-    invoke-static {p0, p1}, Lcom/meth/music/download/Mp4Sidx;->getSignificand(D)J
+    invoke-static {p0, p1}, Lcom/openmusic/app/download/Mp4Sidx;->getSignificand(D)J
 
     .line 14
     .line 15
@@ -117,7 +117,7 @@
 
     .line 7
     .line 8
-    invoke-static {p0, p1}, Lcom/meth/music/download/Mp4Sidx;->isFinite(D)Z
+    invoke-static {p0, p1}, Lcom/openmusic/app/download/Mp4Sidx;->isFinite(D)Z
 
     .line 9
     .line 10
@@ -129,7 +129,7 @@
 
     .line 13
     .line 14
-    invoke-static {p0, p1}, Lcom/meth/music/download/Mp4Sidx;->getSignificand(D)J
+    invoke-static {p0, p1}, Lcom/openmusic/app/download/Mp4Sidx;->getSignificand(D)J
 
     .line 15
     .line 16
@@ -196,7 +196,7 @@
 
     .line 10
     .line 11
-    invoke-static {p0, p1}, Lcom/meth/music/download/Mp4Sidx;->isFinite(D)Z
+    invoke-static {p0, p1}, Lcom/openmusic/app/download/Mp4Sidx;->isFinite(D)Z
 
     .line 12
     .line 13

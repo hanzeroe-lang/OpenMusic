@@ -952,7 +952,7 @@
     .line 88
     .line 89
     :cond_7
-    new-instance p0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda209;
+    new-instance p0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda209;
 
     .line 90
     .line 91
@@ -962,7 +962,7 @@
     move-object p5, v5
 
     .line 93
-    invoke-direct/range {p0 .. p5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda209;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {p0 .. p5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda209;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 94
     .line 95

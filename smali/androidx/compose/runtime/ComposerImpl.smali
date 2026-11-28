@@ -8121,7 +8121,7 @@
     .line 118
     .line 119
     .line 120
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda209;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda209;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_4
 
@@ -8142,7 +8142,7 @@
     .line 127
     .line 128
     :try_start_2
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda209;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda209;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_3
 
@@ -8898,7 +8898,7 @@
     .line 470
     .line 471
     :try_start_e
-    new-instance v6, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;
+    new-instance v6, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;
 
     .line 472
     .line 473
@@ -8910,7 +8910,7 @@
 
     .line 476
     .line 477
-    invoke-direct {v6, v1, v5, v0}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v6, v1, v5, v0}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda39;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
     :try_end_e
     .catchall {:try_start_e .. :try_end_e} :catchall_9
 
@@ -9593,7 +9593,7 @@
     .line 122
     .line 123
     .line 124
-    new-instance v1, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;
+    new-instance v1, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;
 
     .line 125
     .line 126
@@ -9601,7 +9601,7 @@
 
     .line 127
     .line 128
-    invoke-direct {v1, p1, v2, v5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v1, p1, v2, v5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 129
     .line 130

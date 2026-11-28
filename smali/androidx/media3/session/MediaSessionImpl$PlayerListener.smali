@@ -158,11 +158,11 @@
 
     .line 37
     .line 38
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 39
     .line 40
-    iget-object v0, v0, Lcom/meth/music/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
 
     .line 41
     .line 42
@@ -624,7 +624,7 @@
 
     .line 179
     .line 180
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 181
     .line 182
@@ -1456,11 +1456,11 @@
 
     .line 179
     .line 180
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 181
     .line 182
-    invoke-virtual {v0}, Lcom/meth/music/ui/navigation/AppNavigator;->onDeviceInfoChanged()V
+    invoke-virtual {v0}, Lcom/openmusic/app/ui/navigation/AppNavigator;->onDeviceInfoChanged()V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1568,11 +1568,11 @@
 
     .line 37
     .line 38
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 39
     .line 40
-    iget-object v0, v0, Lcom/meth/music/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
 
     .line 41
     .line 42
@@ -1993,7 +1993,7 @@
 
     .line 171
     .line 172
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 173
     .line 174
@@ -2386,11 +2386,11 @@
 
     .line 171
     .line 172
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 173
     .line 174
-    iget-object v0, v0, Lcom/meth/music/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
 
     .line 175
     .line 176
@@ -3199,7 +3199,7 @@
 
     .line 181
     .line 182
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 183
     .line 184
@@ -3207,7 +3207,7 @@
 
     .line 185
     .line 186
-    invoke-virtual {v0, v1}, Lcom/meth/music/ui/navigation/AppNavigator;->onMediaItemTransition(Landroidx/media3/common/MediaItem;)V
+    invoke-virtual {v0, v1}, Lcom/openmusic/app/ui/navigation/AppNavigator;->onMediaItemTransition(Landroidx/media3/common/MediaItem;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -3610,11 +3610,11 @@
 
     .line 181
     .line 182
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 183
     .line 184
-    invoke-virtual {v0}, Lcom/meth/music/ui/navigation/AppNavigator;->updateMetadataIfChanged()V
+    invoke-virtual {v0}, Lcom/openmusic/app/ui/navigation/AppNavigator;->updateMetadataIfChanged()V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -3727,11 +3727,11 @@
 
     .line 39
     .line 40
-    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 41
     .line 42
-    iget-object p1, p1, Lcom/meth/music/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
 
     .line 43
     .line 44
@@ -3861,11 +3861,11 @@
 
     .line 37
     .line 38
-    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 39
     .line 40
-    iget-object p1, p1, Lcom/meth/music/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
 
     .line 41
     .line 42
@@ -4003,7 +4003,7 @@
 
     .line 41
     .line 42
-    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 43
     .line 44
@@ -4012,7 +4012,7 @@
     .line 45
     .line 46
     .line 47
-    iget-object p1, p1, Lcom/meth/music/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
 
     .line 48
     .line 49
@@ -4150,11 +4150,11 @@
 
     .line 41
     .line 42
-    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 43
     .line 44
-    iget-object p1, p1, Lcom/meth/music/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
 
     .line 45
     .line 46
@@ -4566,11 +4566,11 @@
 
     .line 175
     .line 176
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 177
     .line 178
-    iget-object v0, v0, Lcom/meth/music/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
 
     .line 179
     .line 180
@@ -4675,11 +4675,11 @@
 
     .line 26
     .line 27
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 28
     .line 29
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/navigation/AppNavigator;->onPlaylistMetadataChanged(Landroidx/media3/common/MediaMetadata;)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/navigation/AppNavigator;->onPlaylistMetadataChanged(Landroidx/media3/common/MediaMetadata;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -4788,11 +4788,11 @@
 
     .line 37
     .line 38
-    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 39
     .line 40
-    iget-object p1, p1, Lcom/meth/music/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
 
     .line 41
     .line 42
@@ -5046,11 +5046,11 @@
 
     .line 37
     .line 38
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 39
     .line 40
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/navigation/AppNavigator;->onRepeatModeChanged(I)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/navigation/AppNavigator;->onRepeatModeChanged(I)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -5453,7 +5453,7 @@
 
     .line 181
     .line 182
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 183
     .line 184
@@ -5860,7 +5860,7 @@
 
     .line 181
     .line 182
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 183
     .line 184
@@ -5973,11 +5973,11 @@
 
     .line 37
     .line 38
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 39
     .line 40
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/navigation/AppNavigator;->onShuffleModeEnabledChanged(Z)V
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/navigation/AppNavigator;->onShuffleModeEnabledChanged(Z)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -6521,11 +6521,11 @@
 
     .line 215
     .line 216
-    iget-object v1, v1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v1, v1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 217
     .line 218
-    invoke-virtual {v1, v0}, Lcom/meth/music/ui/navigation/AppNavigator;->onTimelineChanged(Landroidx/media3/common/Timeline;)V
+    invoke-virtual {v1, v0}, Lcom/openmusic/app/ui/navigation/AppNavigator;->onTimelineChanged(Landroidx/media3/common/Timeline;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -7084,7 +7084,7 @@
 
     .line 160
     .line 161
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 162
     .line 163
@@ -7172,7 +7172,7 @@
 
     .line 26
     .line 27
-    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 28
     .line 29

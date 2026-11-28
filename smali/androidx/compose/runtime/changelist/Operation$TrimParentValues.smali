@@ -39,7 +39,7 @@
 
 
 # virtual methods
-.method public final execute(Landroidx/compose/ui/text/input/GapBuffer;Landroidx/compose/runtime/Applier;Landroidx/compose/runtime/SlotWriter;Lcom/meth/music/ui/player/SongStoryActions;Landroidx/compose/runtime/changelist/OperationErrorContext;)V
+.method public final execute(Landroidx/compose/ui/text/input/GapBuffer;Landroidx/compose/runtime/Applier;Landroidx/compose/runtime/SlotWriter;Lcom/openmusic/app/ui/player/SongStoryActions;Landroidx/compose/runtime/changelist/OperationErrorContext;)V
     .locals 2
 
     .line 1
@@ -147,7 +147,7 @@
 
     .line 51
     .line 52
-    invoke-virtual {p4, v0}, Lcom/meth/music/ui/player/SongStoryActions;->forgetting(Landroidx/compose/runtime/RememberObserverHolder;)V
+    invoke-virtual {p4, v0}, Lcom/openmusic/app/ui/player/SongStoryActions;->forgetting(Landroidx/compose/runtime/RememberObserverHolder;)V
 
     .line 53
     .line 54

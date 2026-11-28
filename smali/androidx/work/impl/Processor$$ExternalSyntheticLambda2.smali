@@ -135,15 +135,15 @@
 
     .line 43
     .line 44
-    check-cast v2, Lcom/meth/music/wear/WearCommandService;
+    check-cast v2, Lcom/openmusic/app/wear/WearCommandService;
 
     .line 45
     .line 46
-    sget v3, Lcom/meth/music/wear/WearCommandService;->$r8$clinit:I
+    sget v3, Lcom/openmusic/app/wear/WearCommandService;->$r8$clinit:I
 
     .line 47
     .line 48
-    sget-object v3, Lcom/meth/music/playback/AudioRouting;->_selectedId:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v3, Lcom/openmusic/app/playback/AudioRouting;->_selectedId:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 49
     .line 50
@@ -155,7 +155,7 @@
     move-result-object v0
 
     .line 54
-    sget-object v3, Lcom/meth/music/playback/AudioRouting;->_selectedId:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v3, Lcom/openmusic/app/playback/AudioRouting;->_selectedId:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 55
     .line 56
@@ -164,11 +164,11 @@
     .line 57
     .line 58
     .line 59
-    sget-object v0, Lcom/meth/music/wear/WearBridge;->INSTANCE:Lcom/meth/music/wear/WearBridge;
+    sget-object v0, Lcom/openmusic/app/wear/WearBridge;->INSTANCE:Lcom/openmusic/app/wear/WearBridge;
 
     .line 60
     .line 61
-    sget-object v0, Lcom/meth/music/wear/WearBridge;->speaker:Lcom/meth/music/wear/WatchSpeaker;
+    sget-object v0, Lcom/openmusic/app/wear/WearBridge;->speaker:Lcom/openmusic/app/wear/WatchSpeaker;
 
     .line 62
     .line 63
@@ -176,13 +176,13 @@
 
     .line 64
     .line 65
-    invoke-virtual {v0, v1}, Lcom/meth/music/wear/WatchSpeaker;->stop(Z)V
+    invoke-virtual {v0, v1}, Lcom/openmusic/app/wear/WatchSpeaker;->stop(Z)V
 
     .line 66
     .line 67
     .line 68
     :cond_1
-    invoke-static {v2}, Lcom/meth/music/wear/WearBridge;->publishOutputs$app_prodRelease(Landroid/content/Context;)V
+    invoke-static {v2}, Lcom/openmusic/app/wear/WearBridge;->publishOutputs$app_prodRelease(Landroid/content/Context;)V
 
     .line 69
     .line 70
@@ -207,7 +207,7 @@
 
     .line 79
     .line 80
-    invoke-static {v0}, Lcom/meth/music/playback/AudioRouting;->outputs(Landroid/media/AudioManager;)Ljava/util/List;
+    invoke-static {v0}, Lcom/openmusic/app/playback/AudioRouting;->outputs(Landroid/media/AudioManager;)Ljava/util/List;
 
     .line 81
     .line 82
@@ -228,7 +228,7 @@
 
     .line 89
     .line 90
-    check-cast v0, Lcom/meth/music/ui/player/AndroidPlayerHost;
+    check-cast v0, Lcom/openmusic/app/ui/player/AndroidPlayerHost;
 
     .line 91
     .line 92
@@ -240,7 +240,7 @@
 
     .line 95
     .line 96
-    iget-object v0, v0, Lcom/meth/music/ui/player/AndroidPlayerHost;->app:Landroid/content/Context;
+    iget-object v0, v0, Lcom/openmusic/app/ui/player/AndroidPlayerHost;->app:Landroid/content/Context;
 
     .line 97
     .line 98
@@ -456,7 +456,7 @@
 
     .line 199
     .line 200
-    check-cast v0, Lcom/meth/music/ui/navigation/AppNavigator;
+    check-cast v0, Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 201
     .line 202
@@ -468,7 +468,7 @@
 
     .line 205
     .line 206
-    iget-object v0, v0, Lcom/meth/music/ui/navigation/AppNavigator;->popDetail:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/navigation/AppNavigator;->popDetail:Ljava/lang/Object;
 
     .line 207
     .line 208
@@ -700,7 +700,7 @@
     move-result-object v6
 
     .line 322
-    invoke-static {v6}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m$1(Landroid/media/metrics/EditingEndedEvent$Builder;)Landroid/media/metrics/EditingEndedEvent$Builder;
+    invoke-static {v6}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m$1(Landroid/media/metrics/EditingEndedEvent$Builder;)Landroid/media/metrics/EditingEndedEvent$Builder;
 
     .line 323
     .line 324
@@ -746,7 +746,7 @@
     move-result-object v7
 
     .line 345
-    invoke-static {v7}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/Object;)Landroid/media/metrics/MediaItemInfo;
+    invoke-static {v7}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Ljava/lang/Object;)Landroid/media/metrics/MediaItemInfo;
 
     .line 346
     .line 347
@@ -754,7 +754,7 @@
     move-result-object v7
 
     .line 349
-    invoke-static {v6, v7}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;Landroid/media/metrics/MediaItemInfo;)V
+    invoke-static {v6, v7}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;Landroid/media/metrics/MediaItemInfo;)V
 
     .line 350
     .line 351
@@ -780,7 +780,7 @@
     .line 360
     .line 361
     .line 362
-    invoke-static {v6}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;)Landroid/media/metrics/EditingEndedEvent;
+    invoke-static {v6}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingEndedEvent$Builder;)Landroid/media/metrics/EditingEndedEvent;
 
     .line 363
     .line 364
@@ -804,7 +804,7 @@
 
     .line 373
     .line 374
-    invoke-static {v2, v0}, Lcom/meth/music/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingSession;Landroid/media/metrics/EditingEndedEvent;)V
+    invoke-static {v2, v0}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticApiModelOutline0;->m(Landroid/media/metrics/EditingSession;Landroid/media/metrics/EditingEndedEvent;)V
 
     .line 375
     .line 376

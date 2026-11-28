@@ -39,7 +39,7 @@
     return-void
 .end method
 
-.method public static synthetic create(Lcom/meth/music/data/model/DetailPage;Landroidx/compose/runtime/MutableState;)Lcom/dokar/quickjs/QuickJs$$ExternalSyntheticLambda0;
+.method public static synthetic create(Lcom/openmusic/app/data/model/DetailPage;Landroidx/compose/runtime/MutableState;)Lcom/dokar/quickjs/QuickJs$$ExternalSyntheticLambda0;
     .locals 2
 
     .line 1
@@ -52,7 +52,7 @@
     return-object v0
 .end method
 
-.method public static synthetic create(Lcom/meth/music/data/sources/SourceConfig;Landroidx/compose/runtime/MutableState;)Lcom/dokar/quickjs/QuickJs$$ExternalSyntheticLambda0;
+.method public static synthetic create(Lcom/openmusic/app/data/sources/SourceConfig;Landroidx/compose/runtime/MutableState;)Lcom/dokar/quickjs/QuickJs$$ExternalSyntheticLambda0;
     .locals 2
 
     .line 2
@@ -65,7 +65,7 @@
     return-object v0
 .end method
 
-.method public static synthetic create(Lcom/meth/music/playback/PlayerState;Lkotlin/jvm/functions/Function2;)Lcom/dokar/quickjs/QuickJs$$ExternalSyntheticLambda0;
+.method public static synthetic create(Lcom/openmusic/app/playback/PlayerState;Lkotlin/jvm/functions/Function2;)Lcom/dokar/quickjs/QuickJs$$ExternalSyntheticLambda0;
     .locals 2
 
     .line 3
@@ -78,7 +78,7 @@
     return-object v0
 .end method
 
-.method public static synthetic create(Lcom/meth/music/ui/player/PlayerSheetMotion;Landroidx/compose/runtime/MutableState;)Lcom/dokar/quickjs/QuickJs$$ExternalSyntheticLambda0;
+.method public static synthetic create(Lcom/openmusic/app/ui/player/PlayerSheetMotion;Landroidx/compose/runtime/MutableState;)Lcom/dokar/quickjs/QuickJs$$ExternalSyntheticLambda0;
     .locals 2
 
     .line 4
@@ -268,7 +268,7 @@
 
     .line 24
     .line 25
-    sget-object v0, Lcom/meth/music/data/innertube/StreamResolver;->inFlight:Ljava/util/concurrent/ConcurrentHashMap;
+    sget-object v0, Lcom/openmusic/app/data/innertube/StreamResolver;->inFlight:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 26
     .line 27
@@ -289,7 +289,7 @@
 
     .line 34
     .line 35
-    check-cast v2, Lcom/meth/music/data/canvas/SpotifyToken$SessionInfo;
+    check-cast v2, Lcom/openmusic/app/data/canvas/SpotifyToken$SessionInfo;
 
     .line 36
     .line 37
@@ -305,7 +305,7 @@
 
     .line 42
     .line 43
-    invoke-static {v2, v3, v0}, Lcom/meth/music/data/canvas/SpotifyToken;->$r8$lambda$atk6d_FssWLV0mUwf4N0YSQkDfA(Lcom/meth/music/data/canvas/SpotifyToken$SessionInfo;Ljava/lang/String;Lkotlinx/serialization/json/JsonObjectBuilder;)Lkotlin/Unit;
+    invoke-static {v2, v3, v0}, Lcom/openmusic/app/data/canvas/SpotifyToken;->$r8$lambda$atk6d_FssWLV0mUwf4N0YSQkDfA(Lcom/openmusic/app/data/canvas/SpotifyToken$SessionInfo;Ljava/lang/String;Lkotlinx/serialization/json/JsonObjectBuilder;)Lkotlin/Unit;
 
     .line 44
     .line 45
@@ -321,7 +321,7 @@
 
     .line 49
     .line 50
-    check-cast v2, Lcom/meth/music/data/backup/DriveApi$Profile;
+    check-cast v2, Lcom/openmusic/app/data/backup/DriveApi$Profile;
 
     .line 51
     .line 52
@@ -339,7 +339,7 @@
     move-object v8, v0
 
     .line 58
-    check-cast v8, Lcom/meth/music/data/backup/DriveBackup$Settings;
+    check-cast v8, Lcom/openmusic/app/data/backup/DriveBackup$Settings;
 
     .line 59
     .line 60
@@ -352,11 +352,11 @@
     .line 63
     .line 64
     .line 65
-    iget-object v10, v2, Lcom/meth/music/data/backup/DriveApi$Profile;->name:Ljava/lang/String;
+    iget-object v10, v2, Lcom/openmusic/app/data/backup/DriveApi$Profile;->name:Ljava/lang/String;
 
     .line 66
     .line 67
-    iget-boolean v0, v8, Lcom/meth/music/data/backup/DriveBackup$Settings;->needsSignIn:Z
+    iget-boolean v0, v8, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->needsSignIn:Z
 
     .line 68
     .line 69
@@ -372,7 +372,7 @@
 
     .line 73
     :cond_0
-    iget-object v7, v8, Lcom/meth/music/data/backup/DriveBackup$Settings;->lastError:Ljava/lang/String;
+    iget-object v7, v8, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->lastError:Ljava/lang/String;
 
     .line 74
     .line 75
@@ -406,7 +406,7 @@
 
     .line 87
     .line 88
-    invoke-static/range {v8 .. v19}, Lcom/meth/music/data/backup/DriveBackup$Settings;->copy$default(Lcom/meth/music/data/backup/DriveBackup$Settings;Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/data/backup/BackupFrequency;ZJLjava/lang/String;ZLcom/meth/music/data/backup/DeviceIdentity;Ljava/lang/String;I)Lcom/meth/music/data/backup/DriveBackup$Settings;
+    invoke-static/range {v8 .. v19}, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->copy$default(Lcom/openmusic/app/data/backup/DriveBackup$Settings;Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/data/backup/BackupFrequency;ZJLjava/lang/String;ZLcom/openmusic/app/data/backup/DeviceIdentity;Ljava/lang/String;I)Lcom/openmusic/app/data/backup/DriveBackup$Settings;
 
     .line 89
     .line 90
@@ -422,7 +422,7 @@
 
     .line 94
     .line 95
-    check-cast v2, Lcom/meth/music/data/model/TopPickMood;
+    check-cast v2, Lcom/openmusic/app/data/model/TopPickMood;
 
     .line 96
     .line 97
@@ -430,15 +430,15 @@
 
     .line 98
     .line 99
-    check-cast v3, Lcom/meth/music/data/model/TopPick;
+    check-cast v3, Lcom/openmusic/app/data/model/TopPick;
 
     .line 100
     .line 101
-    check-cast v0, Lcom/meth/music/data/model/HomeShelf;
+    check-cast v0, Lcom/openmusic/app/data/model/HomeShelf;
 
     .line 102
     .line 103
-    invoke-virtual {v0}, Lcom/meth/music/data/model/HomeShelf;->getTitle()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/model/HomeShelf;->getTitle()Ljava/lang/String;
 
     .line 104
     .line 105
@@ -467,7 +467,7 @@
     move-result-object v0
 
     .line 118
-    invoke-virtual {v2}, Lcom/meth/music/data/model/TopPickMood;->getShelfWords()Ljava/util/List;
+    invoke-virtual {v2}, Lcom/openmusic/app/data/model/TopPickMood;->getShelfWords()Ljava/util/List;
 
     .line 119
     .line 120
@@ -568,7 +568,7 @@
     mul-int/2addr v4, v5
 
     .line 164
-    invoke-virtual {v3}, Lcom/meth/music/data/model/TopPick;->getHints()Ljava/util/List;
+    invoke-virtual {v3}, Lcom/openmusic/app/data/model/TopPick;->getHints()Ljava/util/List;
 
     .line 165
     .line 166
@@ -716,7 +716,7 @@
     .line 232
     .line 233
     .line 234
-    sget-object v4, Lcom/meth/music/data/AppleArtistPhotos;->INSTANCE:Lcom/meth/music/data/AppleArtistPhotos;
+    sget-object v4, Lcom/openmusic/app/data/AppleArtistPhotos;->INSTANCE:Lcom/openmusic/app/data/AppleArtistPhotos;
 
     .line 235
     .line 236
@@ -724,7 +724,7 @@
 
     .line 237
     .line 238
-    invoke-static {v0, v4}, Lcom/meth/music/data/AppleArtistPhotos;->string(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v4}, Lcom/openmusic/app/data/AppleArtistPhotos;->string(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
 
     .line 239
     .line 240
@@ -756,11 +756,11 @@
     move-result-wide v4
 
     .line 254
-    sget-object v6, Lcom/meth/music/data/AppleCatalogue;->INSTANCE:Lcom/meth/music/data/AppleCatalogue;
+    sget-object v6, Lcom/openmusic/app/data/AppleCatalogue;->INSTANCE:Lcom/openmusic/app/data/AppleCatalogue;
 
     .line 255
     .line 256
-    invoke-static {v4, v5, v2}, Lcom/meth/music/data/AppleCatalogue;->sharesTitles(JLjava/util/HashSet;)Z
+    invoke-static {v4, v5, v2}, Lcom/openmusic/app/data/AppleCatalogue;->sharesTitles(JLjava/util/HashSet;)Z
 
     .line 257
     .line 258
@@ -780,7 +780,7 @@
 
     .line 265
     .line 266
-    invoke-static {v0, v7}, Lcom/meth/music/data/AppleArtistPhotos;->string(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v7}, Lcom/openmusic/app/data/AppleArtistPhotos;->string(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
 
     .line 267
     .line 268
@@ -872,7 +872,7 @@
 
     .line 313
     .line 314
-    check-cast v2, Lcom/meth/music/data/sources/SourceConfig;
+    check-cast v2, Lcom/openmusic/app/data/sources/SourceConfig;
 
     .line 315
     .line 316
@@ -884,19 +884,19 @@
 
     .line 319
     .line 320
-    check-cast v0, Lcom/meth/music/data/sources/addon/AddonQualityOption;
+    check-cast v0, Lcom/openmusic/app/data/sources/addon/AddonQualityOption;
 
     .line 321
     .line 322
-    sget-object v4, Lcom/meth/music/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
+    sget-object v4, Lcom/openmusic/app/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
 
     .line 323
     .line 324
-    sget-object v4, Lcom/meth/music/data/sources/SourceRegistry;->INSTANCE:Lcom/meth/music/data/sources/SourceRegistry;
+    sget-object v4, Lcom/openmusic/app/data/sources/SourceRegistry;->INSTANCE:Lcom/openmusic/app/data/sources/SourceRegistry;
 
     .line 325
     .line 326
-    invoke-virtual {v2}, Lcom/meth/music/data/sources/SourceConfig;->getId()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/openmusic/app/data/sources/SourceConfig;->getId()Ljava/lang/String;
 
     .line 327
     .line 328
@@ -913,7 +913,7 @@
     .line 333
     .line 334
     .line 335
-    invoke-static {v2}, Lcom/meth/music/data/sources/SourceRegistry;->config(Ljava/lang/String;)Lcom/meth/music/data/sources/SourceConfig;
+    invoke-static {v2}, Lcom/openmusic/app/data/sources/SourceRegistry;->config(Ljava/lang/String;)Lcom/openmusic/app/data/sources/SourceConfig;
 
     .line 336
     .line 337
@@ -934,7 +934,7 @@
 
     .line 344
     .line 345
-    invoke-virtual {v0}, Lcom/meth/music/data/sources/addon/AddonQualityOption;->getValue()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/sources/addon/AddonQualityOption;->getValue()Ljava/lang/String;
 
     .line 346
     .line 347
@@ -992,7 +992,7 @@
 
     .line 368
     .line 369
-    invoke-static/range {v8 .. v20}, Lcom/meth/music/data/sources/SourceConfig;->copy$default(Lcom/meth/music/data/sources/SourceConfig;Ljava/lang/String;Lcom/meth/music/data/sources/SourceKind;Ljava/lang/String;Ljava/lang/String;ZZZLjava/util/List;Ljava/lang/String;Ljava/lang/Boolean;ILjava/lang/Object;)Lcom/meth/music/data/sources/SourceConfig;
+    invoke-static/range {v8 .. v20}, Lcom/openmusic/app/data/sources/SourceConfig;->copy$default(Lcom/openmusic/app/data/sources/SourceConfig;Ljava/lang/String;Lcom/openmusic/app/data/sources/SourceKind;Ljava/lang/String;Ljava/lang/String;ZZZLjava/util/List;Ljava/lang/String;Ljava/lang/Boolean;ILjava/lang/Object;)Lcom/openmusic/app/data/sources/SourceConfig;
 
     .line 370
     .line 371
@@ -1000,7 +1000,7 @@
     move-result-object v2
 
     .line 373
-    invoke-static {v2}, Lcom/meth/music/data/sources/SourceRegistry;->update(Lcom/meth/music/data/sources/SourceConfig;)V
+    invoke-static {v2}, Lcom/openmusic/app/data/sources/SourceRegistry;->update(Lcom/openmusic/app/data/sources/SourceConfig;)V
 
     .line 374
     .line 375
@@ -1009,7 +1009,7 @@
 
     .line 377
     .line 378
-    invoke-virtual {v0}, Lcom/meth/music/data/sources/addon/AddonQualityOption;->getValue()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/sources/addon/AddonQualityOption;->getValue()Ljava/lang/String;
 
     .line 379
     .line 380
@@ -1017,7 +1017,7 @@
     move-result-object v2
 
     .line 382
-    invoke-virtual {v0}, Lcom/meth/music/data/sources/addon/AddonQualityOption;->getLabel()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/sources/addon/AddonQualityOption;->getLabel()Ljava/lang/String;
 
     .line 383
     .line 384
@@ -1197,7 +1197,7 @@
 
     .line 468
     .line 469
-    sget-object v0, Lcom/meth/music/data/settings/DownloadQuality;->LOSSLESS:Lcom/meth/music/data/settings/DownloadQuality;
+    sget-object v0, Lcom/openmusic/app/data/settings/DownloadQuality;->LOSSLESS:Lcom/openmusic/app/data/settings/DownloadQuality;
 
     .line 470
     .line 471
@@ -1303,7 +1303,7 @@
 
     .line 518
     .line 519
-    sget-object v0, Lcom/meth/music/data/settings/DownloadQuality;->STANDARD:Lcom/meth/music/data/settings/DownloadQuality;
+    sget-object v0, Lcom/openmusic/app/data/settings/DownloadQuality;->STANDARD:Lcom/openmusic/app/data/settings/DownloadQuality;
 
     .line 520
     .line 521
@@ -1413,7 +1413,7 @@
 
     .line 570
     .line 571
-    sget-object v0, Lcom/meth/music/data/settings/DownloadQuality;->HIGH:Lcom/meth/music/data/settings/DownloadQuality;
+    sget-object v0, Lcom/openmusic/app/data/settings/DownloadQuality;->HIGH:Lcom/openmusic/app/data/settings/DownloadQuality;
 
     .line 572
     .line 573
@@ -1430,11 +1430,11 @@
 
     .line 576
     .line 577
-    sget-object v2, Lcom/meth/music/data/settings/AppSettings;->INSTANCE:Lcom/meth/music/data/settings/AppSettings;
+    sget-object v2, Lcom/openmusic/app/data/settings/AppSettings;->INSTANCE:Lcom/openmusic/app/data/settings/AppSettings;
 
     .line 578
     .line 579
-    invoke-static {v0}, Lcom/meth/music/data/settings/AppSettings;->setDownloadQuality(Lcom/meth/music/data/settings/DownloadQuality;)V
+    invoke-static {v0}, Lcom/openmusic/app/data/settings/AppSettings;->setDownloadQuality(Lcom/openmusic/app/data/settings/DownloadQuality;)V
 
     .line 580
     .line 581
@@ -1458,7 +1458,7 @@
 
     .line 589
     .line 590
-    check-cast v2, Lcom/meth/music/data/webdav/WebDavUploads$ConflictRequest;
+    check-cast v2, Lcom/openmusic/app/data/webdav/WebDavUploads$ConflictRequest;
 
     .line 591
     .line 592
@@ -1470,7 +1470,7 @@
 
     .line 595
     .line 596
-    check-cast v0, Lcom/meth/music/data/webdav/WebDavUploads$Choice;
+    check-cast v0, Lcom/openmusic/app/data/webdav/WebDavUploads$Choice;
 
     .line 597
     .line 598
@@ -1483,11 +1483,11 @@
     .line 601
     .line 602
     .line 603
-    iget-object v2, v2, Lcom/meth/music/data/webdav/WebDavUploads$ConflictRequest;->answer:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object v2, v2, Lcom/openmusic/app/data/webdav/WebDavUploads$ConflictRequest;->answer:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 604
     .line 605
-    new-instance v4, Lcom/meth/music/data/webdav/WebDavUploads$Resolution;
+    new-instance v4, Lcom/openmusic/app/data/webdav/WebDavUploads$Resolution;
 
     .line 606
     .line 607
@@ -1511,7 +1511,7 @@
     move-result v3
 
     .line 617
-    invoke-direct {v4, v0, v3}, Lcom/meth/music/data/webdav/WebDavUploads$Resolution;-><init>(Lcom/meth/music/data/webdav/WebDavUploads$Choice;Z)V
+    invoke-direct {v4, v0, v3}, Lcom/openmusic/app/data/webdav/WebDavUploads$Resolution;-><init>(Lcom/openmusic/app/data/webdav/WebDavUploads$Choice;Z)V
 
     .line 618
     .line 619
@@ -1603,7 +1603,7 @@
 
     .line 660
     .line 661
-    check-cast v2, Lcom/meth/music/ui/components/BrowseTarget;
+    check-cast v2, Lcom/openmusic/app/ui/components/BrowseTarget;
 
     .line 662
     .line 663
@@ -1644,7 +1644,7 @@
 
     .line 681
     .line 682
-    invoke-static {v2, v0, v7, v4}, Lcom/meth/music/ui/components/BrowseTarget;->copy$default(Lcom/meth/music/ui/components/BrowseTarget;Ljava/util/List;Lcom/meth/music/data/model/UserPlaylist;I)Lcom/meth/music/ui/components/BrowseTarget;
+    invoke-static {v2, v0, v7, v4}, Lcom/openmusic/app/ui/components/BrowseTarget;->copy$default(Lcom/openmusic/app/ui/components/BrowseTarget;Ljava/util/List;Lcom/openmusic/app/data/model/UserPlaylist;I)Lcom/openmusic/app/ui/components/BrowseTarget;
 
     .line 683
     .line 684
@@ -1670,7 +1670,7 @@
 
     .line 693
     .line 694
-    check-cast v2, Lcom/meth/music/ui/navigation/AppNavigator;
+    check-cast v2, Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 695
     .line 696
@@ -1678,11 +1678,11 @@
 
     .line 697
     .line 698
-    check-cast v3, Lcom/meth/music/data/model/DetailPage;
+    check-cast v3, Lcom/openmusic/app/data/model/DetailPage;
 
     .line 699
     .line 700
-    check-cast v0, Lcom/meth/music/data/model/HomeShelf;
+    check-cast v0, Lcom/openmusic/app/data/model/HomeShelf;
 
     .line 701
     .line 702
@@ -1690,20 +1690,20 @@
 
     .line 703
     .line 704
-    new-instance v4, Lcom/meth/music/ui/navigation/AppRoute$ArtistShelf;
+    new-instance v4, Lcom/openmusic/app/ui/navigation/AppRoute$ArtistShelf;
 
     .line 705
     .line 706
-    iget-object v3, v3, Lcom/meth/music/data/model/DetailPage;->browseId:Ljava/lang/String;
+    iget-object v3, v3, Lcom/openmusic/app/data/model/DetailPage;->browseId:Ljava/lang/String;
 
     .line 707
     .line 708
-    invoke-direct {v4, v3, v0}, Lcom/meth/music/ui/navigation/AppRoute$ArtistShelf;-><init>(Ljava/lang/String;Lcom/meth/music/data/model/HomeShelf;)V
+    invoke-direct {v4, v3, v0}, Lcom/openmusic/app/ui/navigation/AppRoute$ArtistShelf;-><init>(Ljava/lang/String;Lcom/openmusic/app/data/model/HomeShelf;)V
 
     .line 709
     .line 710
     .line 711
-    invoke-virtual {v2, v4}, Lcom/meth/music/ui/navigation/AppNavigator;->push(Lcom/meth/music/ui/navigation/AppRoute;)V
+    invoke-virtual {v2, v4}, Lcom/openmusic/app/ui/navigation/AppNavigator;->push(Lcom/openmusic/app/ui/navigation/AppRoute;)V
 
     .line 712
     .line 713
@@ -1712,7 +1712,7 @@
 
     .line 715
     :cond_17
-    invoke-virtual {v2}, Lcom/meth/music/ui/navigation/AppNavigator;->pop()Z
+    invoke-virtual {v2}, Lcom/openmusic/app/ui/navigation/AppNavigator;->pop()Z
 
     .line 716
     .line 717
@@ -1758,11 +1758,11 @@
     .line 735
     .line 736
     .line 737
-    new-instance v11, Lcom/meth/music/dj/CustomMix$suggestions$2;
+    new-instance v11, Lcom/openmusic/app/dj/CustomMix$suggestions$2;
 
     .line 738
     .line 739
-    invoke-direct {v11, v2, v0, v7}, Lcom/meth/music/dj/CustomMix$suggestions$2;-><init>(Landroid/content/Context;Ljava/util/List;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v11, v2, v0, v7}, Lcom/openmusic/app/dj/CustomMix$suggestions$2;-><init>(Landroid/content/Context;Ljava/util/List;Lkotlin/coroutines/Continuation;)V
 
     .line 740
     .line 741
@@ -1808,7 +1808,7 @@
 
     .line 759
     .line 760
-    check-cast v0, Lcom/meth/music/data/model/Song;
+    check-cast v0, Lcom/openmusic/app/data/model/Song;
 
     .line 761
     .line 762
@@ -1821,15 +1821,15 @@
     .line 765
     .line 766
     .line 767
-    new-instance v4, Lcom/meth/music/playback/QueueSource;
+    new-instance v4, Lcom/openmusic/app/playback/QueueSource;
 
     .line 768
     .line 769
-    sget-object v5, Lcom/meth/music/data/model/PlaybackSourceType;->REPLAY:Lcom/meth/music/data/model/PlaybackSourceType;
+    sget-object v5, Lcom/openmusic/app/data/model/PlaybackSourceType;->REPLAY:Lcom/openmusic/app/data/model/PlaybackSourceType;
 
     .line 770
     .line 771
-    invoke-direct {v4, v3, v5, v7}, Lcom/meth/music/playback/QueueSource;-><init>(Ljava/lang/String;Lcom/meth/music/data/model/PlaybackSourceType;Ljava/lang/String;)V
+    invoke-direct {v4, v3, v5, v7}, Lcom/openmusic/app/playback/QueueSource;-><init>(Ljava/lang/String;Lcom/openmusic/app/data/model/PlaybackSourceType;Ljava/lang/String;)V
 
     .line 772
     .line 773
@@ -1851,7 +1851,7 @@
 
     .line 781
     .line 782
-    check-cast v2, Lcom/meth/music/data/model/DetailPage;
+    check-cast v2, Lcom/openmusic/app/data/model/DetailPage;
 
     .line 783
     .line 784
@@ -1863,11 +1863,11 @@
 
     .line 787
     .line 788
-    check-cast v0, Lcom/meth/music/data/settings/SongSort;
+    check-cast v0, Lcom/openmusic/app/data/settings/SongSort;
 
     .line 789
     .line 790
-    sget-object v4, Lcom/meth/music/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
+    sget-object v4, Lcom/openmusic/app/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
 
     .line 791
     .line 792
@@ -1884,7 +1884,7 @@
 
     .line 798
     .line 799
-    iget-object v2, v2, Lcom/meth/music/data/model/DetailPage;->browseId:Ljava/lang/String;
+    iget-object v2, v2, Lcom/openmusic/app/data/model/DetailPage;->browseId:Ljava/lang/String;
 
     .line 800
     .line 801
@@ -1892,11 +1892,11 @@
 
     .line 802
     .line 803
-    sget-object v4, Lcom/meth/music/data/settings/AppSettings;->INSTANCE:Lcom/meth/music/data/settings/AppSettings;
+    sget-object v4, Lcom/openmusic/app/data/settings/AppSettings;->INSTANCE:Lcom/openmusic/app/data/settings/AppSettings;
 
     .line 804
     .line 805
-    invoke-static {v2, v0}, Lcom/meth/music/data/settings/AppSettings;->setDetailSongSort(Ljava/lang/String;Lcom/meth/music/data/settings/SongSort;)V
+    invoke-static {v2, v0}, Lcom/openmusic/app/data/settings/AppSettings;->setDetailSongSort(Ljava/lang/String;Lcom/openmusic/app/data/settings/SongSort;)V
 
     .line 806
     .line 807
@@ -1957,7 +1957,7 @@
     move-result-object v0
 
     .line 836
-    check-cast v0, Lcom/meth/music/data/genius/GeniusMeaning$Note;
+    check-cast v0, Lcom/openmusic/app/data/genius/GeniusMeaning$Note;
 
     .line 837
     .line 838
@@ -1965,11 +1965,11 @@
 
     .line 839
     .line 840
-    new-instance v7, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda93;
+    new-instance v7, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda93;
 
     .line 841
     .line 842
-    invoke-direct {v7, v0, v4, v3}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda93;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v7, v0, v4, v3}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda93;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 843
     .line 844
@@ -1983,7 +1983,7 @@
 
     .line 847
     .line 848
-    check-cast v2, Lcom/meth/music/ui/navigation/AppNavigator;
+    check-cast v2, Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 849
     .line 850
@@ -1995,7 +1995,7 @@
 
     .line 853
     .line 854
-    check-cast v0, Lcom/meth/music/ui/replay/ReplayStoryPage;
+    check-cast v0, Lcom/openmusic/app/ui/replay/ReplayStoryPage;
 
     .line 855
     .line 856
@@ -2013,11 +2013,11 @@
     .line 862
     .line 863
     .line 864
-    sget-object v0, Lcom/meth/music/ui/navigation/AppRoute$Replay;->INSTANCE:Lcom/meth/music/ui/navigation/AppRoute$Replay;
+    sget-object v0, Lcom/openmusic/app/ui/navigation/AppRoute$Replay;->INSTANCE:Lcom/openmusic/app/ui/navigation/AppRoute$Replay;
 
     .line 865
     .line 866
-    invoke-virtual {v2, v0}, Lcom/meth/music/ui/navigation/AppNavigator;->push(Lcom/meth/music/ui/navigation/AppRoute;)V
+    invoke-virtual {v2, v0}, Lcom/openmusic/app/ui/navigation/AppNavigator;->push(Lcom/openmusic/app/ui/navigation/AppRoute;)V
 
     .line 867
     .line 868
@@ -2042,7 +2042,7 @@
 
     .line 877
     .line 878
-    check-cast v3, Lcom/meth/music/data/model/Song;
+    check-cast v3, Lcom/openmusic/app/data/model/Song;
 
     .line 879
     .line 880
@@ -2059,7 +2059,7 @@
     .line 885
     .line 886
     .line 887
-    iget-object v4, v3, Lcom/meth/music/data/model/Song;->albumName:Ljava/lang/String;
+    iget-object v4, v3, Lcom/openmusic/app/data/model/Song;->albumName:Ljava/lang/String;
 
     .line 888
     .line 889
@@ -2067,16 +2067,16 @@
 
     .line 890
     .line 891
-    iget-object v4, v3, Lcom/meth/music/data/model/Song;->title:Ljava/lang/String;
+    iget-object v4, v3, Lcom/openmusic/app/data/model/Song;->title:Ljava/lang/String;
 
     .line 892
     .line 893
     :cond_1a
-    iget-object v3, v3, Lcom/meth/music/data/model/Song;->artist:Ljava/lang/String;
+    iget-object v3, v3, Lcom/openmusic/app/data/model/Song;->artist:Ljava/lang/String;
 
     .line 894
     .line 895
-    sget-object v5, Lcom/meth/music/data/model/BrowseType;->ALBUM:Lcom/meth/music/data/model/BrowseType;
+    sget-object v5, Lcom/openmusic/app/data/model/BrowseType;->ALBUM:Lcom/openmusic/app/data/model/BrowseType;
 
     .line 896
     .line 897
@@ -2097,7 +2097,7 @@
 
     .line 904
     .line 905
-    check-cast v2, Lcom/meth/music/ui/player/PlayerDock;
+    check-cast v2, Lcom/openmusic/app/ui/player/PlayerDock;
 
     .line 906
     .line 907
@@ -2105,7 +2105,7 @@
 
     .line 908
     .line 909
-    check-cast v3, Lcom/meth/music/ui/player/PlayerSheetMotion;
+    check-cast v3, Lcom/openmusic/app/ui/player/PlayerSheetMotion;
 
     .line 910
     .line 911
@@ -2133,7 +2133,7 @@
     int-to-float v0, v0
 
     .line 923
-    iget-object v2, v2, Lcom/meth/music/ui/player/PlayerDock;->sheetTravel$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableFloatState;
+    iget-object v2, v2, Lcom/openmusic/app/ui/player/PlayerDock;->sheetTravel$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableFloatState;
 
     .line 924
     .line 925
@@ -2142,7 +2142,7 @@
     .line 926
     .line 927
     .line 928
-    iget-object v0, v3, Lcom/meth/music/ui/player/PlayerSheetMotion;->laidOut$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    iget-object v0, v3, Lcom/openmusic/app/ui/player/PlayerSheetMotion;->laidOut$delegate:Landroidx/compose/runtime/ParcelableSnapshotMutableState;
 
     .line 929
     .line 930
@@ -2175,7 +2175,7 @@
 
     .line 943
     .line 944
-    check-cast v3, Lcom/meth/music/ui/components/BrowseTarget;
+    check-cast v3, Lcom/openmusic/app/ui/components/BrowseTarget;
 
     .line 945
     .line 946
@@ -2192,7 +2192,7 @@
     .line 951
     .line 952
     .line 953
-    iget-object v4, v3, Lcom/meth/music/ui/components/BrowseTarget;->browseId:Ljava/lang/String;
+    iget-object v4, v3, Lcom/openmusic/app/ui/components/BrowseTarget;->browseId:Ljava/lang/String;
 
     .line 954
     .line 955
@@ -2200,11 +2200,11 @@
 
     .line 956
     .line 957
-    iget-object v8, v3, Lcom/meth/music/ui/components/BrowseTarget;->type:Lcom/meth/music/data/model/BrowseType;
+    iget-object v8, v3, Lcom/openmusic/app/ui/components/BrowseTarget;->type:Lcom/openmusic/app/data/model/BrowseType;
 
     .line 958
     .line 959
-    sget-object v9, Lcom/meth/music/data/model/BrowseType;->ARTIST:Lcom/meth/music/data/model/BrowseType;
+    sget-object v9, Lcom/openmusic/app/data/model/BrowseType;->ARTIST:Lcom/openmusic/app/data/model/BrowseType;
 
     .line 960
     .line 961
@@ -2227,23 +2227,23 @@
 
     .line 967
     .line 968
-    new-instance v10, Lcom/meth/music/download/DownloadTarget;
+    new-instance v10, Lcom/openmusic/app/download/DownloadTarget;
 
     .line 969
     .line 970
-    iget-object v12, v3, Lcom/meth/music/ui/components/BrowseTarget;->title:Ljava/lang/String;
+    iget-object v12, v3, Lcom/openmusic/app/ui/components/BrowseTarget;->title:Ljava/lang/String;
 
     .line 971
     .line 972
-    iget-object v13, v3, Lcom/meth/music/ui/components/BrowseTarget;->subtitle:Ljava/lang/String;
+    iget-object v13, v3, Lcom/openmusic/app/ui/components/BrowseTarget;->subtitle:Ljava/lang/String;
 
     .line 973
     .line 974
-    iget-object v14, v3, Lcom/meth/music/ui/components/BrowseTarget;->thumbnailUrl:Ljava/lang/String;
+    iget-object v14, v3, Lcom/openmusic/app/ui/components/BrowseTarget;->thumbnailUrl:Ljava/lang/String;
 
     .line 975
     .line 976
-    sget-object v3, Lcom/meth/music/data/model/BrowseType;->PLAYLIST:Lcom/meth/music/data/model/BrowseType;
+    sget-object v3, Lcom/openmusic/app/data/model/BrowseType;->PLAYLIST:Lcom/openmusic/app/data/model/BrowseType;
 
     .line 977
     .line 978
@@ -2262,7 +2262,7 @@
 
     .line 983
     :goto_f
-    invoke-direct/range {v10 .. v15}, Lcom/meth/music/download/DownloadTarget;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+    invoke-direct/range {v10 .. v15}, Lcom/openmusic/app/download/DownloadTarget;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
     .line 984
     .line 985
@@ -2288,7 +2288,7 @@
 
     .line 994
     .line 995
-    check-cast v2, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda10;
+    check-cast v2, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda10;
 
     .line 996
     .line 997
@@ -2319,7 +2319,7 @@
     .line 1010
     .line 1011
     .line 1012
-    invoke-virtual {v2, v0}, Lcom/meth/music/ui/MainViewModel$$ExternalSyntheticLambda10;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, v0}, Lcom/openmusic/app/ui/MainViewModel$$ExternalSyntheticLambda10;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 1013
     .line 1014
@@ -2450,7 +2450,7 @@
 
     .line 1075
     .line 1076
-    check-cast v3, Lcom/meth/music/ui/components/BrowseTarget;
+    check-cast v3, Lcom/openmusic/app/ui/components/BrowseTarget;
 
     .line 1077
     .line 1078
@@ -2520,15 +2520,15 @@
     move-object v6, v5
 
     .line 1111
-    check-cast v6, Lcom/meth/music/data/model/Song;
+    check-cast v6, Lcom/openmusic/app/data/model/Song;
 
     .line 1112
     .line 1113
-    iget-object v5, v3, Lcom/meth/music/ui/components/BrowseTarget;->type:Lcom/meth/music/data/model/BrowseType;
+    iget-object v5, v3, Lcom/openmusic/app/ui/components/BrowseTarget;->type:Lcom/openmusic/app/data/model/BrowseType;
 
     .line 1114
     .line 1115
-    sget-object v7, Lcom/meth/music/data/model/BrowseType;->ALBUM:Lcom/meth/music/data/model/BrowseType;
+    sget-object v7, Lcom/openmusic/app/data/model/BrowseType;->ALBUM:Lcom/openmusic/app/data/model/BrowseType;
 
     .line 1116
     .line 1117
@@ -2536,7 +2536,7 @@
 
     .line 1118
     .line 1119
-    iget-object v5, v6, Lcom/meth/music/data/model/Song;->albumName:Ljava/lang/String;
+    iget-object v5, v6, Lcom/openmusic/app/data/model/Song;->albumName:Ljava/lang/String;
 
     .line 1120
     .line 1121
@@ -2544,7 +2544,7 @@
 
     .line 1122
     .line 1123
-    iget-object v5, v3, Lcom/meth/music/ui/components/BrowseTarget;->title:Ljava/lang/String;
+    iget-object v5, v3, Lcom/openmusic/app/ui/components/BrowseTarget;->title:Ljava/lang/String;
 
     .line 1124
     .line 1125
@@ -2557,7 +2557,7 @@
 
     .line 1127
     :cond_21
-    iget-object v5, v6, Lcom/meth/music/data/model/Song;->albumName:Ljava/lang/String;
+    iget-object v5, v6, Lcom/openmusic/app/data/model/Song;->albumName:Ljava/lang/String;
 
     .line 1128
     .line 1129
@@ -2565,15 +2565,15 @@
 
     .line 1130
     :goto_13
-    iget-object v5, v3, Lcom/meth/music/ui/components/BrowseTarget;->title:Ljava/lang/String;
+    iget-object v5, v3, Lcom/openmusic/app/ui/components/BrowseTarget;->title:Ljava/lang/String;
 
     .line 1131
     .line 1132
-    sget-object v22, Lcom/meth/music/data/model/PlaybackSourceType;->BROWSE:Lcom/meth/music/data/model/PlaybackSourceType;
+    sget-object v22, Lcom/openmusic/app/data/model/PlaybackSourceType;->BROWSE:Lcom/openmusic/app/data/model/PlaybackSourceType;
 
     .line 1133
     .line 1134
-    iget-object v7, v3, Lcom/meth/music/ui/components/BrowseTarget;->browseId:Ljava/lang/String;
+    iget-object v7, v3, Lcom/openmusic/app/ui/components/BrowseTarget;->browseId:Ljava/lang/String;
 
     .line 1135
     .line 1136
@@ -2638,7 +2638,7 @@
 
     .line 1162
     .line 1163
-    invoke-static/range {v6 .. v25}, Lcom/meth/music/data/model/Song;->copy$default(Lcom/meth/music/data/model/Song;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZLjava/lang/String;Lcom/meth/music/data/model/QueueTier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/data/model/PlaybackSourceType;Ljava/lang/String;Ljava/lang/String;I)Lcom/meth/music/data/model/Song;
+    invoke-static/range {v6 .. v25}, Lcom/openmusic/app/data/model/Song;->copy$default(Lcom/openmusic/app/data/model/Song;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZLjava/lang/String;Lcom/openmusic/app/data/model/QueueTier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/data/model/PlaybackSourceType;Ljava/lang/String;Ljava/lang/String;I)Lcom/openmusic/app/data/model/Song;
 
     .line 1164
     .line 1165
@@ -2672,7 +2672,7 @@
 
     .line 1178
     .line 1179
-    check-cast v2, Lcom/meth/music/ui/player/PlayerSheetMotion;
+    check-cast v2, Lcom/openmusic/app/ui/player/PlayerSheetMotion;
 
     .line 1180
     .line 1181
@@ -2688,7 +2688,7 @@
 
     .line 1186
     .line 1187
-    sget-object v4, Lcom/meth/music/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
+    sget-object v4, Lcom/openmusic/app/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
 
     .line 1188
     .line 1189
@@ -2734,7 +2734,7 @@
 
     .line 1210
     .line 1211
-    invoke-virtual {v2}, Lcom/meth/music/ui/player/PlayerSheetMotion;->close()V
+    invoke-virtual {v2}, Lcom/openmusic/app/ui/player/PlayerSheetMotion;->close()V
 
     .line 1212
     .line 1213
@@ -2759,7 +2759,7 @@
 
     .line 1221
     .line 1222
-    check-cast v2, Lcom/meth/music/playback/PlayerState;
+    check-cast v2, Lcom/openmusic/app/playback/PlayerState;
 
     .line 1223
     .line 1224
@@ -2774,11 +2774,11 @@
     move-object v8, v0
 
     .line 1229
-    check-cast v8, Lcom/meth/music/data/model/Song;
+    check-cast v8, Lcom/openmusic/app/data/model/Song;
 
     .line 1230
     .line 1231
-    sget-object v0, Lcom/meth/music/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
+    sget-object v0, Lcom/openmusic/app/MainActivityKt;->EXTENSION_SEARCH_FILTERS:Ljava/util/List;
 
     .line 1232
     .line 1233
@@ -2791,7 +2791,7 @@
     .line 1236
     .line 1237
     .line 1238
-    invoke-static {v8}, Lcom/meth/music/data/model/ModelsKt;->durationMillis(Lcom/meth/music/data/model/Song;)J
+    invoke-static {v8}, Lcom/openmusic/app/data/model/ModelsKt;->durationMillis(Lcom/openmusic/app/data/model/Song;)J
 
     .line 1239
     .line 1240
@@ -2811,7 +2811,7 @@
 
     .line 1247
     .line 1248
-    iget-object v0, v2, Lcom/meth/music/playback/PlayerState;->song:Lcom/meth/music/data/model/Song;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlayerState;->song:Lcom/openmusic/app/data/model/Song;
 
     .line 1249
     .line 1250
@@ -2819,7 +2819,7 @@
 
     .line 1251
     .line 1252
-    iget-object v0, v0, Lcom/meth/music/data/model/Song;->videoId:Ljava/lang/String;
+    iget-object v0, v0, Lcom/openmusic/app/data/model/Song;->videoId:Ljava/lang/String;
 
     .line 1253
     .line 1254
@@ -2831,7 +2831,7 @@
 
     .line 1256
     :goto_14
-    iget-object v5, v8, Lcom/meth/music/data/model/Song;->videoId:Ljava/lang/String;
+    iget-object v5, v8, Lcom/openmusic/app/data/model/Song;->videoId:Ljava/lang/String;
 
     .line 1257
     .line 1258
@@ -2847,7 +2847,7 @@
 
     .line 1263
     .line 1264
-    iget-wide v5, v2, Lcom/meth/music/playback/PlayerState;->durationMs:J
+    iget-wide v5, v2, Lcom/openmusic/app/playback/PlayerState;->durationMs:J
 
     .line 1265
     .line 1266
@@ -2919,7 +2919,7 @@
 
     .line 1297
     .line 1298
-    invoke-static {v5, v4, v2, v0, v6}, Lcom/meth/music/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v4, v2, v0, v6}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticOutline2;->m([Ljava/lang/Object;ILjava/util/Locale;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 1299
     .line 1300
@@ -2994,7 +2994,7 @@
 
     .line 1332
     .line 1333
-    invoke-static/range {v8 .. v27}, Lcom/meth/music/data/model/Song;->copy$default(Lcom/meth/music/data/model/Song;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZLjava/lang/String;Lcom/meth/music/data/model/QueueTier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/data/model/PlaybackSourceType;Ljava/lang/String;Ljava/lang/String;I)Lcom/meth/music/data/model/Song;
+    invoke-static/range {v8 .. v27}, Lcom/openmusic/app/data/model/Song;->copy$default(Lcom/openmusic/app/data/model/Song;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZLjava/lang/String;Lcom/openmusic/app/data/model/QueueTier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/data/model/PlaybackSourceType;Ljava/lang/String;Ljava/lang/String;I)Lcom/openmusic/app/data/model/Song;
 
     .line 1334
     .line 1335
@@ -3069,7 +3069,7 @@
     .line 1368
     .line 1369
     .line 1370
-    new-instance v4, Lcom/meth/music/ui/components/QueueActionNotice;
+    new-instance v4, Lcom/openmusic/app/ui/components/QueueActionNotice;
 
     .line 1371
     .line 1372
@@ -3081,7 +3081,7 @@
     move-result v2
 
     .line 1376
-    invoke-direct {v4, v2, v0}, Lcom/meth/music/ui/components/QueueActionNotice;-><init>(ILjava/lang/String;)V
+    invoke-direct {v4, v2, v0}, Lcom/openmusic/app/ui/components/QueueActionNotice;-><init>(ILjava/lang/String;)V
 
     .line 1377
     .line 1378
@@ -5686,14 +5686,14 @@
 
     .line 2570
     .line 2571
-    new-instance v4, Lcom/meth/music/data/stats/Backup$writeTo$2;
+    new-instance v4, Lcom/openmusic/app/data/stats/Backup$writeTo$2;
 
     .line 2572
     .line 2573
     const/4 v5, 0x0
 
     .line 2574
-    invoke-direct {v4, v9, v5, v3}, Lcom/meth/music/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v4, v9, v5, v3}, Lcom/openmusic/app/data/stats/Backup$writeTo$2;-><init>(Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 2575
     .line 2576

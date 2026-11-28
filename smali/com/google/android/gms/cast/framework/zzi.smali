@@ -11,7 +11,7 @@
 
 .field public final synthetic zzb:Lcom/google/android/gms/cast/framework/CastOptions;
 
-.field public final synthetic zzc:Lcom/meth/music/playback/cast/CastOptionsProvider;
+.field public final synthetic zzc:Lcom/openmusic/app/playback/cast/CastOptionsProvider;
 
 .field public final synthetic zzd:Lcom/google/android/gms/internal/cast/zzbx;
 
@@ -19,7 +19,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/content/Context;Lcom/google/android/gms/cast/framework/CastOptions;Lcom/meth/music/playback/cast/CastOptionsProvider;Lcom/google/android/gms/internal/cast/zzbx;Lcom/google/android/gms/cast/internal/zzn;)V
+.method public synthetic constructor <init>(Landroid/content/Context;Lcom/google/android/gms/cast/framework/CastOptions;Lcom/openmusic/app/playback/cast/CastOptionsProvider;Lcom/google/android/gms/internal/cast/zzbx;Lcom/google/android/gms/cast/internal/zzn;)V
     .locals 0
 
     .line 1
@@ -36,7 +36,7 @@
 
     .line 7
     .line 8
-    iput-object p3, p0, Lcom/google/android/gms/cast/framework/zzi;->zzc:Lcom/meth/music/playback/cast/CastOptionsProvider;
+    iput-object p3, p0, Lcom/google/android/gms/cast/framework/zzi;->zzc:Lcom/openmusic/app/playback/cast/CastOptionsProvider;
 
     .line 9
     .line 10
@@ -65,7 +65,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lcom/google/android/gms/cast/framework/zzi;->zzc:Lcom/meth/music/playback/cast/CastOptionsProvider;
+    iget-object v0, p0, Lcom/google/android/gms/cast/framework/zzi;->zzc:Lcom/openmusic/app/playback/cast/CastOptionsProvider;
 
     .line 6
     .line 7
@@ -100,7 +100,7 @@
 
     .line 20
     .line 21
-    invoke-virtual {v3, v1}, Lcom/meth/music/playback/cast/CastOptionsProvider;->getAdditionalSessionProviders(Landroid/content/Context;)Ljava/util/List;
+    invoke-virtual {v3, v1}, Lcom/openmusic/app/playback/cast/CastOptionsProvider;->getAdditionalSessionProviders(Landroid/content/Context;)Ljava/util/List;
 
     .line 22
     .line 23

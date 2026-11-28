@@ -133,7 +133,7 @@
     move-result-object p2
 
     .line 35
-    new-instance v0, Lcom/meth/music/ui/replay/year/ReplayYearSlidesKt$$ExternalSyntheticLambda10;
+    new-instance v0, Lcom/openmusic/app/ui/replay/year/ReplayYearSlidesKt$$ExternalSyntheticLambda10;
 
     .line 36
     .line 37
@@ -153,7 +153,7 @@
 
     .line 44
     .line 45
-    invoke-direct/range {v0 .. v5}, Lcom/meth/music/ui/replay/year/ReplayYearSlidesKt$$ExternalSyntheticLambda10;-><init>(JZLandroidx/compose/ui/Modifier;Landroidx/compose/foundation/text/selection/OffsetProvider;)V
+    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/ui/replay/year/ReplayYearSlidesKt$$ExternalSyntheticLambda10;-><init>(JZLandroidx/compose/ui/Modifier;Landroidx/compose/foundation/text/selection/OffsetProvider;)V
 
     .line 46
     .line 47

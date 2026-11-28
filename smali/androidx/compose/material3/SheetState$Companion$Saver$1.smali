@@ -392,7 +392,7 @@
     move-result-object p2
 
     .line 43
-    sget-object v0, Lcom/meth/music/ui/library/ConnectSpotifyCardKt;->lambda$230218310:Landroidx/compose/runtime/internal/ComposableLambdaImpl;
+    sget-object v0, Lcom/openmusic/app/ui/library/ConnectSpotifyCardKt;->lambda$230218310:Landroidx/compose/runtime/internal/ComposableLambdaImpl;
 
     .line 44
     .line 45

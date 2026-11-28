@@ -137,7 +137,7 @@
     .locals 2
 
     .line 1
-    invoke-static {}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m()Landroid/graphics/RuntimeShader;
+    invoke-static {}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m()Landroid/graphics/RuntimeShader;
 
     .line 2
     .line 3
@@ -145,12 +145,12 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0, p0}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m(Landroid/graphics/RuntimeShader;F)V
+    invoke-static {v0, p0}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m(Landroid/graphics/RuntimeShader;F)V
 
     .line 6
     .line 7
     .line 8
-    invoke-static {v0, p3}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m(Landroid/graphics/RuntimeShader;I)V
+    invoke-static {v0, p3}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m(Landroid/graphics/RuntimeShader;I)V
 
     .line 9
     .line 10
@@ -171,17 +171,17 @@
 
     .line 18
     .line 19
-    invoke-static {v0, p0, p3, v1, p1}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m(Landroid/graphics/RuntimeShader;FFFF)V
+    invoke-static {v0, p0, p3, v1, p1}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m(Landroid/graphics/RuntimeShader;FFFF)V
 
     .line 20
     .line 21
     .line 22
-    invoke-static {v0, p2}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m(Landroid/graphics/RuntimeShader;Landroid/graphics/Shader;)V
+    invoke-static {v0, p2}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline1;->m(Landroid/graphics/RuntimeShader;Landroid/graphics/Shader;)V
 
     .line 23
     .line 24
     .line 25
-    invoke-static {v0}, Lcom/meth/music/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RuntimeShader;)Landroid/graphics/RenderEffect;
+    invoke-static {v0}, Lcom/openmusic/app/ui/player/OverlayBack$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RuntimeShader;)Landroid/graphics/RenderEffect;
 
     .line 26
     .line 27
@@ -396,7 +396,7 @@
     move-result-object v0
 
     .line 92
-    invoke-static {v0, v6}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
+    invoke-static {v0, v6}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
 
     .line 93
     .line 94
@@ -446,7 +446,7 @@
 
     .line 115
     .line 116
-    invoke-static {v0, v0}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(FF)Landroid/graphics/RenderEffect;
+    invoke-static {v0, v0}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(FF)Landroid/graphics/RenderEffect;
 
     .line 117
     .line 118
@@ -781,7 +781,7 @@
     .line 281
     .line 282
     .line 283
-    invoke-static {v8}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/BitmapShader;)Landroid/graphics/RenderEffect;
+    invoke-static {v8}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/BitmapShader;)Landroid/graphics/RenderEffect;
 
     .line 284
     .line 285
@@ -793,7 +793,7 @@
 
     .line 288
     .line 289
-    invoke-static {p0, v0}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m$3(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
+    invoke-static {p0, v0}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m$3(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
 
     .line 290
     .line 291
@@ -929,7 +929,7 @@
 
     .line 352
     .line 353
-    invoke-static {v5}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/Shader;)Landroid/graphics/RenderEffect;
+    invoke-static {v5}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/Shader;)Landroid/graphics/RenderEffect;
 
     .line 354
     .line 355
@@ -978,7 +978,7 @@
     .line 375
     .line 376
     .line 377
-    invoke-static {v5}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/Shader;)Landroid/graphics/RenderEffect;
+    invoke-static {v5}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/Shader;)Landroid/graphics/RenderEffect;
 
     .line 378
     .line 379
@@ -986,7 +986,7 @@
     move-result-object v5
 
     .line 381
-    invoke-static {v11, v5}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/ColorFilter;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
+    invoke-static {v11, v5}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/ColorFilter;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
 
     .line 382
     .line 383
@@ -1004,7 +1004,7 @@
 
     .line 389
     .line 390
-    invoke-static {v7}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/Shader;)Landroid/graphics/RenderEffect;
+    invoke-static {v7}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/Shader;)Landroid/graphics/RenderEffect;
 
     .line 391
     .line 392
@@ -1016,7 +1016,7 @@
 
     .line 395
     .line 396
-    invoke-static {v9, v5}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m$2(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
+    invoke-static {v9, v5}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m$2(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
 
     .line 397
     .line 398
@@ -1037,7 +1037,7 @@
     move-result-object v9
 
     .line 407
-    invoke-static {v0, v5, v9}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;Landroid/graphics/BlendMode;)Landroid/graphics/RenderEffect;
+    invoke-static {v0, v5, v9}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;Landroid/graphics/BlendMode;)Landroid/graphics/RenderEffect;
 
     .line 408
     .line 409
@@ -1062,7 +1062,7 @@
     move-result-object v9
 
     .line 419
-    invoke-static {v0, v5, v9}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;Landroid/graphics/BlendMode;)Landroid/graphics/RenderEffect;
+    invoke-static {v0, v5, v9}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;Landroid/graphics/BlendMode;)Landroid/graphics/RenderEffect;
 
     .line 420
     .line 421
@@ -1152,7 +1152,7 @@
     .line 461
     .line 462
     .line 463
-    invoke-static {v7}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/Shader;)Landroid/graphics/RenderEffect;
+    invoke-static {v7}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/Shader;)Landroid/graphics/RenderEffect;
 
     .line 464
     .line 465
@@ -1160,7 +1160,7 @@
     move-result-object v5
 
     .line 467
-    invoke-static {v10, v5}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/ColorFilter;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
+    invoke-static {v10, v5}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/ColorFilter;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
 
     .line 468
     .line 469
@@ -1185,7 +1185,7 @@
     move-result-object v9
 
     .line 480
-    invoke-static {v0, v5, v9}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;Landroid/graphics/BlendMode;)Landroid/graphics/RenderEffect;
+    invoke-static {v0, v5, v9}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;Landroid/graphics/BlendMode;)Landroid/graphics/RenderEffect;
 
     .line 481
     .line 482
@@ -1232,7 +1232,7 @@
     .line 502
     .line 503
     .line 504
-    invoke-static {v9, v0}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/ColorFilter;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
+    invoke-static {v9, v0}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/ColorFilter;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
 
     .line 505
     .line 506
@@ -1291,7 +1291,7 @@
 
     .line 532
     :cond_12
-    invoke-static {v2}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/Shader;)Landroid/graphics/RenderEffect;
+    invoke-static {v2}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/Shader;)Landroid/graphics/RenderEffect;
 
     .line 533
     .line 534
@@ -1308,7 +1308,7 @@
     .line 539
     .line 540
     .line 541
-    invoke-static {v0, p0, p1}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;Landroid/graphics/BlendMode;)Landroid/graphics/RenderEffect;
+    invoke-static {v0, p0, p1}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/graphics/RenderEffect;Landroid/graphics/RenderEffect;Landroid/graphics/BlendMode;)Landroid/graphics/RenderEffect;
 
     .line 542
     .line 543

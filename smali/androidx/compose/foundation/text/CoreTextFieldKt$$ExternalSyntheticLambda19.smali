@@ -623,7 +623,7 @@
     move-result-object v2
 
     .line 235
-    new-instance v6, Lcom/meth/music/ui/player/QueueSelectionKt$$ExternalSyntheticLambda1;
+    new-instance v6, Lcom/openmusic/app/ui/player/QueueSelectionKt$$ExternalSyntheticLambda1;
 
     .line 236
     .line 237
@@ -647,7 +647,7 @@
 
     .line 246
     .line 247
-    invoke-direct/range {v6 .. v14}, Lcom/meth/music/ui/player/QueueSelectionKt$$ExternalSyntheticLambda1;-><init>(Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;Landroidx/compose/foundation/text/LegacyTextFieldState;ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/input/TextFieldValue;Landroidx/compose/ui/text/input/OffsetMapping;Landroidx/compose/ui/unit/Density;I)V
+    invoke-direct/range {v6 .. v14}, Lcom/openmusic/app/ui/player/QueueSelectionKt$$ExternalSyntheticLambda1;-><init>(Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;Landroidx/compose/foundation/text/LegacyTextFieldState;ZLkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/input/TextFieldValue;Landroidx/compose/ui/text/input/OffsetMapping;Landroidx/compose/ui/unit/Density;I)V
 
     .line 248
     .line 249

@@ -264,14 +264,14 @@
 
     .line 110
     .line 111
-    new-instance v11, Lcom/meth/music/ui/screens/GenreFilter;
+    new-instance v11, Lcom/openmusic/app/ui/screens/GenreFilter;
 
     .line 112
     .line 113
     const/4 v12, 0x1
 
     .line 114
-    invoke-direct {v11, v6, v12}, Lcom/meth/music/ui/screens/GenreFilter;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v11, v6, v12}, Lcom/openmusic/app/ui/screens/GenreFilter;-><init>(Landroid/content/Context;I)V
 
     .line 115
     .line 116
@@ -280,7 +280,7 @@
 
     .line 118
     .line 119
-    invoke-direct {v12, v11}, Landroidx/media3/datasource/DataSourceBitmapLoader;-><init>(Lcom/meth/music/ui/screens/GenreFilter;)V
+    invoke-direct {v12, v11}, Landroidx/media3/datasource/DataSourceBitmapLoader;-><init>(Lcom/openmusic/app/ui/screens/GenreFilter;)V
 
     .line 120
     .line 121

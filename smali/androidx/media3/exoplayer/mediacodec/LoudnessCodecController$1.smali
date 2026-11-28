@@ -7,11 +7,11 @@
 
 
 # instance fields
-.field public final synthetic this$0:Lcom/meth/music/ui/replay/Fonts;
+.field public final synthetic this$0:Lcom/openmusic/app/ui/replay/Fonts;
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/ui/replay/Fonts;)V
+.method public constructor <init>(Lcom/openmusic/app/ui/replay/Fonts;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/media3/exoplayer/mediacodec/LoudnessCodecController$1;->this$0:Lcom/meth/music/ui/replay/Fonts;
+    iput-object p1, p0, Landroidx/media3/exoplayer/mediacodec/LoudnessCodecController$1;->this$0:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 5
     .line 6
@@ -33,11 +33,11 @@
     .locals 0
 
     .line 1
-    iget-object p1, p0, Landroidx/media3/exoplayer/mediacodec/LoudnessCodecController$1;->this$0:Lcom/meth/music/ui/replay/Fonts;
+    iget-object p1, p0, Landroidx/media3/exoplayer/mediacodec/LoudnessCodecController$1;->this$0:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 2
     .line 3
-    iget-object p1, p1, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 4
     .line 5

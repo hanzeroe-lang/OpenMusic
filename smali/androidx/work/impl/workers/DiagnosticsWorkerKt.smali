@@ -36,7 +36,7 @@
     return-void
 .end method
 
-.method public static final access$workSpecRows(Lcom/google/android/gms/cast/zzaz;Lcom/meth/music/ui/replay/Fonts;Landroidx/emoji2/text/MetadataRepo;Ljava/util/ArrayList;)V
+.method public static final access$workSpecRows(Lcom/google/android/gms/cast/zzaz;Lcom/openmusic/app/ui/replay/Fonts;Landroidx/emoji2/text/MetadataRepo;Ljava/util/ArrayList;)V
     .locals 12
 
     .line 1
@@ -274,7 +274,7 @@
     move-result-object v4
 
     .line 112
-    invoke-virtual {p1, v3}, Lcom/meth/music/ui/replay/Fonts;->getTagsForWorkSpecId(Ljava/lang/String;)Ljava/util/ArrayList;
+    invoke-virtual {p1, v3}, Lcom/openmusic/app/ui/replay/Fonts;->getTagsForWorkSpecId(Ljava/lang/String;)Ljava/util/ArrayList;
 
     .line 113
     .line 114

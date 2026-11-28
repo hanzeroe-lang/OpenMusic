@@ -91,11 +91,11 @@
 
     .line 23
     .line 24
-    check-cast v0, Lcom/meth/music/ui/player/Camelot;
+    check-cast v0, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 25
     .line 26
-    iget-object v0, v0, Lcom/meth/music/ui/player/Camelot;->code:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/player/Camelot;->code:Ljava/lang/Object;
 
     .line 27
     .line 28

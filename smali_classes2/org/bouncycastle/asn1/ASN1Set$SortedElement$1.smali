@@ -233,11 +233,11 @@
 
     .line 98
     :pswitch_3
-    check-cast p2, Lcom/meth/music/extension/ExtCard;
+    check-cast p2, Lcom/openmusic/app/extension/ExtCard;
 
     .line 99
     .line 100
-    invoke-virtual {p2}, Lcom/meth/music/extension/ExtCard;->getId()Ljava/lang/String;
+    invoke-virtual {p2}, Lcom/openmusic/app/extension/ExtCard;->getId()Ljava/lang/String;
 
     .line 101
     .line 102
@@ -265,11 +265,11 @@
     move-result-object p2
 
     .line 114
-    check-cast p1, Lcom/meth/music/extension/ExtCard;
+    check-cast p1, Lcom/openmusic/app/extension/ExtCard;
 
     .line 115
     .line 116
-    invoke-virtual {p1}, Lcom/meth/music/extension/ExtCard;->getId()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/openmusic/app/extension/ExtCard;->getId()Ljava/lang/String;
 
     .line 117
     .line 118
@@ -305,11 +305,11 @@
 
     .line 133
     :pswitch_4
-    check-cast p1, Lcom/meth/music/playback/cast/CastController$Device;
+    check-cast p1, Lcom/openmusic/app/playback/cast/CastController$Device;
 
     .line 134
     .line 135
-    iget-object p1, p1, Lcom/meth/music/playback/cast/CastController$Device;->name:Ljava/lang/String;
+    iget-object p1, p1, Lcom/openmusic/app/playback/cast/CastController$Device;->name:Ljava/lang/String;
 
     .line 136
     .line 137
@@ -335,11 +335,11 @@
     .line 147
     .line 148
     .line 149
-    check-cast p2, Lcom/meth/music/playback/cast/CastController$Device;
+    check-cast p2, Lcom/openmusic/app/playback/cast/CastController$Device;
 
     .line 150
     .line 151
-    iget-object p2, p2, Lcom/meth/music/playback/cast/CastController$Device;->name:Ljava/lang/String;
+    iget-object p2, p2, Lcom/openmusic/app/playback/cast/CastController$Device;->name:Ljava/lang/String;
 
     .line 152
     .line 153
@@ -432,11 +432,11 @@
     move-result-object p2
 
     .line 196
-    check-cast p2, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;
+    check-cast p2, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;
 
     .line 197
     .line 198
-    iget p2, p2, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->bits:I
+    iget p2, p2, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->bits:I
 
     .line 199
     .line 200
@@ -460,11 +460,11 @@
     move-result-object p1
 
     .line 210
-    check-cast p1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;
+    check-cast p1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;
 
     .line 211
     .line 212
-    iget p1, p1, Lcom/meth/music/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->bits:I
+    iget p1, p1, Lcom/openmusic/app/playback/audio/bitperfect/usb/UsbDescriptors$Alternate;->bits:I
 
     .line 213
     .line 214
@@ -488,11 +488,11 @@
 
     .line 223
     :pswitch_7
-    check-cast p2, Lcom/meth/music/data/stats/RankedSong;
+    check-cast p2, Lcom/openmusic/app/data/stats/RankedSong;
 
     .line 224
     .line 225
-    iget p2, p2, Lcom/meth/music/data/stats/RankedSong;->plays:I
+    iget p2, p2, Lcom/openmusic/app/data/stats/RankedSong;->plays:I
 
     .line 226
     .line 227
@@ -504,11 +504,11 @@
     move-result-object p2
 
     .line 231
-    check-cast p1, Lcom/meth/music/data/stats/RankedSong;
+    check-cast p1, Lcom/openmusic/app/data/stats/RankedSong;
 
     .line 232
     .line 233
-    iget p1, p1, Lcom/meth/music/data/stats/RankedSong;->plays:I
+    iget p1, p1, Lcom/openmusic/app/data/stats/RankedSong;->plays:I
 
     .line 234
     .line 235
@@ -892,11 +892,11 @@
     move-result-object p1
 
     .line 416
-    check-cast p1, Lcom/meth/music/data/stats/NameEntry;
+    check-cast p1, Lcom/openmusic/app/data/stats/NameEntry;
 
     .line 417
     .line 418
-    invoke-virtual {p1}, Lcom/meth/music/data/stats/NameEntry;->getMs()J
+    invoke-virtual {p1}, Lcom/openmusic/app/data/stats/NameEntry;->getMs()J
 
     .line 419
     .line 420
@@ -924,11 +924,11 @@
     move-result-object p2
 
     .line 432
-    check-cast p2, Lcom/meth/music/data/stats/NameEntry;
+    check-cast p2, Lcom/openmusic/app/data/stats/NameEntry;
 
     .line 433
     .line 434
-    invoke-virtual {p2}, Lcom/meth/music/data/stats/NameEntry;->getMs()J
+    invoke-virtual {p2}, Lcom/openmusic/app/data/stats/NameEntry;->getMs()J
 
     .line 435
     .line 436
@@ -968,11 +968,11 @@
     move-result-object p1
 
     .line 453
-    check-cast p1, Lcom/meth/music/data/stats/NameEntry;
+    check-cast p1, Lcom/openmusic/app/data/stats/NameEntry;
 
     .line 454
     .line 455
-    invoke-virtual {p1}, Lcom/meth/music/data/stats/NameEntry;->getMs()J
+    invoke-virtual {p1}, Lcom/openmusic/app/data/stats/NameEntry;->getMs()J
 
     .line 456
     .line 457
@@ -1000,11 +1000,11 @@
     move-result-object p2
 
     .line 469
-    check-cast p2, Lcom/meth/music/data/stats/NameEntry;
+    check-cast p2, Lcom/openmusic/app/data/stats/NameEntry;
 
     .line 470
     .line 471
-    invoke-virtual {p2}, Lcom/meth/music/data/stats/NameEntry;->getMs()J
+    invoke-virtual {p2}, Lcom/openmusic/app/data/stats/NameEntry;->getMs()J
 
     .line 472
     .line 473
@@ -1044,11 +1044,11 @@
     move-result-object p1
 
     .line 490
-    check-cast p1, Lcom/meth/music/data/stats/TrackEntry;
+    check-cast p1, Lcom/openmusic/app/data/stats/TrackEntry;
 
     .line 491
     .line 492
-    invoke-virtual {p1}, Lcom/meth/music/data/stats/TrackEntry;->getMs()J
+    invoke-virtual {p1}, Lcom/openmusic/app/data/stats/TrackEntry;->getMs()J
 
     .line 493
     .line 494
@@ -1076,11 +1076,11 @@
     move-result-object p2
 
     .line 506
-    check-cast p2, Lcom/meth/music/data/stats/TrackEntry;
+    check-cast p2, Lcom/openmusic/app/data/stats/TrackEntry;
 
     .line 507
     .line 508
-    invoke-virtual {p2}, Lcom/meth/music/data/stats/TrackEntry;->getMs()J
+    invoke-virtual {p2}, Lcom/openmusic/app/data/stats/TrackEntry;->getMs()J
 
     .line 509
     .line 510

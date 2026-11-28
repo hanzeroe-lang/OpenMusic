@@ -119,11 +119,11 @@
     iput-object p1, p0, Landroidx/emoji2/text/MetadataRepo;->mEmojiCharArray:Ljava/lang/Object;
 
     .line 30
-    new-instance p1, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;
+    new-instance p1, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;
 
     const/4 v0, 0x1
 
-    invoke-direct {p1, v0}, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;-><init>(I)V
 
     iput-object p1, p0, Landroidx/emoji2/text/MetadataRepo;->mRootNode:Ljava/lang/Object;
 
@@ -622,11 +622,11 @@
     iput-object p2, p0, Landroidx/emoji2/text/MetadataRepo;->mRootNode:Ljava/lang/Object;
 
     .line 144
-    new-instance v0, Lcom/meth/music/playback/audio/bitperfect/MixerTransport$$ExternalSyntheticLambda4;
+    new-instance v0, Lcom/openmusic/app/playback/audio/bitperfect/MixerTransport$$ExternalSyntheticLambda4;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, p0, v1}, Lcom/meth/music/playback/audio/bitperfect/MixerTransport$$ExternalSyntheticLambda4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/openmusic/app/playback/audio/bitperfect/MixerTransport$$ExternalSyntheticLambda4;-><init>(Ljava/lang/Object;I)V
 
     iput-object v0, p0, Landroidx/emoji2/text/MetadataRepo;->mTypeface:Ljava/lang/Object;
 
@@ -3762,11 +3762,11 @@
 
     .line 61
     .line 62
-    check-cast v6, Lcom/meth/music/playback/PeakLimiter;
+    check-cast v6, Lcom/openmusic/app/playback/PeakLimiter;
 
     .line 63
     .line 64
-    invoke-virtual {v6, v10}, Lcom/meth/music/playback/PeakLimiter;->getSplineDeceleration(F)D
+    invoke-virtual {v6, v10}, Lcom/openmusic/app/playback/PeakLimiter;->getSplineDeceleration(F)D
 
     .line 65
     .line 66
@@ -3793,11 +3793,11 @@
 
     .line 76
     .line 77
-    iget v2, v6, Lcom/meth/music/playback/PeakLimiter;->releaseCoef:F
+    iget v2, v6, Lcom/openmusic/app/playback/PeakLimiter;->releaseCoef:F
 
     .line 78
     .line 79
-    iget v6, v6, Lcom/meth/music/playback/PeakLimiter;->reduction:F
+    iget v6, v6, Lcom/openmusic/app/playback/PeakLimiter;->reduction:F
 
     .line 80
     .line 81
@@ -4161,10 +4161,10 @@
     .line 9
     iget-object v5, v5, Landroidx/appcompat/widget/Toolbar$3;->this$0:Ljava/lang/Object;
 
-    check-cast v5, Lcom/meth/music/playback/PeakLimiter;
+    check-cast v5, Lcom/openmusic/app/playback/PeakLimiter;
 
     .line 10
-    invoke-virtual {v5, v7}, Lcom/meth/music/playback/PeakLimiter;->flingInfo(F)Landroidx/compose/animation/FlingCalculator$FlingInfo;
+    invoke-virtual {v5, v7}, Lcom/openmusic/app/playback/PeakLimiter;->flingInfo(F)Landroidx/compose/animation/FlingCalculator$FlingInfo;
 
     move-result-object v5
 
@@ -6681,7 +6681,7 @@
 
     .line 6
     .line 7
-    check-cast v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;
+    check-cast v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;
 
     .line 8
     .line 9
@@ -6782,11 +6782,11 @@
     const/4 v1, 0x0
 
     .line 58
-    iput v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->endCode:I
+    iput v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->endCode:I
 
     .line 59
     .line 60
-    iget-object v3, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bytes:Ljava/lang/Object;
+    iget-object v3, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bytes:Ljava/lang/Object;
 
     .line 61
     .line 62
@@ -6794,7 +6794,7 @@
 
     .line 63
     .line 64
-    iget-object v5, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->dictionary:Ljava/lang/Object;
+    iget-object v5, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->dictionary:Ljava/lang/Object;
 
     .line 65
     .line 66
@@ -6802,23 +6802,23 @@
 
     .line 67
     .line 68
-    iput v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->nextCode:I
+    iput v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->nextCode:I
 
     .line 69
     .line 70
-    iput v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->codeBits:I
+    iput v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->codeBits:I
 
     .line 71
     .line 72
-    iput v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->maxCode:I
+    iput v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->maxCode:I
 
     .line 73
     .line 74
-    iput v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
+    iput v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
 
     .line 75
     .line 76
-    iput v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitCount:I
+    iput v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitCount:I
 
     .line 77
     .line 78
@@ -6827,7 +6827,7 @@
     .line 79
     .line 80
     .line 81
-    iput-boolean v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->resetPending:Z
+    iput-boolean v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->resetPending:Z
 
     .line 82
     .line 83
@@ -6942,7 +6942,7 @@
     move-result v6
 
     .line 136
-    iput v6, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->endCode:I
+    iput v6, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->endCode:I
 
     .line 137
     .line 138
@@ -6954,7 +6954,7 @@
     move-result v6
 
     .line 142
-    iput v6, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->nextCode:I
+    iput v6, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->nextCode:I
 
     .line 143
     .line 144
@@ -6975,7 +6975,7 @@
     move-result v6
 
     .line 153
-    iput v6, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->codeBits:I
+    iput v6, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->codeBits:I
 
     .line 154
     .line 155
@@ -6987,7 +6987,7 @@
     move-result v6
 
     .line 159
-    iput v6, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->maxCode:I
+    iput v6, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->maxCode:I
 
     .line 160
     .line 161
@@ -7084,7 +7084,7 @@
     move-result v7
 
     .line 202
-    iput v7, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
+    iput v7, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
 
     .line 203
     .line 204
@@ -7096,7 +7096,7 @@
     move-result v7
 
     .line 208
-    iput v7, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitCount:I
+    iput v7, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitCount:I
 
     .line 209
     .line 210
@@ -7415,7 +7415,7 @@
     const/4 v1, 0x1
 
     .line 364
-    iput-boolean v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->resetPending:Z
+    iput-boolean v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->resetPending:Z
 
     .line 365
     .line 366
@@ -7432,7 +7432,7 @@
     .line 369
     .line 370
     :cond_c
-    iget v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->endCode:I
+    iget v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->endCode:I
 
     .line 371
     .line 372
@@ -7440,7 +7440,7 @@
 
     .line 373
     .line 374
-    iget v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->nextCode:I
+    iget v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->nextCode:I
 
     .line 375
     .line 376
@@ -7448,7 +7448,7 @@
 
     .line 377
     .line 378
-    iget v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
+    iget v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
 
     .line 379
     .line 380
@@ -7456,7 +7456,7 @@
 
     .line 381
     .line 382
-    iget v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitCount:I
+    iget v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitCount:I
 
     .line 383
     .line 384
@@ -7480,7 +7480,7 @@
 
     .line 393
     .line 394
-    iget-boolean v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->resetPending:Z
+    iget-boolean v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->resetPending:Z
 
     .line 395
     .line 396
@@ -7501,11 +7501,11 @@
     .line 402
     .line 403
     .line 404
-    iget v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
+    iget v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
 
     .line 405
     .line 406
-    iget v6, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitCount:I
+    iget v6, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitCount:I
 
     .line 407
     .line 408
@@ -7650,11 +7650,11 @@
 
     .line 470
     :cond_12
-    iget v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
+    iget v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
 
     .line 471
     .line 472
-    iget v7, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitCount:I
+    iget v7, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitCount:I
 
     .line 473
     .line 474
@@ -7670,14 +7670,14 @@
     move-result-object v23
 
     .line 480
-    iget v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->codeBits:I
+    iget v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->codeBits:I
 
     .line 481
     .line 482
     int-to-float v1, v1
 
     .line 483
-    iget v6, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->endCode:I
+    iget v6, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->endCode:I
 
     .line 484
     .line 485
@@ -7688,14 +7688,14 @@
 
     .line 487
     .line 488
-    iget v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->maxCode:I
+    iget v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->maxCode:I
 
     .line 489
     .line 490
     int-to-float v1, v1
 
     .line 491
-    iget v7, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->nextCode:I
+    iget v7, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->nextCode:I
 
     .line 492
     .line 493
@@ -7706,7 +7706,7 @@
 
     .line 495
     .line 496
-    iget v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
+    iget v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
 
     .line 497
     .line 498
@@ -7717,7 +7717,7 @@
 
     .line 500
     .line 501
-    iget v1, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitCount:I
+    iget v1, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitCount:I
 
     .line 502
     .line 503
@@ -7810,27 +7810,27 @@
 
     .line 544
     :goto_a
-    iput v7, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->endCode:I
+    iput v7, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->endCode:I
 
     .line 545
     .line 546
-    iput v7, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->nextCode:I
+    iput v7, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->nextCode:I
 
     .line 547
     .line 548
-    iput v7, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->codeBits:I
+    iput v7, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->codeBits:I
 
     .line 549
     .line 550
-    iput v7, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->maxCode:I
+    iput v7, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->maxCode:I
 
     .line 551
     .line 552
-    iput v7, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
+    iput v7, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitBuffer:I
 
     .line 553
     .line 554
-    iput v7, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->bitCount:I
+    iput v7, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->bitCount:I
 
     .line 555
     .line 556
@@ -7839,7 +7839,7 @@
     .line 557
     .line 558
     .line 559
-    iput-boolean v7, v2, Lcom/meth/music/data/discord/GifEncoder$LzwPacker;->resetPending:Z
+    iput-boolean v7, v2, Lcom/openmusic/app/data/discord/GifEncoder$LzwPacker;->resetPending:Z
 
     .line 560
     .line 561

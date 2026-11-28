@@ -16,9 +16,9 @@
 
 .field public browserServiceLegacyStub:Landroidx/media3/session/MediaLibraryServiceLegacyStub;
 
-.field public final callback:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+.field public final callback:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
-.field public final callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+.field public final callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
 .field public closed:Z
 
@@ -295,7 +295,7 @@
 
     .line 97
     .line 98
-    iget-object v1, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v1, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 99
     .line 100
@@ -311,7 +311,7 @@
     const/4 v4, 0x1
 
     .line 104
-    invoke-virtual/range {v1 .. v6}, Lcom/meth/music/ui/navigation/AppNavigator;->onPeriodicSessionPositionInfoChanged(ILandroidx/media3/session/SessionPositionInfo;ZZI)V
+    invoke-virtual/range {v1 .. v6}, Lcom/openmusic/app/ui/navigation/AppNavigator;->onPeriodicSessionPositionInfoChanged(ILandroidx/media3/session/SessionPositionInfo;ZZI)V
     :try_end_1
     .catch Landroid/os/RemoteException; {:try_start_1 .. :try_end_1} :catch_0
 
@@ -540,7 +540,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroid/content/Context;Ljava/lang/String;Landroidx/media3/common/Player;Landroid/app/PendingIntent;Lcom/google/common/collect/ImmutableList;Lcom/google/common/collect/ImmutableList;Lcom/google/common/collect/ImmutableList;Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;Landroid/os/Bundle;Landroid/os/Bundle;Landroidx/media3/common/util/BitmapLoader;ZZI)V
+.method public constructor <init>(Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroid/content/Context;Ljava/lang/String;Landroidx/media3/common/Player;Landroid/app/PendingIntent;Lcom/google/common/collect/ImmutableList;Lcom/google/common/collect/ImmutableList;Lcom/google/common/collect/ImmutableList;Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;Landroid/os/Bundle;Landroid/os/Bundle;Landroidx/media3/common/util/BitmapLoader;ZZI)V
     .locals 16
 
     .line 1
@@ -700,7 +700,7 @@
 
     .line 82
     .line 83
-    iput-object v13, v1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iput-object v13, v1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 84
     .line 85
@@ -1015,7 +1015,7 @@
 
     .line 243
     .line 244
-    iput-object v13, v9, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iput-object v13, v9, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 245
     .line 246
@@ -2098,7 +2098,7 @@
     iget-object v0, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->sessionLegacyStub:Landroidx/media3/session/MediaSessionLegacyStub;
 
     .line 8
-    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 9
     invoke-interface {p1, v0, v1}, Landroidx/media3/session/MediaSessionImpl$RemoteControllerTask;->run(Landroidx/media3/session/MediaSession$ControllerCb;I)V
@@ -2382,7 +2382,7 @@
 
     .line 16
     .line 17
-    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 18
     .line 19
@@ -2394,7 +2394,7 @@
 
     .line 22
     .line 23
-    invoke-virtual {p1}, Lcom/meth/music/ui/navigation/AppNavigator;->onDeviceInfoChanged()V
+    invoke-virtual {p1}, Lcom/openmusic/app/ui/navigation/AppNavigator;->onDeviceInfoChanged()V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -3000,7 +3000,7 @@
     move-result-object p1
 
     .line 5
-    iget-object v0, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v0, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 6
     .line 7
@@ -3040,11 +3040,11 @@
     .line 25
     .line 26
     .line 27
-    iget-object p1, v0, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object p1, v0, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 28
     .line 29
-    iget-object v1, p1, Lcom/meth/music/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v1, p1, Lcom/openmusic/app/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 30
     .line 31
@@ -3272,7 +3272,7 @@
 
     .line 77
     :cond_3
-    iget-object v0, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v0, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 78
     .line 79
@@ -3321,11 +3321,11 @@
     .line 102
     .line 103
     .line 104
-    iget-object v0, v0, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v0, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 105
     .line 106
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->favoriteCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->favoriteCommand:Landroidx/media3/session/SessionCommand;
 
     .line 107
     .line 108
@@ -3334,7 +3334,7 @@
     .line 109
     .line 110
     .line 111
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->boundedContextCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->boundedContextCommand:Landroidx/media3/session/SessionCommand;
 
     .line 112
     .line 113
@@ -3343,7 +3343,7 @@
     .line 114
     .line 115
     .line 116
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->clearBoundedContextCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->clearBoundedContextCommand:Landroidx/media3/session/SessionCommand;
 
     .line 117
     .line 118
@@ -3352,7 +3352,7 @@
     .line 119
     .line 120
     .line 121
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->autoplayCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->autoplayCommand:Landroidx/media3/session/SessionCommand;
 
     .line 122
     .line 123
@@ -3361,7 +3361,7 @@
     .line 124
     .line 125
     .line 126
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->shuffleCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->shuffleCommand:Landroidx/media3/session/SessionCommand;
 
     .line 127
     .line 128
@@ -3370,7 +3370,7 @@
     .line 129
     .line 130
     .line 131
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->startStationCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->startStationCommand:Landroidx/media3/session/SessionCommand;
 
     .line 132
     .line 133
@@ -3379,7 +3379,7 @@
     .line 134
     .line 135
     .line 136
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->revertToOriginalCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->revertToOriginalCommand:Landroidx/media3/session/SessionCommand;
 
     .line 137
     .line 138
@@ -3388,7 +3388,7 @@
     .line 139
     .line 140
     .line 141
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->swapToVersionCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->swapToVersionCommand:Landroidx/media3/session/SessionCommand;
 
     .line 142
     .line 143
@@ -3397,7 +3397,7 @@
     .line 144
     .line 145
     .line 146
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->beginRadioQueueCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->beginRadioQueueCommand:Landroidx/media3/session/SessionCommand;
 
     .line 147
     .line 148
@@ -3406,7 +3406,7 @@
     .line 149
     .line 150
     .line 151
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->commitRadioQueueCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->commitRadioQueueCommand:Landroidx/media3/session/SessionCommand;
 
     .line 152
     .line 153
@@ -3415,7 +3415,7 @@
     .line 154
     .line 155
     .line 156
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->upgradeQualityCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->upgradeQualityCommand:Landroidx/media3/session/SessionCommand;
 
     .line 157
     .line 158
@@ -3424,7 +3424,7 @@
     .line 159
     .line 160
     .line 161
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->swapVersionCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->swapVersionCommand:Landroidx/media3/session/SessionCommand;
 
     .line 162
     .line 163
@@ -3433,7 +3433,7 @@
     .line 164
     .line 165
     .line 166
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->queueDragCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->queueDragCommand:Landroidx/media3/session/SessionCommand;
 
     .line 167
     .line 168
@@ -3442,7 +3442,7 @@
     .line 169
     .line 170
     .line 171
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->queueMoveToUserCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->queueMoveToUserCommand:Landroidx/media3/session/SessionCommand;
 
     .line 172
     .line 173
@@ -3451,7 +3451,7 @@
     .line 174
     .line 175
     .line 176
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->queueReplayHistoryCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->queueReplayHistoryCommand:Landroidx/media3/session/SessionCommand;
 
     .line 177
     .line 178
@@ -3460,7 +3460,7 @@
     .line 179
     .line 180
     .line 181
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->queueRemoveUndoCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->queueRemoveUndoCommand:Landroidx/media3/session/SessionCommand;
 
     .line 182
     .line 183
@@ -3469,7 +3469,7 @@
     .line 184
     .line 185
     .line 186
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->queueRemoveEntriesUndoCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->queueRemoveEntriesUndoCommand:Landroidx/media3/session/SessionCommand;
 
     .line 187
     .line 188
@@ -3478,7 +3478,7 @@
     .line 189
     .line 190
     .line 191
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->queueClearUndoCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->queueClearUndoCommand:Landroidx/media3/session/SessionCommand;
 
     .line 192
     .line 193
@@ -3487,7 +3487,7 @@
     .line 194
     .line 195
     .line 196
-    iget-object v0, v0, Lcom/meth/music/playback/PlaybackService;->queueUndoCommand:Landroidx/media3/session/SessionCommand;
+    iget-object v0, v0, Lcom/openmusic/app/playback/PlaybackService;->queueUndoCommand:Landroidx/media3/session/SessionCommand;
 
     .line 197
     .line 198
@@ -3780,7 +3780,7 @@
 
     .line 6
     .line 7
-    iget-object v2, v1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v2, v1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 8
     .line 9
@@ -3871,7 +3871,7 @@
     .line 52
     .line 53
     :sswitch_0
-    const-string v0, "com.meth.music.action.TOGGLE_AUTOPLAY"
+    const-string v0, "com.openmusic.app.action.TOGGLE_AUTOPLAY"
 
     .line 54
     .line 55
@@ -3892,19 +3892,19 @@
     .line 62
     .line 63
     :cond_0
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 64
     .line 65
-    sget-object v2, Lcom/meth/music/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
+    sget-object v2, Lcom/openmusic/app/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
 
     .line 66
     .line 67
-    sget-object v2, Lcom/meth/music/data/listentogether/ListenTogether;->INSTANCE:Lcom/meth/music/data/listentogether/ListenTogether;
+    sget-object v2, Lcom/openmusic/app/data/listentogether/ListenTogether;->INSTANCE:Lcom/openmusic/app/data/listentogether/ListenTogether;
 
     .line 68
     .line 69
-    sget-object v2, Lcom/meth/music/data/listentogether/ListenTogether;->state:Lkotlinx/coroutines/flow/StateFlow;
+    sget-object v2, Lcom/openmusic/app/data/listentogether/ListenTogether;->state:Lkotlinx/coroutines/flow/StateFlow;
 
     .line 70
     .line 71
@@ -3916,11 +3916,11 @@
     move-result-object v2
 
     .line 75
-    check-cast v2, Lcom/meth/music/data/listentogether/ListenTogether$State;
+    check-cast v2, Lcom/openmusic/app/data/listentogether/ListenTogether$State;
 
     .line 76
     .line 77
-    invoke-virtual {v2}, Lcom/meth/music/data/listentogether/ListenTogether$State;->getInParty()Z
+    invoke-virtual {v2}, Lcom/openmusic/app/data/listentogether/ListenTogether$State;->getInParty()Z
 
     .line 78
     .line 79
@@ -3932,11 +3932,11 @@
 
     .line 82
     .line 83
-    iget-object v3, v2, Lcom/meth/music/data/listentogether/ListenTogether$State;->playback:Lcom/meth/music/data/listentogether/PartyPlayback;
+    iget-object v3, v2, Lcom/openmusic/app/data/listentogether/ListenTogether$State;->playback:Lcom/openmusic/app/data/listentogether/PartyPlayback;
 
     .line 84
     .line 85
-    invoke-virtual {v3}, Lcom/meth/music/data/listentogether/PartyPlayback;->getAutoplayEnabled()Z
+    invoke-virtual {v3}, Lcom/openmusic/app/data/listentogether/PartyPlayback;->getAutoplayEnabled()Z
 
     .line 86
     .line 87
@@ -3963,7 +3963,7 @@
 
     .line 95
     :cond_2
-    sget-object v3, Lcom/meth/music/data/settings/AppSettings;->autoplay:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v3, Lcom/openmusic/app/data/settings/AppSettings;->autoplay:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 96
     .line 97
@@ -3995,7 +3995,7 @@
 
     .line 110
     :goto_1
-    sget-object v4, Lcom/meth/music/data/settings/AppSettings;->autoplay:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v4, Lcom/openmusic/app/data/settings/AppSettings;->autoplay:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 111
     .line 112
@@ -4012,7 +4012,7 @@
     .line 117
     .line 118
     .line 119
-    sget-object v4, Lcom/meth/music/data/settings/AppSettings;->prefs:Landroid/content/SharedPreferences;
+    sget-object v4, Lcom/openmusic/app/data/settings/AppSettings;->prefs:Landroid/content/SharedPreferences;
 
     .line 120
     .line 121
@@ -4058,7 +4058,7 @@
     .line 140
     .line 141
     .line 142
-    invoke-virtual {v2}, Lcom/meth/music/data/listentogether/ListenTogether$State;->getInParty()Z
+    invoke-virtual {v2}, Lcom/openmusic/app/data/listentogether/ListenTogether$State;->getInParty()Z
 
     .line 143
     .line 144
@@ -4144,12 +4144,12 @@
     move-result-object v2
 
     .line 188
-    invoke-static {v2}, Lcom/meth/music/data/listentogether/ListenTogether;->send(Lkotlinx/serialization/json/JsonObject;)V
+    invoke-static {v2}, Lcom/openmusic/app/data/listentogether/ListenTogether;->send(Lkotlinx/serialization/json/JsonObject;)V
 
     .line 189
     .line 190
     .line 191
-    invoke-virtual {v0}, Lcom/meth/music/playback/PlaybackService;->refreshCustomLayouts()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/PlaybackService;->refreshCustomLayouts()V
 
     .line 192
     .line 193
@@ -4163,7 +4163,7 @@
 
     .line 197
     .line 198
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->autoplayLoadJob:Lkotlinx/coroutines/Job;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->autoplayLoadJob:Lkotlinx/coroutines/Job;
 
     .line 199
     .line 200
@@ -4177,15 +4177,15 @@
     .line 204
     .line 205
     :cond_5
-    iput-object v6, v0, Lcom/meth/music/playback/PlaybackService;->autoplayLoadJob:Lkotlinx/coroutines/Job;
+    iput-object v6, v0, Lcom/openmusic/app/playback/PlaybackService;->autoplayLoadJob:Lkotlinx/coroutines/Job;
 
     .line 206
     .line 207
-    iput-object v6, v0, Lcom/meth/music/playback/PlaybackService;->autoplaySeed:Ljava/lang/String;
+    iput-object v6, v0, Lcom/openmusic/app/playback/PlaybackService;->autoplaySeed:Ljava/lang/String;
 
     .line 208
     .line 209
-    invoke-virtual {v0}, Lcom/meth/music/playback/PlaybackService;->loadAutoplayForCurrentTrack()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/PlaybackService;->loadAutoplayForCurrentTrack()V
 
     .line 210
     .line 211
@@ -4194,7 +4194,7 @@
 
     .line 213
     :cond_6
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->autoplayLoadJob:Lkotlinx/coroutines/Job;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->autoplayLoadJob:Lkotlinx/coroutines/Job;
 
     .line 214
     .line 215
@@ -4208,15 +4208,15 @@
     .line 219
     .line 220
     :cond_7
-    iput-object v6, v0, Lcom/meth/music/playback/PlaybackService;->autoplayLoadJob:Lkotlinx/coroutines/Job;
+    iput-object v6, v0, Lcom/openmusic/app/playback/PlaybackService;->autoplayLoadJob:Lkotlinx/coroutines/Job;
 
     .line 221
     .line 222
-    iput-object v6, v0, Lcom/meth/music/playback/PlaybackService;->autoplaySeed:Ljava/lang/String;
+    iput-object v6, v0, Lcom/openmusic/app/playback/PlaybackService;->autoplaySeed:Ljava/lang/String;
 
     .line 223
     .line 224
-    invoke-virtual {v0}, Lcom/meth/music/playback/PlaybackService;->dropAutoplayTracksFromQueue()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/PlaybackService;->dropAutoplayTracksFromQueue()Ljava/util/List;
 
     .line 225
     .line 226
@@ -4229,16 +4229,16 @@
     move-result-object v2
 
     .line 231
-    iput-object v2, v0, Lcom/meth/music/playback/PlaybackService;->repeatAllStash:Ljava/util/List;
+    iput-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->repeatAllStash:Ljava/util/List;
 
     .line 232
     .line 233
-    iput-object v6, v0, Lcom/meth/music/playback/PlaybackService;->repeatAllStashSeed:Ljava/lang/String;
+    iput-object v6, v0, Lcom/openmusic/app/playback/PlaybackService;->repeatAllStashSeed:Ljava/lang/String;
 
     .line 234
     .line 235
     :goto_2
-    invoke-virtual {v0}, Lcom/meth/music/playback/PlaybackService;->refreshCustomLayouts()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/PlaybackService;->refreshCustomLayouts()V
 
     .line 236
     .line 237
@@ -4248,7 +4248,7 @@
     .line 239
     .line 240
     :sswitch_1
-    const-string v0, "com.meth.music.action.REVERT_TO_ORIGINAL"
+    const-string v0, "com.openmusic.app.action.REVERT_TO_ORIGINAL"
 
     .line 241
     .line 242
@@ -4269,15 +4269,15 @@
     .line 249
     .line 250
     :cond_8
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 251
     .line 252
-    sget-object v2, Lcom/meth/music/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
+    sget-object v2, Lcom/openmusic/app/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
 
     .line 253
     .line 254
-    invoke-virtual {v0}, Lcom/meth/music/playback/PlaybackService;->revertCurrentToOriginal()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/PlaybackService;->revertCurrentToOriginal()V
 
     .line 255
     .line 256
@@ -4287,7 +4287,7 @@
     .line 258
     .line 259
     :sswitch_2
-    const-string v0, "com.meth.music.action.TOGGLE_FAVORITE"
+    const-string v0, "com.openmusic.app.action.TOGGLE_FAVORITE"
 
     .line 260
     .line 261
@@ -4328,15 +4328,15 @@
 
     .line 278
     .line 279
-    iget-object v3, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v3, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 280
     .line 281
-    sget-object v4, Lcom/meth/music/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
+    sget-object v4, Lcom/openmusic/app/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
 
     .line 282
     .line 283
-    invoke-virtual {v3, v0}, Lcom/meth/music/playback/PlaybackService;->canLike(Landroidx/media3/common/MediaItem;)Z
+    invoke-virtual {v3, v0}, Lcom/openmusic/app/playback/PlaybackService;->canLike(Landroidx/media3/common/MediaItem;)Z
 
     .line 284
     .line 285
@@ -4360,11 +4360,11 @@
 
     .line 292
     .line 293
-    iget-object v14, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v14, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 294
     .line 295
-    invoke-static {v0}, Lcom/meth/music/playback/PlayerConnectionKt;->toSong(Landroidx/media3/common/MediaItem;)Lcom/meth/music/data/model/Song;
+    invoke-static {v0}, Lcom/openmusic/app/playback/PlayerConnectionKt;->toSong(Landroidx/media3/common/MediaItem;)Lcom/openmusic/app/data/model/Song;
 
     .line 296
     .line 297
@@ -4372,7 +4372,7 @@
     move-result-object v10
 
     .line 299
-    iget-object v2, v10, Lcom/meth/music/data/model/Song;->localUri:Ljava/lang/String;
+    iget-object v2, v10, Lcom/openmusic/app/data/model/Song;->localUri:Ljava/lang/String;
 
     .line 300
     .line 301
@@ -4380,7 +4380,7 @@
 
     .line 302
     .line 303
-    invoke-static {v10}, Lcom/meth/music/data/OfflinePlaylists;->toggleLike(Lcom/meth/music/data/model/Song;)V
+    invoke-static {v10}, Lcom/openmusic/app/data/OfflinePlaylists;->toggleLike(Lcom/openmusic/app/data/model/Song;)V
 
     .line 304
     .line 305
@@ -4403,7 +4403,7 @@
     .line 313
     .line 314
     .line 315
-    iget-object v0, v14, Lcom/meth/music/playback/PlaybackService;->favoriteActionJob:Lkotlinx/coroutines/Job;
+    iget-object v0, v14, Lcom/openmusic/app/playback/PlaybackService;->favoriteActionJob:Lkotlinx/coroutines/Job;
 
     .line 316
     .line 317
@@ -4417,7 +4417,7 @@
     .line 321
     .line 322
     :cond_c
-    sget-object v0, Lcom/meth/music/data/LikeState;->overrides:Lkotlinx/coroutines/flow/StateFlow;
+    sget-object v0, Lcom/openmusic/app/data/LikeState;->overrides:Lkotlinx/coroutines/flow/StateFlow;
 
     .line 323
     .line 324
@@ -4441,7 +4441,7 @@
     move-result-object v0
 
     .line 334
-    check-cast v0, Lcom/meth/music/data/model/LikeStatus;
+    check-cast v0, Lcom/openmusic/app/data/model/LikeStatus;
 
     .line 335
     .line 336
@@ -4449,7 +4449,7 @@
 
     .line 337
     .line 338
-    sget-object v0, Lcom/meth/music/data/model/LikeStatus;->INDIFFERENT:Lcom/meth/music/data/model/LikeStatus;
+    sget-object v0, Lcom/openmusic/app/data/model/LikeStatus;->INDIFFERENT:Lcom/openmusic/app/data/model/LikeStatus;
 
     .line 339
     .line 340
@@ -4457,7 +4457,7 @@
     move-object v13, v0
 
     .line 341
-    sget-object v0, Lcom/meth/music/data/model/LikeStatus;->LIKE:Lcom/meth/music/data/model/LikeStatus;
+    sget-object v0, Lcom/openmusic/app/data/model/LikeStatus;->LIKE:Lcom/openmusic/app/data/model/LikeStatus;
 
     .line 342
     .line 343
@@ -4465,7 +4465,7 @@
 
     .line 344
     .line 345
-    sget-object v0, Lcom/meth/music/data/model/LikeStatus;->INDIFFERENT:Lcom/meth/music/data/model/LikeStatus;
+    sget-object v0, Lcom/openmusic/app/data/model/LikeStatus;->INDIFFERENT:Lcom/openmusic/app/data/model/LikeStatus;
 
     .line 346
     .line 347
@@ -4473,21 +4473,21 @@
     move-object v11, v0
 
     .line 348
-    invoke-static {v12, v11}, Lcom/meth/music/data/LikeState;->set(Ljava/lang/String;Lcom/meth/music/data/model/LikeStatus;)V
+    invoke-static {v12, v11}, Lcom/openmusic/app/data/LikeState;->set(Ljava/lang/String;Lcom/openmusic/app/data/model/LikeStatus;)V
 
     .line 349
     .line 350
     .line 351
-    invoke-virtual {v14}, Lcom/meth/music/playback/PlaybackService;->refreshCustomLayouts()V
+    invoke-virtual {v14}, Lcom/openmusic/app/playback/PlaybackService;->refreshCustomLayouts()V
 
     .line 352
     .line 353
     .line 354
-    iget-object v2, v14, Lcom/meth/music/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v2, v14, Lcom/openmusic/app/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 355
     .line 356
-    new-instance v5, Lcom/meth/music/playback/PlaybackService$toggleFavoriteFromNotification$1;
+    new-instance v5, Lcom/openmusic/app/playback/PlaybackService$toggleFavoriteFromNotification$1;
 
     .line 357
     .line 358
@@ -4497,7 +4497,7 @@
     move-object v9, v5
 
     .line 360
-    invoke-direct/range {v9 .. v15}, Lcom/meth/music/playback/PlaybackService$toggleFavoriteFromNotification$1;-><init>(Lcom/meth/music/data/model/Song;Lcom/meth/music/data/model/LikeStatus;Ljava/lang/String;Lcom/meth/music/data/model/LikeStatus;Lcom/meth/music/playback/PlaybackService;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v9 .. v15}, Lcom/openmusic/app/playback/PlaybackService$toggleFavoriteFromNotification$1;-><init>(Lcom/openmusic/app/data/model/Song;Lcom/openmusic/app/data/model/LikeStatus;Ljava/lang/String;Lcom/openmusic/app/data/model/LikeStatus;Lcom/openmusic/app/playback/PlaybackService;Lkotlin/coroutines/Continuation;)V
 
     .line 361
     .line 362
@@ -4522,7 +4522,7 @@
     move-result-object v0
 
     .line 371
-    iput-object v0, v14, Lcom/meth/music/playback/PlaybackService;->favoriteActionJob:Lkotlinx/coroutines/Job;
+    iput-object v0, v14, Lcom/openmusic/app/playback/PlaybackService;->favoriteActionJob:Lkotlinx/coroutines/Job;
 
     .line 372
     .line 373
@@ -4531,7 +4531,7 @@
     .line 374
     .line 375
     :sswitch_3
-    const-string v3, "com.meth.music.action.START_BOUNDED_CONTEXT"
+    const-string v3, "com.openmusic.app.action.START_BOUNDED_CONTEXT"
 
     .line 376
     .line 377
@@ -4552,11 +4552,11 @@
     .line 384
     .line 385
     :cond_f
-    iget-object v2, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v2, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 386
     .line 387
-    sget-object v3, Lcom/meth/music/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
+    sget-object v3, Lcom/openmusic/app/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
 
     .line 388
     .line 389
@@ -4581,11 +4581,11 @@
     .line 398
     .line 399
     :cond_10
-    sget-object v3, Lcom/meth/music/playback/BoundedContextRequests;->INSTANCE:Lcom/meth/music/playback/BoundedContextRequests;
+    sget-object v3, Lcom/openmusic/app/playback/BoundedContextRequests;->INSTANCE:Lcom/openmusic/app/playback/BoundedContextRequests;
 
     .line 400
     .line 401
-    invoke-virtual {v3, v0}, Lcom/meth/music/playback/BoundedContextRequests;->take(Ljava/lang/String;)Lcom/meth/music/playback/BoundedContextRequests$Request;
+    invoke-virtual {v3, v0}, Lcom/openmusic/app/playback/BoundedContextRequests;->take(Ljava/lang/String;)Lcom/openmusic/app/playback/BoundedContextRequests$Request;
 
     .line 402
     .line 403
@@ -4602,7 +4602,7 @@
     .line 408
     .line 409
     :cond_11
-    invoke-virtual {v2, v0}, Lcom/meth/music/playback/PlaybackService;->prepareBoundedContext(Lcom/meth/music/playback/BoundedContextRequests$Request;)Landroidx/media3/session/MediaSession$MediaItemsWithStartPosition;
+    invoke-virtual {v2, v0}, Lcom/openmusic/app/playback/PlaybackService;->prepareBoundedContext(Lcom/openmusic/app/playback/BoundedContextRequests$Request;)Landroidx/media3/session/MediaSession$MediaItemsWithStartPosition;
 
     .line 410
     .line 411
@@ -4619,7 +4619,7 @@
     .line 416
     .line 417
     :cond_12
-    iget-object v3, v2, Lcom/meth/music/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v3, v2, Lcom/openmusic/app/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
 
     .line 418
     .line 419
@@ -4632,7 +4632,7 @@
     .line 422
     .line 423
     :cond_13
-    iget-object v4, v2, Lcom/meth/music/playback/PlaybackService;->crossfade:Lcom/meth/music/playback/CrossfadeController;
+    iget-object v4, v2, Lcom/openmusic/app/playback/PlaybackService;->crossfade:Lcom/openmusic/app/playback/CrossfadeController;
 
     .line 424
     .line 425
@@ -4640,7 +4640,7 @@
 
     .line 426
     .line 427
-    invoke-virtual {v4}, Lcom/meth/music/playback/CrossfadeController;->cancelAutoMixVisual()V
+    invoke-virtual {v4}, Lcom/openmusic/app/playback/CrossfadeController;->cancelAutoMixVisual()V
 
     .line 428
     .line 429
@@ -4663,7 +4663,7 @@
     .line 437
     .line 438
     .line 439
-    invoke-virtual {v2, v3, v8}, Lcom/meth/music/playback/PlaybackService;->saveBoundedContextSnapshot(Landroidx/media3/exoplayer/ExoPlayer;Z)V
+    invoke-virtual {v2, v3, v8}, Lcom/openmusic/app/playback/PlaybackService;->saveBoundedContextSnapshot(Landroidx/media3/exoplayer/ExoPlayer;Z)V
 
     .line 440
     .line 441
@@ -4683,7 +4683,7 @@
     .line 449
     .line 450
     :sswitch_4
-    const-string v3, "com.meth.music.action.QUEUE_MOVE_TO_USER"
+    const-string v3, "com.openmusic.app.action.QUEUE_MOVE_TO_USER"
 
     .line 451
     .line 452
@@ -4713,19 +4713,19 @@
     .line 463
     .line 464
     .line 465
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 466
     .line 467
-    iget-object v9, v0, Lcom/meth/music/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v9, v0, Lcom/openmusic/app/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 468
     .line 469
-    new-instance v12, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback$onCustomCommand$2;
+    new-instance v12, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback$onCustomCommand$2;
 
     .line 470
     .line 471
-    invoke-direct {v12, v0, v3, v6, v8}, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback$onCustomCommand$2;-><init>(Lcom/meth/music/playback/PlaybackService;Landroid/os/Bundle;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v12, v0, v3, v6, v8}, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback$onCustomCommand$2;-><init>(Lcom/openmusic/app/playback/PlaybackService;Landroid/os/Bundle;Lkotlin/coroutines/Continuation;I)V
 
     .line 472
     .line 473
@@ -4755,7 +4755,7 @@
     .line 483
     .line 484
     :sswitch_5
-    const-string v3, "com.meth.music.action.SWAP_TO_VERSION"
+    const-string v3, "com.openmusic.app.action.SWAP_TO_VERSION"
 
     .line 485
     .line 486
@@ -4776,11 +4776,11 @@
     .line 493
     .line 494
     :cond_16
-    iget-object v2, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v2, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 495
     .line 496
-    iget-object v3, v2, Lcom/meth/music/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v3, v2, Lcom/openmusic/app/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
 
     .line 497
     .line 498
@@ -4829,7 +4829,7 @@
 
     .line 519
     .line 520
-    invoke-static {v5}, Lcom/meth/music/playback/PlayerConnectionKt;->toSong(Landroidx/media3/common/MediaItem;)Lcom/meth/music/data/model/Song;
+    invoke-static {v5}, Lcom/openmusic/app/playback/PlayerConnectionKt;->toSong(Landroidx/media3/common/MediaItem;)Lcom/openmusic/app/data/model/Song;
 
     .line 521
     .line 522
@@ -4865,7 +4865,7 @@
 
     .line 537
     .line 538
-    iget-object v0, v9, Lcom/meth/music/data/model/Song;->videoId:Ljava/lang/String;
+    iget-object v0, v9, Lcom/openmusic/app/data/model/Song;->videoId:Ljava/lang/String;
 
     .line 539
     .line 540
@@ -4902,15 +4902,15 @@
     move-result v0
 
     .line 556
-    iput-object v10, v2, Lcom/meth/music/playback/PlaybackService;->swappingMediaId:Ljava/lang/String;
+    iput-object v10, v2, Lcom/openmusic/app/playback/PlaybackService;->swappingMediaId:Ljava/lang/String;
 
     .line 557
     .line 558
-    sget-object v5, Lcom/meth/music/data/innertube/PlaybackTracker;->INSTANCE:Lcom/meth/music/data/innertube/PlaybackTracker;
+    sget-object v5, Lcom/openmusic/app/data/innertube/PlaybackTracker;->INSTANCE:Lcom/openmusic/app/data/innertube/PlaybackTracker;
 
     .line 559
     .line 560
-    iget-object v5, v9, Lcom/meth/music/data/model/Song;->videoId:Ljava/lang/String;
+    iget-object v5, v9, Lcom/openmusic/app/data/model/Song;->videoId:Ljava/lang/String;
 
     .line 561
     .line 562
@@ -4933,7 +4933,7 @@
     .line 571
     .line 572
     .line 573
-    sget-object v7, Lcom/meth/music/data/innertube/PlaybackTracker;->session:Lcom/meth/music/data/innertube/PlaybackTracker$Session;
+    sget-object v7, Lcom/openmusic/app/data/innertube/PlaybackTracker;->session:Lcom/openmusic/app/data/innertube/PlaybackTracker$Session;
 
     .line 574
     .line 575
@@ -4941,7 +4941,7 @@
 
     .line 576
     .line 577
-    iget-object v13, v7, Lcom/meth/music/data/innertube/PlaybackTracker$Session;->videoId:Ljava/lang/String;
+    iget-object v13, v7, Lcom/openmusic/app/data/innertube/PlaybackTracker$Session;->videoId:Ljava/lang/String;
 
     .line 578
     .line 579
@@ -4974,12 +4974,12 @@
     .line 591
     .line 592
     .line 593
-    iput-object v10, v6, Lcom/meth/music/data/innertube/PlaybackTracker$Session;->videoId:Ljava/lang/String;
+    iput-object v10, v6, Lcom/openmusic/app/data/innertube/PlaybackTracker$Session;->videoId:Ljava/lang/String;
 
     .line 594
     .line 595
     :cond_1a
-    sget-object v6, Lcom/meth/music/data/innertube/PlaybackTracker;->opening:Ljava/lang/String;
+    sget-object v6, Lcom/openmusic/app/data/innertube/PlaybackTracker;->opening:Ljava/lang/String;
 
     .line 596
     .line 597
@@ -4995,7 +4995,7 @@
 
     .line 602
     .line 603
-    sput-object v10, Lcom/meth/music/data/innertube/PlaybackTracker;->opening:Ljava/lang/String;
+    sput-object v10, Lcom/openmusic/app/data/innertube/PlaybackTracker;->opening:Ljava/lang/String;
 
     .line 604
     .line 605
@@ -5012,7 +5012,7 @@
 
     .line 610
     :cond_1c
-    iget-boolean v5, v9, Lcom/meth/music/data/model/Song;->isVideoOrigin:Z
+    iget-boolean v5, v9, Lcom/openmusic/app/data/model/Song;->isVideoOrigin:Z
 
     .line 611
     .line 612
@@ -5084,7 +5084,7 @@
 
     .line 642
     .line 643
-    invoke-static/range {v9 .. v28}, Lcom/meth/music/data/model/Song;->copy$default(Lcom/meth/music/data/model/Song;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZLjava/lang/String;Lcom/meth/music/data/model/QueueTier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/data/model/PlaybackSourceType;Ljava/lang/String;Ljava/lang/String;I)Lcom/meth/music/data/model/Song;
+    invoke-static/range {v9 .. v28}, Lcom/openmusic/app/data/model/Song;->copy$default(Lcom/openmusic/app/data/model/Song;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZLjava/lang/String;Lcom/openmusic/app/data/model/QueueTier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/data/model/PlaybackSourceType;Ljava/lang/String;Ljava/lang/String;I)Lcom/openmusic/app/data/model/Song;
 
     .line 644
     .line 645
@@ -5092,7 +5092,7 @@
     move-result-object v7
 
     .line 647
-    invoke-static {v7}, Lcom/meth/music/playback/PlayerConnectionKt;->toMediaItem(Lcom/meth/music/data/model/Song;)Landroidx/media3/common/MediaItem;
+    invoke-static {v7}, Lcom/openmusic/app/playback/PlayerConnectionKt;->toMediaItem(Lcom/openmusic/app/data/model/Song;)Landroidx/media3/common/MediaItem;
 
     .line 648
     .line 649
@@ -5120,7 +5120,7 @@
     .line 661
     .line 662
     :cond_1d
-    invoke-virtual {v2}, Lcom/meth/music/playback/PlaybackService;->refreshCustomLayouts()V
+    invoke-virtual {v2}, Lcom/openmusic/app/playback/PlaybackService;->refreshCustomLayouts()V
 
     .line 663
     .line 664
@@ -5130,7 +5130,7 @@
     .line 666
     .line 667
     :sswitch_6
-    const-string v3, "com.meth.music.action.QUEUE_UNDO"
+    const-string v3, "com.openmusic.app.action.QUEUE_UNDO"
 
     .line 668
     .line 669
@@ -5151,7 +5151,7 @@
     .line 676
     .line 677
     :sswitch_7
-    const-string v3, "com.meth.music.action.QUEUE_DRAG"
+    const-string v3, "com.openmusic.app.action.QUEUE_DRAG"
 
     .line 678
     .line 679
@@ -5188,11 +5188,11 @@
 
     .line 694
     .line 695
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 696
     .line 697
-    iget-object v0, v0, Lcom/meth/music/playback/PlaybackService;->partySync:Lcom/meth/music/playback/PartySync;
+    iget-object v0, v0, Lcom/openmusic/app/playback/PlaybackService;->partySync:Lcom/openmusic/app/playback/PartySync;
 
     .line 698
     .line 699
@@ -5200,7 +5200,7 @@
 
     .line 700
     .line 701
-    iput-boolean v7, v0, Lcom/meth/music/playback/PartySync;->queueDragActive:Z
+    iput-boolean v7, v0, Lcom/openmusic/app/playback/PartySync;->queueDragActive:Z
 
     .line 702
     .line 703
@@ -5209,11 +5209,11 @@
     .line 704
     .line 705
     :cond_1f
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 706
     .line 707
-    iget-object v0, v0, Lcom/meth/music/playback/PlaybackService;->partySync:Lcom/meth/music/playback/PartySync;
+    iget-object v0, v0, Lcom/openmusic/app/playback/PlaybackService;->partySync:Lcom/openmusic/app/playback/PartySync;
 
     .line 708
     .line 709
@@ -5221,11 +5221,11 @@
 
     .line 710
     .line 711
-    iput-boolean v8, v0, Lcom/meth/music/playback/PartySync;->queueDragActive:Z
+    iput-boolean v8, v0, Lcom/openmusic/app/playback/PartySync;->queueDragActive:Z
 
     .line 712
     .line 713
-    iget-boolean v2, v0, Lcom/meth/music/playback/PartySync;->queueDragDirty:Z
+    iget-boolean v2, v0, Lcom/openmusic/app/playback/PartySync;->queueDragDirty:Z
 
     .line 714
     .line 715
@@ -5233,11 +5233,11 @@
 
     .line 716
     .line 717
-    iput-boolean v8, v0, Lcom/meth/music/playback/PartySync;->queueDragDirty:Z
+    iput-boolean v8, v0, Lcom/openmusic/app/playback/PartySync;->queueDragDirty:Z
 
     .line 718
     .line 719
-    invoke-virtual {v0}, Lcom/meth/music/playback/PartySync;->onLocalIntent()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/PartySync;->onLocalIntent()V
 
     .line 720
     .line 721
@@ -5247,7 +5247,7 @@
     .line 723
     .line 724
     :sswitch_8
-    const-string v0, "com.meth.music.action.BEGIN_RADIO_QUEUE"
+    const-string v0, "com.openmusic.app.action.BEGIN_RADIO_QUEUE"
 
     .line 725
     .line 726
@@ -5268,11 +5268,11 @@
     .line 733
     .line 734
     :cond_20
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 735
     .line 736
-    invoke-static {v0}, Lcom/meth/music/playback/PlaybackService;->access$beginRadioQueue(Lcom/meth/music/playback/PlaybackService;)V
+    invoke-static {v0}, Lcom/openmusic/app/playback/PlaybackService;->access$beginRadioQueue(Lcom/openmusic/app/playback/PlaybackService;)V
 
     .line 737
     .line 738
@@ -5282,7 +5282,7 @@
     .line 740
     .line 741
     :sswitch_9
-    const-string v3, "com.meth.music.action.QUEUE_REMOVE_WITH_UNDO"
+    const-string v3, "com.openmusic.app.action.QUEUE_REMOVE_WITH_UNDO"
 
     .line 742
     .line 743
@@ -5303,7 +5303,7 @@
     .line 750
     .line 751
     :sswitch_a
-    const-string v0, "com.meth.music.action.UPGRADE_QUALITY"
+    const-string v0, "com.openmusic.app.action.UPGRADE_QUALITY"
 
     .line 752
     .line 753
@@ -5324,11 +5324,11 @@
     .line 760
     .line 761
     :cond_21
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 762
     .line 763
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
 
     .line 764
     .line 765
@@ -5366,7 +5366,7 @@
     .line 780
     .line 781
     :cond_23
-    sget-object v4, Lcom/meth/music/data/NerdStats;->racingLossless:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v4, Lcom/openmusic/app/data/NerdStats;->racingLossless:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 782
     .line 783
@@ -5394,7 +5394,7 @@
 
     .line 794
     .line 795
-    iget-object v4, v0, Lcom/meth/music/playback/PlaybackService;->upgradeJob:Lkotlinx/coroutines/Job;
+    iget-object v4, v0, Lcom/openmusic/app/playback/PlaybackService;->upgradeJob:Lkotlinx/coroutines/Job;
 
     .line 796
     .line 797
@@ -5414,7 +5414,7 @@
 
     .line 804
     .line 805
-    iget-object v4, v0, Lcom/meth/music/playback/PlaybackService;->upgradeFor:Ljava/lang/String;
+    iget-object v4, v0, Lcom/openmusic/app/playback/PlaybackService;->upgradeFor:Ljava/lang/String;
 
     .line 806
     .line 807
@@ -5435,7 +5435,7 @@
     .line 814
     .line 815
     :cond_24
-    iget-object v4, v0, Lcom/meth/music/playback/PlaybackService;->manualUpgradeThrottle:Lcom/google/android/gms/cast/zzbd;
+    iget-object v4, v0, Lcom/openmusic/app/playback/PlaybackService;->manualUpgradeThrottle:Lcom/google/android/gms/cast/zzbd;
 
     .line 816
     .line 817
@@ -5541,7 +5541,7 @@
 
     .line 859
     .line 860
-    sget-object v0, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
+    sget-object v0, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
 
     .line 861
     .line 862
@@ -5582,7 +5582,7 @@
     move-result-object v4
 
     .line 881
-    invoke-virtual {v0, v2, v4, v3}, Lcom/meth/music/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v4, v3}, Lcom/openmusic/app/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 882
     .line 883
@@ -5592,7 +5592,7 @@
     .line 885
     .line 886
     :cond_26
-    sget-object v4, Lcom/meth/music/playback/OriginalVersion;->prefs:Landroid/content/SharedPreferences;
+    sget-object v4, Lcom/openmusic/app/playback/OriginalVersion;->prefs:Landroid/content/SharedPreferences;
 
     .line 887
     .line 888
@@ -5606,7 +5606,7 @@
     .line 892
     .line 893
     .line 894
-    invoke-static {v3}, Lcom/meth/music/playback/OriginalVersion;->isPinned(Ljava/lang/String;)Z
+    invoke-static {v3}, Lcom/openmusic/app/playback/OriginalVersion;->isPinned(Ljava/lang/String;)Z
 
     .line 895
     .line 896
@@ -5622,7 +5622,7 @@
 
     .line 901
     :cond_27
-    sget-object v4, Lcom/meth/music/playback/OriginalVersion;->_pinned:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v4, Lcom/openmusic/app/playback/OriginalVersion;->_pinned:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 902
     .line 903
@@ -5646,13 +5646,13 @@
     move-result-object v4
 
     .line 913
-    invoke-static {v4}, Lcom/meth/music/playback/OriginalVersion;->write(Ljava/util/Set;)V
+    invoke-static {v4}, Lcom/openmusic/app/playback/OriginalVersion;->write(Ljava/util/Set;)V
 
     .line 914
     .line 915
     .line 916
     :goto_6
-    sget-object v4, Lcom/meth/music/data/sources/SourceRegistry;->instances:Ljava/util/Map;
+    sget-object v4, Lcom/openmusic/app/data/sources/SourceRegistry;->instances:Ljava/util/Map;
 
     .line 917
     .line 918
@@ -5707,7 +5707,7 @@
     move-result-object v6
 
     .line 943
-    instance-of v7, v6, Lcom/meth/music/data/sources/AddonSource;
+    instance-of v7, v6, Lcom/openmusic/app/data/sources/AddonSource;
 
     .line 944
     .line 945
@@ -5753,19 +5753,19 @@
     move-result-object v5
 
     .line 965
-    check-cast v5, Lcom/meth/music/data/sources/AddonSource;
+    check-cast v5, Lcom/openmusic/app/data/sources/AddonSource;
 
     .line 966
     .line 967
-    iget-object v5, v5, Lcom/meth/music/data/sources/AddonSource;->client:Lcom/meth/music/data/sources/addon/AddonClient;
+    iget-object v5, v5, Lcom/openmusic/app/data/sources/AddonSource;->client:Lcom/openmusic/app/data/sources/addon/AddonClient;
 
     .line 968
     .line 969
-    iget-object v6, v5, Lcom/meth/music/data/sources/addon/AddonClient;->searches:Lcom/meth/music/data/sources/module/SharedCalls;
+    iget-object v6, v5, Lcom/openmusic/app/data/sources/addon/AddonClient;->searches:Lcom/openmusic/app/data/sources/module/SharedCalls;
 
     .line 970
     .line 971
-    iget-object v6, v6, Lcom/meth/music/data/sources/module/SharedCalls;->entries:Ljava/util/concurrent/ConcurrentHashMap;
+    iget-object v6, v6, Lcom/openmusic/app/data/sources/module/SharedCalls;->entries:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 972
     .line 973
@@ -5777,14 +5777,14 @@
     move-result-object v6
 
     .line 977
-    new-instance v7, Lcom/meth/music/ui/HomeDisk$$ExternalSyntheticLambda0;
+    new-instance v7, Lcom/openmusic/app/ui/HomeDisk$$ExternalSyntheticLambda0;
 
     .line 978
     .line 979
     const/4 v9, 0x6
 
     .line 980
-    invoke-direct {v7, v9}, Lcom/meth/music/ui/HomeDisk$$ExternalSyntheticLambda0;-><init>(I)V
+    invoke-direct {v7, v9}, Lcom/openmusic/app/ui/HomeDisk$$ExternalSyntheticLambda0;-><init>(I)V
 
     .line 981
     .line 982
@@ -5806,11 +5806,11 @@
     .line 990
     .line 991
     .line 992
-    iget-object v5, v5, Lcom/meth/music/data/sources/addon/AddonClient;->streams:Lcom/meth/music/data/sources/module/SharedCalls;
+    iget-object v5, v5, Lcom/openmusic/app/data/sources/addon/AddonClient;->streams:Lcom/openmusic/app/data/sources/module/SharedCalls;
 
     .line 993
     .line 994
-    iget-object v5, v5, Lcom/meth/music/data/sources/module/SharedCalls;->entries:Ljava/util/concurrent/ConcurrentHashMap;
+    iget-object v5, v5, Lcom/openmusic/app/data/sources/module/SharedCalls;->entries:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 995
     .line 996
@@ -5822,11 +5822,11 @@
     move-result-object v5
 
     .line 1000
-    new-instance v6, Lcom/meth/music/ui/HomeDisk$$ExternalSyntheticLambda0;
+    new-instance v6, Lcom/openmusic/app/ui/HomeDisk$$ExternalSyntheticLambda0;
 
     .line 1001
     .line 1002
-    invoke-direct {v6, v9}, Lcom/meth/music/ui/HomeDisk$$ExternalSyntheticLambda0;-><init>(I)V
+    invoke-direct {v6, v9}, Lcom/openmusic/app/ui/HomeDisk$$ExternalSyntheticLambda0;-><init>(I)V
 
     .line 1003
     .line 1004
@@ -5849,7 +5849,7 @@
 
     .line 1014
     :cond_2a
-    sget-object v4, Lcom/meth/music/playback/QualityUpgrade;->INSTANCE:Lcom/meth/music/playback/QualityUpgrade;
+    sget-object v4, Lcom/openmusic/app/playback/QualityUpgrade;->INSTANCE:Lcom/openmusic/app/playback/QualityUpgrade;
 
     .line 1015
     .line 1016
@@ -5862,7 +5862,7 @@
     .line 1019
     .line 1020
     .line 1021
-    sget-object v4, Lcom/meth/music/playback/QualityUpgrade;->handAsked:Ljava/util/Set;
+    sget-object v4, Lcom/openmusic/app/playback/QualityUpgrade;->handAsked:Ljava/util/Set;
 
     .line 1022
     .line 1023
@@ -5884,7 +5884,7 @@
     .line 1031
     .line 1032
     .line 1033
-    sget-object v4, Lcom/meth/music/playback/QualityUpgrade;->asked:Ljava/util/Set;
+    sget-object v4, Lcom/openmusic/app/playback/QualityUpgrade;->asked:Ljava/util/Set;
 
     .line 1034
     .line 1035
@@ -5906,7 +5906,7 @@
     .line 1043
     .line 1044
     .line 1045
-    sget-object v4, Lcom/meth/music/playback/QualityUpgrade;->refused:Ljava/util/Set;
+    sget-object v4, Lcom/openmusic/app/playback/QualityUpgrade;->refused:Ljava/util/Set;
 
     .line 1046
     .line 1047
@@ -5928,7 +5928,7 @@
     .line 1055
     .line 1056
     .line 1057
-    sget-object v4, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
+    sget-object v4, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
 
     .line 1058
     .line 1059
@@ -5949,12 +5949,12 @@
     move-result-object v6
 
     .line 1068
-    invoke-virtual {v4, v5, v6, v3}, Lcom/meth/music/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v4, v5, v6, v3}, Lcom/openmusic/app/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 1069
     .line 1070
     .line 1071
-    invoke-virtual {v0, v2}, Lcom/meth/music/playback/PlaybackService;->lookForBetterCopy(Landroidx/media3/exoplayer/ExoPlayer;)V
+    invoke-virtual {v0, v2}, Lcom/openmusic/app/playback/PlaybackService;->lookForBetterCopy(Landroidx/media3/exoplayer/ExoPlayer;)V
 
     .line 1072
     .line 1073
@@ -5975,7 +5975,7 @@
     .line 1078
     :cond_2b
     :goto_a
-    sget-object v0, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
+    sget-object v0, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
 
     .line 1079
     .line 1080
@@ -5999,7 +5999,7 @@
     move-result-object v4
 
     .line 1090
-    invoke-virtual {v0, v2, v4, v3}, Lcom/meth/music/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v4, v3}, Lcom/openmusic/app/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 1091
     .line 1092
@@ -6009,7 +6009,7 @@
     .line 1094
     .line 1095
     :sswitch_b
-    const-string v0, "com.meth.music.action.COMMIT_RADIO_QUEUE"
+    const-string v0, "com.openmusic.app.action.COMMIT_RADIO_QUEUE"
 
     .line 1096
     .line 1097
@@ -6030,11 +6030,11 @@
     .line 1104
     .line 1105
     :cond_2c
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 1106
     .line 1107
-    iget-object v2, v0, Lcom/meth/music/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v2, v0, Lcom/openmusic/app/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
 
     .line 1108
     .line 1109
@@ -6042,7 +6042,7 @@
 
     .line 1110
     .line 1111
-    invoke-virtual {v0, v2}, Lcom/meth/music/playback/PlaybackService;->saveQueueSnapshotImmediately(Landroidx/media3/exoplayer/ExoPlayer;)V
+    invoke-virtual {v0, v2}, Lcom/openmusic/app/playback/PlaybackService;->saveQueueSnapshotImmediately(Landroidx/media3/exoplayer/ExoPlayer;)V
 
     .line 1112
     .line 1113
@@ -6052,7 +6052,7 @@
     .line 1115
     .line 1116
     :sswitch_c
-    const-string v4, "com.meth.music.action.SWAP_VERSION"
+    const-string v4, "com.openmusic.app.action.SWAP_VERSION"
 
     .line 1117
     .line 1118
@@ -6089,7 +6089,7 @@
 
     .line 1133
     .line 1134
-    sget-object v0, Lcom/meth/music/playback/PlayerConnectionKt;->queueSnapshotRefreshRevision:Landroidx/compose/runtime/ParcelableSnapshotMutableLongState;
+    sget-object v0, Lcom/openmusic/app/playback/PlayerConnectionKt;->queueSnapshotRefreshRevision:Landroidx/compose/runtime/ParcelableSnapshotMutableLongState;
 
     .line 1135
     .line 1136
@@ -6131,7 +6131,7 @@
 
     .line 1154
     .line 1155
-    invoke-static {v0}, Lcom/meth/music/data/model/QueueTier;->valueOf(Ljava/lang/String;)Lcom/meth/music/data/model/QueueTier;
+    invoke-static {v0}, Lcom/openmusic/app/data/model/QueueTier;->valueOf(Ljava/lang/String;)Lcom/openmusic/app/data/model/QueueTier;
 
     .line 1156
     .line 1157
@@ -6193,7 +6193,7 @@
 
     .line 1182
     :cond_2e
-    check-cast v0, Lcom/meth/music/data/model/QueueTier;
+    check-cast v0, Lcom/openmusic/app/data/model/QueueTier;
 
     .line 1183
     .line 1184
@@ -6231,7 +6231,7 @@
 
     .line 1197
     .line 1198
-    sget-object v0, Lcom/meth/music/data/model/QueueTier;->AUTOPLAY:Lcom/meth/music/data/model/QueueTier;
+    sget-object v0, Lcom/openmusic/app/data/model/QueueTier;->AUTOPLAY:Lcom/openmusic/app/data/model/QueueTier;
 
     .line 1199
     .line 1200
@@ -6239,7 +6239,7 @@
 
     .line 1201
     :cond_31
-    sget-object v0, Lcom/meth/music/data/model/QueueTier;->CONTEXT:Lcom/meth/music/data/model/QueueTier;
+    sget-object v0, Lcom/openmusic/app/data/model/QueueTier;->CONTEXT:Lcom/openmusic/app/data/model/QueueTier;
 
     .line 1202
     .line 1203
@@ -6367,7 +6367,7 @@
     move-result-object v15
 
     .line 1258
-    invoke-static {v4}, Lcom/meth/music/playback/PlayerConnectionKt;->artistsFromBundle(Landroid/os/Bundle;)Ljava/util/List;
+    invoke-static {v4}, Lcom/openmusic/app/playback/PlayerConnectionKt;->artistsFromBundle(Landroid/os/Bundle;)Ljava/util/List;
 
     .line 1259
     .line 1260
@@ -6528,7 +6528,7 @@
 
     .line 1337
     .line 1338
-    invoke-static {v0}, Lcom/meth/music/data/model/PlaybackSourceType;->valueOf(Ljava/lang/String;)Lcom/meth/music/data/model/PlaybackSourceType;
+    invoke-static {v0}, Lcom/openmusic/app/data/model/PlaybackSourceType;->valueOf(Ljava/lang/String;)Lcom/openmusic/app/data/model/PlaybackSourceType;
 
     .line 1339
     .line 1340
@@ -6590,7 +6590,7 @@
 
     .line 1365
     :cond_35
-    check-cast v0, Lcom/meth/music/data/model/PlaybackSourceType;
+    check-cast v0, Lcom/openmusic/app/data/model/PlaybackSourceType;
 
     .line 1366
     .line 1367
@@ -6664,7 +6664,7 @@
     move-result-object v23
 
     .line 1400
-    new-instance v9, Lcom/meth/music/data/model/Song;
+    new-instance v9, Lcom/openmusic/app/data/model/Song;
 
     .line 1401
     .line 1402
@@ -6700,12 +6700,12 @@
 
     .line 1417
     .line 1418
-    invoke-direct/range {v9 .. v40}, Lcom/meth/music/data/model/Song;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;ZZLjava/lang/String;Lcom/meth/music/data/model/QueueTier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Integer;Ljava/lang/String;ZLjava/lang/Boolean;Ljava/lang/String;Lcom/meth/music/data/model/PlaybackSourceType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/data/model/Provider;I)V
+    invoke-direct/range {v9 .. v40}, Lcom/openmusic/app/data/model/Song;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;ZZLjava/lang/String;Lcom/openmusic/app/data/model/QueueTier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Integer;Ljava/lang/String;ZLjava/lang/Boolean;Ljava/lang/String;Lcom/openmusic/app/data/model/PlaybackSourceType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/data/model/Provider;I)V
 
     .line 1419
     .line 1420
     .line 1421
-    iget-boolean v0, v9, Lcom/meth/music/data/model/Song;->isVideo:Z
+    iget-boolean v0, v9, Lcom/openmusic/app/data/model/Song;->isVideo:Z
 
     .line 1422
     .line 1423
@@ -6713,7 +6713,7 @@
 
     .line 1424
     .line 1425
-    sget-object v0, Lcom/meth/music/playback/MusicOnlyPlayback;->kept:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v0, Lcom/openmusic/app/playback/MusicOnlyPlayback;->kept:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 1426
     .line 1427
@@ -6727,7 +6727,7 @@
     .line 1431
     .line 1432
     .line 1433
-    sget-object v0, Lcom/meth/music/playback/MusicOnlyPlayback;->kept:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v0, Lcom/openmusic/app/playback/MusicOnlyPlayback;->kept:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 1434
     .line 1435
@@ -6799,7 +6799,7 @@
 
     .line 1466
     .line 1467
-    sget-object v3, Lcom/meth/music/playback/MusicOnlyPlayback;->kept:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v3, Lcom/openmusic/app/playback/MusicOnlyPlayback;->kept:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 1468
     .line 1469
@@ -6813,7 +6813,7 @@
     .line 1473
     .line 1474
     .line 1475
-    sget-object v3, Lcom/meth/music/playback/MusicOnlyPlayback;->kept:Lkotlinx/coroutines/flow/MutableStateFlow;
+    sget-object v3, Lcom/openmusic/app/playback/MusicOnlyPlayback;->kept:Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 1476
     .line 1477
@@ -6855,11 +6855,11 @@
     .line 1494
     :cond_3b
     :goto_14
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 1495
     .line 1496
-    invoke-static {v9}, Lcom/meth/music/playback/PlayerConnectionKt;->toMediaItem(Lcom/meth/music/data/model/Song;)Landroidx/media3/common/MediaItem;
+    invoke-static {v9}, Lcom/openmusic/app/playback/PlayerConnectionKt;->toMediaItem(Lcom/openmusic/app/data/model/Song;)Landroidx/media3/common/MediaItem;
 
     .line 1497
     .line 1498
@@ -6867,7 +6867,7 @@
     move-result-object v2
 
     .line 1500
-    invoke-static {v0, v2}, Lcom/meth/music/playback/PlaybackService;->smoothSwapCurrentTrackVersion$default(Lcom/meth/music/playback/PlaybackService;Landroidx/media3/common/MediaItem;)V
+    invoke-static {v0, v2}, Lcom/openmusic/app/playback/PlaybackService;->smoothSwapCurrentTrackVersion$default(Lcom/openmusic/app/playback/PlaybackService;Landroidx/media3/common/MediaItem;)V
 
     .line 1501
     .line 1502
@@ -6877,7 +6877,7 @@
     .line 1504
     .line 1505
     :sswitch_d
-    const-string v0, "com.meth.music.action.CLEAR_BOUNDED_CONTEXT"
+    const-string v0, "com.openmusic.app.action.CLEAR_BOUNDED_CONTEXT"
 
     .line 1506
     .line 1507
@@ -6898,15 +6898,15 @@
     .line 1514
     .line 1515
     :cond_3c
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 1516
     .line 1517
-    sget-object v2, Lcom/meth/music/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
+    sget-object v2, Lcom/openmusic/app/playback/PlaybackService;->ROOT_CHILDREN:Ljava/util/List;
 
     .line 1518
     .line 1519
-    invoke-virtual {v0}, Lcom/meth/music/playback/PlaybackService;->clearBoundedContext()V
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/PlaybackService;->clearBoundedContext()V
 
     .line 1520
     .line 1521
@@ -6916,7 +6916,7 @@
     .line 1523
     .line 1524
     :sswitch_e
-    const-string v3, "com.meth.music.action.QUEUE_CLEAR_WITH_UNDO"
+    const-string v3, "com.openmusic.app.action.QUEUE_CLEAR_WITH_UNDO"
 
     .line 1525
     .line 1526
@@ -6937,7 +6937,7 @@
     .line 1533
     .line 1534
     :sswitch_f
-    const-string v0, "com.meth.music.action.START_STATION"
+    const-string v0, "com.openmusic.app.action.START_STATION"
 
     .line 1535
     .line 1536
@@ -6958,11 +6958,11 @@
     .line 1543
     .line 1544
     :cond_3d
-    iget-object v11, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v11, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 1545
     .line 1546
-    iget-object v0, v11, Lcom/meth/music/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
+    iget-object v0, v11, Lcom/openmusic/app/playback/PlaybackService;->player:Landroidx/media3/exoplayer/ExoPlayer;
 
     .line 1547
     .line 1548
@@ -6992,7 +6992,7 @@
     .line 1559
     .line 1560
     :cond_3f
-    invoke-static {v12}, Lcom/meth/music/playback/PlayerConnectionKt;->toSong(Landroidx/media3/common/MediaItem;)Lcom/meth/music/data/model/Song;
+    invoke-static {v12}, Lcom/openmusic/app/playback/PlayerConnectionKt;->toSong(Landroidx/media3/common/MediaItem;)Lcom/openmusic/app/data/model/Song;
 
     .line 1561
     .line 1562
@@ -7000,7 +7000,7 @@
     move-result-object v2
 
     .line 1564
-    invoke-static {v2}, Lcom/meth/music/playback/PlaybackServiceKt;->access$canStartStation(Lcom/meth/music/data/model/Song;)Z
+    invoke-static {v2}, Lcom/openmusic/app/playback/PlaybackServiceKt;->access$canStartStation(Lcom/openmusic/app/data/model/Song;)Z
 
     .line 1565
     .line 1566
@@ -7173,7 +7173,7 @@
     .line 1644
     .line 1645
     .line 1646
-    invoke-static {v5}, Lcom/meth/music/playback/PlayerConnectionKt;->getFromAutoplay(Landroidx/media3/common/MediaItem;)Z
+    invoke-static {v5}, Lcom/openmusic/app/playback/PlayerConnectionKt;->getFromAutoplay(Landroidx/media3/common/MediaItem;)Z
 
     .line 1647
     .line 1648
@@ -7257,7 +7257,7 @@
 
     .line 1687
     :cond_45
-    iget-object v0, v11, Lcom/meth/music/playback/PlaybackService;->stationActionJob:Lkotlinx/coroutines/Job;
+    iget-object v0, v11, Lcom/openmusic/app/playback/PlaybackService;->stationActionJob:Lkotlinx/coroutines/Job;
 
     .line 1688
     .line 1689
@@ -7271,7 +7271,7 @@
     .line 1693
     .line 1694
     :cond_46
-    iget-object v0, v11, Lcom/meth/music/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v0, v11, Lcom/openmusic/app/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 1695
     .line 1696
@@ -7321,7 +7321,7 @@
     move-result-object v0
 
     .line 1718
-    iput-object v0, v11, Lcom/meth/music/playback/PlaybackService;->stationActionJob:Lkotlinx/coroutines/Job;
+    iput-object v0, v11, Lcom/openmusic/app/playback/PlaybackService;->stationActionJob:Lkotlinx/coroutines/Job;
 
     .line 1719
     .line 1720
@@ -7329,7 +7329,7 @@
 
     .line 1721
     :sswitch_10
-    const-string v0, "com.meth.music.action.TOGGLE_SHUFFLE"
+    const-string v0, "com.openmusic.app.action.TOGGLE_SHUFFLE"
 
     .line 1722
     .line 1723
@@ -7349,11 +7349,11 @@
 
     .line 1730
     :cond_47
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 1731
     .line 1732
-    invoke-static {v0}, Lcom/meth/music/playback/PlaybackService;->access$toggleShuffleFromSession(Lcom/meth/music/playback/PlaybackService;)V
+    invoke-static {v0}, Lcom/openmusic/app/playback/PlaybackService;->access$toggleShuffleFromSession(Lcom/openmusic/app/playback/PlaybackService;)V
 
     .line 1733
     .line 1734
@@ -7395,7 +7395,7 @@
 
     .line 1752
     :sswitch_11
-    const-string v3, "com.meth.music.action.QUEUE_REPLAY_HISTORY"
+    const-string v3, "com.openmusic.app.action.QUEUE_REPLAY_HISTORY"
 
     .line 1753
     .line 1754
@@ -7424,19 +7424,19 @@
     .line 1764
     .line 1765
     .line 1766
-    iget-object v0, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v0, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 1767
     .line 1768
-    iget-object v8, v0, Lcom/meth/music/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v8, v0, Lcom/openmusic/app/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 1769
     .line 1770
-    new-instance v11, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback$onCustomCommand$2;
+    new-instance v11, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback$onCustomCommand$2;
 
     .line 1771
     .line 1772
-    invoke-direct {v11, v0, v3, v6, v7}, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback$onCustomCommand$2;-><init>(Lcom/meth/music/playback/PlaybackService;Landroid/os/Bundle;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v11, v0, v3, v6, v7}, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback$onCustomCommand$2;-><init>(Lcom/openmusic/app/playback/PlaybackService;Landroid/os/Bundle;Lkotlin/coroutines/Continuation;I)V
 
     .line 1773
     .line 1774
@@ -7465,7 +7465,7 @@
 
     .line 1784
     :sswitch_12
-    const-string v3, "com.meth.music.action.QUEUE_REMOVE_ENTRIES_WITH_UNDO"
+    const-string v3, "com.openmusic.app.action.QUEUE_REMOVE_ENTRIES_WITH_UNDO"
 
     .line 1785
     .line 1786
@@ -7525,22 +7525,22 @@
     .line 1812
     .line 1813
     .line 1814
-    iget-object v3, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v3, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 1815
     .line 1816
-    iget-object v0, v3, Lcom/meth/music/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v0, v3, Lcom/openmusic/app/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 1817
     .line 1818
-    new-instance v2, Lcom/meth/music/dj/CustomMix$suggestions$2;
+    new-instance v2, Lcom/openmusic/app/dj/CustomMix$suggestions$2;
 
     .line 1819
     .line 1820
     const/4 v7, 0x2
 
     .line 1821
-    invoke-direct/range {v2 .. v7}, Lcom/meth/music/dj/CustomMix$suggestions$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v2 .. v7}, Lcom/openmusic/app/dj/CustomMix$suggestions$2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 1822
     .line 1823
@@ -7639,7 +7639,7 @@
     move-result v0
 
     .line 13
-    iget-object v2, v1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v2, v1, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 14
     .line 15
@@ -7716,7 +7716,7 @@
 
     .line 49
     .line 50
-    invoke-virtual {v2, v3, v0}, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->onPlaybackResumption(Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-virtual {v2, v3, v0}, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->onPlaybackResumption(Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     .line 51
     .line 52
@@ -7963,7 +7963,7 @@
     .line 174
     .line 175
     .line 176
-    iget-object v4, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v4, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 177
     .line 178
@@ -7998,7 +7998,7 @@
     .line 193
     .line 194
     .line 195
-    iget-object v12, v4, Lcom/meth/music/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v12, v4, Lcom/openmusic/app/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 196
     .line 197
@@ -8010,7 +8010,7 @@
     move-result-object v13
 
     .line 201
-    new-instance v15, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback$onGetChildren$1;
+    new-instance v15, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback$onGetChildren$1;
 
     .line 202
     .line 203
@@ -8028,7 +8028,7 @@
     move-object v2, v15
 
     .line 209
-    invoke-direct/range {v2 .. v10}, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback$onGetChildren$1;-><init>(Ljava/lang/String;Lcom/meth/music/playback/PlaybackService;Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;Landroidx/media3/session/MediaLibraryService$LibraryParams;IILkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v2 .. v10}, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback$onGetChildren$1;-><init>(Ljava/lang/String;Lcom/openmusic/app/playback/PlaybackService;Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;Landroidx/media3/session/MediaLibraryService$LibraryParams;IILkotlin/coroutines/Continuation;)V
 
     .line 210
     .line 211
@@ -8296,11 +8296,11 @@
     move-result-object v2
 
     .line 104
-    iget-object v3, v0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v3, v0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 105
     .line 106
-    iget-object v3, v3, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v3, v3, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 107
     .line 108
@@ -8429,7 +8429,7 @@
     const/4 v1, 0x4
 
     .line 165
-    invoke-static {v1}, Lcom/meth/music/playback/PlaybackService;->buildContentStyleBundle(I)Landroid/os/Bundle;
+    invoke-static {v1}, Lcom/openmusic/app/playback/PlaybackService;->buildContentStyleBundle(I)Landroid/os/Bundle;
 
     .line 166
     .line 167
@@ -8607,7 +8607,7 @@
     .line 255
     .line 256
     .line 257
-    iget-object v12, v3, Lcom/meth/music/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v12, v3, Lcom/openmusic/app/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 258
     .line 259
@@ -8619,14 +8619,14 @@
     move-result-object v13
 
     .line 263
-    new-instance v15, Lcom/meth/music/playback/PlaybackService$onCreate$2;
+    new-instance v15, Lcom/openmusic/app/playback/PlaybackService$onCreate$2;
 
     .line 264
     .line 265
     const/4 v1, 0x0
 
     .line 266
-    invoke-direct {v15, v3, v1, v2}, Lcom/meth/music/playback/PlaybackService$onCreate$2;-><init>(Lcom/meth/music/playback/PlaybackService;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v15, v3, v1, v2}, Lcom/openmusic/app/playback/PlaybackService$onCreate$2;-><init>(Lcom/openmusic/app/playback/PlaybackService;Lkotlin/coroutines/Continuation;I)V
 
     .line 267
     .line 268
@@ -8688,7 +8688,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v2, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v2, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 6
     .line 7
@@ -8728,11 +8728,11 @@
     .line 25
     .line 26
     .line 27
-    iget-object v4, v2, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v4, v2, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 28
     .line 29
-    iget-object v0, v4, Lcom/meth/music/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v0, v4, Lcom/openmusic/app/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 30
     .line 31
@@ -8744,7 +8744,7 @@
     move-result-object v2
 
     .line 35
-    new-instance v3, Lcom/meth/music/data/YtMusicRepository$call$2;
+    new-instance v3, Lcom/openmusic/app/data/YtMusicRepository$call$2;
 
     .line 36
     .line 37
@@ -8764,7 +8764,7 @@
 
     .line 42
     .line 43
-    invoke-direct/range {v3 .. v9}, Lcom/meth/music/data/YtMusicRepository$call$2;-><init>(Lcom/meth/music/playback/PlaybackService;Ljava/lang/String;IILandroidx/media3/session/MediaLibraryService$LibraryParams;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v3 .. v9}, Lcom/openmusic/app/data/YtMusicRepository$call$2;-><init>(Lcom/openmusic/app/playback/PlaybackService;Ljava/lang/String;IILandroidx/media3/session/MediaLibraryService$LibraryParams;Lkotlin/coroutines/Continuation;)V
 
     .line 44
     .line 45
@@ -8938,7 +8938,7 @@
     .line 47
     .line 48
     .line 49
-    iget-object v2, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v2, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 50
     .line 51
@@ -9393,7 +9393,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p1, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object p1, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 5
     .line 6
@@ -9437,11 +9437,11 @@
 
     .line 14
     :cond_0
-    iget-object v1, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v1, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 15
     .line 16
-    iget-object v1, v1, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v1, v1, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 17
     .line 18
@@ -9567,7 +9567,7 @@
     .line 78
     :cond_2
     :goto_1
-    iget-object v0, v1, Lcom/meth/music/playback/PlaybackService;->carControllers:Ljava/util/LinkedHashSet;
+    iget-object v0, v1, Lcom/openmusic/app/playback/PlaybackService;->carControllers:Ljava/util/LinkedHashSet;
 
     .line 79
     .line 80
@@ -9576,7 +9576,7 @@
     .line 81
     .line 82
     .line 83
-    invoke-virtual {v1}, Lcom/meth/music/playback/PlaybackService;->refreshCustomLayouts()V
+    invoke-virtual {v1}, Lcom/openmusic/app/playback/PlaybackService;->refreshCustomLayouts()V
 
     .line 84
     .line 85
@@ -9596,7 +9596,7 @@
     move-result-object v4
 
     .line 5
-    iget-object v0, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v0, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 6
     .line 7
@@ -9636,11 +9636,11 @@
     .line 25
     .line 26
     .line 27
-    iget-object v1, v0, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v1, v0, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 28
     .line 29
-    iget-object v8, v1, Lcom/meth/music/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v8, v1, Lcom/openmusic/app/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 30
     .line 31
@@ -9745,7 +9745,7 @@
     move-result-object v8
 
     .line 7
-    iget-object v4, v0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v4, v0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback$1:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 8
     .line 9
@@ -9789,11 +9789,11 @@
     .line 29
     .line 30
     .line 31
-    iget-object v9, v4, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/meth/music/playback/PlaybackService;
+    iget-object v9, v4, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->this$0:Lcom/openmusic/app/playback/PlaybackService;
 
     .line 32
     .line 33
-    iget-object v11, v9, Lcom/meth/music/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
+    iget-object v11, v9, Lcom/openmusic/app/playback/PlaybackService;->scope:Lkotlinx/coroutines/CoroutineScope;
 
     .line 34
     .line 35
@@ -9808,7 +9808,7 @@
     move-result-object v11
 
     .line 40
-    new-instance v13, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback$onSetMediaItems$1;
+    new-instance v13, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback$onSetMediaItems$1;
 
     .line 41
     .line 42
@@ -9826,7 +9826,7 @@
     move-object v1, v13
 
     .line 48
-    invoke-direct/range {v1 .. v10}, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback$onSetMediaItems$1;-><init>(ILjava/util/List;Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;JLandroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;Lcom/meth/music/playback/PlaybackService;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v1 .. v10}, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback$onSetMediaItems$1;-><init>(ILjava/util/List;Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;JLandroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;Lcom/openmusic/app/playback/PlaybackService;Lkotlin/coroutines/Continuation;)V
 
     .line 49
     .line 50
@@ -9903,7 +9903,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 18
-    iget-object v0, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v0, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 19
     .line 20
@@ -9919,7 +9919,7 @@
     move-result-object v2
 
     .line 26
-    invoke-virtual {v0, v1, v2, p2}, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->onGetItem(Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;Ljava/lang/String;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-virtual {v0, v1, v2, p2}, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->onGetItem(Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;Ljava/lang/String;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     .line 27
     .line 28
@@ -10021,7 +10021,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v0, p0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 5
     .line 6
@@ -10738,11 +10738,11 @@
 
     .line 32
     :try_start_0
-    iget-object v0, v4, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/meth/music/ui/navigation/AppNavigator;
+    iget-object v0, v4, Landroidx/media3/session/MediaSessionLegacyStub;->controllerLegacyCbForBroadcast:Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 33
     .line 34
-    invoke-virtual {v0, v5, v2, v3}, Lcom/meth/music/ui/navigation/AppNavigator;->onPlayerChanged(ILandroidx/media3/session/PlayerWrapper;Landroidx/media3/session/PlayerWrapper;)V
+    invoke-virtual {v0, v5, v2, v3}, Lcom/openmusic/app/ui/navigation/AppNavigator;->onPlayerChanged(ILandroidx/media3/session/PlayerWrapper;Landroidx/media3/session/PlayerWrapper;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 

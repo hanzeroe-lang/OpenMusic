@@ -1802,7 +1802,7 @@
     move-result-object v0
 
     .line 10
-    new-instance v1, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;
+    new-instance v1, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;
 
     .line 11
     .line 12
@@ -1810,7 +1810,7 @@
 
     .line 13
     .line 14
-    invoke-direct {v1, p1, v2}, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, p1, v2}, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;-><init>(Ljava/lang/String;I)V
 
     .line 15
     .line 16

@@ -4116,7 +4116,7 @@
 
     .line 45
     .line 46
-    new-instance v15, Lcom/meth/music/ui/player/Camelot;
+    new-instance v15, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 47
     .line 48
@@ -4131,7 +4131,7 @@
     const/4 v9, 0x3
 
     .line 53
-    invoke-direct {v15, v6, v7, v8, v9}, Lcom/meth/music/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
+    invoke-direct {v15, v6, v7, v8, v9}, Lcom/openmusic/app/ui/player/Camelot;-><init>(Ljava/lang/Object;JI)V
 
     .line 54
     .line 55

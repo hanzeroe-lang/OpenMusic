@@ -58,9 +58,9 @@
     :pswitch_1
     iget-object p1, p0, Lcom/google/android/gms/internal/auth/zzcf;->zza:Ljava/lang/Object;
 
-    check-cast p1, Lcom/meth/music/ui/player/MusicStreamVolume;
+    check-cast p1, Lcom/openmusic/app/ui/player/MusicStreamVolume;
 
-    invoke-virtual {p1}, Lcom/meth/music/ui/player/MusicStreamVolume;->refresh()V
+    invoke-virtual {p1}, Lcom/openmusic/app/ui/player/MusicStreamVolume;->refresh()V
 
     return-void
 

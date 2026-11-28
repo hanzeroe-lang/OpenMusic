@@ -78,11 +78,11 @@
     .line 7
     .line 8
     .line 9
-    check-cast p2, Lcom/meth/music/data/stats/NameEntry;
+    check-cast p2, Lcom/openmusic/app/data/stats/NameEntry;
 
     .line 10
     .line 11
-    invoke-virtual {p2}, Lcom/meth/music/data/stats/NameEntry;->getId()Ljava/lang/String;
+    invoke-virtual {p2}, Lcom/openmusic/app/data/stats/NameEntry;->getId()Ljava/lang/String;
 
     .line 12
     .line 13
@@ -113,11 +113,11 @@
     move-result-object p2
 
     .line 24
-    check-cast p1, Lcom/meth/music/data/stats/NameEntry;
+    check-cast p1, Lcom/openmusic/app/data/stats/NameEntry;
 
     .line 25
     .line 26
-    invoke-virtual {p1}, Lcom/meth/music/data/stats/NameEntry;->getId()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/openmusic/app/data/stats/NameEntry;->getId()Ljava/lang/String;
 
     .line 27
     .line 28
@@ -201,11 +201,11 @@
 
     .line 64
     :pswitch_1
-    check-cast p2, Lcom/meth/music/data/stats/NameEntry;
+    check-cast p2, Lcom/openmusic/app/data/stats/NameEntry;
 
     .line 65
     .line 66
-    invoke-virtual {p2}, Lcom/meth/music/data/stats/NameEntry;->getMs()J
+    invoke-virtual {p2}, Lcom/openmusic/app/data/stats/NameEntry;->getMs()J
 
     .line 67
     .line 68
@@ -221,11 +221,11 @@
     move-result-object p2
 
     .line 74
-    check-cast p1, Lcom/meth/music/data/stats/NameEntry;
+    check-cast p1, Lcom/openmusic/app/data/stats/NameEntry;
 
     .line 75
     .line 76
-    invoke-virtual {p1}, Lcom/meth/music/data/stats/NameEntry;->getMs()J
+    invoke-virtual {p1}, Lcom/openmusic/app/data/stats/NameEntry;->getMs()J
 
     .line 77
     .line 78
@@ -321,11 +321,11 @@
 
     .line 122
     :pswitch_3
-    check-cast p2, Lcom/meth/music/data/stats/NameEntry;
+    check-cast p2, Lcom/openmusic/app/data/stats/NameEntry;
 
     .line 123
     .line 124
-    invoke-virtual {p2}, Lcom/meth/music/data/stats/NameEntry;->getMs()J
+    invoke-virtual {p2}, Lcom/openmusic/app/data/stats/NameEntry;->getMs()J
 
     .line 125
     .line 126
@@ -341,11 +341,11 @@
     move-result-object p2
 
     .line 132
-    check-cast p1, Lcom/meth/music/data/stats/NameEntry;
+    check-cast p1, Lcom/openmusic/app/data/stats/NameEntry;
 
     .line 133
     .line 134
-    invoke-virtual {p1}, Lcom/meth/music/data/stats/NameEntry;->getMs()J
+    invoke-virtual {p1}, Lcom/openmusic/app/data/stats/NameEntry;->getMs()J
 
     .line 135
     .line 136
@@ -441,11 +441,11 @@
 
     .line 180
     :pswitch_5
-    check-cast p2, Lcom/meth/music/data/stats/TrackEntry;
+    check-cast p2, Lcom/openmusic/app/data/stats/TrackEntry;
 
     .line 181
     .line 182
-    invoke-virtual {p2}, Lcom/meth/music/data/stats/TrackEntry;->getMs()J
+    invoke-virtual {p2}, Lcom/openmusic/app/data/stats/TrackEntry;->getMs()J
 
     .line 183
     .line 184
@@ -461,11 +461,11 @@
     move-result-object p2
 
     .line 190
-    check-cast p1, Lcom/meth/music/data/stats/TrackEntry;
+    check-cast p1, Lcom/openmusic/app/data/stats/TrackEntry;
 
     .line 191
     .line 192
-    invoke-virtual {p1}, Lcom/meth/music/data/stats/TrackEntry;->getMs()J
+    invoke-virtual {p1}, Lcom/openmusic/app/data/stats/TrackEntry;->getMs()J
 
     .line 193
     .line 194
@@ -561,11 +561,11 @@
 
     .line 238
     :pswitch_7
-    check-cast p2, Lcom/meth/music/data/stats/ArtistFacts$StoredArtist;
+    check-cast p2, Lcom/openmusic/app/data/stats/ArtistFacts$StoredArtist;
 
     .line 239
     .line 240
-    invoke-virtual {p2}, Lcom/meth/music/data/stats/ArtistFacts$StoredArtist;->getCardAt()J
+    invoke-virtual {p2}, Lcom/openmusic/app/data/stats/ArtistFacts$StoredArtist;->getCardAt()J
 
     .line 241
     .line 242
@@ -573,7 +573,7 @@
     move-result-wide v0
 
     .line 244
-    invoke-virtual {p2}, Lcom/meth/music/data/stats/ArtistFacts$StoredArtist;->getGenresAt()J
+    invoke-virtual {p2}, Lcom/openmusic/app/data/stats/ArtistFacts$StoredArtist;->getGenresAt()J
 
     .line 245
     .line 246
@@ -597,11 +597,11 @@
     move-result-object p2
 
     .line 256
-    check-cast p1, Lcom/meth/music/data/stats/ArtistFacts$StoredArtist;
+    check-cast p1, Lcom/openmusic/app/data/stats/ArtistFacts$StoredArtist;
 
     .line 257
     .line 258
-    invoke-virtual {p1}, Lcom/meth/music/data/stats/ArtistFacts$StoredArtist;->getCardAt()J
+    invoke-virtual {p1}, Lcom/openmusic/app/data/stats/ArtistFacts$StoredArtist;->getCardAt()J
 
     .line 259
     .line 260
@@ -609,7 +609,7 @@
     move-result-wide v0
 
     .line 262
-    invoke-virtual {p1}, Lcom/meth/music/data/stats/ArtistFacts$StoredArtist;->getGenresAt()J
+    invoke-virtual {p1}, Lcom/openmusic/app/data/stats/ArtistFacts$StoredArtist;->getGenresAt()J
 
     .line 263
     .line 264
@@ -733,11 +733,11 @@
 
     .line 321
     :pswitch_a
-    check-cast p2, Lcom/meth/music/data/model/Song;
+    check-cast p2, Lcom/openmusic/app/data/model/Song;
 
     .line 322
     .line 323
-    iget-object v0, p2, Lcom/meth/music/data/model/Song;->sourceQuality:Ljava/lang/String;
+    iget-object v0, p2, Lcom/openmusic/app/data/model/Song;->sourceQuality:Ljava/lang/String;
 
     .line 324
     .line 325
@@ -764,7 +764,7 @@
 
     .line 335
     :cond_2
-    iget-boolean p2, p2, Lcom/meth/music/data/model/Song;->sourceHiRes:Z
+    iget-boolean p2, p2, Lcom/openmusic/app/data/model/Song;->sourceHiRes:Z
 
     .line 336
     .line 337
@@ -791,11 +791,11 @@
     move-result-object p2
 
     .line 346
-    check-cast p1, Lcom/meth/music/data/model/Song;
+    check-cast p1, Lcom/openmusic/app/data/model/Song;
 
     .line 347
     .line 348
-    iget-object v0, p1, Lcom/meth/music/data/model/Song;->sourceQuality:Ljava/lang/String;
+    iget-object v0, p1, Lcom/openmusic/app/data/model/Song;->sourceQuality:Ljava/lang/String;
 
     .line 349
     .line 350
@@ -818,7 +818,7 @@
 
     .line 358
     :cond_4
-    iget-boolean p1, p1, Lcom/meth/music/data/model/Song;->sourceHiRes:Z
+    iget-boolean p1, p1, Lcom/openmusic/app/data/model/Song;->sourceHiRes:Z
 
     .line 359
     .line 360
@@ -854,11 +854,11 @@
 
     .line 373
     :pswitch_b
-    check-cast p2, Lcom/meth/music/data/model/Song;
+    check-cast p2, Lcom/openmusic/app/data/model/Song;
 
     .line 374
     .line 375
-    iget-object p2, p2, Lcom/meth/music/data/model/Song;->sourceQuality:Ljava/lang/String;
+    iget-object p2, p2, Lcom/openmusic/app/data/model/Song;->sourceQuality:Ljava/lang/String;
 
     .line 376
     .line 377
@@ -882,11 +882,11 @@
     move-result-object p2
 
     .line 387
-    check-cast p1, Lcom/meth/music/data/model/Song;
+    check-cast p1, Lcom/openmusic/app/data/model/Song;
 
     .line 388
     .line 389
-    iget-object p1, p1, Lcom/meth/music/data/model/Song;->sourceQuality:Ljava/lang/String;
+    iget-object p1, p1, Lcom/openmusic/app/data/model/Song;->sourceQuality:Ljava/lang/String;
 
     .line 390
     .line 391
@@ -918,11 +918,11 @@
 
     .line 404
     :pswitch_c
-    check-cast p1, Lcom/meth/music/data/sources/SourceConfig;
+    check-cast p1, Lcom/openmusic/app/data/sources/SourceConfig;
 
     .line 405
     .line 406
-    invoke-virtual {p1}, Lcom/meth/music/data/sources/SourceConfig;->getKind()Lcom/meth/music/data/sources/SourceKind;
+    invoke-virtual {p1}, Lcom/openmusic/app/data/sources/SourceConfig;->getKind()Lcom/openmusic/app/data/sources/SourceKind;
 
     .line 407
     .line 408
@@ -930,7 +930,7 @@
     move-result-object p1
 
     .line 410
-    iget p1, p1, Lcom/meth/music/data/sources/SourceKind;->rank:I
+    iget p1, p1, Lcom/openmusic/app/data/sources/SourceKind;->rank:I
 
     .line 411
     .line 412
@@ -942,11 +942,11 @@
     move-result-object p1
 
     .line 416
-    check-cast p2, Lcom/meth/music/data/sources/SourceConfig;
+    check-cast p2, Lcom/openmusic/app/data/sources/SourceConfig;
 
     .line 417
     .line 418
-    invoke-virtual {p2}, Lcom/meth/music/data/sources/SourceConfig;->getKind()Lcom/meth/music/data/sources/SourceKind;
+    invoke-virtual {p2}, Lcom/openmusic/app/data/sources/SourceConfig;->getKind()Lcom/openmusic/app/data/sources/SourceKind;
 
     .line 419
     .line 420
@@ -954,7 +954,7 @@
     move-result-object p2
 
     .line 422
-    iget p2, p2, Lcom/meth/music/data/sources/SourceKind;->rank:I
+    iget p2, p2, Lcom/openmusic/app/data/sources/SourceKind;->rank:I
 
     .line 423
     .line 424
@@ -1022,11 +1022,11 @@
 
     .line 454
     :pswitch_e
-    check-cast p1, Lcom/meth/music/data/model/VersionTimeMap$Segment;
+    check-cast p1, Lcom/openmusic/app/data/model/VersionTimeMap$Segment;
 
     .line 455
     .line 456
-    iget-wide v0, p1, Lcom/meth/music/data/model/VersionTimeMap$Segment;->fromStartMs:J
+    iget-wide v0, p1, Lcom/openmusic/app/data/model/VersionTimeMap$Segment;->fromStartMs:J
 
     .line 457
     .line 458
@@ -1038,11 +1038,11 @@
     move-result-object p1
 
     .line 462
-    check-cast p2, Lcom/meth/music/data/model/VersionTimeMap$Segment;
+    check-cast p2, Lcom/openmusic/app/data/model/VersionTimeMap$Segment;
 
     .line 463
     .line 464
-    iget-wide v0, p2, Lcom/meth/music/data/model/VersionTimeMap$Segment;->fromStartMs:J
+    iget-wide v0, p2, Lcom/openmusic/app/data/model/VersionTimeMap$Segment;->fromStartMs:J
 
     .line 465
     .line 466
@@ -1066,11 +1066,11 @@
 
     .line 475
     :pswitch_f
-    check-cast p2, Lcom/meth/music/data/model/ArtistCredit;
+    check-cast p2, Lcom/openmusic/app/data/model/ArtistCredit;
 
     .line 476
     .line 477
-    iget-object p2, p2, Lcom/meth/music/data/model/ArtistCredit;->name:Ljava/lang/String;
+    iget-object p2, p2, Lcom/openmusic/app/data/model/ArtistCredit;->name:Ljava/lang/String;
 
     .line 478
     .line 479
@@ -1090,11 +1090,11 @@
     move-result-object p2
 
     .line 487
-    check-cast p1, Lcom/meth/music/data/model/ArtistCredit;
+    check-cast p1, Lcom/openmusic/app/data/model/ArtistCredit;
 
     .line 488
     .line 489
-    iget-object p1, p1, Lcom/meth/music/data/model/ArtistCredit;->name:Ljava/lang/String;
+    iget-object p1, p1, Lcom/openmusic/app/data/model/ArtistCredit;->name:Ljava/lang/String;
 
     .line 490
     .line 491
@@ -1274,11 +1274,11 @@
 
     .line 575
     :pswitch_13
-    check-cast p2, Lcom/meth/music/ui/player/TalkComment;
+    check-cast p2, Lcom/openmusic/app/ui/player/TalkComment;
 
     .line 576
     .line 577
-    iget-wide v0, p2, Lcom/meth/music/ui/player/TalkComment;->likeCount:J
+    iget-wide v0, p2, Lcom/openmusic/app/ui/player/TalkComment;->likeCount:J
 
     .line 578
     .line 579
@@ -1290,11 +1290,11 @@
     move-result-object p2
 
     .line 583
-    check-cast p1, Lcom/meth/music/ui/player/TalkComment;
+    check-cast p1, Lcom/openmusic/app/ui/player/TalkComment;
 
     .line 584
     .line 585
-    iget-wide v0, p1, Lcom/meth/music/ui/player/TalkComment;->likeCount:J
+    iget-wide v0, p1, Lcom/openmusic/app/ui/player/TalkComment;->likeCount:J
 
     .line 586
     .line 587
@@ -1318,19 +1318,19 @@
 
     .line 596
     :pswitch_14
-    check-cast p1, Lcom/meth/music/ui/player/TalkComment;
+    check-cast p1, Lcom/openmusic/app/ui/player/TalkComment;
 
     .line 597
     .line 598
-    iget-object p1, p1, Lcom/meth/music/ui/player/TalkComment;->atMs:Ljava/lang/Long;
+    iget-object p1, p1, Lcom/openmusic/app/ui/player/TalkComment;->atMs:Ljava/lang/Long;
 
     .line 599
     .line 600
-    check-cast p2, Lcom/meth/music/ui/player/TalkComment;
+    check-cast p2, Lcom/openmusic/app/ui/player/TalkComment;
 
     .line 601
     .line 602
-    iget-object p2, p2, Lcom/meth/music/ui/player/TalkComment;->atMs:Ljava/lang/Long;
+    iget-object p2, p2, Lcom/openmusic/app/ui/player/TalkComment;->atMs:Ljava/lang/Long;
 
     .line 603
     .line 604

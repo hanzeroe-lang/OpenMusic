@@ -4801,11 +4801,11 @@
 
     .line 166
     .line 167
-    iget-object v0, v4, Landroidx/compose/ui/semantics/CustomAccessibilityAction;->action:Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda19;
+    iget-object v0, v4, Landroidx/compose/ui/semantics/CustomAccessibilityAction;->action:Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda19;
 
     .line 168
     .line 169
-    invoke-virtual {v0}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda19;->invoke()Ljava/lang/Object;
+    invoke-virtual {v0}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda19;->invoke()Ljava/lang/Object;
 
     .line 170
     .line 171

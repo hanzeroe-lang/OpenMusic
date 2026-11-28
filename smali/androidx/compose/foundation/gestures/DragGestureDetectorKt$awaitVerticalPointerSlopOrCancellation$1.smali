@@ -12,7 +12,7 @@
 
 .field public L$2:Lkotlin/jvm/internal/Ref$LongRef;
 
-.field public L$3:Lcom/meth/music/ui/player/Camelot;
+.field public L$3:Lcom/openmusic/app/ui/player/Camelot;
 
 .field public L$4:Landroidx/compose/ui/input/pointer/PointerInputChange;
 
@@ -61,7 +61,7 @@
     move-object v5, p0
 
     .line 16
-    invoke-static/range {v0 .. v5}, Landroidx/compose/foundation/gestures/DragGestureDetectorKt;->awaitVerticalPointerSlopOrCancellation-gDDlDlE(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;JILcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
+    invoke-static/range {v0 .. v5}, Landroidx/compose/foundation/gestures/DragGestureDetectorKt;->awaitVerticalPointerSlopOrCancellation-gDDlDlE(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;JILcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
 
     .line 17
     .line 18

@@ -177,7 +177,7 @@
 
     .line 33
     .line 34
-    invoke-static {v7}, Lcom/meth/music/wear/WearCommandService$Controllers;->connected(Lcom/google/common/util/concurrent/ListenableFuture;)Landroidx/media3/session/MediaController;
+    invoke-static {v7}, Lcom/openmusic/app/wear/WearCommandService$Controllers;->connected(Lcom/google/common/util/concurrent/ListenableFuture;)Landroidx/media3/session/MediaController;
 
     .line 35
     .line 36
@@ -189,7 +189,7 @@
 
     .line 39
     .line 40
-    sput-object v2, Lcom/meth/music/wear/WearCommandService$Controllers;->future:Landroidx/media3/session/MediaControllerHolder;
+    sput-object v2, Lcom/openmusic/app/wear/WearCommandService$Controllers;->future:Landroidx/media3/session/MediaControllerHolder;
 
     .line 41
     .line 42
@@ -208,11 +208,11 @@
     .line 48
     .line 49
     :goto_0
-    sget-object v0, Lcom/meth/music/wear/WearCommandService$Controllers;->main:Landroid/os/Handler;
+    sget-object v0, Lcom/openmusic/app/wear/WearCommandService$Controllers;->main:Landroid/os/Handler;
 
     .line 50
     .line 51
-    sget-object v1, Lcom/meth/music/wear/WearCommandService$Controllers;->release:Lkotlinx/coroutines/debug/internal/DebugProbesImpl$$ExternalSyntheticLambda1;
+    sget-object v1, Lcom/openmusic/app/wear/WearCommandService$Controllers;->release:Lkotlinx/coroutines/debug/internal/DebugProbesImpl$$ExternalSyntheticLambda1;
 
     .line 52
     .line 53
@@ -506,7 +506,7 @@
 
     .line 191
     :pswitch_5
-    check-cast v8, Lcom/meth/music/ui/navigation/AppNavigator;
+    check-cast v8, Lcom/openmusic/app/ui/navigation/AppNavigator;
 
     .line 192
     .line 193
@@ -682,7 +682,7 @@
 
     .line 270
     :cond_7
-    iget-object v0, v8, Lcom/meth/music/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
+    iget-object v0, v8, Lcom/openmusic/app/ui/navigation/AppNavigator;->stack:Ljava/lang/Object;
 
     .line 271
     .line 272
@@ -1004,7 +1004,7 @@
 
     .line 419
     .line 420
-    iget-object v2, v0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;
+    iget-object v2, v0, Landroidx/media3/session/MediaLibrarySessionImpl;->callback:Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;
 
     .line 421
     .line 422
@@ -1020,7 +1020,7 @@
     move-result-object v9
 
     .line 428
-    invoke-virtual {v2, v7, v9, v5}, Lcom/meth/music/playback/PlaybackService$MediaLibraryCallback;->onGetItem(Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;Ljava/lang/String;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-virtual {v2, v7, v9, v5}, Lcom/openmusic/app/playback/PlaybackService$MediaLibraryCallback;->onGetItem(Landroidx/media3/session/MediaLibraryService$MediaLibrarySession;Landroidx/media3/session/MediaSession$ControllerInfo;Ljava/lang/String;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     .line 429
     .line 430

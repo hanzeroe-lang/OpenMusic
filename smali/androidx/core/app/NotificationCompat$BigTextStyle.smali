@@ -8,11 +8,11 @@
 
 
 # virtual methods
-.method public final apply(Lcom/meth/music/ui/replay/Fonts;)V
+.method public final apply(Lcom/openmusic/app/ui/replay/Fonts;)V
     .locals 1
 
     .line 1
-    iget-object p1, p1, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 2
     .line 3

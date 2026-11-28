@@ -62,7 +62,7 @@
     const/4 v0, 0x0
 
     .line 13
-    invoke-virtual {p1, v0, v0, p0}, Landroidx/compose/material3/internal/AnchoredDraggableState;->anchoredDrag(Landroidx/compose/foundation/MutatePriority;Lcom/meth/music/ui/replay/ReplayStoriesKt$Stage$1$1$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, v0, p0}, Landroidx/compose/material3/internal/AnchoredDraggableState;->anchoredDrag(Landroidx/compose/foundation/MutatePriority;Lcom/openmusic/app/ui/replay/ReplayStoriesKt$Stage$1$1$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 14
     .line 15

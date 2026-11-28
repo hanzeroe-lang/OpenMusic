@@ -1622,7 +1622,7 @@
     return-object p1
 .end method
 
-.method public static parseDrmSchemeData(Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;Lcom/meth/music/data/sources/AddonSource$rows$1;)Landroidx/media3/common/DrmInitData$SchemeData;
+.method public static parseDrmSchemeData(Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Landroidx/media3/common/DrmInitData$SchemeData;
     .locals 8
 
     .line 1
@@ -1634,7 +1634,7 @@
 
     .line 4
     .line 5
-    invoke-static {p0, v0, v1, p2, p3}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {p0, v0, v1, p2, p3}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -1678,7 +1678,7 @@
 
     .line 26
     .line 27
-    invoke-static {p0, v6, p2, p3}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {p0, v6, p2, p3}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 28
     .line 29
@@ -1808,7 +1808,7 @@
 
     .line 90
     .line 91
-    invoke-static {p0, v6, p2, p3}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {p0, v6, p2, p3}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 92
     .line 93
@@ -1868,7 +1868,7 @@
     return-object v7
 .end method
 
-.method public static parseMediaPlaylist(Landroidx/media3/exoplayer/hls/playlist/HlsMultivariantPlaylist;Landroidx/media3/exoplayer/hls/playlist/HlsMediaPlaylist;Lcom/google/android/gms/cast/zzat;Landroid/net/Uri;Lcom/meth/music/data/sources/AddonSource$rows$1;)Landroidx/media3/exoplayer/hls/playlist/HlsMediaPlaylist;
+.method public static parseMediaPlaylist(Landroidx/media3/exoplayer/hls/playlist/HlsMultivariantPlaylist;Landroidx/media3/exoplayer/hls/playlist/HlsMediaPlaylist;Lcom/google/android/gms/cast/zzat;Landroid/net/Uri;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Landroidx/media3/exoplayer/hls/playlist/HlsMediaPlaylist;
     .locals 126
 
     .line 1
@@ -2268,7 +2268,7 @@
 
     .line 206
     .line 207
-    invoke-static {v14, v4, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v4, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 208
     .line 209
@@ -2406,7 +2406,7 @@
 
     .line 272
     .line 273
-    invoke-static {v14, v4, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v4, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 274
     .line 275
@@ -2440,7 +2440,7 @@
 
     .line 288
     .line 289
-    invoke-static {v2, v14, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
+    invoke-static {v2, v14, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
 
     .line 290
     .line 291
@@ -2503,7 +2503,7 @@
 
     .line 317
     .line 318
-    invoke-static {v14, v4, v12, v13, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/meth/music/data/sources/AddonSource$rows$1;)D
+    invoke-static {v14, v4, v12, v13, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/openmusic/app/data/sources/AddonSource$rows$1;)D
 
     .line 319
     .line 320
@@ -2543,7 +2543,7 @@
 
     .line 335
     .line 336
-    invoke-static {v2, v14, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
+    invoke-static {v2, v14, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
 
     .line 337
     .line 338
@@ -2559,7 +2559,7 @@
 
     .line 343
     .line 344
-    invoke-static {v14, v4, v12, v13, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/meth/music/data/sources/AddonSource$rows$1;)D
+    invoke-static {v14, v4, v12, v13, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/openmusic/app/data/sources/AddonSource$rows$1;)D
 
     .line 345
     .line 346
@@ -2603,7 +2603,7 @@
 
     .line 363
     .line 364
-    invoke-static {v14, v4, v12, v13, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/meth/music/data/sources/AddonSource$rows$1;)D
+    invoke-static {v14, v4, v12, v13, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/openmusic/app/data/sources/AddonSource$rows$1;)D
 
     .line 365
     .line 366
@@ -2643,7 +2643,7 @@
 
     .line 381
     .line 382
-    invoke-static {v2, v14, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
+    invoke-static {v2, v14, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
 
     .line 383
     .line 384
@@ -2708,7 +2708,7 @@
 
     .line 413
     .line 414
-    invoke-static {v14, v4, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v4, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 415
     .line 416
@@ -2776,7 +2776,7 @@
 
     .line 446
     .line 447
-    invoke-static {v14, v12, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v12, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 448
     .line 449
@@ -2787,7 +2787,7 @@
     const/4 v4, 0x0
 
     .line 452
-    invoke-static {v14, v13, v4, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v13, v4, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 453
     .line 454
@@ -3014,7 +3014,7 @@
 
     .line 558
     .line 559
-    invoke-static {v14, v4, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v4, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 560
     .line 561
@@ -3100,7 +3100,7 @@
 
     .line 599
     .line 600
-    invoke-static {v14, v4, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v4, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 601
     .line 602
@@ -3152,7 +3152,7 @@
 
     .line 624
     .line 625
-    invoke-static {v14, v4, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v4, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 626
     .line 627
@@ -3195,7 +3195,7 @@
     const/4 v6, 0x0
 
     .line 645
-    invoke-static {v14, v4, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v4, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 646
     .line 647
@@ -3207,7 +3207,7 @@
 
     .line 650
     .line 651
-    invoke-static {v14, v8, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v8, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 652
     .line 653
@@ -3228,7 +3228,7 @@
 
     .line 661
     .line 662
-    invoke-static {v14, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 663
     .line 664
@@ -3341,7 +3341,7 @@
 
     .line 717
     .line 718
-    invoke-static {v14, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 719
     .line 720
@@ -3481,7 +3481,7 @@
 
     .line 786
     .line 787
-    invoke-static {v14, v6, v8, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v6, v8, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 788
     .line 789
@@ -3532,7 +3532,7 @@
 
     .line 813
     .line 814
-    invoke-static {v14, v6, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v6, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 815
     .line 816
@@ -3573,7 +3573,7 @@
 
     .line 833
     .line 834
-    invoke-static {v14, v6, v8, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v6, v8, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 835
     .line 836
@@ -4214,7 +4214,7 @@
 
     .line 1147
     .line 1148
-    invoke-static {v14, v0, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v0, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1149
     .line 1150
@@ -4230,7 +4230,7 @@
 
     .line 1155
     .line 1156
-    invoke-static {v14, v4, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v4, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1157
     .line 1158
@@ -4282,7 +4282,7 @@
     const/4 v8, 0x0
 
     .line 1181
-    invoke-static {v14, v6, v8, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v6, v8, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1182
     .line 1183
@@ -4318,7 +4318,7 @@
 
     .line 1198
     .line 1199
-    invoke-static {v14, v12, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v12, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1200
     .line 1201
@@ -4422,7 +4422,7 @@
     .line 1243
     .line 1244
     :goto_14
-    invoke-static {v14, v4, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseDrmSchemeData(Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;Lcom/meth/music/data/sources/AddonSource$rows$1;)Landroidx/media3/common/DrmInitData$SchemeData;
+    invoke-static {v14, v4, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseDrmSchemeData(Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Landroidx/media3/common/DrmInitData$SchemeData;
 
     .line 1245
     .line 1246
@@ -4517,7 +4517,7 @@
 
     .line 1289
     .line 1290
-    invoke-static {v14, v0, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v0, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1291
     .line 1292
@@ -5119,7 +5119,7 @@
 
     .line 1579
     .line 1580
-    invoke-static {v2, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalLongAttr(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)J
+    invoke-static {v2, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalLongAttr(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)J
 
     .line 1581
     .line 1582
@@ -5131,7 +5131,7 @@
 
     .line 1585
     .line 1586
-    invoke-static {v2, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalIntAttr(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)I
+    invoke-static {v2, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalIntAttr(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)I
 
     .line 1587
     .line 1588
@@ -5139,7 +5139,7 @@
     move-result v0
 
     .line 1590
-    invoke-static {v14, v12, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v12, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1591
     .line 1592
@@ -5290,7 +5290,7 @@
 
     .line 1663
     .line 1664
-    invoke-static {v14, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1665
     .line 1666
@@ -5322,7 +5322,7 @@
 
     .line 1678
     .line 1679
-    invoke-static {v14, v12, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v12, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1680
     .line 1681
@@ -5334,7 +5334,7 @@
 
     .line 1684
     .line 1685
-    invoke-static {v2, v14, v6}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalLongAttr(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)J
+    invoke-static {v2, v14, v6}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalLongAttr(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)J
 
     .line 1686
     .line 1687
@@ -5346,7 +5346,7 @@
 
     .line 1690
     .line 1691
-    invoke-static {v2, v14, v6}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalLongAttr(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)J
+    invoke-static {v2, v14, v6}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalLongAttr(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)J
 
     .line 1692
     .line 1693
@@ -5737,7 +5737,7 @@
     .line 1872
     .line 1873
     :goto_21
-    invoke-static {v14, v12, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v12, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1874
     .line 1875
@@ -5753,7 +5753,7 @@
 
     .line 1880
     .line 1881
-    invoke-static {v14, v6, v11, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v6, v11, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1882
     .line 1883
@@ -5780,7 +5780,7 @@
 
     .line 1893
     .line 1894
-    invoke-static {v2, v14, v6}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
+    invoke-static {v2, v14, v6}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
 
     .line 1895
     .line 1896
@@ -5825,7 +5825,7 @@
 
     .line 1914
     .line 1915
-    invoke-static {v2, v14, v6}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
+    invoke-static {v2, v14, v6}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
 
     .line 1916
     .line 1917
@@ -5836,7 +5836,7 @@
     const/4 v6, 0x0
 
     .line 1920
-    invoke-static {v14, v13, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v13, v6, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1921
     .line 1922
@@ -6206,7 +6206,7 @@
 
     .line 2095
     .line 2096
-    invoke-static {v14, v3, v11, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v3, v11, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2097
     .line 2098
@@ -6234,7 +6234,7 @@
 
     .line 2109
     .line 2110
-    invoke-static {v14, v3, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v3, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2111
     .line 2112
@@ -6249,7 +6249,7 @@
     const/4 v13, 0x0
 
     .line 2117
-    invoke-static {v14, v12, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v12, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2118
     .line 2119
@@ -6293,7 +6293,7 @@
 
     .line 2135
     .line 2136
-    invoke-static {v14, v8, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v8, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2137
     .line 2138
@@ -6337,7 +6337,7 @@
 
     .line 2154
     .line 2155
-    invoke-static {v14, v10, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v10, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2156
     .line 2157
@@ -6382,7 +6382,7 @@
 
     .line 2175
     .line 2176
-    invoke-static {v14, v10, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v10, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2177
     .line 2178
@@ -6440,7 +6440,7 @@
 
     .line 2203
     .line 2204
-    invoke-static {v14, v11, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v11, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2205
     .line 2206
@@ -6672,7 +6672,7 @@
 
     .line 2307
     .line 2308
-    invoke-static {v14, v11, v0, v1, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/meth/music/data/sources/AddonSource$rows$1;)D
+    invoke-static {v14, v11, v0, v1, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/openmusic/app/data/sources/AddonSource$rows$1;)D
 
     .line 2309
     .line 2310
@@ -6726,7 +6726,7 @@
 
     .line 2331
     .line 2332
-    invoke-static {v14, v0, v4, v5, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/meth/music/data/sources/AddonSource$rows$1;)D
+    invoke-static {v14, v0, v4, v5, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/openmusic/app/data/sources/AddonSource$rows$1;)D
 
     .line 2333
     .line 2334
@@ -6766,7 +6766,7 @@
 
     .line 2349
     .line 2350
-    invoke-static {v2, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
+    invoke-static {v2, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
 
     .line 2351
     .line 2352
@@ -6788,7 +6788,7 @@
 
     .line 2359
     .line 2360
-    invoke-static {v14, v4, v0, v1, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/meth/music/data/sources/AddonSource$rows$1;)D
+    invoke-static {v14, v4, v0, v1, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/openmusic/app/data/sources/AddonSource$rows$1;)D
 
     .line 2361
     .line 2362
@@ -6835,7 +6835,7 @@
 
     .line 2380
     .line 2381
-    invoke-static {v14, v0, v4, v5, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/meth/music/data/sources/AddonSource$rows$1;)D
+    invoke-static {v14, v0, v4, v5, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/openmusic/app/data/sources/AddonSource$rows$1;)D
 
     .line 2382
     .line 2383
@@ -6887,7 +6887,7 @@
     const/4 v5, 0x0
 
     .line 2405
-    invoke-static {v14, v4, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v4, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2406
     .line 2407
@@ -7029,7 +7029,7 @@
     const/4 v5, 0x0
 
     .line 2472
-    invoke-static {v14, v4, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v4, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2473
     .line 2474
@@ -7157,7 +7157,7 @@
     const/4 v5, 0x0
 
     .line 2532
-    invoke-static {v14, v4, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v4, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2533
     .line 2534
@@ -7213,7 +7213,7 @@
 
     .line 2557
     .line 2558
-    invoke-static {v14, v13, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v13, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2559
     .line 2560
@@ -7275,7 +7275,7 @@
     const/4 v13, 0x0
 
     .line 2585
-    invoke-static {v14, v5, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v5, v13, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2586
     .line 2587
@@ -7347,7 +7347,7 @@
 
     .line 2617
     .line 2618
-    invoke-static {v14, v5, v0, v1, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/meth/music/data/sources/AddonSource$rows$1;)D
+    invoke-static {v14, v5, v0, v1, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/openmusic/app/data/sources/AddonSource$rows$1;)D
 
     .line 2619
     .line 2620
@@ -7394,7 +7394,7 @@
 
     .line 2638
     .line 2639
-    invoke-static {v14, v0, v5, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/meth/music/data/sources/AddonSource$rows$1;)D
+    invoke-static {v14, v0, v5, v6, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/openmusic/app/data/sources/AddonSource$rows$1;)D
 
     .line 2640
     .line 2641
@@ -7437,7 +7437,7 @@
     const/4 v5, 0x0
 
     .line 2658
-    invoke-static {v14, v0, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v0, v5, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2659
     .line 2660
@@ -7470,7 +7470,7 @@
 
     .line 2674
     .line 2675
-    invoke-static {v2, v5, v14}, Lcom/meth/music/data/sources/AddonSource$rows$1;->access$100(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
+    invoke-static {v2, v5, v14}, Lcom/openmusic/app/data/sources/AddonSource$rows$1;->access$100(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
 
     .line 2676
     .line 2677
@@ -8035,7 +8035,7 @@
     move-result-object v11
 
     .line 2932
-    invoke-static {v5, v11, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v5, v11, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2933
     .line 2934
@@ -8157,7 +8157,7 @@
 
     .line 2990
     .line 2991
-    invoke-static {v5, v11, v15, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v5, v11, v15, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 2992
     .line 2993
@@ -8228,7 +8228,7 @@
     move-result-object v9
 
     .line 3027
-    invoke-static {v5, v9, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v5, v9, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 3028
     .line 3029
@@ -9923,7 +9923,7 @@
 
     .line 3822
     .line 3823
-    invoke-static {v14, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->replaceVariableReferences(Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v14, v7, v2}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->replaceVariableReferences(Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 3824
     .line 3825
@@ -11232,7 +11232,7 @@
     .end packed-switch
 .end method
 
-.method public static parseMultivariantPlaylist(Lcom/google/android/gms/cast/zzat;Landroid/net/Uri;Lcom/meth/music/data/sources/AddonSource$rows$1;)Landroidx/media3/exoplayer/hls/playlist/HlsMultivariantPlaylist;
+.method public static parseMultivariantPlaylist(Lcom/google/android/gms/cast/zzat;Landroid/net/Uri;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Landroidx/media3/exoplayer/hls/playlist/HlsMultivariantPlaylist;
     .locals 50
 
     .line 1
@@ -11462,7 +11462,7 @@
     const/4 v5, 0x0
 
     .line 117
-    invoke-static {v13, v10, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v10, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 118
     .line 119
@@ -11483,7 +11483,7 @@
 
     .line 127
     .line 128
-    invoke-static {v13, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 129
     .line 130
@@ -11509,7 +11509,7 @@
 
     .line 140
     .line 141
-    invoke-static {v13, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 142
     .line 143
@@ -11705,7 +11705,7 @@
 
     .line 236
     .line 237
-    invoke-static {v13, v5, v6, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v5, v6, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 238
     .line 239
@@ -11713,7 +11713,7 @@
     move-result-object v5
 
     .line 241
-    invoke-static {v13, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseDrmSchemeData(Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;Lcom/meth/music/data/sources/AddonSource$rows$1;)Landroidx/media3/common/DrmInitData$SchemeData;
+    invoke-static {v13, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseDrmSchemeData(Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Landroidx/media3/common/DrmInitData$SchemeData;
 
     .line 242
     .line 243
@@ -11729,7 +11729,7 @@
 
     .line 248
     .line 249
-    invoke-static {v13, v6, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v6, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 250
     .line 251
@@ -11848,7 +11848,7 @@
 
     .line 304
     .line 305
-    invoke-static {v13, v6, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v6, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 306
     .line 307
@@ -11867,7 +11867,7 @@
     const/4 v9, 0x0
 
     .line 314
-    invoke-static {v13, v5, v9, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v5, v9, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 315
     .line 316
@@ -12069,7 +12069,7 @@
 
     .line 403
     .line 404
-    invoke-static {v13, v10, v15, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v10, v15, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 405
     .line 406
@@ -12089,7 +12089,7 @@
 
     .line 413
     .line 414
-    invoke-static {v0, v13, v15}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalIntAttr(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)I
+    invoke-static {v0, v13, v15}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalIntAttr(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)I
 
     .line 415
     .line 416
@@ -12112,7 +12112,7 @@
     const/4 v7, 0x0
 
     .line 425
-    invoke-static {v13, v8, v7, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v8, v7, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 426
     .line 427
@@ -12128,7 +12128,7 @@
 
     .line 432
     .line 433
-    invoke-static {v13, v4, v7, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v4, v7, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 434
     .line 435
@@ -12144,7 +12144,7 @@
 
     .line 440
     .line 441
-    invoke-static {v13, v2, v7, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v2, v7, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 442
     .line 443
@@ -12619,7 +12619,7 @@
     const/4 v7, 0x0
 
     .line 653
-    invoke-static {v13, v3, v7, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v3, v7, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 654
     .line 655
@@ -12702,7 +12702,7 @@
     const/4 v8, 0x0
 
     .line 692
-    invoke-static {v13, v7, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v7, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 693
     .line 694
@@ -12735,7 +12735,7 @@
 
     .line 706
     .line 707
-    invoke-static {v13, v12, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v12, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 708
     .line 709
@@ -12764,7 +12764,7 @@
     .line 719
     .line 720
     :goto_12
-    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 721
     .line 722
@@ -12776,7 +12776,7 @@
 
     .line 725
     .line 726
-    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 727
     .line 728
@@ -12788,7 +12788,7 @@
 
     .line 731
     .line 732
-    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 733
     .line 734
@@ -12800,7 +12800,7 @@
 
     .line 737
     .line 738
-    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 739
     .line 740
@@ -12812,7 +12812,7 @@
 
     .line 743
     .line 744
-    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 745
     .line 746
@@ -12824,7 +12824,7 @@
 
     .line 749
     .line 750
-    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v5, v8, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 751
     .line 752
@@ -12836,7 +12836,7 @@
 
     .line 755
     .line 756
-    invoke-static {v13, v11, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v13, v11, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 757
     .line 758
@@ -12881,7 +12881,7 @@
     move-result-object v5
 
     .line 777
-    invoke-static {v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->replaceVariableReferences(Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->replaceVariableReferences(Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 778
     .line 779
@@ -13521,7 +13521,7 @@
 
     .line 1090
     .line 1091
-    invoke-static {v8, v9, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v8, v9, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1092
     .line 1093
@@ -13529,7 +13529,7 @@
     move-result-object v9
 
     .line 1095
-    invoke-static {v8, v10, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v8, v10, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1096
     .line 1097
@@ -13552,7 +13552,7 @@
     const/4 v4, 0x0
 
     .line 1106
-    invoke-static {v8, v3, v4, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v8, v3, v4, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1107
     .line 1108
@@ -13605,7 +13605,7 @@
 
     .line 1132
     .line 1133
-    invoke-static {v0, v8, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
+    invoke-static {v0, v8, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
 
     .line 1134
     .line 1135
@@ -13621,7 +13621,7 @@
 
     .line 1140
     .line 1141
-    invoke-static {v0, v8, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
+    invoke-static {v0, v8, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
 
     .line 1142
     .line 1143
@@ -13646,7 +13646,7 @@
 
     .line 1152
     .line 1153
-    invoke-static {v0, v8, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
+    invoke-static {v0, v8, v4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalBooleanAttribute(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
 
     .line 1154
     .line 1155
@@ -13686,7 +13686,7 @@
     const/4 v5, 0x0
 
     .line 1171
-    invoke-static {v8, v4, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v8, v4, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1172
     .line 1173
@@ -13849,7 +13849,7 @@
     const/4 v5, 0x0
 
     .line 1244
-    invoke-static {v8, v4, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v8, v4, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1245
     .line 1246
@@ -13861,7 +13861,7 @@
 
     .line 1249
     .line 1250
-    invoke-static {v8, v11, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v8, v11, v5, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1251
     .line 1252
@@ -13939,7 +13939,7 @@
 
     .line 1287
     .line 1288
-    invoke-static {v8, v1, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v8, v1, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1289
     .line 1290
@@ -14416,7 +14416,7 @@
     const/4 v1, 0x0
 
     .line 1502
-    invoke-static {v8, v15, v1, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v8, v15, v1, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1503
     .line 1504
@@ -14521,7 +14521,7 @@
 
     .line 1551
     .line 1552
-    invoke-static {v0, v8, v1}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalIntAttr(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)I
+    invoke-static {v0, v8, v1}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalIntAttr(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)I
 
     .line 1553
     .line 1554
@@ -14658,7 +14658,7 @@
 
     .line 1618
     .line 1619
-    invoke-static {v8, v4, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {v8, v4, v14, v0}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 1620
     .line 1621
@@ -15170,11 +15170,11 @@
     .end packed-switch
 .end method
 
-.method public static parseOptionalBooleanAttribute(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
+.method public static parseOptionalBooleanAttribute(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Z
     .locals 0
 
     .line 1
-    invoke-static {p0, p1, p2}, Lcom/meth/music/data/sources/AddonSource$rows$1;->access$100(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
+    invoke-static {p0, p1, p2}, Lcom/openmusic/app/data/sources/AddonSource$rows$1;->access$100(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
 
     .line 2
     .line 3
@@ -15227,11 +15227,11 @@
     return p0
 .end method
 
-.method public static parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/meth/music/data/sources/AddonSource$rows$1;)D
+.method public static parseOptionalDoubleAttr(Ljava/lang/String;Ljava/util/regex/Pattern;DLcom/openmusic/app/data/sources/AddonSource$rows$1;)D
     .locals 0
 
     .line 1
-    invoke-static {p4, p0, p1}, Lcom/meth/music/data/sources/AddonSource$rows$1;->access$100(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
+    invoke-static {p4, p0, p1}, Lcom/openmusic/app/data/sources/AddonSource$rows$1;->access$100(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
 
     .line 2
     .line 3
@@ -15282,11 +15282,11 @@
     return-wide p2
 .end method
 
-.method public static parseOptionalIntAttr(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)I
+.method public static parseOptionalIntAttr(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)I
     .locals 0
 
     .line 1
-    invoke-static {p0, p1, p2}, Lcom/meth/music/data/sources/AddonSource$rows$1;->access$100(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
+    invoke-static {p0, p1, p2}, Lcom/openmusic/app/data/sources/AddonSource$rows$1;->access$100(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
 
     .line 2
     .line 3
@@ -15340,11 +15340,11 @@
     return p0
 .end method
 
-.method public static parseOptionalLongAttr(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)J
+.method public static parseOptionalLongAttr(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)J
     .locals 0
 
     .line 1
-    invoke-static {p0, p1, p2}, Lcom/meth/music/data/sources/AddonSource$rows$1;->access$100(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
+    invoke-static {p0, p1, p2}, Lcom/openmusic/app/data/sources/AddonSource$rows$1;->access$100(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
 
     .line 2
     .line 3
@@ -15399,11 +15399,11 @@
     return-wide p0
 .end method
 
-.method public static parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+.method public static parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
     .locals 0
 
     .line 1
-    invoke-static {p4, p0, p1}, Lcom/meth/music/data/sources/AddonSource$rows$1;->access$100(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
+    invoke-static {p4, p0, p1}, Lcom/openmusic/app/data/sources/AddonSource$rows$1;->access$100(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
 
     .line 2
     .line 3
@@ -15460,7 +15460,7 @@
 
     .line 28
     :cond_1
-    invoke-static {p2, p3, p4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->replaceVariableReferences(Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {p2, p3, p4}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->replaceVariableReferences(Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 29
     .line 30
@@ -15476,14 +15476,14 @@
     return-object p2
 .end method
 
-.method public static parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+.method public static parseStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-static {p0, p1, v0, p2, p3}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+    invoke-static {p0, p1, v0, p2, p3}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseOptionalStringAttr(Ljava/lang/String;Ljava/util/regex/Pattern;Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
 
     .line 3
     .line 4
@@ -15558,7 +15558,7 @@
     throw p0
 .end method
 
-.method public static replaceVariableReferences(Ljava/lang/String;Ljava/util/Map;Lcom/meth/music/data/sources/AddonSource$rows$1;)Ljava/lang/String;
+.method public static replaceVariableReferences(Ljava/lang/String;Ljava/util/Map;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Ljava/lang/String;
     .locals 2
 
     .line 1
@@ -15566,7 +15566,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, p0, v0}, Lcom/meth/music/data/sources/AddonSource$rows$1;->access$100(Lcom/meth/music/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
+    invoke-static {p2, p0, v0}, Lcom/openmusic/app/data/sources/AddonSource$rows$1;->access$100(Lcom/openmusic/app/data/sources/AddonSource$rows$1;Ljava/lang/String;Ljava/util/regex/Pattern;)Ljava/util/regex/Matcher;
 
     .line 4
     .line 5
@@ -15767,7 +15767,7 @@
     .line 14
     .line 15
     .line 16
-    new-instance v1, Lcom/meth/music/data/sources/AddonSource$rows$1;
+    new-instance v1, Lcom/openmusic/app/data/sources/AddonSource$rows$1;
 
     .line 17
     .line 18
@@ -15785,7 +15785,7 @@
 
     .line 23
     .line 24
-    invoke-direct {v1, v4, v5, v2, v3}, Lcom/meth/music/data/sources/AddonSource$rows$1;-><init>(IFZI)V
+    invoke-direct {v1, v4, v5, v2, v3}, Lcom/openmusic/app/data/sources/AddonSource$rows$1;-><init>(IFZI)V
 
     .line 25
     .line 26
@@ -16059,7 +16059,7 @@
     .line 148
     .line 149
     .line 150
-    invoke-static {v2, p1, v1}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseMultivariantPlaylist(Lcom/google/android/gms/cast/zzat;Landroid/net/Uri;Lcom/meth/music/data/sources/AddonSource$rows$1;)Landroidx/media3/exoplayer/hls/playlist/HlsMultivariantPlaylist;
+    invoke-static {v2, p1, v1}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseMultivariantPlaylist(Lcom/google/android/gms/cast/zzat;Landroid/net/Uri;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Landroidx/media3/exoplayer/hls/playlist/HlsMultivariantPlaylist;
 
     .line 151
     .line 152
@@ -16250,7 +16250,7 @@
     .line 239
     .line 240
     .line 241
-    invoke-static {v2, v3, v4, p1, v1}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseMediaPlaylist(Landroidx/media3/exoplayer/hls/playlist/HlsMultivariantPlaylist;Landroidx/media3/exoplayer/hls/playlist/HlsMediaPlaylist;Lcom/google/android/gms/cast/zzat;Landroid/net/Uri;Lcom/meth/music/data/sources/AddonSource$rows$1;)Landroidx/media3/exoplayer/hls/playlist/HlsMediaPlaylist;
+    invoke-static {v2, v3, v4, p1, v1}, Landroidx/media3/exoplayer/hls/playlist/HlsPlaylistParser;->parseMediaPlaylist(Landroidx/media3/exoplayer/hls/playlist/HlsMultivariantPlaylist;Landroidx/media3/exoplayer/hls/playlist/HlsMediaPlaylist;Lcom/google/android/gms/cast/zzat;Landroid/net/Uri;Lcom/openmusic/app/data/sources/AddonSource$rows$1;)Landroidx/media3/exoplayer/hls/playlist/HlsMediaPlaylist;
 
     .line 242
     .line 243

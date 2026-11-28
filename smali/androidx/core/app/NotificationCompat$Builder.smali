@@ -241,16 +241,16 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Lcom/meth/music/ui/replay/Fonts;-><init>(Landroidx/core/app/NotificationCompat$Builder;)V
+    invoke-direct {v0, p0}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(Landroidx/core/app/NotificationCompat$Builder;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object v1, v0, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iget-object v1, v0, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -266,13 +266,13 @@
 
     .line 13
     .line 14
-    invoke-virtual {v2, v0}, Landroidx/core/app/NotificationCompat$Style;->apply(Lcom/meth/music/ui/replay/Fonts;)V
+    invoke-virtual {v2, v0}, Landroidx/core/app/NotificationCompat$Style;->apply(Lcom/openmusic/app/ui/replay/Fonts;)V
 
     .line 15
     .line 16
     .line 17
     :cond_0
-    iget-object v0, v0, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 18
     .line 19

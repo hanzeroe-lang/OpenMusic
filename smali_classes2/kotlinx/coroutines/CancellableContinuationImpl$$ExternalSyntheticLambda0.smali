@@ -341,7 +341,7 @@
     .line 149
     .line 150
     :cond_2
-    new-instance v3, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda12;
+    new-instance v3, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda12;
 
     .line 151
     .line 152
@@ -349,7 +349,7 @@
 
     .line 153
     .line 154
-    invoke-direct {v3, v2, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda12;-><init>(ILkotlin/jvm/functions/Function1;)V
+    invoke-direct {v3, v2, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda12;-><init>(ILkotlin/jvm/functions/Function1;)V
 
     .line 155
     .line 156
@@ -367,7 +367,7 @@
 
     .line 162
     .line 163
-    sget-object v13, Lcom/meth/music/ui/screens/DiscordScreenKt;->lambda$-1904811221:Landroidx/compose/runtime/internal/ComposableLambdaImpl;
+    sget-object v13, Lcom/openmusic/app/ui/screens/DiscordScreenKt;->lambda$-1904811221:Landroidx/compose/runtime/internal/ComposableLambdaImpl;
 
     .line 164
     .line 165

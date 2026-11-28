@@ -12,13 +12,13 @@
 
 .field public final scheduler:Lcom/google/android/datatransport/runtime/scheduling/Scheduler;
 
-.field public final uploader:Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+.field public final uploader:Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
 .field public final uptimeClock:Lcom/google/android/datatransport/runtime/time/Clock;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/scheduling/Scheduler;Lcom/meth/music/data/stats/ListeningStats$OpenBucket;Landroidx/emoji2/text/MetadataRepo;)V
+.method public constructor <init>(Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/scheduling/Scheduler;Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;Landroidx/emoji2/text/MetadataRepo;)V
     .locals 0
 
     .line 1
@@ -39,7 +39,7 @@
 
     .line 9
     .line 10
-    iput-object p4, p0, Lcom/google/android/datatransport/runtime/TransportRuntime;->uploader:Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    iput-object p4, p0, Lcom/google/android/datatransport/runtime/TransportRuntime;->uploader:Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 11
     .line 12
@@ -51,7 +51,7 @@
 
     .line 15
     .line 16
-    new-instance p2, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;
+    new-instance p2, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;
 
     .line 17
     .line 18
@@ -59,7 +59,7 @@
 
     .line 19
     .line 20
-    invoke-direct {p2, p5, p3}, Lcom/meth/music/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p5, p3}, Lcom/openmusic/app/playback/AiSing$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 21
     .line 22

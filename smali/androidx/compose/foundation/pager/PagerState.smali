@@ -334,14 +334,14 @@
 
     .line 131
     .line 132
-    new-instance p2, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;
+    new-instance p2, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;
 
     .line 133
     .line 134
     const/4 v0, 0x3
 
     .line 135
-    invoke-direct {p2, p0, v0}, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;-><init>(Landroidx/compose/foundation/pager/PagerState;I)V
+    invoke-direct {p2, p0, v0}, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;-><init>(Landroidx/compose/foundation/pager/PagerState;I)V
 
     .line 136
     .line 137
@@ -363,14 +363,14 @@
     .line 145
     .line 146
     .line 147
-    new-instance p2, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;
+    new-instance p2, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;
 
     .line 148
     .line 149
     const/4 v0, 0x4
 
     .line 150
-    invoke-direct {p2, p0, v0}, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;-><init>(Landroidx/compose/foundation/pager/PagerState;I)V
+    invoke-direct {p2, p0, v0}, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;-><init>(Landroidx/compose/foundation/pager/PagerState;I)V
 
     .line 151
     .line 152
@@ -418,14 +418,14 @@
 
     .line 175
     .line 176
-    new-instance v0, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;
+    new-instance v0, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;
 
     .line 177
     .line 178
     const/4 v1, 0x5
 
     .line 179
-    invoke-direct {v0, p0, v1}, Lcom/meth/music/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;-><init>(Landroidx/compose/foundation/pager/PagerState;I)V
+    invoke-direct {v0, p0, v1}, Lcom/openmusic/app/ui/replay/ReplayStoriesKt$$ExternalSyntheticLambda17;-><init>(Landroidx/compose/foundation/pager/PagerState;I)V
 
     .line 180
     .line 181
@@ -1034,7 +1034,7 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lcom/meth/music/data/stats/ListeningStats$year$2;
+    new-instance v0, Lcom/openmusic/app/data/stats/ListeningStats$year$2;
 
     .line 5
     .line 6
@@ -1044,7 +1044,7 @@
     const/4 v2, 0x2
 
     .line 8
-    invoke-direct {v0, p1, v1, v2, p0}, Lcom/meth/music/data/stats/ListeningStats$year$2;-><init>(ILkotlin/coroutines/Continuation;ILjava/lang/Object;)V
+    invoke-direct {v0, p1, v1, v2, p0}, Lcom/openmusic/app/data/stats/ListeningStats$year$2;-><init>(ILkotlin/coroutines/Continuation;ILjava/lang/Object;)V
 
     .line 9
     .line 10

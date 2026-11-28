@@ -119,7 +119,7 @@
     .line 46
     .line 47
     .line 48
-    invoke-static {}, Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;->builder()Lcom/meth/music/ui/replay/Fonts;
+    invoke-static {}, Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;->builder()Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 49
     .line 50
@@ -127,7 +127,7 @@
     move-result-object v3
 
     .line 52
-    invoke-virtual {v3, v0}, Lcom/meth/music/ui/replay/Fonts;->setBackendName(Ljava/lang/String;)V
+    invoke-virtual {v3, v0}, Lcom/openmusic/app/ui/replay/Fonts;->setBackendName(Ljava/lang/String;)V
 
     .line 53
     .line 54
@@ -140,7 +140,7 @@
     move-result-object v0
 
     .line 59
-    iput-object v0, v3, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iput-object v0, v3, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 60
     .line 61
@@ -159,7 +159,7 @@
     move-result-object v0
 
     .line 68
-    iput-object v0, v3, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iput-object v0, v3, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 69
     .line 70
@@ -172,11 +172,11 @@
     move-result-object v0
 
     .line 74
-    iget-object v8, v0, Lcom/google/android/datatransport/runtime/TransportRuntime;->uploader:Lcom/meth/music/data/stats/ListeningStats$OpenBucket;
+    iget-object v8, v0, Lcom/google/android/datatransport/runtime/TransportRuntime;->uploader:Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;
 
     .line 75
     .line 76
-    invoke-virtual {v3}, Lcom/meth/music/ui/replay/Fonts;->build()Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;
+    invoke-virtual {v3}, Lcom/openmusic/app/ui/replay/Fonts;->build()Lcom/google/android/datatransport/runtime/AutoValue_TransportContext;
 
     .line 77
     .line 78
@@ -196,7 +196,7 @@
     .line 84
     .line 85
     .line 86
-    iget-object p1, v8, Lcom/meth/music/data/stats/ListeningStats$OpenBucket;->hours:Ljava/lang/Object;
+    iget-object p1, v8, Lcom/openmusic/app/data/stats/ListeningStats$OpenBucket;->hours:Ljava/lang/Object;
 
     .line 87
     .line 88
@@ -204,14 +204,14 @@
 
     .line 89
     .line 90
-    new-instance v5, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda8;
+    new-instance v5, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda8;
 
     .line 91
     .line 92
     const/4 v7, 0x4
 
     .line 93
-    invoke-direct/range {v5 .. v10}, Lcom/meth/music/wear/WearCommandService$$ExternalSyntheticLambda8;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v5 .. v10}, Lcom/openmusic/app/wear/WearCommandService$$ExternalSyntheticLambda8;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 94
     .line 95

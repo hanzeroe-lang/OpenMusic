@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final dispatcher:Lcom/meth/music/ui/replay/Fonts;
+.field public final dispatcher:Lcom/openmusic/app/ui/replay/Fonts;
 
 
 # direct methods
@@ -20,16 +20,16 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 5
     .line 6
-    invoke-direct {v0, p0}, Lcom/meth/music/ui/replay/Fonts;-><init>(Landroidx/lifecycle/LifecycleService;)V
+    invoke-direct {v0, p0}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(Landroidx/lifecycle/LifecycleService;)V
 
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/meth/music/ui/replay/Fonts;
+    iput-object v0, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 10
     .line 11
@@ -42,11 +42,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object v0, v0, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -70,7 +70,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object p1, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/meth/music/ui/replay/Fonts;
+    iget-object p1, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 7
     .line 8
@@ -83,7 +83,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {p1, v0}, Lcom/meth/music/ui/replay/Fonts;->postDispatchRunnable(Landroidx/lifecycle/Lifecycle$Event;)V
+    invoke-virtual {p1, v0}, Lcom/openmusic/app/ui/replay/Fonts;->postDispatchRunnable(Landroidx/lifecycle/Lifecycle$Event;)V
 
     .line 14
     .line 15
@@ -98,7 +98,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 2
     .line 3
@@ -111,7 +111,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {v0, v1}, Lcom/meth/music/ui/replay/Fonts;->postDispatchRunnable(Landroidx/lifecycle/Lifecycle$Event;)V
+    invoke-virtual {v0, v1}, Lcom/openmusic/app/ui/replay/Fonts;->postDispatchRunnable(Landroidx/lifecycle/Lifecycle$Event;)V
 
     .line 9
     .line 10
@@ -128,7 +128,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 2
     .line 3
@@ -141,7 +141,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {v0, v1}, Lcom/meth/music/ui/replay/Fonts;->postDispatchRunnable(Landroidx/lifecycle/Lifecycle$Event;)V
+    invoke-virtual {v0, v1}, Lcom/openmusic/app/ui/replay/Fonts;->postDispatchRunnable(Landroidx/lifecycle/Lifecycle$Event;)V
 
     .line 9
     .line 10
@@ -150,7 +150,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {v0, v1}, Lcom/meth/music/ui/replay/Fonts;->postDispatchRunnable(Landroidx/lifecycle/Lifecycle$Event;)V
+    invoke-virtual {v0, v1}, Lcom/openmusic/app/ui/replay/Fonts;->postDispatchRunnable(Landroidx/lifecycle/Lifecycle$Event;)V
 
     .line 14
     .line 15
@@ -167,7 +167,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v0, p0, Landroidx/lifecycle/LifecycleService;->dispatcher:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 2
     .line 3
@@ -180,7 +180,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {v0, v1}, Lcom/meth/music/ui/replay/Fonts;->postDispatchRunnable(Landroidx/lifecycle/Lifecycle$Event;)V
+    invoke-virtual {v0, v1}, Lcom/openmusic/app/ui/replay/Fonts;->postDispatchRunnable(Landroidx/lifecycle/Lifecycle$Event;)V
 
     .line 9
     .line 10

@@ -289,14 +289,14 @@
 
     .line 91
     .line 92
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;
 
     .line 93
     .line 94
     const/4 v3, 0x7
 
     .line 95
-    invoke-direct {v0, v6, v3}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;-><init>(Landroidx/compose/runtime/MutableState;I)V
+    invoke-direct {v0, v6, v3}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;-><init>(Landroidx/compose/runtime/MutableState;I)V
 
     .line 96
     .line 97
@@ -373,7 +373,7 @@
     move-result-object v0
 
     .line 133
-    new-instance v4, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda146;
+    new-instance v4, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda146;
 
     .line 134
     .line 135
@@ -383,7 +383,7 @@
     move-object v7, p1
 
     .line 137
-    invoke-direct/range {v4 .. v9}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda146;-><init>(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/internal/ComposableLambdaImpl;Landroidx/compose/foundation/text/contextmenu/provider/BasicTextContextMenuProvider;Lkotlin/jvm/functions/Function0;)V
+    invoke-direct/range {v4 .. v9}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda146;-><init>(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/internal/ComposableLambdaImpl;Landroidx/compose/foundation/text/contextmenu/provider/BasicTextContextMenuProvider;Lkotlin/jvm/functions/Function0;)V
 
     .line 138
     .line 139
@@ -1410,14 +1410,14 @@
 
     .line 105
     .line 106
-    new-instance v2, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;
+    new-instance v2, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;
 
     .line 107
     .line 108
     const/4 v1, 0x6
 
     .line 109
-    invoke-direct {v2, v0, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda20;-><init>(Landroidx/compose/runtime/MutableState;I)V
+    invoke-direct {v2, v0, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda20;-><init>(Landroidx/compose/runtime/MutableState;I)V
 
     .line 110
     .line 111
@@ -1452,14 +1452,14 @@
     move-result-object v1
 
     .line 127
-    new-instance v2, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda23;
+    new-instance v2, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda23;
 
     .line 128
     .line 129
     const/4 v3, 0x3
 
     .line 130
-    invoke-direct {v2, v3, p0, v0, p1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda23;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p0, v0, p1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda23;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 131
     .line 132

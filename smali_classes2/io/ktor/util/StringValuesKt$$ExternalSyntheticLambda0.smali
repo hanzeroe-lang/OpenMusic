@@ -72,7 +72,7 @@
 
     .line 17
     :pswitch_0
-    check-cast p1, Lcom/meth/music/data/model/ShelfItem;
+    check-cast p1, Lcom/openmusic/app/data/model/ShelfItem;
 
     .line 18
     .line 19
@@ -99,7 +99,7 @@
     .line 30
     .line 31
     .line 32
-    invoke-static {p1}, Lcom/meth/music/MainActivityKt;->KilexSongStory$storySong(Lcom/meth/music/data/model/ShelfItem;)Lcom/meth/music/data/model/Song;
+    invoke-static {p1}, Lcom/openmusic/app/MainActivityKt;->KilexSongStory$storySong(Lcom/openmusic/app/data/model/ShelfItem;)Lcom/openmusic/app/data/model/Song;
 
     .line 33
     .line 34
@@ -124,7 +124,7 @@
 
     .line 44
     :pswitch_1
-    check-cast p1, Lcom/meth/music/data/model/Song;
+    check-cast p1, Lcom/openmusic/app/data/model/Song;
 
     .line 45
     .line 46
@@ -152,18 +152,18 @@
     .line 58
     .line 59
     .line 60
-    new-instance v0, Lcom/meth/music/playback/QueueSource;
+    new-instance v0, Lcom/openmusic/app/playback/QueueSource;
 
     .line 61
     .line 62
-    sget-object v1, Lcom/meth/music/data/model/PlaybackSourceType;->BROWSE:Lcom/meth/music/data/model/PlaybackSourceType;
+    sget-object v1, Lcom/openmusic/app/data/model/PlaybackSourceType;->BROWSE:Lcom/openmusic/app/data/model/PlaybackSourceType;
 
     .line 63
     .line 64
     const/4 v2, 0x0
 
     .line 65
-    invoke-direct {v0, p2, v1, v2}, Lcom/meth/music/playback/QueueSource;-><init>(Ljava/lang/String;Lcom/meth/music/data/model/PlaybackSourceType;Ljava/lang/String;)V
+    invoke-direct {v0, p2, v1, v2}, Lcom/openmusic/app/playback/QueueSource;-><init>(Ljava/lang/String;Lcom/openmusic/app/data/model/PlaybackSourceType;Ljava/lang/String;)V
 
     .line 66
     .line 67

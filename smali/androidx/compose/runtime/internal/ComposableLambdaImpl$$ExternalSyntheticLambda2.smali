@@ -31,7 +31,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/compose/animation/SharedTransitionScopeImpl;Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarTab;Lkotlin/jvm/functions/Function0;Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarShapes;Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarSizes;Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarColors;Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarElevations;Landroidx/compose/animation/AnimatedVisibilityScope;Lkotlin/jvm/functions/Function2;I)V
+.method public synthetic constructor <init>(Landroidx/compose/animation/SharedTransitionScopeImpl;Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarTab;Lkotlin/jvm/functions/Function0;Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarShapes;Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarSizes;Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarColors;Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarElevations;Landroidx/compose/animation/AnimatedVisibilityScope;Lkotlin/jvm/functions/Function2;I)V
     .locals 1
 
     .line 1
@@ -130,7 +130,7 @@
     move-object v2, v0
 
     .line 14
-    check-cast v2, Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarTab;
+    check-cast v2, Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarTab;
 
     .line 15
     .line 16
@@ -152,7 +152,7 @@
     move-object v4, v0
 
     .line 24
-    check-cast v4, Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarShapes;
+    check-cast v4, Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarShapes;
 
     .line 25
     .line 26
@@ -163,7 +163,7 @@
     move-object v5, v0
 
     .line 29
-    check-cast v5, Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarSizes;
+    check-cast v5, Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarSizes;
 
     .line 30
     .line 31
@@ -174,7 +174,7 @@
     move-object v6, v0
 
     .line 34
-    check-cast v6, Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarColors;
+    check-cast v6, Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarColors;
 
     .line 35
     .line 36
@@ -185,7 +185,7 @@
     move-object v7, v0
 
     .line 39
-    check-cast v7, Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarElevations;
+    check-cast v7, Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarElevations;
 
     .line 40
     .line 41
@@ -243,7 +243,7 @@
     move-result v11
 
     .line 67
-    invoke-static/range {v1 .. v11}, Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarKt;->InlineTab(Landroidx/compose/animation/SharedTransitionScopeImpl;Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarTab;Lkotlin/jvm/functions/Function0;Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarShapes;Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarSizes;Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarColors;Lcom/meth/music/ui/components/floatingtabbar/FloatingTabBarElevations;Landroidx/compose/animation/AnimatedVisibilityScope;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V
+    invoke-static/range {v1 .. v11}, Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarKt;->InlineTab(Landroidx/compose/animation/SharedTransitionScopeImpl;Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarTab;Lkotlin/jvm/functions/Function0;Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarShapes;Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarSizes;Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarColors;Lcom/openmusic/app/ui/components/floatingtabbar/FloatingTabBarElevations;Landroidx/compose/animation/AnimatedVisibilityScope;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V
 
     .line 68
     .line 69

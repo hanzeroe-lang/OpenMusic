@@ -22,11 +22,11 @@
     .line 7
     .line 8
     .line 9
-    sget-object v0, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/meth/music/ui/replay/Fonts;
+    sget-object v0, Landroidx/compose/ui/text/intl/PlatformLocaleKt;->platformLocaleDelegate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 10
     .line 11
-    invoke-virtual {v0}, Lcom/meth/music/ui/replay/Fonts;->getCurrent()Landroidx/compose/ui/text/intl/LocaleList;
+    invoke-virtual {v0}, Lcom/openmusic/app/ui/replay/Fonts;->getCurrent()Landroidx/compose/ui/text/intl/LocaleList;
 
     .line 12
     .line 13

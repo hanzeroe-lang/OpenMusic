@@ -17,7 +17,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/meth/music/ui/replay/Fonts;)V
+.method public synthetic constructor <init>(Lcom/openmusic/app/ui/replay/Fonts;)V
     .locals 1
 
     .line 1
@@ -26,7 +26,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p1, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object v0, p1, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 5
     .line 6
@@ -38,7 +38,7 @@
 
     .line 9
     .line 10
-    iget-object v0, p1, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iget-object v0, p1, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 11
     .line 12
@@ -50,7 +50,7 @@
 
     .line 15
     .line 16
-    iget-object p1, p1, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 17
     .line 18

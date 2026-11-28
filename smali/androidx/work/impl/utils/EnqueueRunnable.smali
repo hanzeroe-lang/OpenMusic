@@ -1536,7 +1536,7 @@
 
     .line 604
     .line 605
-    invoke-virtual/range {v22 .. v22}, Landroidx/work/impl/WorkDatabase;->workTagDao()Lcom/meth/music/ui/replay/Fonts;
+    invoke-virtual/range {v22 .. v22}, Landroidx/work/impl/WorkDatabase;->workTagDao()Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 606
     .line 607
@@ -1561,7 +1561,7 @@
 
     .line 617
     .line 618
-    invoke-virtual {v1, v2, v3}, Lcom/meth/music/ui/replay/Fonts;->insertTags(Ljava/lang/String;Ljava/util/Set;)V
+    invoke-virtual {v1, v2, v3}, Lcom/openmusic/app/ui/replay/Fonts;->insertTags(Ljava/lang/String;Ljava/util/Set;)V
 
     .line 619
     .line 620

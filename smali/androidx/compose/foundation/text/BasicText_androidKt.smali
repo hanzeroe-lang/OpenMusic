@@ -324,7 +324,7 @@
     .line 127
     .line 128
     :cond_6
-    new-instance v4, Lcom/meth/music/widget/MediaWidgetActions$$ExternalSyntheticLambda0;
+    new-instance v4, Lcom/openmusic/app/widget/MediaWidgetActions$$ExternalSyntheticLambda0;
 
     .line 129
     .line 130
@@ -343,7 +343,7 @@
     move-object v7, p3
 
     .line 135
-    invoke-direct/range {v4 .. v11}, Lcom/meth/music/widget/MediaWidgetActions$$ExternalSyntheticLambda0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/CharSequence;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v4 .. v11}, Lcom/openmusic/app/widget/MediaWidgetActions$$ExternalSyntheticLambda0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/CharSequence;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 136
     .line 137

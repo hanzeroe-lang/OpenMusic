@@ -112,7 +112,7 @@
 
     .line 36
     :pswitch_2
-    sget-object v0, Lcom/meth/music/data/settings/AppSettings;->INSTANCE:Lcom/meth/music/data/settings/AppSettings;
+    sget-object v0, Lcom/openmusic/app/data/settings/AppSettings;->INSTANCE:Lcom/openmusic/app/data/settings/AppSettings;
 
     .line 37
     .line 38
@@ -120,16 +120,16 @@
 
     .line 39
     .line 40
-    invoke-static {v0}, Lcom/meth/music/data/settings/AppSettings;->setSignatureApiUrl(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/openmusic/app/data/settings/AppSettings;->setSignatureApiUrl(Ljava/lang/String;)V
 
     .line 41
     .line 42
     .line 43
-    sget-object v0, Lcom/meth/music/data/canvas/ArtistSignatureRepository;->INSTANCE:Lcom/meth/music/data/canvas/ArtistSignatureRepository;
+    sget-object v0, Lcom/openmusic/app/data/canvas/ArtistSignatureRepository;->INSTANCE:Lcom/openmusic/app/data/canvas/ArtistSignatureRepository;
 
     .line 44
     .line 45
-    invoke-static {}, Lcom/meth/music/data/canvas/ArtistSignatureRepository;->clear()V
+    invoke-static {}, Lcom/openmusic/app/data/canvas/ArtistSignatureRepository;->clear()V
 
     .line 46
     .line 47
@@ -147,7 +147,7 @@
 
     .line 54
     :pswitch_3
-    sget-object v0, Lcom/meth/music/data/backup/DriveBackup;->settings:Lkotlinx/coroutines/flow/StateFlow;
+    sget-object v0, Lcom/openmusic/app/data/backup/DriveBackup;->settings:Lkotlinx/coroutines/flow/StateFlow;
 
     .line 55
     .line 56
@@ -159,11 +159,11 @@
     move-result-object v0
 
     .line 60
-    check-cast v0, Lcom/meth/music/data/backup/DriveBackup$Settings;
+    check-cast v0, Lcom/openmusic/app/data/backup/DriveBackup$Settings;
 
     .line 61
     .line 62
-    invoke-virtual {v0}, Lcom/meth/music/data/backup/DriveBackup$Settings;->getNeedsDevice()Z
+    invoke-virtual {v0}, Lcom/openmusic/app/data/backup/DriveBackup$Settings;->getNeedsDevice()Z
 
     .line 63
     .line 64

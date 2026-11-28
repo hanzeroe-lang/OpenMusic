@@ -314,14 +314,14 @@
 
     .line 82
     .line 83
-    new-instance v8, Lcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;
+    new-instance v8, Lcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;
 
     .line 84
     .line 85
     const/4 p1, 0x2
 
     .line 86
-    invoke-direct {v8, v1, p1}, Lcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;-><init>(Lkotlin/jvm/internal/Ref$FloatRef;I)V
+    invoke-direct {v8, v1, p1}, Lcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;-><init>(Lkotlin/jvm/internal/Ref$FloatRef;I)V
 
     .line 87
     .line 88
@@ -341,7 +341,7 @@
     move-object v9, p0
 
     .line 96
-    invoke-static/range {v4 .. v9}, Landroidx/compose/foundation/gestures/DragGestureDetectorKt;->awaitVerticalPointerSlopOrCancellation-gDDlDlE(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;JILcom/meth/music/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
+    invoke-static/range {v4 .. v9}, Landroidx/compose/foundation/gestures/DragGestureDetectorKt;->awaitVerticalPointerSlopOrCancellation-gDDlDlE(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;JILcom/openmusic/app/ui/player/NowPlayingScreenKt$$ExternalSyntheticLambda112;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
 
     .line 97
     .line 98
@@ -416,14 +416,14 @@
 
     .line 132
     .line 133
-    new-instance p1, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda128;
+    new-instance p1, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda128;
 
     .line 134
     .line 135
     const/4 v1, 0x4
 
     .line 136
-    invoke-direct {p1, v1, v4}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda128;-><init>(ILkotlin/jvm/functions/Function2;)V
+    invoke-direct {p1, v1, v4}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda128;-><init>(ILkotlin/jvm/functions/Function2;)V
 
     .line 137
     .line 138

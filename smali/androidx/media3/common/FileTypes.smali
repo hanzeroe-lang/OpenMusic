@@ -915,7 +915,7 @@
     .line 15
     .line 16
     .line 17
-    invoke-static {p0}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m$1(Landroid/net/NetworkRequest;)[I
+    invoke-static {p0}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m$1(Landroid/net/NetworkRequest;)[I
 
     .line 18
     .line 19
@@ -3863,7 +3863,7 @@
     .line 15
     .line 16
     .line 17
-    invoke-static {p0}, Lcom/meth/music/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/net/NetworkRequest;)[I
+    invoke-static {p0}, Lcom/openmusic/app/ui/player/BlurSteps$$ExternalSyntheticApiModelOutline0;->m(Landroid/net/NetworkRequest;)[I
 
     .line 18
     .line 19

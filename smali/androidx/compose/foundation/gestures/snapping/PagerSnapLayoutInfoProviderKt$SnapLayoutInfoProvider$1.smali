@@ -7,13 +7,13 @@
 
 
 # instance fields
-.field public final synthetic $calculateFinalSnappingBound:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;
+.field public final synthetic $calculateFinalSnappingBound:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;
 
 .field public final synthetic $pagerState:Landroidx/compose/foundation/pager/PagerState;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/compose/foundation/pager/PagerState;Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;Landroidx/compose/foundation/pager/PagerSnapDistanceMaxPages;)V
+.method public constructor <init>(Landroidx/compose/foundation/pager/PagerState;Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;Landroidx/compose/foundation/pager/PagerSnapDistanceMaxPages;)V
     .locals 0
 
     .line 1
@@ -26,7 +26,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Landroidx/compose/foundation/gestures/snapping/PagerSnapLayoutInfoProviderKt$SnapLayoutInfoProvider$1;->$calculateFinalSnappingBound:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;
+    iput-object p2, p0, Landroidx/compose/foundation/gestures/snapping/PagerSnapLayoutInfoProviderKt$SnapLayoutInfoProvider$1;->$calculateFinalSnappingBound:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;
 
     .line 7
     .line 8
@@ -690,11 +690,11 @@
     move-result-object v5
 
     .line 188
-    iget-object v6, v0, Landroidx/compose/foundation/gestures/snapping/PagerSnapLayoutInfoProviderKt$SnapLayoutInfoProvider$1;->$calculateFinalSnappingBound:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;
+    iget-object v6, v0, Landroidx/compose/foundation/gestures/snapping/PagerSnapLayoutInfoProviderKt$SnapLayoutInfoProvider$1;->$calculateFinalSnappingBound:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;
 
     .line 189
     .line 190
-    invoke-virtual {v6, v1, v4, v5}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v6, v1, v4, v5}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 191
     .line 192

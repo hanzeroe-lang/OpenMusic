@@ -3909,7 +3909,7 @@
     .line 478
     .line 479
     :try_start_c
-    new-instance v4, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;
+    new-instance v4, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;
     :try_end_c
     .catch Ljava/util/concurrent/CancellationException; {:try_start_c .. :try_end_c} :catch_3
     .catch Ljava/lang/Exception; {:try_start_c .. :try_end_c} :catch_6
@@ -3926,7 +3926,7 @@
     .line 484
     .line 485
     :try_start_d
-    invoke-direct {v4, v12, v2}, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v4, v12, v2}, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda74;-><init>(Ljava/lang/String;I)V
 
     .line 486
     .line 487

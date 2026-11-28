@@ -375,7 +375,7 @@
 
     .line 144
     .line 145
-    iget-object v5, v3, Landroidx/compose/foundation/lazy/grid/GridSlotCache;->calculation:Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;
+    iget-object v5, v3, Landroidx/compose/foundation/lazy/grid/GridSlotCache;->calculation:Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;
 
     .line 146
     .line 147
@@ -388,7 +388,7 @@
     .line 150
     .line 151
     .line 152
-    invoke-virtual {v5, v11, v6}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda17;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v11, v6}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda17;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 153
     .line 154

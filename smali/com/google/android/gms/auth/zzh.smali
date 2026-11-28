@@ -359,7 +359,7 @@
     throw p1
 .end method
 
-.method public constructor <init>(Landroid/media/MediaCodec;Lcom/meth/music/ui/replay/Fonts;)V
+.method public constructor <init>(Landroid/media/MediaCodec;Lcom/openmusic/app/ui/replay/Fonts;)V
     .locals 2
 
     const/16 v0, 0xc
@@ -385,7 +385,7 @@
     if-eqz p2, :cond_1
 
     .line 30
-    iget-object v0, p2, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iget-object v0, p2, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     check-cast v0, Landroid/media/LoudnessCodecController;
 
@@ -401,7 +401,7 @@
 
     .line 31
     :cond_0
-    iget-object p2, p2, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iget-object p2, p2, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     check-cast p2, Ljava/util/HashSet;
 
@@ -1582,11 +1582,11 @@
     move-result-object v0
 
     .line 9
-    check-cast v0, Lcom/meth/music/data/settings/SourceSettings;
+    check-cast v0, Lcom/openmusic/app/data/settings/SourceSettings;
 
     .line 10
     .line 11
-    iget-object v0, v0, Lcom/meth/music/data/settings/SourceSettings;->home:Lcom/meth/music/data/settings/HomeSource;
+    iget-object v0, v0, Lcom/openmusic/app/data/settings/SourceSettings;->home:Lcom/openmusic/app/data/settings/HomeSource;
 
     .line 12
     .line 13
@@ -1616,7 +1616,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {p0}, Lcom/google/android/gms/auth/zzh;->mainAccount()Lcom/meth/music/data/model/Provider;
+    invoke-virtual {p0}, Lcom/google/android/gms/auth/zzh;->mainAccount()Lcom/openmusic/app/data/model/Provider;
 
     .line 26
     .line 27
@@ -1624,7 +1624,7 @@
     move-result-object v0
 
     .line 29
-    sget-object v3, Lcom/meth/music/data/model/ProviderKt;->CAPABILITIES:Ljava/util/Map;
+    sget-object v3, Lcom/openmusic/app/data/model/ProviderKt;->CAPABILITIES:Ljava/util/Map;
 
     .line 30
     .line 31
@@ -1677,7 +1677,7 @@
 
     .line 54
     :cond_1
-    sget-object v1, Lcom/meth/music/data/model/Provider;->YOUTUBE_MUSIC:Lcom/meth/music/data/model/Provider;
+    sget-object v1, Lcom/openmusic/app/data/model/Provider;->YOUTUBE_MUSIC:Lcom/openmusic/app/data/model/Provider;
 
     .line 55
     .line 56
@@ -1685,7 +1685,7 @@
 
     .line 57
     :cond_2
-    sget-object v1, Lcom/meth/music/data/model/Provider;->EXTENSION:Lcom/meth/music/data/model/Provider;
+    sget-object v1, Lcom/openmusic/app/data/model/Provider;->EXTENSION:Lcom/openmusic/app/data/model/Provider;
 
     .line 58
     .line 59
@@ -1695,7 +1695,7 @@
     .line 60
     .line 61
     .line 62
-    filled-new-array {v0, v1}, [Lcom/meth/music/data/model/Provider;
+    filled-new-array {v0, v1}, [Lcom/openmusic/app/data/model/Provider;
 
     .line 63
     .line 64
@@ -1728,7 +1728,7 @@
 
     .line 77
     :cond_4
-    sget-object v0, Lcom/meth/music/data/model/Provider;->YOUTUBE_MUSIC:Lcom/meth/music/data/model/Provider;
+    sget-object v0, Lcom/openmusic/app/data/model/Provider;->YOUTUBE_MUSIC:Lcom/openmusic/app/data/model/Provider;
 
     .line 78
     .line 79
@@ -1744,7 +1744,7 @@
 
     .line 84
     :cond_5
-    sget-object v0, Lcom/meth/music/data/model/Provider;->EXTENSION:Lcom/meth/music/data/model/Provider;
+    sget-object v0, Lcom/openmusic/app/data/model/Provider;->EXTENSION:Lcom/openmusic/app/data/model/Provider;
 
     .line 85
     .line 86
@@ -1799,11 +1799,11 @@
     move-object v3, v2
 
     .line 110
-    check-cast v3, Lcom/meth/music/data/model/Provider;
+    check-cast v3, Lcom/openmusic/app/data/model/Provider;
 
     .line 111
     .line 112
-    invoke-virtual {p0, v3}, Lcom/google/android/gms/auth/zzh;->usable(Lcom/meth/music/data/model/Provider;)Z
+    invoke-virtual {p0, v3}, Lcom/google/android/gms/auth/zzh;->usable(Lcom/openmusic/app/data/model/Provider;)Z
 
     .line 113
     .line 114
@@ -1836,7 +1836,7 @@
 
     .line 127
     .line 128
-    sget-object v0, Lcom/meth/music/data/model/Provider;->YOUTUBE_MUSIC:Lcom/meth/music/data/model/Provider;
+    sget-object v0, Lcom/openmusic/app/data/model/Provider;->YOUTUBE_MUSIC:Lcom/openmusic/app/data/model/Provider;
 
     .line 129
     .line 130
@@ -1960,7 +1960,7 @@
     return-object p1
 .end method
 
-.method public mainAccount()Lcom/meth/music/data/model/Provider;
+.method public mainAccount()Lcom/openmusic/app/data/model/Provider;
     .locals 3
 
     .line 1
@@ -1980,15 +1980,15 @@
     move-result-object v0
 
     .line 9
-    check-cast v0, Lcom/meth/music/data/settings/SourceSettings;
+    check-cast v0, Lcom/openmusic/app/data/settings/SourceSettings;
 
     .line 10
     .line 11
-    iget-object v0, v0, Lcom/meth/music/data/settings/SourceSettings;->mainAccount:Lcom/meth/music/data/model/Provider;
+    iget-object v0, v0, Lcom/openmusic/app/data/settings/SourceSettings;->mainAccount:Lcom/openmusic/app/data/model/Provider;
 
     .line 12
     .line 13
-    sget-object v1, Lcom/meth/music/data/model/Provider;->EXTENSION:Lcom/meth/music/data/model/Provider;
+    sget-object v1, Lcom/openmusic/app/data/model/Provider;->EXTENSION:Lcom/openmusic/app/data/model/Provider;
 
     .line 14
     .line 15
@@ -2028,7 +2028,7 @@
 
     .line 32
     .line 33
-    sget-object v0, Lcom/meth/music/data/model/Provider;->YOUTUBE_MUSIC:Lcom/meth/music/data/model/Provider;
+    sget-object v0, Lcom/openmusic/app/data/model/Provider;->YOUTUBE_MUSIC:Lcom/openmusic/app/data/model/Provider;
 
     .line 34
     .line 35
@@ -5240,7 +5240,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/meth/music/ui/replay/Fonts;
+    check-cast v0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 4
     .line 5
@@ -5304,7 +5304,7 @@
 
     .line 30
     .line 31
-    invoke-virtual {v0, v1}, Lcom/meth/music/ui/replay/Fonts;->removeMediaCodec(Landroid/media/MediaCodec;)V
+    invoke-virtual {v0, v1}, Lcom/openmusic/app/ui/replay/Fonts;->removeMediaCodec(Landroid/media/MediaCodec;)V
 
     .line 32
     .line 33
@@ -5331,7 +5331,7 @@
 
     .line 43
     .line 44
-    invoke-virtual {v0, v1}, Lcom/meth/music/ui/replay/Fonts;->removeMediaCodec(Landroid/media/MediaCodec;)V
+    invoke-virtual {v0, v1}, Lcom/openmusic/app/ui/replay/Fonts;->removeMediaCodec(Landroid/media/MediaCodec;)V
 
     .line 45
     .line 46
@@ -6552,7 +6552,7 @@
     return-void
 .end method
 
-.method public usable(Lcom/meth/music/data/model/Provider;)Z
+.method public usable(Lcom/openmusic/app/data/model/Provider;)Z
     .locals 2
 
     .line 1
@@ -6607,7 +6607,7 @@
 
     .line 23
     .line 24
-    sget-object v0, Lcom/meth/music/data/model/Provider;->EXTENSION:Lcom/meth/music/data/model/Provider;
+    sget-object v0, Lcom/openmusic/app/data/model/Provider;->EXTENSION:Lcom/openmusic/app/data/model/Provider;
 
     .line 25
     .line 26

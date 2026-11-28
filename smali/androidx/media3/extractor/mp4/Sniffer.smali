@@ -959,7 +959,7 @@
     return-object p4
 .end method
 
-.method public static parsePsshAtom([B)Lcom/meth/music/ui/screens/GenreFilter;
+.method public static parsePsshAtom([B)Lcom/openmusic/app/ui/screens/GenreFilter;
     .locals 12
 
     .line 1
@@ -1302,11 +1302,11 @@
     .line 168
     .line 169
     .line 170
-    new-instance p0, Lcom/meth/music/ui/screens/GenreFilter;
+    new-instance p0, Lcom/openmusic/app/ui/screens/GenreFilter;
 
     .line 171
     .line 172
-    invoke-direct {p0, v4, v1, v2, v5}, Lcom/meth/music/ui/screens/GenreFilter;-><init>(Ljava/util/UUID;I[B[Ljava/util/UUID;)V
+    invoke-direct {p0, v4, v1, v2, v5}, Lcom/openmusic/app/ui/screens/GenreFilter;-><init>(Ljava/util/UUID;I[B[Ljava/util/UUID;)V
 
     .line 173
     .line 174
@@ -1318,7 +1318,7 @@
     .locals 3
 
     .line 1
-    invoke-static {p1}, Landroidx/media3/extractor/mp4/Sniffer;->parsePsshAtom([B)Lcom/meth/music/ui/screens/GenreFilter;
+    invoke-static {p1}, Landroidx/media3/extractor/mp4/Sniffer;->parsePsshAtom([B)Lcom/openmusic/app/ui/screens/GenreFilter;
 
     .line 2
     .line 3
@@ -1337,7 +1337,7 @@
 
     .line 9
     :cond_0
-    iget-object v1, p1, Lcom/meth/music/ui/screens/GenreFilter;->chips:Ljava/lang/Object;
+    iget-object v1, p1, Lcom/openmusic/app/ui/screens/GenreFilter;->chips:Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -1415,7 +1415,7 @@
 
     .line 50
     :cond_1
-    iget-object p0, p1, Lcom/meth/music/ui/screens/GenreFilter;->selected:Ljava/lang/Object;
+    iget-object p0, p1, Lcom/openmusic/app/ui/screens/GenreFilter;->selected:Ljava/lang/Object;
 
     .line 51
     .line 52

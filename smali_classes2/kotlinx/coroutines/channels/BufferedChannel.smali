@@ -1129,11 +1129,11 @@
     .end annotation
 
     .line 1
-    new-instance v0, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;
+    new-instance v0, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;
 
     const/16 v1, 0x1b
 
-    invoke-direct {v0, p1, p2, v1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, p2, v1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     return-object v0
 .end method
@@ -5451,7 +5451,7 @@
     .locals 1
 
     .line 1
-    new-instance p2, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda31;
+    new-instance p2, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda31;
 
     .line 2
     .line 3
@@ -5459,7 +5459,7 @@
 
     .line 4
     .line 5
-    invoke-direct {p2, v0, p3, p0, p1}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda31;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p2, v0, p3, p0, p1}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda31;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 6
     .line 7

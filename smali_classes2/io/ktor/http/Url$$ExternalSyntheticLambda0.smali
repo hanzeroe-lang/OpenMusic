@@ -188,15 +188,15 @@
     move-object v3, v2
 
     .line 71
-    check-cast v3, Lcom/meth/music/download/DownloadSession$Item;
+    check-cast v3, Lcom/openmusic/app/download/DownloadSession$Item;
 
     .line 72
     .line 73
-    iget-object v3, v3, Lcom/meth/music/download/DownloadSession$Item;->progress:Lcom/meth/music/download/DownloadProgress;
+    iget-object v3, v3, Lcom/openmusic/app/download/DownloadSession$Item;->progress:Lcom/openmusic/app/download/DownloadProgress;
 
     .line 74
     .line 75
-    invoke-interface {v3}, Lcom/meth/music/download/DownloadProgress;->getSettled()Z
+    invoke-interface {v3}, Lcom/openmusic/app/download/DownloadProgress;->getSettled()Z
 
     .line 76
     .line 77
@@ -246,19 +246,19 @@
     move-result-object v1
 
     .line 99
-    check-cast v1, Lcom/meth/music/download/DownloadSession$Item;
+    check-cast v1, Lcom/openmusic/app/download/DownloadSession$Item;
 
     .line 100
     .line 101
-    sget-object v2, Lcom/meth/music/download/Downloads;->INSTANCE:Lcom/meth/music/download/Downloads;
+    sget-object v2, Lcom/openmusic/app/download/Downloads;->INSTANCE:Lcom/openmusic/app/download/Downloads;
 
     .line 102
     .line 103
-    iget-object v1, v1, Lcom/meth/music/download/DownloadSession$Item;->videoId:Ljava/lang/String;
+    iget-object v1, v1, Lcom/openmusic/app/download/DownloadSession$Item;->videoId:Ljava/lang/String;
 
     .line 104
     .line 105
-    invoke-static {v1}, Lcom/meth/music/download/Downloads;->cancel(Ljava/lang/String;)V
+    invoke-static {v1}, Lcom/openmusic/app/download/Downloads;->cancel(Ljava/lang/String;)V
 
     .line 106
     .line 107

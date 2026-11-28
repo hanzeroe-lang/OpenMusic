@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final applyObserver:Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+.field public final applyObserver:Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
 .field public applyUnsubscribe:Landroidx/compose/runtime/snapshots/Snapshot$Companion$$ExternalSyntheticLambda0;
 
@@ -55,7 +55,7 @@
 
     .line 13
     .line 14
-    new-instance p1, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+    new-instance p1, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
     .line 15
     .line 16
@@ -63,12 +63,12 @@
 
     .line 17
     .line 18
-    invoke-direct {p1, p0, v0}, Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v0}, Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;-><init>(Ljava/lang/Object;I)V
 
     .line 19
     .line 20
     .line 21
-    iput-object p1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateObserver;->applyObserver:Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+    iput-object p1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateObserver;->applyObserver:Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
     .line 22
     .line 23
@@ -1733,7 +1733,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/runtime/snapshots/SnapshotStateObserver;->applyObserver:Lcom/meth/music/MainActivity$$ExternalSyntheticLambda3;
+    iget-object v0, p0, Landroidx/compose/runtime/snapshots/SnapshotStateObserver;->applyObserver:Lcom/openmusic/app/MainActivity$$ExternalSyntheticLambda3;
 
     .line 2
     .line 3

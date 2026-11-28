@@ -185,7 +185,7 @@
     move-result-object v0
 
     .line 77
-    invoke-static {v0}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v0}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 78
     .line 79
@@ -209,7 +209,7 @@
     move-result-object v0
 
     .line 89
-    invoke-static {v0}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v0}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 90
     .line 91
@@ -322,7 +322,7 @@
     .line 141
     .line 142
     .line 143
-    invoke-static {p1}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {p1}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 144
     .line 145
@@ -611,7 +611,7 @@
     move-result-object v0
 
     .line 283
-    invoke-static {v0}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v0}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 284
     .line 285
@@ -635,7 +635,7 @@
     move-result-object v0
 
     .line 295
-    invoke-static {v0}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {v0}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 296
     .line 297
@@ -748,7 +748,7 @@
     .line 347
     .line 348
     .line 349
-    invoke-static {p1}, Lcom/meth/music/download/Mp4Sidx;->cloneArray([B)[B
+    invoke-static {p1}, Lcom/openmusic/app/download/Mp4Sidx;->cloneArray([B)[B
 
     .line 350
     .line 351

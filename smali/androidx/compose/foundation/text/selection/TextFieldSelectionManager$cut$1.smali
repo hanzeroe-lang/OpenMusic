@@ -2166,7 +2166,7 @@
 
     .line 894
     :cond_2d
-    new-instance v6, Lcom/meth/music/ui/MainViewModel$loadHome$1$1;
+    new-instance v6, Lcom/openmusic/app/ui/MainViewModel$loadHome$1$1;
 
     .line 895
     .line 896
@@ -2176,7 +2176,7 @@
     const/4 v12, 0x6
 
     .line 898
-    invoke-direct/range {v6 .. v12}, Lcom/meth/music/ui/MainViewModel$loadHome$1$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;JLkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v6 .. v12}, Lcom/openmusic/app/ui/MainViewModel$loadHome$1$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;JLkotlin/coroutines/Continuation;I)V
 
     .line 899
     .line 900
@@ -2185,14 +2185,14 @@
 
     .line 902
     .line 903
-    new-instance v3, Lcom/meth/music/download/Downloads$run$2;
+    new-instance v3, Lcom/openmusic/app/download/Downloads$run$2;
 
     .line 904
     .line 905
     const/4 v4, 0x0
 
     .line 906
-    invoke-direct {v3, v7, v6, v4}, Lcom/meth/music/download/Downloads$run$2;-><init>(Landroidx/compose/foundation/text/selection/PlatformSelectionBehaviorsImpl;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v3, v7, v6, v4}, Lcom/openmusic/app/download/Downloads$run$2;-><init>(Landroidx/compose/foundation/text/selection/PlatformSelectionBehaviorsImpl;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)V
 
     .line 907
     .line 908

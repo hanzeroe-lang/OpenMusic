@@ -76,11 +76,11 @@
 
     .line 18
     .line 19
-    check-cast v0, Lcom/meth/music/playback/AiSing$init$2$$ExternalSyntheticLambda0;
+    check-cast v0, Lcom/openmusic/app/playback/AiSing$init$2$$ExternalSyntheticLambda0;
 
     .line 20
     .line 21
-    invoke-virtual {v0, p1, p2}, Lcom/meth/music/playback/AiSing$init$2$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1, p2}, Lcom/openmusic/app/playback/AiSing$init$2$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 22
     .line 23
@@ -88,7 +88,7 @@
     move-result-object p1
 
     .line 25
-    check-cast p1, Lcom/meth/music/playback/QualityUpgrade$Pending;
+    check-cast p1, Lcom/openmusic/app/playback/QualityUpgrade$Pending;
 
     .line 26
     .line 27

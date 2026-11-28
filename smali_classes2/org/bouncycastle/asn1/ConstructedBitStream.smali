@@ -11,11 +11,11 @@
 
 .field public _padBits:I
 
-.field public final _parser:Lcom/meth/music/ui/player/CardLayout;
+.field public final _parser:Lcom/openmusic/app/ui/player/CardLayout;
 
 
 # direct methods
-.method public constructor <init>(Lcom/meth/music/ui/player/CardLayout;)V
+.method public constructor <init>(Lcom/openmusic/app/ui/player/CardLayout;)V
     .locals 1
 
     .line 1
@@ -38,7 +38,7 @@
 
     .line 9
     .line 10
-    iput-object p1, p0, Lorg/bouncycastle/asn1/ConstructedBitStream;->_parser:Lcom/meth/music/ui/player/CardLayout;
+    iput-object p1, p0, Lorg/bouncycastle/asn1/ConstructedBitStream;->_parser:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 11
     .line 12
@@ -51,11 +51,11 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/bouncycastle/asn1/ConstructedBitStream;->_parser:Lcom/meth/music/ui/player/CardLayout;
+    iget-object v0, p0, Lorg/bouncycastle/asn1/ConstructedBitStream;->_parser:Lcom/openmusic/app/ui/player/CardLayout;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lcom/meth/music/ui/player/CardLayout;->base:Ljava/lang/Object;
+    iget-object v1, v0, Lcom/openmusic/app/ui/player/CardLayout;->base:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -85,7 +85,7 @@
 
     .line 16
     :cond_0
-    invoke-virtual {v0, v1}, Lcom/meth/music/ui/player/CardLayout;->implParseObject(I)Lorg/bouncycastle/asn1/ASN1Encodable;
+    invoke-virtual {v0, v1}, Lcom/openmusic/app/ui/player/CardLayout;->implParseObject(I)Lorg/bouncycastle/asn1/ASN1Encodable;
 
     .line 17
     .line 18

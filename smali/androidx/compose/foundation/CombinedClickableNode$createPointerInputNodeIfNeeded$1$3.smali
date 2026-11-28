@@ -187,14 +187,14 @@
 
     .line 43
     .line 44
-    new-instance v1, Lcom/meth/music/playback/PlaybackService$replaceWithYouTube$2;
+    new-instance v1, Lcom/openmusic/app/playback/PlaybackService$replaceWithYouTube$2;
 
     .line 45
     .line 46
     const/4 v7, 0x0
 
     .line 47
-    invoke-direct/range {v1 .. v7}, Lcom/meth/music/playback/PlaybackService$replaceWithYouTube$2;-><init>(Landroidx/compose/foundation/gestures/PressGestureScope;JLandroidx/compose/foundation/interaction/MutableInteractionSourceImpl;Landroidx/compose/foundation/AbstractClickableNode;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v1 .. v7}, Lcom/openmusic/app/playback/PlaybackService$replaceWithYouTube$2;-><init>(Landroidx/compose/foundation/gestures/PressGestureScope;JLandroidx/compose/foundation/interaction/MutableInteractionSourceImpl;Landroidx/compose/foundation/AbstractClickableNode;Lkotlin/coroutines/Continuation;)V
 
     .line 48
     .line 49

@@ -409,7 +409,7 @@
 
     .line 6
     .line 7
-    check-cast v1, Lcom/meth/music/ui/player/Camelot;
+    check-cast v1, Lcom/openmusic/app/ui/player/Camelot;
 
     .line 8
     .line 9
@@ -456,7 +456,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {v1, v4}, Lcom/meth/music/ui/player/Camelot;->countOnesBefore(I)I
+    invoke-virtual {v1, v4}, Lcom/openmusic/app/ui/player/Camelot;->countOnesBefore(I)I
 
     .line 29
     .line 30
@@ -480,7 +480,7 @@
 
     .line 39
     :goto_1
-    invoke-virtual {v1, v2}, Lcom/meth/music/ui/player/Camelot;->get(I)Z
+    invoke-virtual {v1, v2}, Lcom/openmusic/app/ui/player/Camelot;->get(I)Z
 
     .line 40
     .line 41

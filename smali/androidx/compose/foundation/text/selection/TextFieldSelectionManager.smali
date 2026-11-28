@@ -552,7 +552,7 @@
 
     .line 64
     .line 65
-    new-instance v11, Lcom/meth/music/playback/CrossfadeController$askLyrics$1;
+    new-instance v11, Lcom/openmusic/app/playback/CrossfadeController$askLyrics$1;
 
     .line 66
     .line 67
@@ -571,7 +571,7 @@
     move-object v0, v11
 
     .line 72
-    invoke-direct/range {v0 .. v8}, Lcom/meth/music/playback/CrossfadeController$askLyrics$1;-><init>(Landroidx/compose/foundation/text/selection/PlatformSelectionBehaviors;Ljava/lang/String;JLandroidx/compose/ui/text/TextRange;Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;Landroidx/compose/ui/text/input/OffsetMapping;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v0 .. v8}, Lcom/openmusic/app/playback/CrossfadeController$askLyrics$1;-><init>(Landroidx/compose/foundation/text/selection/PlatformSelectionBehaviors;Ljava/lang/String;JLandroidx/compose/ui/text/TextRange;Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;Landroidx/compose/ui/text/input/OffsetMapping;Lkotlin/coroutines/Continuation;)V
 
     .line 73
     .line 74
@@ -2324,14 +2324,14 @@
 
     .line 7
     .line 8
-    new-instance v3, Lcom/meth/music/playback/PlaybackService$auditionUpgrade$2;
+    new-instance v3, Lcom/openmusic/app/playback/PlaybackService$auditionUpgrade$2;
 
     .line 9
     .line 10
     const/4 v4, 0x1
 
     .line 11
-    invoke-direct {v3, p0, p1, v1, v4}, Lcom/meth/music/playback/PlaybackService$auditionUpgrade$2;-><init>(Ljava/lang/Object;ZLkotlin/coroutines/Continuation;I)V
+    invoke-direct {v3, p0, p1, v1, v4}, Lcom/openmusic/app/playback/PlaybackService$auditionUpgrade$2;-><init>(Ljava/lang/Object;ZLkotlin/coroutines/Continuation;I)V
 
     .line 12
     .line 13

@@ -80,7 +80,7 @@
 
     .line 16
     .line 17
-    check-cast v0, Lcom/meth/music/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;
+    check-cast v0, Lcom/openmusic/app/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;
 
     .line 18
     .line 19
@@ -100,7 +100,7 @@
     move-result-object p1
 
     .line 27
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 28
     .line 29
@@ -129,11 +129,11 @@
 
     .line 40
     .line 41
-    check-cast v0, Lcom/meth/music/ui/screens/ChipDrag;
+    check-cast v0, Lcom/openmusic/app/ui/screens/ChipDrag;
 
     .line 42
     .line 43
-    invoke-virtual {v0}, Lcom/meth/music/ui/screens/ChipDrag;->shift()F
+    invoke-virtual {v0}, Lcom/openmusic/app/ui/screens/ChipDrag;->shift()F
 
     .line 44
     .line 45
@@ -154,7 +154,7 @@
 
     .line 53
     .line 54
-    sget v1, Lcom/meth/music/ui/screens/KilexHomeMoodsKt;->BACKDROP_HEIGHT:F
+    sget v1, Lcom/openmusic/app/ui/screens/KilexHomeMoodsKt;->BACKDROP_HEIGHT:F
 
     .line 55
     .line 56
@@ -232,7 +232,7 @@
 
     .line 92
     .line 93
-    check-cast v0, Lcom/meth/music/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;
+    check-cast v0, Lcom/openmusic/app/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;
 
     .line 94
     .line 95
@@ -252,7 +252,7 @@
     move-result-object p1
 
     .line 103
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 104
     .line 105
@@ -280,7 +280,7 @@
 
     .line 115
     .line 116
-    check-cast v0, Lcom/meth/music/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;
+    check-cast v0, Lcom/openmusic/app/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;
 
     .line 117
     .line 118
@@ -300,7 +300,7 @@
     move-result-object p1
 
     .line 126
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/screens/HomeScreenKt$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 127
     .line 128
@@ -328,7 +328,7 @@
 
     .line 138
     .line 139
-    check-cast v0, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;
+    check-cast v0, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;
 
     .line 140
     .line 141
@@ -356,7 +356,7 @@
     move-result-object p1
 
     .line 153
-    invoke-virtual {v0, v1, p1}, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v1, p1}, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 154
     .line 155
@@ -384,7 +384,7 @@
 
     .line 165
     .line 166
-    check-cast v0, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;
+    check-cast v0, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;
 
     .line 167
     .line 168
@@ -412,7 +412,7 @@
     move-result-object p1
 
     .line 180
-    invoke-virtual {v0, v1, p1}, Lcom/meth/music/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v1, p1}, Lcom/openmusic/app/ui/screens/DetailScreenKt$$ExternalSyntheticLambda5;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 181
     .line 182
@@ -440,7 +440,7 @@
 
     .line 192
     .line 193
-    check-cast v0, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;
+    check-cast v0, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;
 
     .line 194
     .line 195
@@ -460,7 +460,7 @@
     move-result-object p1
 
     .line 203
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 204
     .line 205
@@ -488,7 +488,7 @@
 
     .line 215
     .line 216
-    check-cast v0, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;
+    check-cast v0, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;
 
     .line 217
     .line 218
@@ -508,7 +508,7 @@
     move-result-object p1
 
     .line 226
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 227
     .line 228
@@ -536,7 +536,7 @@
 
     .line 238
     .line 239
-    check-cast v0, Lcom/meth/music/dj/Gemini$ask$2$$ExternalSyntheticLambda0;
+    check-cast v0, Lcom/openmusic/app/dj/Gemini$ask$2$$ExternalSyntheticLambda0;
 
     .line 240
     .line 241
@@ -556,7 +556,7 @@
     move-result-object p1
 
     .line 249
-    invoke-virtual {v0, p1}, Lcom/meth/music/dj/Gemini$ask$2$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/dj/Gemini$ask$2$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 250
     .line 251
@@ -584,7 +584,7 @@
 
     .line 261
     .line 262
-    check-cast v0, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;
+    check-cast v0, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;
 
     .line 263
     .line 264
@@ -604,7 +604,7 @@
     move-result-object p1
 
     .line 272
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 273
     .line 274
@@ -632,7 +632,7 @@
 
     .line 284
     .line 285
-    check-cast v0, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;
+    check-cast v0, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;
 
     .line 286
     .line 287
@@ -652,7 +652,7 @@
     move-result-object p1
 
     .line 295
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 296
     .line 297
@@ -680,7 +680,7 @@
 
     .line 307
     .line 308
-    check-cast v0, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;
+    check-cast v0, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;
 
     .line 309
     .line 310
@@ -700,7 +700,7 @@
     move-result-object p1
 
     .line 318
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 319
     .line 320
@@ -728,7 +728,7 @@
 
     .line 330
     .line 331
-    check-cast v0, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;
+    check-cast v0, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;
 
     .line 332
     .line 333
@@ -748,7 +748,7 @@
     move-result-object p1
 
     .line 341
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 342
     .line 343
@@ -777,7 +777,7 @@
 
     .line 354
     .line 355
-    check-cast p1, Lcom/meth/music/ui/player/QueueDrag;
+    check-cast p1, Lcom/openmusic/app/ui/player/QueueDrag;
 
     .line 356
     .line 357
@@ -785,15 +785,15 @@
 
     .line 358
     .line 359
-    check-cast v0, Lcom/meth/music/ui/player/QueueTrack;
+    check-cast v0, Lcom/openmusic/app/ui/player/QueueTrack;
 
     .line 360
     .line 361
-    new-instance v1, Lcom/meth/music/ui/player/PlayerQueueKt$queueSection$2$1$1$invoke$$inlined$onDispose$1;
+    new-instance v1, Lcom/openmusic/app/ui/player/PlayerQueueKt$queueSection$2$1$1$invoke$$inlined$onDispose$1;
 
     .line 362
     .line 363
-    invoke-direct {v1, p1, v0, v3}, Lcom/meth/music/ui/player/PlayerQueueKt$queueSection$2$1$1$invoke$$inlined$onDispose$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v1, p1, v0, v3}, Lcom/openmusic/app/ui/player/PlayerQueueKt$queueSection$2$1$1$invoke$$inlined$onDispose$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 364
     .line 365
@@ -818,7 +818,7 @@
 
     .line 374
     .line 375
-    check-cast v0, Lcom/meth/music/ui/player/PlayerHostKt$$ExternalSyntheticLambda1;
+    check-cast v0, Lcom/openmusic/app/ui/player/PlayerHostKt$$ExternalSyntheticLambda1;
 
     .line 376
     .line 377
@@ -838,7 +838,7 @@
     move-result-object p1
 
     .line 385
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/player/PlayerHostKt$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/player/PlayerHostKt$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 386
     .line 387
@@ -866,7 +866,7 @@
 
     .line 397
     .line 398
-    check-cast v0, Lcom/meth/music/ui/player/PlayerHostKt$$ExternalSyntheticLambda1;
+    check-cast v0, Lcom/openmusic/app/ui/player/PlayerHostKt$$ExternalSyntheticLambda1;
 
     .line 399
     .line 400
@@ -886,7 +886,7 @@
     move-result-object p1
 
     .line 408
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/player/PlayerHostKt$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/player/PlayerHostKt$$ExternalSyntheticLambda1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 409
     .line 410
@@ -919,7 +919,7 @@
 
     .line 423
     .line 424
-    sget v1, Lcom/meth/music/ui/player/PlayerLyricsKt;->GLOW_RADIUS:F
+    sget v1, Lcom/openmusic/app/ui/player/PlayerLyricsKt;->GLOW_RADIUS:F
 
     .line 425
     .line 426
@@ -1069,7 +1069,7 @@
 
     .line 498
     .line 499
-    check-cast v0, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda0;
+    check-cast v0, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda0;
 
     .line 500
     .line 501
@@ -1097,7 +1097,7 @@
     move-result-object p1
 
     .line 513
-    invoke-virtual {v0, v1, p1}, Lcom/meth/music/ui/player/QueueDrag$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v1, p1}, Lcom/openmusic/app/ui/player/QueueDrag$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 514
     .line 515
@@ -1125,7 +1125,7 @@
 
     .line 525
     .line 526
-    check-cast v0, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;
+    check-cast v0, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;
 
     .line 527
     .line 528
@@ -1145,7 +1145,7 @@
     move-result-object p1
 
     .line 536
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 537
     .line 538
@@ -1173,7 +1173,7 @@
 
     .line 548
     .line 549
-    check-cast v0, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;
+    check-cast v0, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;
 
     .line 550
     .line 551
@@ -1193,7 +1193,7 @@
     move-result-object p1
 
     .line 559
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 560
     .line 561
@@ -1221,7 +1221,7 @@
 
     .line 571
     .line 572
-    check-cast v0, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;
+    check-cast v0, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;
 
     .line 573
     .line 574
@@ -1241,7 +1241,7 @@
     move-result-object p1
 
     .line 582
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 583
     .line 584
@@ -1269,7 +1269,7 @@
 
     .line 594
     .line 595
-    check-cast v0, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda29;
+    check-cast v0, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda29;
 
     .line 596
     .line 597
@@ -1297,7 +1297,7 @@
     move-result-object p1
 
     .line 609
-    invoke-virtual {v0, v1, p1}, Lcom/meth/music/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda29;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v1, p1}, Lcom/openmusic/app/ui/dj/KilexDjCardKt$$ExternalSyntheticLambda29;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 610
     .line 611
@@ -1325,7 +1325,7 @@
 
     .line 621
     .line 622
-    check-cast v0, Lcom/meth/music/ui/components/IosMenuKt$$ExternalSyntheticLambda4;
+    check-cast v0, Lcom/openmusic/app/ui/components/IosMenuKt$$ExternalSyntheticLambda4;
 
     .line 623
     .line 624
@@ -1345,7 +1345,7 @@
     move-result-object p1
 
     .line 632
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/components/IosMenuKt$$ExternalSyntheticLambda4;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/components/IosMenuKt$$ExternalSyntheticLambda4;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 633
     .line 634
@@ -1373,7 +1373,7 @@
 
     .line 644
     .line 645
-    check-cast v0, Lcom/meth/music/ui/components/IosMenuKt$$ExternalSyntheticLambda4;
+    check-cast v0, Lcom/openmusic/app/ui/components/IosMenuKt$$ExternalSyntheticLambda4;
 
     .line 646
     .line 647
@@ -1393,7 +1393,7 @@
     move-result-object p1
 
     .line 655
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/components/IosMenuKt$$ExternalSyntheticLambda4;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/components/IosMenuKt$$ExternalSyntheticLambda4;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 656
     .line 657
@@ -1421,7 +1421,7 @@
 
     .line 667
     .line 668
-    check-cast v0, Lcom/meth/music/ui/HomeDisk$$ExternalSyntheticLambda0;
+    check-cast v0, Lcom/openmusic/app/ui/HomeDisk$$ExternalSyntheticLambda0;
 
     .line 669
     .line 670
@@ -1441,7 +1441,7 @@
     move-result-object p1
 
     .line 678
-    invoke-virtual {v0, p1}, Lcom/meth/music/ui/HomeDisk$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lcom/openmusic/app/ui/HomeDisk$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 679
     .line 680

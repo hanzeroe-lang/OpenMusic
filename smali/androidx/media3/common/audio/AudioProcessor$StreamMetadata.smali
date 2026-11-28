@@ -20,16 +20,16 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lcom/meth/music/playback/dsd/DsdRawSource;
+    new-instance v0, Lcom/openmusic/app/playback/dsd/DsdRawSource;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lcom/meth/music/playback/dsd/DsdRawSource;-><init>()V
+    invoke-direct {v0}, Lcom/openmusic/app/playback/dsd/DsdRawSource;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {v0}, Lcom/meth/music/playback/dsd/DsdRawSource;->build()Landroidx/media3/common/audio/AudioProcessor$StreamMetadata;
+    invoke-virtual {v0}, Lcom/openmusic/app/playback/dsd/DsdRawSource;->build()Landroidx/media3/common/audio/AudioProcessor$StreamMetadata;
 
     .line 7
     .line 8
@@ -44,7 +44,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/meth/music/playback/dsd/DsdRawSource;)V
+.method public constructor <init>(Lcom/openmusic/app/playback/dsd/DsdRawSource;)V
     .locals 2
 
     .line 1
@@ -53,7 +53,7 @@
     .line 2
     .line 3
     .line 4
-    iget-wide v0, p1, Lcom/meth/music/playback/dsd/DsdRawSource;->bytePosition:J
+    iget-wide v0, p1, Lcom/openmusic/app/playback/dsd/DsdRawSource;->bytePosition:J
 
     .line 5
     .line 6
@@ -61,7 +61,7 @@
 
     .line 7
     .line 8
-    iget-object v0, p1, Lcom/meth/music/playback/dsd/DsdRawSource;->format:Ljava/lang/Object;
+    iget-object v0, p1, Lcom/openmusic/app/playback/dsd/DsdRawSource;->format:Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -73,7 +73,7 @@
 
     .line 13
     .line 14
-    iget-object p1, p1, Lcom/meth/music/playback/dsd/DsdRawSource;->normalized:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/openmusic/app/playback/dsd/DsdRawSource;->normalized:Ljava/lang/Object;
 
     .line 15
     .line 16

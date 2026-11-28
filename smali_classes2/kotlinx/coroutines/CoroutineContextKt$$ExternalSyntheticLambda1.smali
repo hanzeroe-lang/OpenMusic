@@ -64,11 +64,11 @@
     .line 4
     .line 5
     .line 6
-    check-cast p1, Lcom/meth/music/data/sources/MusicSource;
+    check-cast p1, Lcom/openmusic/app/data/sources/MusicSource;
 
     .line 7
     .line 8
-    check-cast p2, Lcom/meth/music/data/sources/SourceStream;
+    check-cast p2, Lcom/openmusic/app/data/sources/SourceStream;
 
     .line 9
     .line 10
@@ -80,11 +80,11 @@
 
     .line 13
     .line 14
-    iget-object v0, p2, Lcom/meth/music/data/sources/SourceStream;->format:Lcom/meth/music/data/sources/StreamFormat;
+    iget-object v0, p2, Lcom/openmusic/app/data/sources/SourceStream;->format:Lcom/openmusic/app/data/sources/StreamFormat;
 
     .line 15
     .line 16
-    invoke-virtual {v0}, Lcom/meth/music/data/sources/StreamFormat;->isLossless()Ljava/lang/Boolean;
+    invoke-virtual {v0}, Lcom/openmusic/app/data/sources/StreamFormat;->isLossless()Ljava/lang/Boolean;
 
     .line 17
     .line 18
@@ -128,11 +128,11 @@
 
     .line 33
     .line 34
-    sget-object v1, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
+    sget-object v1, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
 
     .line 35
     .line 36
-    invoke-interface {p1}, Lcom/meth/music/data/sources/MusicSource;->getDisplayName()Ljava/lang/String;
+    invoke-interface {p1}, Lcom/openmusic/app/data/sources/MusicSource;->getDisplayName()Ljava/lang/String;
 
     .line 37
     .line 38
@@ -140,11 +140,11 @@
     move-result-object v2
 
     .line 40
-    iget-object v3, p2, Lcom/meth/music/data/sources/SourceStream;->format:Lcom/meth/music/data/sources/StreamFormat;
+    iget-object v3, p2, Lcom/openmusic/app/data/sources/SourceStream;->format:Lcom/openmusic/app/data/sources/StreamFormat;
 
     .line 41
     .line 42
-    invoke-virtual {v3}, Lcom/meth/music/data/sources/StreamFormat;->getSummary()Ljava/lang/String;
+    invoke-virtual {v3}, Lcom/openmusic/app/data/sources/StreamFormat;->getSummary()Ljava/lang/String;
 
     .line 43
     .line 44
@@ -181,7 +181,7 @@
     const/4 v4, 0x0
 
     .line 59
-    invoke-static/range {v1 .. v6}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v1 .. v6}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 60
     .line 61

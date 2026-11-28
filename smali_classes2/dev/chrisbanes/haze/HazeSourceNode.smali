@@ -509,7 +509,7 @@
     move-result-object v1
 
     .line 49
-    new-instance v4, Lcom/meth/music/wear/WatchInstaller$refresh$1$2$1;
+    new-instance v4, Lcom/openmusic/app/wear/WatchInstaller$refresh$1$2$1;
 
     .line 50
     .line 51
@@ -520,7 +520,7 @@
 
     .line 53
     .line 54
-    invoke-direct {v4, v0, p0, v2, v3}, Lcom/meth/music/wear/WatchInstaller$refresh$1$2$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v4, v0, p0, v2, v3}, Lcom/openmusic/app/wear/WatchInstaller$refresh$1$2$1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 55
     .line 56

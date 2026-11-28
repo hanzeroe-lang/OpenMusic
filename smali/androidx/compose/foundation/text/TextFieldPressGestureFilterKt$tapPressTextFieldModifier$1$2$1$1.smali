@@ -180,7 +180,7 @@
 
     .line 30
     .line 31
-    new-instance v3, Lcom/meth/music/ui/MainViewModel$loadHome$1$1;
+    new-instance v3, Lcom/openmusic/app/ui/MainViewModel$loadHome$1$1;
 
     .line 32
     .line 33
@@ -198,7 +198,7 @@
 
     .line 38
     .line 39
-    invoke-direct/range {v3 .. v9}, Lcom/meth/music/ui/MainViewModel$loadHome$1$1;-><init>(Ljava/lang/Object;JLjava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v3 .. v9}, Lcom/openmusic/app/ui/MainViewModel$loadHome$1$1;-><init>(Ljava/lang/Object;JLjava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 40
     .line 41
@@ -257,7 +257,7 @@
     move-result p1
 
     .line 66
-    new-instance v3, Lcom/meth/music/ui/MainViewModel$toggleLibrary$2;
+    new-instance v3, Lcom/openmusic/app/ui/MainViewModel$toggleLibrary$2;
 
     .line 67
     .line 68
@@ -272,7 +272,7 @@
 
     .line 72
     .line 73
-    invoke-direct {v3, v2, p1, v0, v1}, Lcom/meth/music/ui/MainViewModel$toggleLibrary$2;-><init>(Landroidx/compose/runtime/MutableState;ZLandroidx/compose/foundation/interaction/MutableInteractionSourceImpl;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {v3, v2, p1, v0, v1}, Lcom/openmusic/app/ui/MainViewModel$toggleLibrary$2;-><init>(Landroidx/compose/runtime/MutableState;ZLandroidx/compose/foundation/interaction/MutableInteractionSourceImpl;Lkotlin/coroutines/Continuation;)V
 
     .line 74
     .line 75

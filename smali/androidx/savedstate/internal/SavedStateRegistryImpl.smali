@@ -163,14 +163,14 @@
     move-result-object v0
 
     .line 32
-    new-instance v1, Lcom/meth/music/ui/ForegroundStateKt$$ExternalSyntheticLambda1;
+    new-instance v1, Lcom/openmusic/app/ui/ForegroundStateKt$$ExternalSyntheticLambda1;
 
     .line 33
     .line 34
     const/4 v2, 0x1
 
     .line 35
-    invoke-direct {v1, p0, v2}, Lcom/meth/music/ui/ForegroundStateKt$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcom/openmusic/app/ui/ForegroundStateKt$$ExternalSyntheticLambda1;-><init>(Ljava/lang/Object;I)V
 
     .line 36
     .line 37

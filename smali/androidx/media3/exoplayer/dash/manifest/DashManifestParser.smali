@@ -2569,7 +2569,7 @@
     move-result-object v6
 
     .line 295
-    invoke-static {v6}, Landroidx/media3/extractor/mp4/Sniffer;->parsePsshAtom([B)Lcom/meth/music/ui/screens/GenreFilter;
+    invoke-static {v6}, Landroidx/media3/extractor/mp4/Sniffer;->parsePsshAtom([B)Lcom/openmusic/app/ui/screens/GenreFilter;
 
     .line 296
     .line 297
@@ -2588,7 +2588,7 @@
 
     .line 303
     :cond_f
-    iget-object v7, v7, Lcom/meth/music/ui/screens/GenreFilter;->chips:Ljava/lang/Object;
+    iget-object v7, v7, Lcom/openmusic/app/ui/screens/GenreFilter;->chips:Ljava/lang/Object;
 
     .line 304
     .line 305
@@ -16280,7 +16280,7 @@
 
     .line 161
     .line 162
-    iget-object v2, v1, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->mediaTemplate:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v2, v1, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->mediaTemplate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 163
     .line 164
@@ -16296,7 +16296,7 @@
 
     .line 167
     .line 168
-    invoke-static {v0, v3, v2}, Landroidx/media3/exoplayer/dash/manifest/DashManifestParser;->parseUrlTemplate(Lorg/xmlpull/v1/XmlPullParser;Ljava/lang/String;Lcom/meth/music/ui/replay/Fonts;)Lcom/meth/music/ui/replay/Fonts;
+    invoke-static {v0, v3, v2}, Landroidx/media3/exoplayer/dash/manifest/DashManifestParser;->parseUrlTemplate(Lorg/xmlpull/v1/XmlPullParser;Ljava/lang/String;Lcom/openmusic/app/ui/replay/Fonts;)Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 169
     .line 170
@@ -16308,7 +16308,7 @@
 
     .line 173
     .line 174
-    iget-object v2, v1, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->initializationTemplate:Lcom/meth/music/ui/replay/Fonts;
+    iget-object v2, v1, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;->initializationTemplate:Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 175
     .line 176
@@ -16324,7 +16324,7 @@
 
     .line 179
     .line 180
-    invoke-static {v0, v3, v2}, Landroidx/media3/exoplayer/dash/manifest/DashManifestParser;->parseUrlTemplate(Lorg/xmlpull/v1/XmlPullParser;Ljava/lang/String;Lcom/meth/music/ui/replay/Fonts;)Lcom/meth/music/ui/replay/Fonts;
+    invoke-static {v0, v3, v2}, Landroidx/media3/exoplayer/dash/manifest/DashManifestParser;->parseUrlTemplate(Lorg/xmlpull/v1/XmlPullParser;Ljava/lang/String;Lcom/openmusic/app/ui/replay/Fonts;)Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 181
     .line 182
@@ -16500,7 +16500,7 @@
     move-result-wide v26
 
     .line 261
-    invoke-direct/range {v7 .. v27}, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;-><init>(Landroidx/media3/exoplayer/dash/manifest/RangedUri;JJJJJLjava/util/List;JLcom/meth/music/ui/replay/Fonts;Lcom/meth/music/ui/replay/Fonts;JJ)V
+    invoke-direct/range {v7 .. v27}, Landroidx/media3/exoplayer/dash/manifest/SegmentBase$SegmentTemplate;-><init>(Landroidx/media3/exoplayer/dash/manifest/RangedUri;JJJJJLjava/util/List;JLcom/openmusic/app/ui/replay/Fonts;Lcom/openmusic/app/ui/replay/Fonts;JJ)V
 
     .line 262
     .line 263
@@ -16790,7 +16790,7 @@
     return-object v0
 .end method
 
-.method public static parseUrlTemplate(Lorg/xmlpull/v1/XmlPullParser;Ljava/lang/String;Lcom/meth/music/ui/replay/Fonts;)Lcom/meth/music/ui/replay/Fonts;
+.method public static parseUrlTemplate(Lorg/xmlpull/v1/XmlPullParser;Ljava/lang/String;Lcom/openmusic/app/ui/replay/Fonts;)Lcom/openmusic/app/ui/replay/Fonts;
     .locals 11
 
     .line 1
@@ -17509,7 +17509,7 @@
     .line 348
     .line 349
     :cond_9
-    new-instance p0, Lcom/meth/music/ui/replay/Fonts;
+    new-instance p0, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 350
     .line 351
@@ -17517,7 +17517,7 @@
 
     .line 352
     .line 353
-    invoke-direct {p0, v1, p1, p2, v0}, Lcom/meth/music/ui/replay/Fonts;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p0, v1, p1, p2, v0}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 354
     .line 355

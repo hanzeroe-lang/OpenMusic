@@ -3584,7 +3584,7 @@
     move-result-object v2
 
     .line 29
-    new-instance v3, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v3, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 30
     .line 31
@@ -3592,7 +3592,7 @@
 
     .line 32
     .line 33
-    invoke-direct {v3, v4, v0, v1, p0}, Lcom/meth/music/ui/replay/Fonts;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v4, v0, v1, p0}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 34
     .line 35

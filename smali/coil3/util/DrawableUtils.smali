@@ -546,16 +546,16 @@
 
     .line 25
     :cond_19
-    new-instance v7, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;
+    new-instance v7, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;
 
     const/4 v10, 0x3
 
-    invoke-direct {v7, v1, v14, v10}, Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v7, v1, v14, v10}, Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 26
     new-instance v10, Landroidx/compose/foundation/gestures/snapping/PagerSnapLayoutInfoProviderKt$SnapLayoutInfoProvider$1;
 
-    invoke-direct {v10, v1, v7, v9}, Landroidx/compose/foundation/gestures/snapping/PagerSnapLayoutInfoProviderKt$SnapLayoutInfoProvider$1;-><init>(Landroidx/compose/foundation/pager/PagerState;Lcom/meth/music/MainActivityKt$$ExternalSyntheticLambda236;Landroidx/compose/foundation/pager/PagerSnapDistanceMaxPages;)V
+    invoke-direct {v10, v1, v7, v9}, Landroidx/compose/foundation/gestures/snapping/PagerSnapLayoutInfoProviderKt$SnapLayoutInfoProvider$1;-><init>(Landroidx/compose/foundation/pager/PagerState;Lcom/openmusic/app/MainActivityKt$$ExternalSyntheticLambda236;Landroidx/compose/foundation/pager/PagerSnapDistanceMaxPages;)V
 
     .line 27
     sget v7, Landroidx/compose/foundation/gestures/snapping/SnapFlingBehaviorKt;->MinFlingVelocityDp:F
@@ -1087,14 +1087,14 @@
 
     .line 128
     .line 129
-    new-instance v0, Lcom/meth/music/ui/player/SongStoryKt$$ExternalSyntheticLambda40;
+    new-instance v0, Lcom/openmusic/app/ui/player/SongStoryKt$$ExternalSyntheticLambda40;
 
     .line 130
     .line 131
     const/4 v1, 0x1
 
     .line 132
-    invoke-direct {v0, p0, p1, p3, v1}, Lcom/meth/music/ui/player/SongStoryKt$$ExternalSyntheticLambda40;-><init>(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/internal/ComposableLambdaImpl;II)V
+    invoke-direct {v0, p0, p1, p3, v1}, Lcom/openmusic/app/ui/player/SongStoryKt$$ExternalSyntheticLambda40;-><init>(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/internal/ComposableLambdaImpl;II)V
 
     .line 133
     .line 134

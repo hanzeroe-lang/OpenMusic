@@ -835,7 +835,7 @@
     move-result-object v4
 
     .line 97
-    new-instance v5, Lcom/meth/music/playback/PartySync$reconcile$1;
+    new-instance v5, Lcom/openmusic/app/playback/PartySync$reconcile$1;
 
     .line 98
     .line 99
@@ -851,7 +851,7 @@
     move-wide v6, p1
 
     .line 103
-    invoke-direct/range {v5 .. v10}, Lcom/meth/music/playback/PartySync$reconcile$1;-><init>(JLjava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct/range {v5 .. v10}, Lcom/openmusic/app/playback/PartySync$reconcile$1;-><init>(JLjava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
     .line 104
     .line 105

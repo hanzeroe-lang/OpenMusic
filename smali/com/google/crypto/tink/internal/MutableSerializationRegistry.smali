@@ -852,7 +852,7 @@
     move-result-object v1
 
     .line 357
-    new-instance v3, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v3, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 358
     .line 359
@@ -863,20 +863,20 @@
     const/4 v5, 0x0
 
     .line 362
-    invoke-direct {v3, v4, v5}, Lcom/meth/music/ui/replay/Fonts;-><init>(IZ)V
+    invoke-direct {v3, v4, v5}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(IZ)V
 
     .line 363
     .line 364
     .line 365
-    iput-object v2, v3, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iput-object v2, v3, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 366
     .line 367
-    iput-object v2, v3, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iput-object v2, v3, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 368
     .line 369
-    iput-object v1, v3, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iput-object v1, v3, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 370
     .line 371
@@ -917,7 +917,7 @@
     .line 388
     .line 389
     .line 390
-    iput-object v1, v3, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iput-object v1, v3, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 391
     .line 392
@@ -929,11 +929,11 @@
 
     .line 395
     .line 396
-    iput-object p1, v3, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iput-object p1, v3, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 397
     .line 398
-    invoke-virtual {v3}, Lcom/meth/music/ui/replay/Fonts;->build()Lcom/google/crypto/tink/mac/AesCmacKey;
+    invoke-virtual {v3}, Lcom/openmusic/app/ui/replay/Fonts;->build()Lcom/google/crypto/tink/mac/AesCmacKey;
 
     .line 399
     .line 400
@@ -2788,7 +2788,7 @@
     .line 1276
     .line 1277
     .line 1278
-    new-instance v1, Lcom/meth/music/ui/replay/Fonts;
+    new-instance v1, Lcom/openmusic/app/ui/replay/Fonts;
 
     .line 1279
     .line 1280
@@ -2799,7 +2799,7 @@
     const/4 v3, 0x0
 
     .line 1283
-    invoke-direct {v1, v2, v3}, Lcom/meth/music/ui/replay/Fonts;-><init>(IZ)V
+    invoke-direct {v1, v2, v3}, Lcom/openmusic/app/ui/replay/Fonts;-><init>(IZ)V
 
     .line 1284
     .line 1285
@@ -2807,15 +2807,15 @@
     const/4 v2, 0x0
 
     .line 1287
-    iput-object v2, v1, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iput-object v2, v1, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 1288
     .line 1289
-    iput-object v2, v1, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iput-object v2, v1, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 1290
     .line 1291
-    iput-object v5, v1, Lcom/meth/music/ui/replay/Fonts;->heavy:Ljava/lang/Object;
+    iput-object v5, v1, Lcom/openmusic/app/ui/replay/Fonts;->heavy:Ljava/lang/Object;
 
     .line 1292
     .line 1293
@@ -2856,7 +2856,7 @@
     .line 1310
     .line 1311
     .line 1312
-    iput-object v2, v1, Lcom/meth/music/ui/replay/Fonts;->semibold:Ljava/lang/Object;
+    iput-object v2, v1, Lcom/openmusic/app/ui/replay/Fonts;->semibold:Ljava/lang/Object;
 
     .line 1313
     .line 1314
@@ -2868,11 +2868,11 @@
 
     .line 1317
     .line 1318
-    iput-object p1, v1, Lcom/meth/music/ui/replay/Fonts;->regular:Ljava/lang/Object;
+    iput-object p1, v1, Lcom/openmusic/app/ui/replay/Fonts;->regular:Ljava/lang/Object;
 
     .line 1319
     .line 1320
-    invoke-virtual {v1}, Lcom/meth/music/ui/replay/Fonts;->build()Lcom/google/crypto/tink/aead/AesEaxKey;
+    invoke-virtual {v1}, Lcom/openmusic/app/ui/replay/Fonts;->build()Lcom/google/crypto/tink/aead/AesEaxKey;
 
     .line 1321
     .line 1322
