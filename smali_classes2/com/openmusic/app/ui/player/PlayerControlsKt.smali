@@ -4463,7 +4463,7 @@
 
     .line 190
     .line 191
-    const v3, 0x3eae147b    # 0.34f
+    const v3, 0x0    # circle behind buttons removed (was 0.34f)
 
     .line 192
     .line 193
@@ -4472,7 +4472,7 @@
 
     .line 195
     :cond_f
-    const v3, 0x3e3851ec    # 0.18f
+    const v3, 0x0    # circle behind buttons removed (was 0.18f)
 
     .line 196
     .line 197

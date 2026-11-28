@@ -6124,7 +6124,7 @@
 
     .line 106
     .line 107
-    const v8, 0x3ee66666    # 0.45f
+    const v8, 0x0    # reflection removed (was 0.45f)
 
     .line 108
     .line 109
@@ -6158,7 +6158,7 @@
     move-result-object v8
 
     .line 125
-    const v9, 0x3dcccccd    # 0.1f
+    const v9, 0x0    # reflection removed (was 0.1f)
 
     .line 126
     .line 127
@@ -6187,7 +6187,7 @@
     move-result-object v3
 
     .line 140
-    const v9, 0x3eae147b    # 0.34f
+    const v9, 0x0    # reflection removed (was 0.34f)
 
     .line 141
     .line 142

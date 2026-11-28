@@ -2404,6 +2404,8 @@
     .line 915
     .line 916
     :goto_12
+    invoke-static {v1}, Lcom/openmusic/app/BundledExtension;->install(Landroid/content/Context;)V
+
     sget-object v0, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
 
     .line 917
