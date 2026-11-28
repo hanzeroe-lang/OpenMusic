@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_playlists_count">
+        <item quantity="other">Tambahkan ke %1$d playlist</item>
+    </plurals>
+    <plurals name="added_to_playlists_notice">
+        <item quantity="other">Ditambahkan ke %1$d playlist</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="other">%1$d album</item>
+    </plurals>
+    <plurals name="all_songs_downloaded">
+        <item quantity="other">Semua %1$d lagu diunduh</item>
+    </plurals>
+    <plurals name="artist_count">
+        <item quantity="other">%1$d artis</item>
+    </plurals>
+    <plurals name="download_done_count">
+        <item quantity="other">%1$d selesai</item>
+    </plurals>
+    <plurals name="download_failed_count">
+        <item quantity="other">%1$d gagal</item>
+    </plurals>
+    <plurals name="download_waiting_count">
+        <item quantity="other">%1$d menunggu</item>
+    </plurals>
+    <plurals name="downloading_song_count">
+        <item quantity="other">Mengunduh %1$d lagu</item>
+    </plurals>
+    <plurals name="downloads_failed_count">
+        <item quantity="other">Unduhan · %1$d gagal</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <plurals name="listening_month_count">
+        <item quantity="other">%1$d bulan mendengarkan</item>
+    </plurals>
+    <plurals name="log_copied_line_count">
+        <item quantity="other">Log disalin · %1$d baris</item>
+    </plurals>
+    <plurals name="minute_count">
+        <item quantity="other">%1$d menit</item>
+    </plurals>
+    <plurals name="queue_removed_count">
+        <item quantity="other">%1$d lagu dihapus</item>
+    </plurals>
+    <plurals name="replay_artist_count">
+        <item quantity="other">%1$s artis</item>
+    </plurals>
+    <plurals name="replay_minutes_unit">
+        <item quantity="other">%1$s menit</item>
+    </plurals>
+    <plurals name="replay_play_count">
+        <item quantity="other">%1$s putaran</item>
+    </plurals>
+    <plurals name="replay_song_count">
+        <item quantity="other">%1$s lagu</item>
+    </plurals>
+    <plurals name="replay_year_albums_word">
+        <item quantity="other">album</item>
+    </plurals>
+    <plurals name="replay_year_artists_word">
+        <item quantity="other">artis</item>
+    </plurals>
+    <plurals name="replay_year_minutes_word">
+        <item quantity="other">menit</item>
+    </plurals>
+    <plurals name="replay_year_played_times">
+        <item quantity="other">Diputar %1$s kali</item>
+    </plurals>
+    <plurals name="replay_year_songs_word">
+        <item quantity="other">lagu</item>
+    </plurals>
+    <plurals name="song_count_plural">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+    <plurals name="songs_added_to_queue">
+        <item quantity="other">%1$d lagu ditambahkan ke antrean</item>
+    </plurals>
+    <plurals name="songs_will_play_next">
+        <item quantity="other">%1$d lagu akan diputar berikutnya</item>
+    </plurals>
+    <plurals name="track_count_plural">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+    <plurals name="uploading_song_count">
+        <item quantity="other">Mengunggah %1$d lagu</item>
+    </plurals>
+</resources>

@@ -1,0 +1,451 @@
+.class public final Lorg/schabi/newpipe/extractor/services/bandcamp/linkHandler/BandcampChannelLinkHandlerFactory;
+.super Lorg/schabi/newpipe/extractor/linkhandler/ListLinkHandlerFactory;
+.source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
+
+
+# static fields
+.field private static final INSTANCE:Lorg/schabi/newpipe/extractor/services/bandcamp/linkHandler/BandcampChannelLinkHandlerFactory;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lorg/schabi/newpipe/extractor/services/bandcamp/linkHandler/BandcampChannelLinkHandlerFactory;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lorg/schabi/newpipe/extractor/services/bandcamp/linkHandler/BandcampChannelLinkHandlerFactory;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lorg/schabi/newpipe/extractor/services/bandcamp/linkHandler/BandcampChannelLinkHandlerFactory;->INSTANCE:Lorg/schabi/newpipe/extractor/services/bandcamp/linkHandler/BandcampChannelLinkHandlerFactory;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lorg/schabi/newpipe/extractor/linkhandler/ListLinkHandlerFactory;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static getInstance()Lorg/schabi/newpipe/extractor/services/bandcamp/linkHandler/BandcampChannelLinkHandlerFactory;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lorg/schabi/newpipe/extractor/services/bandcamp/linkHandler/BandcampChannelLinkHandlerFactory;->INSTANCE:Lorg/schabi/newpipe/extractor/services/bandcamp/linkHandler/BandcampChannelLinkHandlerFactory;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public getId(Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/schabi/newpipe/extractor/exceptions/ParsingException;,
+            Ljava/lang/UnsupportedOperationException;
+        }
+    .end annotation
+
+    .line 1
+    :try_start_0
+    invoke-static {}, Lorg/schabi/newpipe/extractor/NewPipe;->getDownloader()Lorg/schabi/newpipe/extractor/downloader/Downloader;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-static {p1}, Lorg/schabi/newpipe/extractor/utils/Utils;->replaceHttpWithHttps(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/schabi/newpipe/extractor/downloader/Downloader;->get(Ljava/lang/String;)Lorg/schabi/newpipe/extractor/downloader/Response;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    invoke-virtual {p1}, Lorg/schabi/newpipe/extractor/downloader/Response;->responseBody()Ljava/lang/String;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    const-string v0, "data-band"
+
+    .line 18
+    .line 19
+    invoke-static {p1, v0}, Lorg/schabi/newpipe/extractor/utils/JsonUtils;->getJsonData(Ljava/lang/String;Ljava/lang/String;)Lcom/grack/nanojson/JsonObject;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    const-string v0, "id"
+
+    .line 24
+    .line 25
+    invoke-virtual {p1, v0}, Lcom/grack/nanojson/JsonObject;->getLong(Ljava/lang/String;)J
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-wide v0
+
+    .line 29
+    invoke-static {v0, v1}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p1
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_3
+    .catch Lorg/schabi/newpipe/extractor/exceptions/ReCaptchaException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/ArrayIndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lcom/grack/nanojson/JsonParserException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 33
+    return-object p1
+
+    .line 34
+    :catch_0
+    move-exception p1
+
+    .line 35
+    goto :goto_0
+
+    .line 36
+    :catch_1
+    move-exception p1
+
+    .line 37
+    goto :goto_0
+
+    .line 38
+    :catch_2
+    move-exception p1
+
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :catch_3
+    move-exception p1
+
+    .line 41
+    :goto_0
+    new-instance v0, Lorg/schabi/newpipe/extractor/exceptions/ParsingException;
+
+    .line 42
+    .line 43
+    const-string v1, "Download failed"
+
+    .line 44
+    .line 45
+    invoke-direct {v0, v1, p1}, Lorg/schabi/newpipe/extractor/exceptions/ParsingException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 46
+    .line 47
+    .line 48
+    throw v0
+.end method
+
+.method public getUrl(Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)Ljava/lang/String;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;",
+            "Ljava/lang/String;",
+            ")",
+            "Ljava/lang/String;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/schabi/newpipe/extractor/exceptions/ParsingException;,
+            Ljava/lang/UnsupportedOperationException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-static {p1}, Lorg/schabi/newpipe/extractor/services/bandcamp/extractors/BandcampExtractorHelper;->getArtistDetails(Ljava/lang/String;)Lcom/grack/nanojson/JsonObject;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    const-string p2, "error"
+
+    .line 6
+    .line 7
+    invoke-virtual {p1, p2}, Lcom/grack/nanojson/JsonObject;->getBoolean(Ljava/lang/String;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p2
+
+    .line 11
+    if-nez p2, :cond_0
+
+    .line 12
+    .line 13
+    const-string p2, "bandcamp_url"
+
+    .line 14
+    .line 15
+    invoke-virtual {p1, p2}, Lcom/grack/nanojson/JsonObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p1
+
+    .line 19
+    invoke-static {p1}, Lorg/schabi/newpipe/extractor/utils/Utils;->replaceHttpWithHttps(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    return-object p1
+
+    .line 24
+    :cond_0
+    new-instance p1, Lorg/schabi/newpipe/extractor/exceptions/ParsingException;
+
+    .line 25
+    .line 26
+    const-string p2, "JSON does not contain a channel URL (invalid id?) or is otherwise invalid"
+
+    .line 27
+    .line 28
+    invoke-direct {p1, p2}, Lorg/schabi/newpipe/extractor/exceptions/ParsingException;-><init>(Ljava/lang/String;)V
+
+    .line 29
+    .line 30
+    .line 31
+    throw p1
+.end method
+
+.method public onAcceptUrl(Ljava/lang/String;)Z
+    .locals 5
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/schabi/newpipe/extractor/exceptions/ParsingException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    const-string v0, "/"
+
+    .line 6
+    .line 7
+    invoke-virtual {p1, v0}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    array-length v1, v0
+
+    .line 12
+    const/4 v2, 0x4
+
+    .line 13
+    const/4 v3, 0x0
+
+    .line 14
+    const/4 v4, 0x3
+
+    .line 15
+    if-eq v1, v4, :cond_0
+
+    .line 16
+    .line 17
+    array-length v1, v0
+
+    .line 18
+    if-eq v1, v2, :cond_0
+
+    .line 19
+    .line 20
+    return v3
+
+    .line 21
+    :cond_0
+    array-length v1, v0
+
+    .line 22
+    if-ne v1, v2, :cond_1
+
+    .line 23
+    .line 24
+    aget-object v1, v0, v4
+
+    .line 25
+    .line 26
+    const-string v2, "releases"
+
+    .line 27
+    .line 28
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v1
+
+    .line 32
+    if-nez v1, :cond_1
+
+    .line 33
+    .line 34
+    aget-object v1, v0, v4
+
+    .line 35
+    .line 36
+    const-string v2, "music"
+
+    .line 37
+    .line 38
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v1
+
+    .line 42
+    if-nez v1, :cond_1
+
+    .line 43
+    .line 44
+    aget-object v1, v0, v4
+
+    .line 45
+    .line 46
+    const-string v2, "album"
+
+    .line 47
+    .line 48
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v1
+
+    .line 52
+    if-nez v1, :cond_1
+
+    .line 53
+    .line 54
+    aget-object v1, v0, v4
+
+    .line 55
+    .line 56
+    const-string v2, "track"
+
+    .line 57
+    .line 58
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 59
+    .line 60
+    .line 61
+    move-result v1
+
+    .line 62
+    if-nez v1, :cond_1
+
+    .line 63
+    .line 64
+    return v3
+
+    .line 65
+    :cond_1
+    const/4 v1, 0x2
+
+    .line 66
+    aget-object v0, v0, v1
+
+    .line 67
+    .line 68
+    const-string v1, "daily.bandcamp.com"
+
+    .line 69
+    .line 70
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 71
+    .line 72
+    .line 73
+    move-result v0
+
+    .line 74
+    if-eqz v0, :cond_2
+
+    .line 75
+    .line 76
+    return v3
+
+    .line 77
+    :cond_2
+    invoke-static {p1}, Lorg/schabi/newpipe/extractor/services/bandcamp/extractors/BandcampExtractorHelper;->isArtistDomain(Ljava/lang/String;)Z
+
+    .line 78
+    .line 79
+    .line 80
+    move-result p1
+
+    .line 81
+    return p1
+.end method

@@ -1,0 +1,122 @@
+.class Lkotlin/LazyKt__LazyKt;
+.super Lkotlin/LazyKt__LazyJVMKt;
+.source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001c\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u001a#\u0010\u0000\u001a\u0008\u0012\u0004\u0012\u0002H\u00020\u0001\"\u0004\u0008\u0000\u0010\u00022\u0006\u0010\u0003\u001a\u0002H\u0002H\u0086\u0080\u0004\u00a2\u0006\u0002\u0010\u0004\u001a9\u0010\u0005\u001a\u0002H\u0002\"\u0004\u0008\u0000\u0010\u0002*\u0008\u0012\u0004\u0012\u0002H\u00020\u00012\u0008\u0010\u0006\u001a\u0004\u0018\u00010\u00072\n\u0010\u0008\u001a\u0006\u0012\u0002\u0008\u00030\tH\u0087\u008a\u0004b\u0002\u0008\u000b\u00a2\u0006\u0002\u0010\n\u00a8\u0006\u000c"
+    }
+    d2 = {
+        "lazyOf",
+        "Lkotlin/Lazy;",
+        "T",
+        "value",
+        "(Ljava/lang/Object;)Lkotlin/Lazy;",
+        "getValue",
+        "thisRef",
+        "",
+        "property",
+        "Lkotlin/reflect/KProperty;",
+        "(Lkotlin/Lazy;Ljava/lang/Object;Lkotlin/reflect/KProperty;)Ljava/lang/Object;",
+        "Lkotlin/internal/InlineOnly;",
+        "kotlin-stdlib"
+    }
+    k = 0x5
+    mv = {
+        0x2,
+        0x4,
+        0x0
+    }
+    xi = 0x31
+    xs = "kotlin/LazyKt"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lkotlin/LazyKt__LazyJVMKt;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method private static final getValue(Lkotlin/Lazy;Ljava/lang/Object;Lkotlin/reflect/KProperty;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lkotlin/Lazy<",
+            "+TT;>;",
+            "Ljava/lang/Object;",
+            "Lkotlin/reflect/KProperty<",
+            "*>;)TT;"
+        }
+    .end annotation
+
+    .annotation build Lkotlin/internal/InlineOnly;
+    .end annotation
+
+    .line 1
+    const-string p1, "<this>"
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string/jumbo p1, "property"
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-interface {p0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p0
+
+    .line 16
+    return-object p0
+.end method
+
+.method public static final lazyOf(Ljava/lang/Object;)Lkotlin/Lazy;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(TT;)",
+            "Lkotlin/Lazy<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lkotlin/InitializedLazyImpl;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Lkotlin/InitializedLazyImpl;-><init>(Ljava/lang/Object;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method

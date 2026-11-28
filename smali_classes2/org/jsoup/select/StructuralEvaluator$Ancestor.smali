@@ -1,0 +1,138 @@
+.class Lorg/jsoup/select/StructuralEvaluator$Ancestor;
+.super Lorg/jsoup/select/StructuralEvaluator;
+.source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/jsoup/select/StructuralEvaluator;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "Ancestor"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Lorg/jsoup/select/Evaluator;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lorg/jsoup/select/StructuralEvaluator;-><init>(Lorg/jsoup/select/Evaluator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public cost()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lorg/jsoup/select/StructuralEvaluator;->evaluator:Lorg/jsoup/select/Evaluator;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lorg/jsoup/select/Evaluator;->cost()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    mul-int/lit8 v0, v0, 0x8
+
+    .line 8
+    .line 9
+    return v0
+.end method
+
+.method public evaluateMatch(Lorg/jsoup/nodes/Element;Lorg/jsoup/nodes/Node;)Z
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    if-ne p1, p2, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    invoke-virtual {p2}, Lorg/jsoup/nodes/Node;->parent()Lorg/jsoup/nodes/Node;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p2
+
+    .line 9
+    if-eqz p2, :cond_2
+
+    .line 10
+    .line 11
+    invoke-virtual {p0, p1, p2}, Lorg/jsoup/select/StructuralEvaluator;->memoMatches(Lorg/jsoup/nodes/Element;Lorg/jsoup/nodes/Node;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    if-eqz v1, :cond_1
+
+    .line 16
+    .line 17
+    const/4 p1, 0x1
+
+    .line 18
+    return p1
+
+    .line 19
+    :cond_1
+    if-ne p2, p1, :cond_0
+
+    .line 20
+    .line 21
+    :cond_2
+    return v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lorg/jsoup/select/StructuralEvaluator;->evaluator:Lorg/jsoup/select/Evaluator;
+
+    .line 2
+    .line 3
+    filled-new-array {v0}, [Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    const-string v1, "%s "
+
+    .line 8
+    .line 9
+    invoke-static {v1, v0}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    return-object v0
+.end method

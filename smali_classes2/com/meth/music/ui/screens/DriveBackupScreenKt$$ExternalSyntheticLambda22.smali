@@ -1,0 +1,159 @@
+.class public final synthetic Lcom/meth/music/ui/screens/DriveBackupScreenKt$$ExternalSyntheticLambda22;
+.super Ljava/lang/Object;
+.source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field public final synthetic $r8$classId:I
+
+.field public final synthetic f$0:Lkotlinx/coroutines/CoroutineScope;
+
+.field public final synthetic f$1:Landroid/content/Context;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lkotlinx/coroutines/CoroutineScope;Landroid/content/Context;I)V
+    .locals 0
+
+    .line 1
+    iput p3, p0, Lcom/meth/music/ui/screens/DriveBackupScreenKt$$ExternalSyntheticLambda22;->$r8$classId:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lcom/meth/music/ui/screens/DriveBackupScreenKt$$ExternalSyntheticLambda22;->f$0:Lkotlinx/coroutines/CoroutineScope;
+
+    .line 4
+    .line 5
+    iput-object p2, p0, Lcom/meth/music/ui/screens/DriveBackupScreenKt$$ExternalSyntheticLambda22;->f$1:Landroid/content/Context;
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 7
+
+    .line 1
+    iget v0, p0, Lcom/meth/music/ui/screens/DriveBackupScreenKt$$ExternalSyntheticLambda22;->$r8$classId:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v4, Lcom/meth/music/wear/WearBridge$sync$1;
+
+    .line 7
+    .line 8
+    const/4 v0, 0x0
+
+    .line 9
+    const/4 v1, 0x3
+
+    .line 10
+    iget-object v2, p0, Lcom/meth/music/ui/screens/DriveBackupScreenKt$$ExternalSyntheticLambda22;->f$1:Landroid/content/Context;
+
+    .line 11
+    .line 12
+    invoke-direct {v4, v2, v0, v1}, Lcom/meth/music/wear/WearBridge$sync$1;-><init>(Landroid/content/Context;Lkotlin/coroutines/Continuation;I)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v5, 0x3
+
+    .line 16
+    const/4 v6, 0x0
+
+    .line 17
+    iget-object v1, p0, Lcom/meth/music/ui/screens/DriveBackupScreenKt$$ExternalSyntheticLambda22;->f$0:Lkotlinx/coroutines/CoroutineScope;
+
+    .line 18
+    .line 19
+    const/4 v2, 0x0
+
+    .line 20
+    const/4 v3, 0x0
+
+    .line 21
+    invoke-static/range {v1 .. v6}, Lkotlinx/coroutines/BuildersKt;->launch$default(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/CoroutineContext;Lkotlinx/coroutines/CoroutineStart;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lkotlinx/coroutines/Job;
+
+    .line 22
+    .line 23
+    .line 24
+    sget-object v0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 25
+    .line 26
+    return-object v0
+
+    .line 27
+    :pswitch_0
+    new-instance v4, Lcom/meth/music/wear/WearBridge$sync$1;
+
+    .line 28
+    .line 29
+    const/4 v0, 0x0
+
+    .line 30
+    const/4 v1, 0x1
+
+    .line 31
+    iget-object v2, p0, Lcom/meth/music/ui/screens/DriveBackupScreenKt$$ExternalSyntheticLambda22;->f$1:Landroid/content/Context;
+
+    .line 32
+    .line 33
+    invoke-direct {v4, v2, v0, v1}, Lcom/meth/music/wear/WearBridge$sync$1;-><init>(Landroid/content/Context;Lkotlin/coroutines/Continuation;I)V
+
+    .line 34
+    .line 35
+    .line 36
+    const/4 v5, 0x3
+
+    .line 37
+    const/4 v6, 0x0
+
+    .line 38
+    iget-object v1, p0, Lcom/meth/music/ui/screens/DriveBackupScreenKt$$ExternalSyntheticLambda22;->f$0:Lkotlinx/coroutines/CoroutineScope;
+
+    .line 39
+    .line 40
+    const/4 v2, 0x0
+
+    .line 41
+    const/4 v3, 0x0
+
+    .line 42
+    invoke-static/range {v1 .. v6}, Lkotlinx/coroutines/BuildersKt;->launch$default(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/CoroutineContext;Lkotlinx/coroutines/CoroutineStart;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lkotlinx/coroutines/Job;
+
+    .line 43
+    .line 44
+    .line 45
+    sget-object v0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 46
+    .line 47
+    return-object v0
+
+    .line 48
+    nop
+
+    .line 49
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

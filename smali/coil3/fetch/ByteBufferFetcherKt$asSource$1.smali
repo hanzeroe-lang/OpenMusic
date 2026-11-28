@@ -1,0 +1,146 @@
+.class public final Lcoil3/fetch/ByteBufferFetcherKt$asSource$1;
+.super Ljava/lang/Object;
+.source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
+
+# interfaces
+.implements Lokio/Source;
+
+
+# instance fields
+.field public final buffer:Ljava/nio/ByteBuffer;
+
+.field public final len:I
+
+
+# direct methods
+.method public constructor <init>(Ljava/nio/ByteBuffer;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->slice()Ljava/nio/ByteBuffer;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    iput-object p1, p0, Lcoil3/fetch/ByteBufferFetcherKt$asSource$1;->buffer:Ljava/nio/ByteBuffer;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Ljava/nio/Buffer;->capacity()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    iput p1, p0, Lcoil3/fetch/ByteBufferFetcherKt$asSource$1;->len:I
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final close()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final read(Lokio/Buffer;J)J
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lcoil3/fetch/ByteBufferFetcherKt$asSource$1;->buffer:Ljava/nio/ByteBuffer;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/nio/Buffer;->position()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    iget v2, p0, Lcoil3/fetch/ByteBufferFetcherKt$asSource$1;->len:I
+
+    .line 8
+    .line 9
+    if-ne v1, v2, :cond_0
+
+    .line 10
+    .line 11
+    const-wide/16 p1, -0x1
+
+    .line 12
+    .line 13
+    return-wide p1
+
+    .line 14
+    :cond_0
+    invoke-virtual {v0}, Ljava/nio/Buffer;->position()I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v1
+
+    .line 18
+    int-to-long v3, v1
+
+    .line 19
+    add-long/2addr v3, p2
+
+    .line 20
+    long-to-int p2, v3
+
+    .line 21
+    invoke-static {p2, v2}, Lkotlin/ranges/RangesKt;->coerceAtMost(II)I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result p2
+
+    .line 25
+    invoke-virtual {v0, p2}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {p1, v0}, Lokio/Buffer;->write(Ljava/nio/ByteBuffer;)I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result p1
+
+    .line 32
+    int-to-long p1, p1
+
+    .line 33
+    return-wide p1
+.end method
+
+.method public final timeout()Lokio/Timeout;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lokio/Timeout;->NONE:Lokio/Timeout;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

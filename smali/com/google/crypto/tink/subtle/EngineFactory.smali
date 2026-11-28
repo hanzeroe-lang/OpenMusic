@@ -1,0 +1,296 @@
+.class public final Lcom/google/crypto/tink/subtle/EngineFactory;
+.super Ljava/lang/Object;
+.source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
+
+
+# static fields
+.field public static final CIPHER:Lcom/google/crypto/tink/subtle/EngineFactory;
+
+.field public static final MAC:Lcom/google/crypto/tink/subtle/EngineFactory;
+
+
+# instance fields
+.field public final policy:Lcom/google/crypto/tink/subtle/EngineFactory$Policy;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 1
+    new-instance v0, Lcom/google/crypto/tink/subtle/EngineFactory;
+
+    .line 2
+    .line 3
+    new-instance v1, Lcom/google/crypto/tink/Registry$1;
+
+    .line 4
+    .line 5
+    const/16 v2, 0xb
+
+    .line 6
+    .line 7
+    const/4 v3, 0x0
+
+    .line 8
+    invoke-direct {v1, v2, v3}, Lcom/google/crypto/tink/Registry$1;-><init>(IB)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-direct {v0, v1}, Lcom/google/crypto/tink/subtle/EngineFactory;-><init>(Lcom/google/crypto/tink/subtle/EngineWrapper;)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lcom/google/crypto/tink/subtle/EngineFactory;->CIPHER:Lcom/google/crypto/tink/subtle/EngineFactory;
+
+    .line 15
+    .line 16
+    new-instance v0, Lcom/google/crypto/tink/subtle/EngineFactory;
+
+    .line 17
+    .line 18
+    new-instance v1, Lcom/google/crypto/tink/Registry$1;
+
+    .line 19
+    .line 20
+    const/16 v2, 0xf
+
+    .line 21
+    .line 22
+    invoke-direct {v1, v2, v3}, Lcom/google/crypto/tink/Registry$1;-><init>(IB)V
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-direct {v0, v1}, Lcom/google/crypto/tink/subtle/EngineFactory;-><init>(Lcom/google/crypto/tink/subtle/EngineWrapper;)V
+
+    .line 26
+    .line 27
+    .line 28
+    sput-object v0, Lcom/google/crypto/tink/subtle/EngineFactory;->MAC:Lcom/google/crypto/tink/subtle/EngineFactory;
+
+    .line 29
+    .line 30
+    new-instance v0, Lcom/google/crypto/tink/subtle/EngineFactory;
+
+    .line 31
+    .line 32
+    new-instance v1, Lcom/google/crypto/tink/Registry$1;
+
+    .line 33
+    .line 34
+    const/16 v2, 0x11
+
+    .line 35
+    .line 36
+    invoke-direct {v1, v2, v3}, Lcom/google/crypto/tink/Registry$1;-><init>(IB)V
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-direct {v0, v1}, Lcom/google/crypto/tink/subtle/EngineFactory;-><init>(Lcom/google/crypto/tink/subtle/EngineWrapper;)V
+
+    .line 40
+    .line 41
+    .line 42
+    new-instance v0, Lcom/google/crypto/tink/subtle/EngineFactory;
+
+    .line 43
+    .line 44
+    new-instance v1, Lcom/google/crypto/tink/Registry$1;
+
+    .line 45
+    .line 46
+    const/16 v2, 0x10
+
+    .line 47
+    .line 48
+    invoke-direct {v1, v2, v3}, Lcom/google/crypto/tink/Registry$1;-><init>(IB)V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-direct {v0, v1}, Lcom/google/crypto/tink/subtle/EngineFactory;-><init>(Lcom/google/crypto/tink/subtle/EngineWrapper;)V
+
+    .line 52
+    .line 53
+    .line 54
+    new-instance v0, Lcom/google/crypto/tink/subtle/EngineFactory;
+
+    .line 55
+    .line 56
+    new-instance v1, Lcom/google/crypto/tink/Registry$1;
+
+    .line 57
+    .line 58
+    const/16 v2, 0xc
+
+    .line 59
+    .line 60
+    invoke-direct {v1, v2, v3}, Lcom/google/crypto/tink/Registry$1;-><init>(IB)V
+
+    .line 61
+    .line 62
+    .line 63
+    invoke-direct {v0, v1}, Lcom/google/crypto/tink/subtle/EngineFactory;-><init>(Lcom/google/crypto/tink/subtle/EngineWrapper;)V
+
+    .line 64
+    .line 65
+    .line 66
+    new-instance v0, Lcom/google/crypto/tink/subtle/EngineFactory;
+
+    .line 67
+    .line 68
+    new-instance v1, Lcom/google/crypto/tink/Registry$1;
+
+    .line 69
+    .line 70
+    const/16 v2, 0xe
+
+    .line 71
+    .line 72
+    invoke-direct {v1, v2, v3}, Lcom/google/crypto/tink/Registry$1;-><init>(IB)V
+
+    .line 73
+    .line 74
+    .line 75
+    invoke-direct {v0, v1}, Lcom/google/crypto/tink/subtle/EngineFactory;-><init>(Lcom/google/crypto/tink/subtle/EngineWrapper;)V
+
+    .line 76
+    .line 77
+    .line 78
+    new-instance v0, Lcom/google/crypto/tink/subtle/EngineFactory;
+
+    .line 79
+    .line 80
+    new-instance v1, Lcom/google/crypto/tink/Registry$1;
+
+    .line 81
+    .line 82
+    const/16 v2, 0xd
+
+    .line 83
+    .line 84
+    invoke-direct {v1, v2, v3}, Lcom/google/crypto/tink/Registry$1;-><init>(IB)V
+
+    .line 85
+    .line 86
+    .line 87
+    invoke-direct {v0, v1}, Lcom/google/crypto/tink/subtle/EngineFactory;-><init>(Lcom/google/crypto/tink/subtle/EngineWrapper;)V
+
+    .line 88
+    .line 89
+    .line 90
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/google/crypto/tink/subtle/EngineWrapper;)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {}, Lcom/google/crypto/tink/config/internal/TinkFipsUtil;->useOnlyFips()Z
+
+    .line 5
+    .line 6
+    .line 7
+    move-result v0
+
+    .line 8
+    if-eqz v0, :cond_0
+
+    .line 9
+    .line 10
+    new-instance v0, Lcom/google/crypto/tink/subtle/EngineFactory$FipsPolicy;
+
+    .line 11
+    .line 12
+    const/4 v1, 0x0
+
+    .line 13
+    invoke-direct {v0, p1, v1}, Lcom/google/crypto/tink/subtle/EngineFactory$FipsPolicy;-><init>(Lcom/google/crypto/tink/subtle/EngineWrapper;I)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v0, p0, Lcom/google/crypto/tink/subtle/EngineFactory;->policy:Lcom/google/crypto/tink/subtle/EngineFactory$Policy;
+
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :cond_0
+    const-string v0, "java.vendor"
+
+    .line 20
+    .line 21
+    invoke-static {v0}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    const-string v1, "The Android Project"
+
+    .line 26
+    .line 27
+    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v0
+
+    .line 31
+    if-eqz v0, :cond_1
+
+    .line 32
+    .line 33
+    new-instance v0, Lcom/google/crypto/tink/subtle/EngineFactory$FipsPolicy;
+
+    .line 34
+    .line 35
+    const/4 v1, 0x1
+
+    .line 36
+    invoke-direct {v0, p1, v1}, Lcom/google/crypto/tink/subtle/EngineFactory$FipsPolicy;-><init>(Lcom/google/crypto/tink/subtle/EngineWrapper;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    iput-object v0, p0, Lcom/google/crypto/tink/subtle/EngineFactory;->policy:Lcom/google/crypto/tink/subtle/EngineFactory$Policy;
+
+    .line 40
+    .line 41
+    return-void
+
+    .line 42
+    :cond_1
+    new-instance v0, Lcom/google/common/collect/Maps$9;
+
+    .line 43
+    .line 44
+    const/16 v1, 0xa
+
+    .line 45
+    .line 46
+    invoke-direct {v0, p1, v1}, Lcom/google/common/collect/Maps$9;-><init>(Ljava/lang/Object;I)V
+
+    .line 47
+    .line 48
+    .line 49
+    iput-object v0, p0, Lcom/google/crypto/tink/subtle/EngineFactory;->policy:Lcom/google/crypto/tink/subtle/EngineFactory$Policy;
+
+    .line 50
+    .line 51
+    return-void
+.end method

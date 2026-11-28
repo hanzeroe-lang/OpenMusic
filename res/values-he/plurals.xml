@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_playlists_count">
+        <item quantity="other">הוסף ל-%1$d רשימות השמעה</item>
+        <item quantity="one">הוסף לרשימת השמעה %1$d</item>
+    </plurals>
+    <plurals name="added_to_playlists_notice">
+        <item quantity="other">נוסף ל-%1$d רשימות השמעה</item>
+        <item quantity="one">נוסף לרשימת השמעה %1$d</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="other">%1$d אלבומים</item>
+        <item quantity="one">%1$d אלבום</item>
+    </plurals>
+    <plurals name="all_songs_downloaded">
+        <item quantity="other">כל %1$d השירים ירדו</item>
+        <item quantity="one">כל השיר ה-%1$d ירד</item>
+    </plurals>
+    <plurals name="artist_count">
+        <item quantity="other">%1$d אמנים</item>
+        <item quantity="one">%1$d אמן</item>
+    </plurals>
+    <plurals name="download_done_count">
+        <item quantity="other">%1$d הסתיימו</item>
+        <item quantity="one">%1$d הסתיימה</item>
+    </plurals>
+    <plurals name="download_failed_count">
+        <item quantity="other">%1$d נכשלו</item>
+        <item quantity="one">%1$d נכשלה</item>
+    </plurals>
+    <plurals name="download_waiting_count">
+        <item quantity="other">%1$d ממתינות</item>
+        <item quantity="one">%1$d ממתינה</item>
+    </plurals>
+    <plurals name="downloading_song_count">
+        <item quantity="other">מוריד %1$d שירים</item>
+        <item quantity="one">מוריד %1$d שיר</item>
+    </plurals>
+    <plurals name="downloads_failed_count">
+        <item quantity="other">הורדות · %1$d נכשלו</item>
+        <item quantity="one">הורדות · %1$d נכשלה</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d שעות</item>
+        <item quantity="one">שעה %1$d</item>
+    </plurals>
+    <plurals name="listening_month_count">
+        <item quantity="other">%1$d חודשי האזנה</item>
+        <item quantity="one">חודש %1$d של האזנה</item>
+    </plurals>
+    <plurals name="log_copied_line_count">
+        <item quantity="other">יומן הועתק · %1$d שורות</item>
+        <item quantity="one">יומן הועתק · שורה %1$d</item>
+    </plurals>
+    <plurals name="minute_count">
+        <item quantity="other">%1$d דקות</item>
+        <item quantity="one">דקה %1$d</item>
+    </plurals>
+    <plurals name="queue_removed_count">
+        <item quantity="other">%1$d שירים הוסרו</item>
+        <item quantity="one">%1$d שיר הוסר</item>
+    </plurals>
+    <plurals name="replay_artist_count">
+        <item quantity="other">%1$s אמנים</item>
+        <item quantity="one">אמן %1$s</item>
+    </plurals>
+    <plurals name="replay_minutes_unit">
+        <item quantity="other">%1$s דקות</item>
+        <item quantity="one">%1$s דקה</item>
+    </plurals>
+    <plurals name="replay_play_count">
+        <item quantity="other">%1$s הפעלות</item>
+        <item quantity="one">הפעלה %1$s</item>
+    </plurals>
+    <plurals name="replay_song_count">
+        <item quantity="other">%1$s שירים</item>
+        <item quantity="one">שיר %1$s</item>
+    </plurals>
+    <plurals name="replay_year_albums_word">
+        <item quantity="other">אלבומים</item>
+        <item quantity="one">אלבום</item>
+    </plurals>
+    <plurals name="replay_year_artists_word">
+        <item quantity="other">אמנים</item>
+        <item quantity="one">אמן</item>
+    </plurals>
+    <plurals name="replay_year_minutes_word">
+        <item quantity="other">דקות</item>
+        <item quantity="one">דקה</item>
+    </plurals>
+    <plurals name="replay_year_played_times">
+        <item quantity="other">הושמע %1$s פעמים</item>
+        <item quantity="one">הושמע פעם %1$s</item>
+    </plurals>
+    <plurals name="replay_year_songs_word">
+        <item quantity="other">שירים</item>
+        <item quantity="one">שיר</item>
+    </plurals>
+    <plurals name="song_count_plural">
+        <item quantity="other">%1$d שירים</item>
+        <item quantity="one">%1$d שיר</item>
+    </plurals>
+    <plurals name="songs_added_to_queue">
+        <item quantity="other">%1$d שירים נוספו לתור</item>
+        <item quantity="one">שיר %1$d נוסף לתור</item>
+    </plurals>
+    <plurals name="songs_will_play_next">
+        <item quantity="other">%1$d שירים יתנגנו בהמשך</item>
+        <item quantity="one">שיר %1$d יתנגן בהמשך</item>
+    </plurals>
+    <plurals name="track_count_plural">
+        <item quantity="other">%1$d רצועות</item>
+        <item quantity="one">רצועה %1$d</item>
+    </plurals>
+    <plurals name="uploading_song_count">
+        <item quantity="other">מעלה %1$d שירים</item>
+        <item quantity="one">מעלה שיר אחד</item>
+        <item quantity="two">מעלה %1$d שירים</item>
+    </plurals>
+</resources>

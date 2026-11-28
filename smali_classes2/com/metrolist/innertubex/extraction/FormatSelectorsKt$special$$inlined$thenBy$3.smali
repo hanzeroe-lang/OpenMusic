@@ -1,0 +1,147 @@
+.class public final Lcom/metrolist/innertubex/extraction/FormatSelectorsKt$special$$inlined$thenBy$3;
+.super Ljava/lang/Object;
+.source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/metrolist/innertubex/extraction/FormatSelectorsKt;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ljava/util/Comparator;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    k = 0x3
+    mv = {
+        0x2,
+        0x4,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+    value = {
+        "SMAP\nComparisons.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Comparisons.kt\nkotlin/comparisons/ComparisonsKt__ComparisonsKt$thenBy$1\n+ 2 FormatSelectors.kt\ncom/metrolist/innertubex/extraction/FormatSelectorsKt\n*L\n1#1,325:1\n73#2:326\n*E\n"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic $this_thenBy:Ljava/util/Comparator;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/Comparator;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/metrolist/innertubex/extraction/FormatSelectorsKt$special$$inlined$thenBy$3;->$this_thenBy:Ljava/util/Comparator;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;TT;)I"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/metrolist/innertubex/extraction/FormatSelectorsKt$special$$inlined$thenBy$3;->$this_thenBy:Ljava/util/Comparator;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1, p2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    check-cast p1, Lcom/metrolist/innertubex/models/response/PlayerResponse$StreamingData$Format;
+
+    .line 11
+    .line 12
+    invoke-static {p1}, Lcom/metrolist/innertubex/extraction/FormatSelectorsKt;->access$audioContainerRank(Lcom/metrolist/innertubex/models/response/PlayerResponse$StreamingData$Format;)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p1
+
+    .line 16
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    check-cast p2, Lcom/metrolist/innertubex/models/response/PlayerResponse$StreamingData$Format;
+
+    .line 21
+    .line 22
+    invoke-static {p2}, Lcom/metrolist/innertubex/extraction/FormatSelectorsKt;->access$audioContainerRank(Lcom/metrolist/innertubex/models/response/PlayerResponse$StreamingData$Format;)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p2
+
+    .line 26
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p2
+
+    .line 30
+    invoke-static {p1, p2}, Lkotlin/comparisons/ComparisonsKt;->compareValues(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result p1
+
+    .line 34
+    return p1
+.end method

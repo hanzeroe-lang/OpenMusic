@@ -1,0 +1,115 @@
+.class Lcom/hierynomus/smbj/share/Share$2;
+.super Ljava/lang/Object;
+.source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
+
+# interfaces
+.implements Lcom/hierynomus/smbj/share/StatusHandler;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/hierynomus/smbj/share/Share;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public isSuccess(J)Z
+    .locals 2
+
+    .line 1
+    sget-object v0, Lcom/hierynomus/mserref/NtStatus;->STATUS_SUCCESS:Lcom/hierynomus/mserref/NtStatus;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/hierynomus/mserref/NtStatus;->getValue()J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    cmp-long v0, p1, v0
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_1
+
+    .line 10
+    .line 11
+    sget-object v0, Lcom/hierynomus/mserref/NtStatus;->STATUS_NO_MORE_FILES:Lcom/hierynomus/mserref/NtStatus;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0}, Lcom/hierynomus/mserref/NtStatus;->getValue()J
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-wide v0
+
+    .line 17
+    cmp-long v0, p1, v0
+
+    .line 18
+    .line 19
+    if-eqz v0, :cond_1
+
+    .line 20
+    .line 21
+    sget-object v0, Lcom/hierynomus/mserref/NtStatus;->STATUS_NO_SUCH_FILE:Lcom/hierynomus/mserref/NtStatus;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0}, Lcom/hierynomus/mserref/NtStatus;->getValue()J
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-wide v0
+
+    .line 27
+    cmp-long p1, p1, v0
+
+    .line 28
+    .line 29
+    if-nez p1, :cond_0
+
+    .line 30
+    .line 31
+    goto :goto_0
+
+    .line 32
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 33
+    return p1
+
+    .line 34
+    :cond_1
+    :goto_0
+    const/4 p1, 0x1
+
+    .line 35
+    return p1
+.end method

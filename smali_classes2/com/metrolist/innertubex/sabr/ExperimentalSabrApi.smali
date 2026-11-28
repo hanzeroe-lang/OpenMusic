@@ -1,0 +1,41 @@
+.class public interface abstract annotation Lcom/metrolist/innertubex/sabr/ExperimentalSabrApi;
+.super Ljava/lang/Object;
+.source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
+
+# interfaces
+.implements Ljava/lang/annotation/Annotation;
+
+
+# annotations
+.annotation runtime Ljava/lang/annotation/Retention;
+    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u001b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u0087\u0002\u0018\u00002\u00020\u0001B\u0000\u00ca\u0001\u0018\u0008\u0003\u0012\n\u0008\u0004\u0012\u0006\u0008\n0\u00058\u0006\u0012\u0008\u0008\u0007\u0012\u0004\u0008\u0008(\u0008\u00a8\u0006\u0002"
+    }
+    d2 = {
+        "Lcom/metrolist/innertubex/sabr/ExperimentalSabrApi;",
+        "",
+        "com.github.MetrolistGroup:innertubex",
+        "Lkotlin/RequiresOptIn;",
+        "level",
+        "Lkotlin/RequiresOptIn$Level;",
+        "WARNING",
+        "message",
+        "SABR support is experimental and the wire protocol can change without notice."
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x4,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/RequiresOptIn;
+    level = .enum Lkotlin/RequiresOptIn$Level;->WARNING:Lkotlin/RequiresOptIn$Level;
+    message = "SABR support is experimental and the wire protocol can change without notice."
+.end annotation

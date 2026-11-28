@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_playlists_count">
+        <item quantity="other">%1$d çalma listesine ekle</item>
+        <item quantity="one">%1$d çalma listesine ekle</item>
+    </plurals>
+    <plurals name="added_to_playlists_notice">
+        <item quantity="other">%1$d çalma listesine eklendi</item>
+        <item quantity="one">%1$d çalma listesine eklendi</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="other">%1$d albüm</item>
+        <item quantity="one">%1$d albüm</item>
+    </plurals>
+    <plurals name="all_songs_downloaded">
+        <item quantity="other">%1$d şarkının tümü indirildi</item>
+        <item quantity="one">%1$d şarkının tümü indirildi</item>
+    </plurals>
+    <plurals name="artist_count">
+        <item quantity="other">%1$d sanatçı</item>
+        <item quantity="one">%1$d sanatçı</item>
+    </plurals>
+    <plurals name="download_done_count">
+        <item quantity="other">%1$d tamamlandı</item>
+        <item quantity="one">%1$d tamamlandı</item>
+    </plurals>
+    <plurals name="download_failed_count">
+        <item quantity="other">%1$d başarısız</item>
+        <item quantity="one">%1$d başarısız</item>
+    </plurals>
+    <plurals name="download_waiting_count">
+        <item quantity="other">%1$d bekliyor</item>
+        <item quantity="one">%1$d bekliyor</item>
+    </plurals>
+    <plurals name="downloading_song_count">
+        <item quantity="other">%1$d şarkı indiriliyor</item>
+        <item quantity="one">%1$d şarkı indiriliyor</item>
+    </plurals>
+    <plurals name="downloads_failed_count">
+        <item quantity="other">İndirmeler · %1$d başarısız</item>
+        <item quantity="one">İndirmeler · %1$d başarısız</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d saat</item>
+        <item quantity="one">%1$d saat</item>
+    </plurals>
+    <plurals name="listening_month_count">
+        <item quantity="other">%1$d aylık dinleme</item>
+        <item quantity="one">%1$d aylık dinleme</item>
+    </plurals>
+    <plurals name="log_copied_line_count">
+        <item quantity="other">Günlük kopyalandı · %1$d satır</item>
+        <item quantity="one">Günlük kopyalandı · %1$d satır</item>
+    </plurals>
+    <plurals name="minute_count">
+        <item quantity="other">%1$d dakika</item>
+        <item quantity="one">%1$d dakika</item>
+    </plurals>
+    <plurals name="queue_removed_count">
+        <item quantity="other">%1$d şarkı kaldırıldı</item>
+        <item quantity="one">%1$d şarkı kaldırıldı</item>
+    </plurals>
+    <plurals name="replay_artist_count">
+        <item quantity="other">%1$s sanatçı</item>
+        <item quantity="one">%1$s sanatçı</item>
+    </plurals>
+    <plurals name="replay_minutes_unit">
+        <item quantity="other">%1$s dakika</item>
+        <item quantity="one">%1$s dakika</item>
+    </plurals>
+    <plurals name="replay_play_count">
+        <item quantity="other">%1$s çalma</item>
+        <item quantity="one">%1$s çalma</item>
+    </plurals>
+    <plurals name="replay_song_count">
+        <item quantity="other">%1$s şarkı</item>
+        <item quantity="one">%1$s şarkı</item>
+    </plurals>
+    <plurals name="replay_year_albums_word">
+        <item quantity="other">albüm</item>
+        <item quantity="one">albüm</item>
+    </plurals>
+    <plurals name="replay_year_artists_word">
+        <item quantity="other">sanatçı</item>
+        <item quantity="one">sanatçı</item>
+    </plurals>
+    <plurals name="replay_year_minutes_word">
+        <item quantity="other">dakika</item>
+        <item quantity="one">dakika</item>
+    </plurals>
+    <plurals name="replay_year_played_times">
+        <item quantity="other">%1$s kez çalındı</item>
+        <item quantity="one">%1$s kez çalındı</item>
+    </plurals>
+    <plurals name="replay_year_songs_word">
+        <item quantity="other">şarkı</item>
+        <item quantity="one">şarkı</item>
+    </plurals>
+    <plurals name="song_count_plural">
+        <item quantity="other">%1$d şarkı</item>
+        <item quantity="one">%1$d şarkı</item>
+    </plurals>
+    <plurals name="songs_added_to_queue">
+        <item quantity="other">%1$d şarkı sıraya eklendi</item>
+        <item quantity="one">%1$d şarkı sıraya eklendi</item>
+    </plurals>
+    <plurals name="songs_will_play_next">
+        <item quantity="other">%1$d şarkı sonra çalacak</item>
+        <item quantity="one">%1$d şarkı sonra çalacak</item>
+    </plurals>
+    <plurals name="track_count_plural">
+        <item quantity="other">%1$d parça</item>
+        <item quantity="one">%1$d parça</item>
+    </plurals>
+    <plurals name="uploading_song_count">
+        <item quantity="other">%1$d şarkı yükleniyor</item>
+        <item quantity="one">%1$d şarkı yükleniyor</item>
+    </plurals>
+</resources>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_playlists_count">
+        <item quantity="other">재생목록 %1$d개에 추가했습니다</item>
+        <item quantity="one">재생목록 %1$d개에 추가했습니다</item>
+    </plurals>
+    <plurals name="added_to_playlists_notice">
+        <item quantity="other">재생목록 %1$d개에 추가했습니다</item>
+        <item quantity="one">재생목록 %1$d개에 추가했습니다</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="other">앨범 %1$d개</item>
+        <item quantity="one">앨범 %1$d개</item>
+    </plurals>
+    <plurals name="all_songs_downloaded">
+        <item quantity="other">%1$d곡 모두 다운로드 완료</item>
+        <item quantity="one">%1$d곡 모두 다운로드 완료</item>
+    </plurals>
+    <plurals name="artist_count">
+        <item quantity="other">아티스트 %1$d명</item>
+        <item quantity="one">아티스트 %1$d명</item>
+    </plurals>
+    <plurals name="download_done_count">
+        <item quantity="other">%1$d개 완료</item>
+        <item quantity="one">%1$d개 완료</item>
+    </plurals>
+    <plurals name="download_failed_count">
+        <item quantity="other">%1$d개 실패</item>
+        <item quantity="one">%1$d개 실패</item>
+    </plurals>
+    <plurals name="download_waiting_count">
+        <item quantity="other">%1$d개 대기 중</item>
+        <item quantity="one">%1$d개 대기 중</item>
+    </plurals>
+    <plurals name="downloading_song_count">
+        <item quantity="other">%1$d곡 다운로드 중</item>
+        <item quantity="one">%1$d곡 다운로드 중</item>
+    </plurals>
+    <plurals name="downloads_failed_count">
+        <item quantity="other">다운로드 · %1$d개 실패</item>
+        <item quantity="one">다운로드 · %1$d개 실패</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d시간</item>
+        <item quantity="one">%1$d시간</item>
+    </plurals>
+    <plurals name="listening_month_count">
+        <item quantity="other">%1$d개월 동안 감상</item>
+        <item quantity="one">%1$d개월 동안 감상</item>
+    </plurals>
+    <plurals name="log_copied_line_count">
+        <item quantity="other">로그 복사함 · %1$d줄</item>
+        <item quantity="one">로그 복사함 · %1$d줄</item>
+    </plurals>
+    <plurals name="minute_count">
+        <item quantity="other">%1$d분</item>
+        <item quantity="one">%1$d분</item>
+    </plurals>
+    <plurals name="queue_removed_count">
+        <item quantity="other">%1$d곡 제거됨</item>
+    </plurals>
+    <plurals name="replay_artist_count">
+        <item quantity="other">아티스트 %1$s명</item>
+        <item quantity="one">아티스트 %1$s명</item>
+    </plurals>
+    <plurals name="replay_minutes_unit">
+        <item quantity="other">%1$s분</item>
+        <item quantity="one">%1$s분</item>
+    </plurals>
+    <plurals name="replay_play_count">
+        <item quantity="other">%1$s회 재생</item>
+        <item quantity="one">%1$s회 재생</item>
+    </plurals>
+    <plurals name="replay_song_count">
+        <item quantity="other">%1$s곡</item>
+        <item quantity="one">%1$s곡</item>
+    </plurals>
+    <plurals name="replay_year_albums_word">
+        <item quantity="other">앨범</item>
+    </plurals>
+    <plurals name="replay_year_artists_word">
+        <item quantity="other">아티스트</item>
+    </plurals>
+    <plurals name="replay_year_minutes_word">
+        <item quantity="other">분</item>
+    </plurals>
+    <plurals name="replay_year_played_times">
+        <item quantity="other">%1$s회 재생</item>
+    </plurals>
+    <plurals name="replay_year_songs_word">
+        <item quantity="other">곡</item>
+    </plurals>
+    <plurals name="song_count_plural">
+        <item quantity="other">%1$d곡</item>
+        <item quantity="one">%1$d곡</item>
+    </plurals>
+    <plurals name="songs_added_to_queue">
+        <item quantity="other">%1$d곡을 대기열에 추가했습니다</item>
+        <item quantity="one">%1$d곡을 대기열에 추가했습니다</item>
+    </plurals>
+    <plurals name="songs_will_play_next">
+        <item quantity="other">%1$d곡이 다음에 재생됩니다</item>
+        <item quantity="one">%1$d곡이 다음에 재생됩니다</item>
+    </plurals>
+    <plurals name="track_count_plural">
+        <item quantity="other">트랙 %1$d개</item>
+        <item quantity="one">트랙 %1$d개</item>
+    </plurals>
+    <plurals name="uploading_song_count">
+        <item quantity="other">%1$d곡 업로드 중</item>
+        <item quantity="one">%1$d곡 업로드 중</item>
+    </plurals>
+</resources>

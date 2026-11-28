@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_playlists_count">
+        <item quantity="other">Thêm vào %1$d danh sách phát</item>
+    </plurals>
+    <plurals name="added_to_playlists_notice">
+        <item quantity="other">Đã thêm vào %1$d danh sách phát</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="other">%1$d album</item>
+    </plurals>
+    <plurals name="all_songs_downloaded">
+        <item quantity="other">Đã tải xuống tất cả %1$d bài hát</item>
+    </plurals>
+    <plurals name="artist_count">
+        <item quantity="other">%1$d nghệ sĩ</item>
+    </plurals>
+    <plurals name="download_done_count">
+        <item quantity="other">%1$d đã xong</item>
+    </plurals>
+    <plurals name="download_failed_count">
+        <item quantity="other">%1$d thất bại</item>
+    </plurals>
+    <plurals name="download_waiting_count">
+        <item quantity="other">%1$d đang chờ</item>
+    </plurals>
+    <plurals name="downloading_song_count">
+        <item quantity="other">Đang tải xuống %1$d bài hát</item>
+    </plurals>
+    <plurals name="downloads_failed_count">
+        <item quantity="other">Tải xuống · %1$d bài thất bại</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d giờ</item>
+    </plurals>
+    <plurals name="listening_month_count">
+        <item quantity="other">%1$d tháng nghe nhạc</item>
+    </plurals>
+    <plurals name="log_copied_line_count">
+        <item quantity="other">Đã sao chép nhật ký · %1$d dòng</item>
+    </plurals>
+    <plurals name="minute_count">
+        <item quantity="other">%1$d phút</item>
+    </plurals>
+    <plurals name="queue_removed_count">
+        <item quantity="other">Đã xóa %1$d bài hát</item>
+    </plurals>
+    <plurals name="replay_artist_count">
+        <item quantity="other">%1$s nghệ sĩ</item>
+    </plurals>
+    <plurals name="replay_minutes_unit">
+        <item quantity="other">%1$s phút</item>
+    </plurals>
+    <plurals name="replay_play_count">
+        <item quantity="other">%1$s lượt phát</item>
+    </plurals>
+    <plurals name="replay_song_count">
+        <item quantity="other">%1$s bài hát</item>
+    </plurals>
+    <plurals name="replay_year_albums_word">
+        <item quantity="other">album</item>
+    </plurals>
+    <plurals name="replay_year_artists_word">
+        <item quantity="other">nghệ sĩ</item>
+    </plurals>
+    <plurals name="replay_year_minutes_word">
+        <item quantity="other">phút</item>
+    </plurals>
+    <plurals name="replay_year_played_times">
+        <item quantity="other">Đã phát %1$s lần</item>
+    </plurals>
+    <plurals name="replay_year_songs_word">
+        <item quantity="other">bài hát</item>
+    </plurals>
+    <plurals name="song_count_plural">
+        <item quantity="other">%1$d bài hát</item>
+    </plurals>
+    <plurals name="songs_added_to_queue">
+        <item quantity="other">Đã thêm %1$d bài hát vào hàng đợi</item>
+    </plurals>
+    <plurals name="songs_will_play_next">
+        <item quantity="other">%1$d bài hát sẽ phát tiếp theo</item>
+    </plurals>
+    <plurals name="track_count_plural">
+        <item quantity="other">%1$d bản nhạc</item>
+    </plurals>
+    <plurals name="uploading_song_count">
+        <item quantity="other">Đang tải lên %1$d bài hát</item>
+    </plurals>
+</resources>

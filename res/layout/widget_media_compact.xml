@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/widget_root" android:background="@drawable/widget_preview_art" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/widget_art" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" android:contentDescription="@string/widget_artwork" />
+    <LinearLayout android:gravity="bottom|center" android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/widget_band" android:paddingLeft="@dimen/widget_band_padding" android:paddingRight="@dimen/widget_band_padding" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/widget_band_compact">
+        <TextView android:textSize="13.0sp" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/widget_title" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="3.0dip" android:maxLines="1" android:includeFontPadding="false" android:fontFamily="@font/sf_pro_display_semibold" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/widget_previous" android:background="@drawable/widget_transport_button" android:padding="9.0dip" android:layout_width="0.0dip" android:layout_height="@dimen/widget_button_compact" android:src="@drawable/ic_widget_previous" android:layout_weight="1.0" android:contentDescription="@string/widget_previous" />
+            <ImageView android:id="@id/widget_toggle" android:background="@drawable/widget_transport_button" android:padding="9.0dip" android:layout_width="0.0dip" android:layout_height="@dimen/widget_button_compact" android:src="@drawable/ic_widget_play" android:layout_weight="1.0" android:contentDescription="@string/widget_play" />
+            <ImageView android:id="@id/widget_next" android:background="@drawable/widget_transport_button" android:padding="9.0dip" android:layout_width="0.0dip" android:layout_height="@dimen/widget_button_compact" android:src="@drawable/ic_widget_next" android:layout_weight="1.0" android:contentDescription="@string/widget_next" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

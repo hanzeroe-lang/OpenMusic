@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_playlists_count">
+        <item quantity="other">Dodaj do %1$d playlist</item>
+        <item quantity="one">Dodaj do %1$d playlisty</item>
+    </plurals>
+    <plurals name="added_to_playlists_notice">
+        <item quantity="other">Dodano do %1$d playlist</item>
+        <item quantity="one">Dodano do %1$d playlisty</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="other">%1$d albumów</item>
+        <item quantity="one">%1$d album</item>
+    </plurals>
+    <plurals name="all_songs_downloaded">
+        <item quantity="other">Wszystkich %1$d piosenek pobrano</item>
+        <item quantity="one">Cała %1$d piosenka pobrana</item>
+        <item quantity="few">Wszystkie %1$d piosenki pobrane</item>
+        <item quantity="many">Wszystkich %1$d piosenek pobrano</item>
+    </plurals>
+    <plurals name="artist_count">
+        <item quantity="other">%1$d artystów</item>
+        <item quantity="one">%1$d artysta</item>
+    </plurals>
+    <plurals name="download_done_count">
+        <item quantity="other">%1$d gotowych</item>
+        <item quantity="one">%1$d gotowe</item>
+        <item quantity="few">%1$d gotowe</item>
+        <item quantity="many">%1$d gotowych</item>
+    </plurals>
+    <plurals name="download_failed_count">
+        <item quantity="other">%1$d zawiodło</item>
+        <item quantity="one">%1$d zawiodło</item>
+        <item quantity="few">%1$d zawiodły</item>
+        <item quantity="many">%1$d zawiodło</item>
+    </plurals>
+    <plurals name="download_waiting_count">
+        <item quantity="other">%1$d oczekuje</item>
+        <item quantity="one">%1$d oczekuje</item>
+        <item quantity="few">%1$d oczekują</item>
+        <item quantity="many">%1$d oczekuje</item>
+    </plurals>
+    <plurals name="downloading_song_count">
+        <item quantity="other">Pobieranie %1$d piosenek</item>
+        <item quantity="one">Pobieranie %1$d piosenki</item>
+    </plurals>
+    <plurals name="downloads_failed_count">
+        <item quantity="other">Pobrania · %1$d zakończonych niepowodzeniem</item>
+        <item quantity="one">Pobrania · %1$d zakończone niepowodzeniem</item>
+        <item quantity="few">Pobrania · %1$d zakończone niepowodzeniem</item>
+        <item quantity="many">Pobrania · %1$d zakończonych niepowodzeniem</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d godzin</item>
+        <item quantity="one">%1$d godzina</item>
+        <item quantity="few">%1$d godziny</item>
+        <item quantity="many">%1$d godzin</item>
+    </plurals>
+    <plurals name="listening_month_count">
+        <item quantity="other">%1$d miesięcy słuchania</item>
+        <item quantity="one">%1$d miesiąc słuchania</item>
+        <item quantity="few">%1$d miesiące słuchania</item>
+        <item quantity="many">%1$d miesięcy słuchania</item>
+    </plurals>
+    <plurals name="log_copied_line_count">
+        <item quantity="other">Log skopiowany · %1$d linii</item>
+        <item quantity="one">Log skopiowany · %1$d linia</item>
+        <item quantity="few">Log skopiowany · %1$d linie</item>
+        <item quantity="many">Log skopiowany · %1$d linii</item>
+    </plurals>
+    <plurals name="minute_count">
+        <item quantity="other">%1$d minut</item>
+        <item quantity="one">%1$d minuta</item>
+        <item quantity="few">%1$d minuty</item>
+        <item quantity="many">%1$d minut</item>
+    </plurals>
+    <plurals name="queue_removed_count">
+        <item quantity="other">Usunięto %1$d utworu</item>
+        <item quantity="one">Usunięto %1$d utwór</item>
+        <item quantity="few">Usunięto %1$d utwory</item>
+        <item quantity="many">Usunięto %1$d utworów</item>
+    </plurals>
+    <plurals name="replay_artist_count">
+        <item quantity="other">%1$s artystów</item>
+        <item quantity="one">%1$s artysta</item>
+        <item quantity="few">%1$s artystów</item>
+        <item quantity="many">%1$s artystów</item>
+    </plurals>
+    <plurals name="replay_minutes_unit">
+        <item quantity="other">%1$s minuty</item>
+        <item quantity="one">%1$s minutę</item>
+        <item quantity="few">%1$s minuty</item>
+        <item quantity="many">%1$s minut</item>
+    </plurals>
+    <plurals name="replay_play_count">
+        <item quantity="other">%1$s odtworzeń</item>
+        <item quantity="one">%1$s odtworzenie</item>
+        <item quantity="few">%1$s odtworzenia</item>
+        <item quantity="many">%1$s odtworzeń</item>
+    </plurals>
+    <plurals name="replay_song_count">
+        <item quantity="other">%1$s piosenek</item>
+        <item quantity="one">%1$s piosenka</item>
+        <item quantity="few">%1$s piosenki</item>
+        <item quantity="many">%1$s piosenek</item>
+    </plurals>
+    <plurals name="replay_year_albums_word">
+        <item quantity="other">albumu</item>
+        <item quantity="one">album</item>
+        <item quantity="few">albumy</item>
+        <item quantity="many">albumów</item>
+    </plurals>
+    <plurals name="replay_year_artists_word">
+        <item quantity="other">artysty</item>
+        <item quantity="one">artysta</item>
+        <item quantity="few">artystów</item>
+        <item quantity="many">artystów</item>
+    </plurals>
+    <plurals name="replay_year_minutes_word">
+        <item quantity="other">minuty</item>
+        <item quantity="one">minuta</item>
+        <item quantity="few">minuty</item>
+        <item quantity="many">minut</item>
+    </plurals>
+    <plurals name="replay_year_played_times">
+        <item quantity="other">Odtworzono %1$s razy</item>
+        <item quantity="one">Odtworzono %1$s raz</item>
+        <item quantity="few">Odtworzono %1$s razy</item>
+        <item quantity="many">Odtworzono %1$s razy</item>
+    </plurals>
+    <plurals name="replay_year_songs_word">
+        <item quantity="other">utworu</item>
+        <item quantity="one">utwór</item>
+        <item quantity="few">utwory</item>
+        <item quantity="many">utworów</item>
+    </plurals>
+    <plurals name="song_count_plural">
+        <item quantity="other">%1$d piosenki</item>
+        <item quantity="one">%1$d piosenka</item>
+    </plurals>
+    <plurals name="songs_added_to_queue">
+        <item quantity="other">Dodano %1$d piosenek do kolejki</item>
+        <item quantity="one">Dodano %1$d piosenkę do kolejki</item>
+        <item quantity="few">Dodano %1$d piosenki do kolejki</item>
+        <item quantity="many">Dodano %1$d piosenek do kolejki</item>
+    </plurals>
+    <plurals name="songs_will_play_next">
+        <item quantity="other">%1$d piosenek zagra jako następne</item>
+        <item quantity="one">%1$d piosenka zagra następna</item>
+        <item quantity="few">%1$d piosenki zagrają następne</item>
+        <item quantity="many">%1$d piosenek zagra jako następne</item>
+    </plurals>
+    <plurals name="track_count_plural">
+        <item quantity="other">%1$d utworów</item>
+        <item quantity="one">%1$d utwór</item>
+        <item quantity="few">%1$d utwory</item>
+        <item quantity="many">%1$d utworów</item>
+    </plurals>
+    <plurals name="uploading_song_count">
+        <item quantity="other">Przesyłanie %1$d utworu</item>
+        <item quantity="one">Przesyłanie %1$d utworu</item>
+        <item quantity="few">Przesyłanie %1$d utworów</item>
+        <item quantity="many">Przesyłanie %1$d utworów</item>
+    </plurals>
+</resources>

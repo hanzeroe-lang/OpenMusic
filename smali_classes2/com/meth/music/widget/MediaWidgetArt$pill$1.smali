@@ -1,0 +1,97 @@
+.class public final Lcom/meth/music/widget/MediaWidgetArt$pill$1;
+.super Lkotlin/coroutines/jvm/internal/ContinuationImpl;
+.source "r8-map-id-5d399555a8e9c35e6dd01dab4f9edfca606e9979b74014a77036d9159c3a61ec"
+
+
+# instance fields
+.field public I$0:I
+
+.field public I$1:I
+
+.field public L$0:Ljava/lang/Object;
+
+.field public L$1:Ljava/lang/String;
+
+.field public L$2:Ljava/lang/String;
+
+.field public label:I
+
+.field public synthetic result:Ljava/lang/Object;
+
+.field public final synthetic this$0:Lcom/meth/music/widget/MediaWidgetArt;
+
+
+# direct methods
+.method public constructor <init>(Lcom/meth/music/widget/MediaWidgetArt;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/meth/music/widget/MediaWidgetArt$pill$1;->this$0:Lcom/meth/music/widget/MediaWidgetArt;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, Lkotlin/coroutines/jvm/internal/ContinuationImpl;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
+
+    .line 1
+    iput-object p1, p0, Lcom/meth/music/widget/MediaWidgetArt$pill$1;->result:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, Lcom/meth/music/widget/MediaWidgetArt$pill$1;->label:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
+
+    .line 8
+    iput p1, p0, Lcom/meth/music/widget/MediaWidgetArt$pill$1;->label:I
+
+    .line 9
+    .line 10
+    const/4 v4, 0x0
+
+    .line 11
+    const/4 v5, 0x0
+
+    .line 12
+    iget-object v0, p0, Lcom/meth/music/widget/MediaWidgetArt$pill$1;->this$0:Lcom/meth/music/widget/MediaWidgetArt;
+
+    .line 13
+    .line 14
+    const/4 v1, 0x0
+
+    .line 15
+    const/4 v2, 0x0
+
+    .line 16
+    const/4 v3, 0x0
+
+    .line 17
+    move-object v6, p0
+
+    .line 18
+    invoke-virtual/range {v0 .. v6}, Lcom/meth/music/widget/MediaWidgetArt;->pill(Landroid/content/Context;Ljava/lang/String;IILjava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    return-object p1
+.end method
