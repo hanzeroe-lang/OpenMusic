@@ -20,7 +20,7 @@
 
     .line 2
     .line 3
-    const-string v1, "/METH"
+    const-string v1, "/OpenMusic"
 
     .line 4
     .line 5
@@ -1466,7 +1466,7 @@
 
     .line 78
     .line 79
-    const-string p0, "%METH%"
+    const-string p0, "%OpenMusic%"
 
     .line 80
     .line 81

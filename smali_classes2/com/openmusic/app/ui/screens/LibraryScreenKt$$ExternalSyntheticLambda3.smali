@@ -667,7 +667,7 @@
     .line 200
     .line 201
     .line 202
-    const-string v4, "meth:library-search"
+    const-string v4, "OpenMusic:library-search"
 
     .line 203
     .line 204
@@ -714,7 +714,7 @@
     .line 225
     .line 226
     .line 227
-    const-string v4, "meth:search-links"
+    const-string v4, "OpenMusic:search-links"
 
     .line 228
     .line 229
@@ -876,7 +876,7 @@
 
     .line 302
     .line 303
-    const-string v1, "meth:search-none"
+    const-string v1, "OpenMusic:search-none"
 
     .line 304
     .line 305
@@ -1090,7 +1090,7 @@
     .line 409
     .line 410
     .line 411
-    const-string v11, "meth:connect"
+    const-string v11, "OpenMusic:connect"
 
     .line 412
     .line 413

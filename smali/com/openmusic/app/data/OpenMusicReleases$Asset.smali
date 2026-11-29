@@ -1,4 +1,4 @@
-.class public final Lcom/openmusic/app/data/MethReleases$Asset;
+.class public final Lcom/openmusic/app/data/OpenMusicReleases$Asset;
 .super Ljava/lang/Object;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -52,19 +52,19 @@
     .line 19
     .line 20
     .line 21
-    iput-object p1, p0, Lcom/openmusic/app/data/MethReleases$Asset;->name:Ljava/lang/String;
+    iput-object p1, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->name:Ljava/lang/String;
 
     .line 22
     .line 23
-    iput-object p2, p0, Lcom/openmusic/app/data/MethReleases$Asset;->url:Ljava/lang/String;
+    iput-object p2, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->url:Ljava/lang/String;
 
     .line 24
     .line 25
-    iput-object p5, p0, Lcom/openmusic/app/data/MethReleases$Asset;->stamp:Ljava/lang/String;
+    iput-object p5, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->stamp:Ljava/lang/String;
 
     .line 26
     .line 27
-    iput-wide p3, p0, Lcom/openmusic/app/data/MethReleases$Asset;->size:J
+    iput-wide p3, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->size:J
 
     .line 28
     .line 29
@@ -88,7 +88,7 @@
 
     .line 5
     :cond_0
-    instance-of v1, p1, Lcom/openmusic/app/data/MethReleases$Asset;
+    instance-of v1, p1, Lcom/openmusic/app/data/OpenMusicReleases$Asset;
 
     .line 6
     .line 7
@@ -103,15 +103,15 @@
 
     .line 11
     :cond_1
-    check-cast p1, Lcom/openmusic/app/data/MethReleases$Asset;
+    check-cast p1, Lcom/openmusic/app/data/OpenMusicReleases$Asset;
 
     .line 12
     .line 13
-    iget-object v1, p0, Lcom/openmusic/app/data/MethReleases$Asset;->name:Ljava/lang/String;
+    iget-object v1, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->name:Ljava/lang/String;
 
     .line 14
     .line 15
-    iget-object v3, p1, Lcom/openmusic/app/data/MethReleases$Asset;->name:Ljava/lang/String;
+    iget-object v3, p1, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->name:Ljava/lang/String;
 
     .line 16
     .line 17
@@ -131,11 +131,11 @@
 
     .line 24
     :cond_2
-    iget-object v1, p0, Lcom/openmusic/app/data/MethReleases$Asset;->url:Ljava/lang/String;
+    iget-object v1, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->url:Ljava/lang/String;
 
     .line 25
     .line 26
-    iget-object v3, p1, Lcom/openmusic/app/data/MethReleases$Asset;->url:Ljava/lang/String;
+    iget-object v3, p1, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->url:Ljava/lang/String;
 
     .line 27
     .line 28
@@ -155,11 +155,11 @@
 
     .line 35
     :cond_3
-    iget-object v1, p0, Lcom/openmusic/app/data/MethReleases$Asset;->stamp:Ljava/lang/String;
+    iget-object v1, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->stamp:Ljava/lang/String;
 
     .line 36
     .line 37
-    iget-object v3, p1, Lcom/openmusic/app/data/MethReleases$Asset;->stamp:Ljava/lang/String;
+    iget-object v3, p1, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->stamp:Ljava/lang/String;
 
     .line 38
     .line 39
@@ -179,11 +179,11 @@
 
     .line 46
     :cond_4
-    iget-wide v3, p0, Lcom/openmusic/app/data/MethReleases$Asset;->size:J
+    iget-wide v3, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->size:J
 
     .line 47
     .line 48
-    iget-wide v5, p1, Lcom/openmusic/app/data/MethReleases$Asset;->size:J
+    iget-wide v5, p1, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->size:J
 
     .line 49
     .line 50
@@ -206,7 +206,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/openmusic/app/data/MethReleases$Asset;->name:Ljava/lang/String;
+    iget-object v0, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->name:Ljava/lang/String;
 
     .line 2
     .line 3
@@ -225,7 +225,7 @@
     mul-int/2addr v0, v1
 
     .line 10
-    iget-object v2, p0, Lcom/openmusic/app/data/MethReleases$Asset;->url:Ljava/lang/String;
+    iget-object v2, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->url:Ljava/lang/String;
 
     .line 11
     .line 12
@@ -237,7 +237,7 @@
     move-result v0
 
     .line 16
-    iget-object v2, p0, Lcom/openmusic/app/data/MethReleases$Asset;->stamp:Ljava/lang/String;
+    iget-object v2, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->stamp:Ljava/lang/String;
 
     .line 17
     .line 18
@@ -249,7 +249,7 @@
     move-result v0
 
     .line 22
-    iget-wide v1, p0, Lcom/openmusic/app/data/MethReleases$Asset;->size:J
+    iget-wide v1, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->size:J
 
     .line 23
     .line 24
@@ -283,11 +283,11 @@
 
     .line 6
     .line 7
-    iget-object v3, p0, Lcom/openmusic/app/data/MethReleases$Asset;->name:Ljava/lang/String;
+    iget-object v3, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->name:Ljava/lang/String;
 
     .line 8
     .line 9
-    iget-object v4, p0, Lcom/openmusic/app/data/MethReleases$Asset;->url:Ljava/lang/String;
+    iget-object v4, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->url:Ljava/lang/String;
 
     .line 10
     .line 11
@@ -299,7 +299,7 @@
     move-result-object v0
 
     .line 15
-    iget-object v1, p0, Lcom/openmusic/app/data/MethReleases$Asset;->stamp:Ljava/lang/String;
+    iget-object v1, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->stamp:Ljava/lang/String;
 
     .line 16
     .line 17
@@ -317,7 +317,7 @@
     .line 23
     .line 24
     .line 25
-    iget-wide v1, p0, Lcom/openmusic/app/data/MethReleases$Asset;->size:J
+    iget-wide v1, p0, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->size:J
 
     .line 26
     .line 27

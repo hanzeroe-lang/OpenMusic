@@ -2755,7 +2755,7 @@
 
     .line 701
     .line 702
-    const-string v2, "meth.gif"
+    const-string v2, "OpenMusic.gif"
 
     .line 703
     .line 704
@@ -2767,7 +2767,7 @@
 
     .line 706
     :cond_22
-    const-string v2, "meth.png"
+    const-string v2, "OpenMusic.png"
 
     .line 707
     .line 708

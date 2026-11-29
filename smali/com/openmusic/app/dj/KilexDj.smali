@@ -452,7 +452,7 @@
 
     .line 171
     .line 172
-    const-string v1, "METH DJ \u00b7 "
+    const-string v1, "OpenMusic DJ \u00b7 "
 
     .line 173
     .line 174

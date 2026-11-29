@@ -1,4 +1,4 @@
-.class public final Lcom/openmusic/app/data/MethReleases$newest$2;
+.class public final Lcom/openmusic/app/data/OpenMusicReleases$newest$2;
 .super Lkotlin/coroutines/jvm/internal/SuspendLambda;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -15,7 +15,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lcom/openmusic/app/data/MethReleases$newest$2;
+    new-instance v0, Lcom/openmusic/app/data/OpenMusicReleases$newest$2;
 
     .line 2
     .line 3
@@ -27,7 +27,7 @@
     .line 5
     .line 6
     .line 7
-    iput-object p1, v0, Lcom/openmusic/app/data/MethReleases$newest$2;->L$0:Ljava/lang/Object;
+    iput-object p1, v0, Lcom/openmusic/app/data/OpenMusicReleases$newest$2;->L$0:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -46,7 +46,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1, p2}, Lcom/openmusic/app/data/MethReleases$newest$2;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    invoke-virtual {p0, p1, p2}, Lcom/openmusic/app/data/OpenMusicReleases$newest$2;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
 
     .line 6
     .line 7
@@ -54,7 +54,7 @@
     move-result-object p1
 
     .line 9
-    check-cast p1, Lcom/openmusic/app/data/MethReleases$newest$2;
+    check-cast p1, Lcom/openmusic/app/data/OpenMusicReleases$newest$2;
 
     .line 10
     .line 11
@@ -62,7 +62,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {p1, p2}, Lcom/openmusic/app/data/MethReleases$newest$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lcom/openmusic/app/data/OpenMusicReleases$newest$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 14
     .line 15
@@ -77,7 +77,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/openmusic/app/data/MethReleases$newest$2;->L$0:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/openmusic/app/data/OpenMusicReleases$newest$2;->L$0:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -252,7 +252,7 @@
     .line 80
     .line 81
     :cond_3
-    sget-object v0, Lcom/openmusic/app/data/MethReleases;->json:Lkotlinx/serialization/json/Json;
+    sget-object v0, Lcom/openmusic/app/data/OpenMusicReleases;->json:Lkotlinx/serialization/json/Json;
 
     .line 82
     .line 83

@@ -384,7 +384,7 @@
 
     .line 127
     :cond_5
-    const-string v6, "METH-"
+    const-string v6, "OpenMusic-"
 
     .line 128
     .line 129

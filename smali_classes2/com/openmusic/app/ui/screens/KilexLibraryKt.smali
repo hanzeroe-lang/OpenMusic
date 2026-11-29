@@ -17349,7 +17349,7 @@
 
     .line 93
     :sswitch_0
-    const-string v5, "meth:songs"
+    const-string v5, "OpenMusic:songs"
 
     .line 94
     .line 95

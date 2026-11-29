@@ -18319,7 +18319,7 @@
     .line 75
     .line 76
     .line 77
-    const-string v6, "meth:liked-by:"
+    const-string v6, "OpenMusic:liked-by:"
 
     .line 78
     .line 79
@@ -18473,7 +18473,7 @@
 
     .line 148
     .line 149
-    const-string v5, "meth:liked-page:"
+    const-string v5, "OpenMusic:liked-page:"
 
     .line 150
     .line 151

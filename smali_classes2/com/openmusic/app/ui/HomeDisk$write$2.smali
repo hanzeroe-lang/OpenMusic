@@ -2125,7 +2125,7 @@
     .line 348
     .line 349
     .line 350
-    const-string v10, "/Meth"
+    const-string v10, "/OpenMusic"
 
     .line 351
     .line 352

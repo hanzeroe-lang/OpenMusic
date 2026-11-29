@@ -402,7 +402,7 @@
 
     .line 43
     .line 44
-    check-cast v9, Lcom/openmusic/app/data/MethReleases$Asset;
+    check-cast v9, Lcom/openmusic/app/data/OpenMusicReleases$Asset;
 
     .line 45
     .line 46
@@ -841,7 +841,7 @@
 
     .line 248
     :cond_a
-    sget-object v8, Lcom/openmusic/app/data/MethReleases;->json:Lkotlinx/serialization/json/Json;
+    sget-object v8, Lcom/openmusic/app/data/OpenMusicReleases;->json:Lkotlinx/serialization/json/Json;
 
     .line 249
     .line 250
@@ -869,7 +869,7 @@
     move-result-object v8
 
     .line 262
-    new-instance v13, Lcom/openmusic/app/data/MethReleases$newest$2;
+    new-instance v13, Lcom/openmusic/app/data/OpenMusicReleases$newest$2;
 
     .line 263
     .line 264
@@ -946,7 +946,7 @@
     .line 297
     .line 298
     .line 299
-    sget-object v0, Lcom/openmusic/app/data/MethReleases;->json:Lkotlinx/serialization/json/Json;
+    sget-object v0, Lcom/openmusic/app/data/OpenMusicReleases;->json:Lkotlinx/serialization/json/Json;
 
     .line 300
     .line 301
@@ -1104,7 +1104,7 @@
     .line 368
     .line 369
     .line 370
-    invoke-static {v14, v6}, Lcom/openmusic/app/data/MethReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v14, v6}, Lcom/openmusic/app/data/OpenMusicReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
 
     .line 371
     .line 372
@@ -1137,7 +1137,7 @@
 
     .line 385
     .line 386
-    invoke-static {v14, v6}, Lcom/openmusic/app/data/MethReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v14, v6}, Lcom/openmusic/app/data/OpenMusicReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
 
     .line 387
     .line 388
@@ -1157,7 +1157,7 @@
 
     .line 394
     .line 395
-    invoke-static {v14, v6}, Lcom/openmusic/app/data/MethReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v14, v6}, Lcom/openmusic/app/data/OpenMusicReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
 
     .line 396
     .line 397
@@ -1177,7 +1177,7 @@
 
     .line 403
     .line 404
-    invoke-static {v14, v6}, Lcom/openmusic/app/data/MethReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v14, v6}, Lcom/openmusic/app/data/OpenMusicReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
 
     .line 405
     .line 406
@@ -1190,7 +1190,7 @@
     .line 409
     .line 410
     .line 411
-    invoke-static {v14, v7}, Lcom/openmusic/app/data/MethReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v14, v7}, Lcom/openmusic/app/data/OpenMusicReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
 
     .line 412
     .line 413
@@ -1238,7 +1238,7 @@
 
     .line 436
     .line 437
-    invoke-static {v14, v6}, Lcom/openmusic/app/data/MethReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v14, v6}, Lcom/openmusic/app/data/OpenMusicReleases;->assets$lambda$0$0$field(Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;)Ljava/lang/String;
 
     .line 438
     .line 439
@@ -1283,11 +1283,11 @@
     .line 457
     .line 458
     :goto_9
-    new-instance v18, Lcom/openmusic/app/data/MethReleases$Asset;
+    new-instance v18, Lcom/openmusic/app/data/OpenMusicReleases$Asset;
 
     .line 459
     .line 460
-    invoke-direct/range {v18 .. v23}, Lcom/openmusic/app/data/MethReleases$Asset;-><init>(Ljava/lang/String;Ljava/lang/String;JLjava/lang/String;)V
+    invoke-direct/range {v18 .. v23}, Lcom/openmusic/app/data/OpenMusicReleases$Asset;-><init>(Ljava/lang/String;Ljava/lang/String;JLjava/lang/String;)V
 
     .line 461
     .line 462
@@ -1415,11 +1415,11 @@
     move-object v5, v4
 
     .line 519
-    check-cast v5, Lcom/openmusic/app/data/MethReleases$Asset;
+    check-cast v5, Lcom/openmusic/app/data/OpenMusicReleases$Asset;
 
     .line 520
     .line 521
-    iget-object v6, v5, Lcom/openmusic/app/data/MethReleases$Asset;->name:Ljava/lang/String;
+    iget-object v6, v5, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->name:Ljava/lang/String;
 
     .line 522
     .line 523
@@ -1439,7 +1439,7 @@
 
     .line 530
     .line 531
-    iget-wide v5, v5, Lcom/openmusic/app/data/MethReleases$Asset;->size:J
+    iget-wide v5, v5, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->size:J
 
     .line 532
     .line 533
@@ -1558,7 +1558,7 @@
     move-object v8, v9
 
     .line 584
-    check-cast v8, Lcom/openmusic/app/data/MethReleases$Asset;
+    check-cast v8, Lcom/openmusic/app/data/OpenMusicReleases$Asset;
 
     .line 585
     .line 586
@@ -1566,7 +1566,7 @@
 
     .line 587
     .line 588
-    iget-object v9, v8, Lcom/openmusic/app/data/MethReleases$Asset;->name:Ljava/lang/String;
+    iget-object v9, v8, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->name:Ljava/lang/String;
 
     .line 589
     .line 590
@@ -1574,7 +1574,7 @@
 
     .line 591
     .line 592
-    iget-object v12, v8, Lcom/openmusic/app/data/MethReleases$Asset;->stamp:Ljava/lang/String;
+    iget-object v12, v8, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->stamp:Ljava/lang/String;
 
     .line 593
     .line 594
@@ -1654,7 +1654,7 @@
 
     .line 628
     .line 629
-    iget-object v15, v8, Lcom/openmusic/app/data/MethReleases$Asset;->url:Ljava/lang/String;
+    iget-object v15, v8, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->url:Ljava/lang/String;
 
     .line 630
     .line 631
@@ -1708,7 +1708,7 @@
 
     .line 653
     .line 654
-    iget-object v2, v8, Lcom/openmusic/app/data/MethReleases$Asset;->name:Ljava/lang/String;
+    iget-object v2, v8, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->name:Ljava/lang/String;
 
     .line 655
     .line 656
@@ -2050,7 +2050,7 @@
 
     .line 816
     :cond_1e
-    iget-object v10, v10, Lcom/openmusic/app/data/MethReleases$Asset;->name:Ljava/lang/String;
+    iget-object v10, v10, Lcom/openmusic/app/data/OpenMusicReleases$Asset;->name:Ljava/lang/String;
 
     .line 817
     .line 818

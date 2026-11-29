@@ -7780,7 +7780,7 @@
 
     .line 2498
     .line 2499
-    const-string v2, "That backup was written by a newer version of METH"
+    const-string v2, "That backup was written by a newer version of OpenMusic"
 
     .line 2500
     .line 2501
@@ -7814,7 +7814,7 @@
 
     .line 2514
     .line 2515
-    const-string v2, "That doesn\'t look like a METH backup"
+    const-string v2, "That doesn\'t look like a OpenMusic backup"
 
     .line 2516
     .line 2517

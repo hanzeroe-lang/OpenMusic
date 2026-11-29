@@ -1019,7 +1019,7 @@
     .line 470
     .line 471
     :cond_8
-    const-string v2, "meth:liked-by:"
+    const-string v2, "OpenMusic:liked-by:"
 
     .line 472
     .line 473

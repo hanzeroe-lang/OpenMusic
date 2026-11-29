@@ -1386,7 +1386,7 @@
     .line 102
     .line 103
     .line 104
-    const-string v9, "/Meth"
+    const-string v9, "/OpenMusic"
 
     .line 105
     .line 106

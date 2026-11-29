@@ -300,7 +300,7 @@
     .line 96
     .line 97
     .line 98
-    const-string v9, "meth-"
+    const-string v9, "OpenMusic-"
 
     .line 99
     .line 100

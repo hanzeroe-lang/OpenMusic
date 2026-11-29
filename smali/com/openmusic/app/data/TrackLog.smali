@@ -948,7 +948,7 @@
 
     .line 11
     .line 12
-    const-string v4, "METH log \u2014"
+    const-string v4, "OpenMusic log \u2014"
 
     .line 13
     .line 14

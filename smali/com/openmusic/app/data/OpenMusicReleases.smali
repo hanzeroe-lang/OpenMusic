@@ -1,4 +1,4 @@
-.class public abstract Lcom/openmusic/app/data/MethReleases;
+.class public abstract Lcom/openmusic/app/data/OpenMusicReleases;
 .super Ljava/lang/Object;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -39,7 +39,7 @@
     move-result-object v0
 
     .line 14
-    sput-object v0, Lcom/openmusic/app/data/MethReleases;->json:Lkotlinx/serialization/json/Json;
+    sput-object v0, Lcom/openmusic/app/data/OpenMusicReleases;->json:Lkotlinx/serialization/json/Json;
 
     .line 15
     .line 16

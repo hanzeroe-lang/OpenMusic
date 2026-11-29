@@ -1944,7 +1944,7 @@
 
     .line 712
     .line 713
-    sget-object v4, Lcom/openmusic/app/data/MethReleases;->json:Lkotlinx/serialization/json/Json;
+    sget-object v4, Lcom/openmusic/app/data/OpenMusicReleases;->json:Lkotlinx/serialization/json/Json;
 
     .line 714
     .line 715
@@ -1984,7 +1984,7 @@
     move-result-object v0
 
     .line 733
-    new-instance v4, Lcom/openmusic/app/data/MethReleases$newest$2;
+    new-instance v4, Lcom/openmusic/app/data/OpenMusicReleases$newest$2;
 
     .line 734
     .line 735
@@ -2186,7 +2186,7 @@
     move-result-object v0
 
     .line 831
-    const-string v2, "0.0.2"
+    const-string v2, "5"
 
     .line 832
     .line 833

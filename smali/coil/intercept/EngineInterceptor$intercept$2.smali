@@ -4493,7 +4493,7 @@
     .line 1158
     .line 1159
     .line 1160
-    const-string v20, "meth.jpg"
+    const-string v20, "OpenMusic.jpg"
 
     .line 1161
     .line 1162

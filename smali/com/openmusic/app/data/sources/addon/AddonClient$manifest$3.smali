@@ -1267,7 +1267,7 @@
     .line 419
     .line 420
     .line 421
-    const-string v0, " \u2014 METH needs search"
+    const-string v0, " \u2014 OpenMusic needs search"
 
     .line 422
     .line 423

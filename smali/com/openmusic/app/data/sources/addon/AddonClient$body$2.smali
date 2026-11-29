@@ -833,7 +833,7 @@
 
     .line 333
     .line 334
-    const-string v1, "This addon is rate limiting METH"
+    const-string v1, "This addon is rate limiting OpenMusic"
 
     .line 335
     .line 336

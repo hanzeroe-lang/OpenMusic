@@ -390,7 +390,7 @@
 
     .line 134
     .line 135
-    const-string v2, "That is not a web address METH can open"
+    const-string v2, "That is not a web address OpenMusic can open"
 
     .line 136
     .line 137
@@ -1328,7 +1328,7 @@
 
     .line 565
     .line 566
-    const-string v6, "That JSON is a list, and every format METH reads is an object"
+    const-string v6, "That JSON is a list, and every format OpenMusic reads is an object"
 
     .line 567
     .line 568
@@ -1803,7 +1803,7 @@
 
     .line 789
     .line 790
-    const-string v8, "\", which is not a format METH reads"
+    const-string v8, "\", which is not a format OpenMusic reads"
 
     .line 791
     .line 792
@@ -2119,7 +2119,7 @@
 
     .line 938
     .line 939
-    const-string v8, " \u2014 METH needs search"
+    const-string v8, " \u2014 OpenMusic needs search"
 
     .line 940
     .line 941

@@ -1561,7 +1561,7 @@
     .line 681
     .line 682
     .line 683
-    const-string v9, "METH DJ \u00b7 "
+    const-string v9, "OpenMusic DJ \u00b7 "
 
     .line 684
     .line 685

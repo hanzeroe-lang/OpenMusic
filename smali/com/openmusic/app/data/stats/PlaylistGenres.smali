@@ -1346,7 +1346,7 @@
 
     .line 660
     .line 661
-    const-string v0, "METH/0.0.2 (Android music player)"
+    const-string v0, "OpenMusic/0.0.2 (Android music player)"
 
     .line 662
     .line 663

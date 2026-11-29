@@ -2405,7 +2405,7 @@
 
     .line 405
     .line 406
-    const-string v0, "This extension needs a newer METH. Update the app first."
+    const-string v0, "This extension needs a newer OpenMusic. Update the app first."
 
     .line 407
     .line 408
@@ -2448,7 +2448,7 @@
 
     .line 425
     .line 426
-    const-string v0, "This extension wasn\'t made for METH, so it can\'t be added."
+    const-string v0, "This extension wasn\'t made for OpenMusic, so it can\'t be added."
 
     .line 427
     .line 428

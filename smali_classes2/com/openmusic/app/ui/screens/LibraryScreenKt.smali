@@ -7211,7 +7211,7 @@
     :cond_3b
     new-instance v24, Lcom/openmusic/app/data/model/HomeShelf;
 
-    const-string v25, "meth:songs"
+    const-string v25, "OpenMusic:songs"
 
     const/16 v27, 0x0
 
@@ -9790,7 +9790,7 @@
     :cond_9a
     new-instance v63, Lcom/openmusic/app/data/model/HomeShelf;
 
-    const-string v64, "meth:songs"
+    const-string v64, "OpenMusic:songs"
 
     const/16 v66, 0x0
 
