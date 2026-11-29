@@ -1,0 +1,260 @@
+.class public Lkotlinx/serialization/json/internal/CharArrayPoolBase;
+.super Ljava/lang/Object;
+.source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0010\u0019\n\u0000\n\u0002\u0010\u0008\n\u0002\u0008\u0003\n\u0002\u0010\u0002\n\u0002\u0008\u0002\u0008\u0010\u0018\u00002\u00020\u0001B\t\u0008F\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0012\u0010\t\u001a\u00020\u00062\u0006\u0010\n\u001a\u00020\u0008H\u0084\u0080\u0004J\u0012\u0010\u000b\u001a\u00020\u000c2\u0006\u0010\r\u001a\u00020\u0006H\u0084\u0080\u0004R\u0015\u0010\u0004\u001a\u0008\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0084\u0008\u00a2\u0006\u0002\n\u0000R\u000f\u0010\u0007\u001a\u00020\u0008X\u0082\u008e\u0008\u00a2\u0006\u0002\n\u0000\u00a8\u0006\u000e"
+    }
+    d2 = {
+        "Lkotlinx/serialization/json/internal/CharArrayPoolBase;",
+        "",
+        "<init>",
+        "()V",
+        "arrays",
+        "Lkotlin/collections/ArrayDeque;",
+        "",
+        "charsTotal",
+        "",
+        "take",
+        "size",
+        "releaseImpl",
+        "",
+        "array",
+        "kotlinx-serialization-json"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x3,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+    value = {
+        "SMAP\nArrayPools.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ArrayPools.kt\nkotlinx/serialization/json/internal/CharArrayPoolBase\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,90:1\n1#2:91\n*E\n"
+    }
+.end annotation
+
+
+# instance fields
+.field private final arrays:Lkotlin/collections/ArrayDeque;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlin/collections/ArrayDeque<",
+            "[C>;"
+        }
+    .end annotation
+.end field
+
+.field private charsTotal:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lkotlin/collections/ArrayDeque;
+
+    .line 5
+    .line 6
+    invoke-direct {v0}, Lkotlin/collections/ArrayDeque;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lkotlinx/serialization/json/internal/CharArrayPoolBase;->arrays:Lkotlin/collections/ArrayDeque;
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public final releaseImpl([C)V
+    .locals 2
+
+    .line 1
+    const-string v0, "array"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    monitor-enter p0
+
+    .line 7
+    :try_start_0
+    iget v0, p0, Lkotlinx/serialization/json/internal/CharArrayPoolBase;->charsTotal:I
+
+    .line 8
+    .line 9
+    array-length v1, p1
+
+    .line 10
+    add-int/2addr v0, v1
+
+    .line 11
+    invoke-static {}, Lkotlinx/serialization/json/internal/ArrayPoolsKt;->access$getMAX_CHARS_IN_POOL$p()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    if-ge v0, v1, :cond_0
+
+    .line 16
+    .line 17
+    iget v0, p0, Lkotlinx/serialization/json/internal/CharArrayPoolBase;->charsTotal:I
+
+    .line 18
+    .line 19
+    array-length v1, p1
+
+    .line 20
+    add-int/2addr v0, v1
+
+    .line 21
+    iput v0, p0, Lkotlinx/serialization/json/internal/CharArrayPoolBase;->charsTotal:I
+
+    .line 22
+    .line 23
+    iget-object v0, p0, Lkotlinx/serialization/json/internal/CharArrayPoolBase;->arrays:Lkotlin/collections/ArrayDeque;
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, p1}, Lkotlin/collections/ArrayDeque;->addLast(Ljava/lang/Object;)V
+
+    .line 26
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :catchall_0
+    move-exception p1
+
+    .line 30
+    goto :goto_1
+
+    .line 31
+    :cond_0
+    :goto_0
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 32
+    .line 33
+    monitor-exit p0
+
+    .line 34
+    return-void
+
+    .line 35
+    :goto_1
+    monitor-exit p0
+
+    .line 36
+    throw p1
+.end method
+
+.method public final take(I)[C
+    .locals 3
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    :try_start_0
+    iget-object v0, p0, Lkotlinx/serialization/json/internal/CharArrayPoolBase;->arrays:Lkotlin/collections/ArrayDeque;
+
+    .line 3
+    .line 4
+    invoke-virtual {v0}, Lkotlin/collections/ArrayDeque;->removeLastOrNull()Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v0
+
+    .line 8
+    check-cast v0, [C
+
+    .line 9
+    .line 10
+    if-eqz v0, :cond_0
+
+    .line 11
+    .line 12
+    iget v1, p0, Lkotlinx/serialization/json/internal/CharArrayPoolBase;->charsTotal:I
+
+    .line 13
+    .line 14
+    array-length v2, v0
+
+    .line 15
+    sub-int/2addr v1, v2
+
+    .line 16
+    iput v1, p0, Lkotlinx/serialization/json/internal/CharArrayPoolBase;->charsTotal:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 17
+    .line 18
+    goto :goto_0
+
+    .line 19
+    :catchall_0
+    move-exception p1
+
+    .line 20
+    goto :goto_1
+
+    .line 21
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 22
+    :goto_0
+    monitor-exit p0
+
+    .line 23
+    if-nez v0, :cond_1
+
+    .line 24
+    .line 25
+    new-array p1, p1, [C
+
+    .line 26
+    .line 27
+    return-object p1
+
+    .line 28
+    :cond_1
+    return-object v0
+
+    .line 29
+    :goto_1
+    monitor-exit p0
+
+    .line 30
+    throw p1
+.end method

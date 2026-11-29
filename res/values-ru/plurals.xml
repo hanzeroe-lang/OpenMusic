@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_playlists_count">
+        <item quantity="other">Добавить в %1$d плейлиста</item>
+        <item quantity="one">Добавить в %1$d плейлист</item>
+        <item quantity="few">Добавить в %1$d плейлиста</item>
+        <item quantity="many">Добавить в %1$d плейлистов</item>
+    </plurals>
+    <plurals name="added_to_playlists_notice">
+        <item quantity="other">Добавлено в %1$d плейлиста</item>
+        <item quantity="one">Добавлено в %1$d плейлист</item>
+        <item quantity="few">Добавлено в %1$d плейлиста</item>
+        <item quantity="many">Добавлено в %1$d плейлистов</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="other">%1$d альбома</item>
+        <item quantity="one">%1$d альбом</item>
+        <item quantity="few">%1$d альбома</item>
+        <item quantity="many">%1$d альбомов</item>
+    </plurals>
+    <plurals name="all_songs_downloaded">
+        <item quantity="one">Загружена %1$d песня</item>
+        <item quantity="few">Загружены все %1$d песни</item>
+        <item quantity="many">Загружены все %1$d песен</item>
+    </plurals>
+    <plurals name="artist_count">
+        <item quantity="other">%1$d исполнителя</item>
+        <item quantity="one">%1$d исполнитель</item>
+        <item quantity="few">%1$d исполнителя</item>
+        <item quantity="many">%1$d исполнителей</item>
+    </plurals>
+    <plurals name="download_done_count">
+        <item quantity="one">%1$d файл готов</item>
+        <item quantity="few">%1$d файла готовы</item>
+        <item quantity="many">%1$d файлов готово</item>
+    </plurals>
+    <plurals name="download_failed_count">
+        <item quantity="one">%1$d файл не загружен</item>
+        <item quantity="few">%1$d файла не загружены</item>
+        <item quantity="many">%1$d файлов не загружено</item>
+    </plurals>
+    <plurals name="download_waiting_count">
+        <item quantity="one">%1$d файл ожидает</item>
+        <item quantity="few">%1$d файла ожидают</item>
+        <item quantity="many">%1$d файлов ожидает</item>
+    </plurals>
+    <plurals name="downloading_song_count">
+        <item quantity="other">Загрузка %1$d песни</item>
+        <item quantity="one">Загрузка %1$d песни</item>
+        <item quantity="few">Загрузка %1$d песен</item>
+        <item quantity="many">Загрузка %1$d песен</item>
+    </plurals>
+    <plurals name="downloads_failed_count">
+        <item quantity="one">Загрузки · %1$d файл не загружен</item>
+        <item quantity="few">Загрузки · %1$d файла не загружены</item>
+        <item quantity="many">Загрузки · %1$d файлов не загружено</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="one">%1$d час</item>
+        <item quantity="few">%1$d часа</item>
+        <item quantity="many">%1$d часов</item>
+    </plurals>
+    <plurals name="listening_month_count">
+        <item quantity="one">%1$d месяц прослушивания</item>
+        <item quantity="few">%1$d месяца прослушивания</item>
+        <item quantity="many">%1$d месяцев прослушивания</item>
+    </plurals>
+    <plurals name="log_copied_line_count">
+        <item quantity="one">Журнал скопирован · %1$d строка</item>
+        <item quantity="few">Журнал скопирован · %1$d строки</item>
+        <item quantity="many">Журнал скопирован · %1$d строк</item>
+    </plurals>
+    <plurals name="minute_count">
+        <item quantity="one">%1$d минута</item>
+        <item quantity="few">%1$d минуты</item>
+        <item quantity="many">%1$d минут</item>
+    </plurals>
+    <plurals name="queue_removed_count">
+        <item quantity="other">Удалено %1$d трека</item>
+        <item quantity="one">Удалён %1$d трек</item>
+        <item quantity="few">Удалено %1$d трека</item>
+        <item quantity="many">Удалено %1$d треков</item>
+    </plurals>
+    <plurals name="replay_artist_count">
+        <item quantity="one">%1$s исполнитель</item>
+        <item quantity="few">%1$s исполнителя</item>
+        <item quantity="many">%1$s исполнителей</item>
+    </plurals>
+    <plurals name="replay_minutes_unit">
+        <item quantity="other">%1$s минуты</item>
+        <item quantity="one">%1$s минуту</item>
+        <item quantity="few">%1$s минуты</item>
+        <item quantity="many">%1$s минут</item>
+    </plurals>
+    <plurals name="replay_play_count">
+        <item quantity="one">%1$s прослушивание</item>
+        <item quantity="few">%1$s прослушивания</item>
+        <item quantity="many">%1$s прослушиваний</item>
+    </plurals>
+    <plurals name="replay_song_count">
+        <item quantity="one">%1$s песня</item>
+        <item quantity="few">%1$s песни</item>
+        <item quantity="many">%1$s песен</item>
+    </plurals>
+    <plurals name="replay_year_albums_word">
+        <item quantity="other">альбома</item>
+        <item quantity="one">альбом</item>
+        <item quantity="few">альбома</item>
+        <item quantity="many">альбомов</item>
+    </plurals>
+    <plurals name="replay_year_artists_word">
+        <item quantity="other">артиста</item>
+        <item quantity="one">артист</item>
+        <item quantity="few">артиста</item>
+        <item quantity="many">артистов</item>
+    </plurals>
+    <plurals name="replay_year_minutes_word">
+        <item quantity="other">минуты</item>
+        <item quantity="one">минута</item>
+        <item quantity="few">минуты</item>
+        <item quantity="many">минут</item>
+    </plurals>
+    <plurals name="replay_year_played_times">
+        <item quantity="other">Прослушано %1$s раза</item>
+        <item quantity="one">Прослушано %1$s раз</item>
+        <item quantity="few">Прослушано %1$s раза</item>
+        <item quantity="many">Прослушано %1$s раз</item>
+    </plurals>
+    <plurals name="replay_year_songs_word">
+        <item quantity="other">песни</item>
+        <item quantity="one">песня</item>
+        <item quantity="few">песни</item>
+        <item quantity="many">песен</item>
+    </plurals>
+    <plurals name="song_count_plural">
+        <item quantity="other">%1$d песни</item>
+        <item quantity="one">%1$d песня</item>
+        <item quantity="few">%1$d песни</item>
+        <item quantity="many">%1$d песен</item>
+    </plurals>
+    <plurals name="songs_added_to_queue">
+        <item quantity="one">Добавлена %1$d песня в очередь</item>
+        <item quantity="few">Добавлено %1$d песни в очередь</item>
+        <item quantity="many">Добавлено %1$d песен в очередь</item>
+    </plurals>
+    <plurals name="songs_will_play_next">
+        <item quantity="one">%1$d песня будет сыграна следующей</item>
+        <item quantity="few">%1$d песни будут сыграны следующими</item>
+        <item quantity="many">%1$d песен будут сыграны следующими</item>
+    </plurals>
+    <plurals name="track_count_plural">
+        <item quantity="other">%1$d треков</item>
+        <item quantity="one">%1$d трек</item>
+        <item quantity="few">%1$d трека</item>
+        <item quantity="many">%1$d треков</item>
+    </plurals>
+    <plurals name="uploading_song_count">
+        <item quantity="other">Отправка %1$d песни</item>
+        <item quantity="one">Отправка %1$d песни</item>
+        <item quantity="few">Отправка %1$d песен</item>
+        <item quantity="many">Отправка %1$d песен</item>
+    </plurals>
+</resources>

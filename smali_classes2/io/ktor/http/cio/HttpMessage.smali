@@ -1,0 +1,137 @@
+.class public abstract Lio/ktor/http/cio/HttpMessage;
+.super Ljava/lang/Object;
+.source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
+
+# interfaces
+.implements Ljava/io/Closeable;
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\"\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0010\u0002\n\u0002\u0008\u0008\u0008&\u0018\u00002\u00060\u0001j\u0002`\u0002B\u0019\u0008\u0000\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u00a2\u0006\u0004\u0008\u0007\u0010\u0008J\r\u0010\n\u001a\u00020\t\u00a2\u0006\u0004\u0008\n\u0010\u000bJ\u000f\u0010\u000c\u001a\u00020\tH\u0016\u00a2\u0006\u0004\u0008\u000c\u0010\u000bR\u0017\u0010\u0004\u001a\u00020\u00038\u0006\u00a2\u0006\u000c\n\u0004\u0008\u0004\u0010\r\u001a\u0004\u0008\u000e\u0010\u000fR\u0014\u0010\u0006\u001a\u00020\u00058\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008\u0006\u0010\u0010\u00a8\u0006\u0011"
+    }
+    d2 = {
+        "Lio/ktor/http/cio/HttpMessage;",
+        "Ljava/io/Closeable;",
+        "Lio/ktor/utils/io/core/Closeable;",
+        "Lio/ktor/http/cio/HttpHeadersMap;",
+        "headers",
+        "Lio/ktor/http/cio/internals/CharArrayBuilder;",
+        "builder",
+        "<init>",
+        "(Lio/ktor/http/cio/HttpHeadersMap;Lio/ktor/http/cio/internals/CharArrayBuilder;)V",
+        "",
+        "release",
+        "()V",
+        "close",
+        "Lio/ktor/http/cio/HttpHeadersMap;",
+        "getHeaders",
+        "()Lio/ktor/http/cio/HttpHeadersMap;",
+        "Lio/ktor/http/cio/internals/CharArrayBuilder;",
+        "ktor-http-cio"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x3,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field private final builder:Lio/ktor/http/cio/internals/CharArrayBuilder;
+
+.field private final headers:Lio/ktor/http/cio/HttpHeadersMap;
+
+
+# direct methods
+.method public constructor <init>(Lio/ktor/http/cio/HttpHeadersMap;Lio/ktor/http/cio/internals/CharArrayBuilder;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "headers"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string v0, "builder"
+
+    .line 7
+    .line 8
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 12
+    .line 13
+    .line 14
+    iput-object p1, p0, Lio/ktor/http/cio/HttpMessage;->headers:Lio/ktor/http/cio/HttpHeadersMap;
+
+    .line 15
+    .line 16
+    iput-object p2, p0, Lio/ktor/http/cio/HttpMessage;->builder:Lio/ktor/http/cio/internals/CharArrayBuilder;
+
+    .line 17
+    .line 18
+    return-void
+.end method
+
+
+# virtual methods
+.method public close()V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lio/ktor/http/cio/HttpMessage;->release()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public final getHeaders()Lio/ktor/http/cio/HttpHeadersMap;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lio/ktor/http/cio/HttpMessage;->headers:Lio/ktor/http/cio/HttpHeadersMap;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final release()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lio/ktor/http/cio/HttpMessage;->builder:Lio/ktor/http/cio/internals/CharArrayBuilder;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lio/ktor/http/cio/internals/CharArrayBuilder;->release()V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lio/ktor/http/cio/HttpMessage;->headers:Lio/ktor/http/cio/HttpHeadersMap;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Lio/ktor/http/cio/HttpHeadersMap;->release()V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_playlists_count">
+        <item quantity="other">%1$d件のプレイリストに追加</item>
+    </plurals>
+    <plurals name="added_to_playlists_notice">
+        <item quantity="other">%1$d件のプレイリストに追加しました</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="other">%1$d枚のアルバム</item>
+    </plurals>
+    <plurals name="all_songs_downloaded">
+        <item quantity="other">%1$d曲すべてダウンロード済み</item>
+    </plurals>
+    <plurals name="artist_count">
+        <item quantity="other">%1$d組のアーティスト</item>
+    </plurals>
+    <plurals name="download_done_count">
+        <item quantity="other">%1$d件完了</item>
+    </plurals>
+    <plurals name="download_failed_count">
+        <item quantity="other">%1$d件失敗</item>
+    </plurals>
+    <plurals name="download_waiting_count">
+        <item quantity="other">%1$d件待機中</item>
+    </plurals>
+    <plurals name="downloading_song_count">
+        <item quantity="other">%1$d曲をダウンロード中</item>
+    </plurals>
+    <plurals name="downloads_failed_count">
+        <item quantity="other">ダウンロード · %1$d件失敗</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d時間</item>
+    </plurals>
+    <plurals name="listening_month_count">
+        <item quantity="other">%1$dか月の再生履歴</item>
+    </plurals>
+    <plurals name="log_copied_line_count">
+        <item quantity="other">ログをコピーしました · %1$d行</item>
+    </plurals>
+    <plurals name="minute_count">
+        <item quantity="other">%1$d分</item>
+    </plurals>
+    <plurals name="queue_removed_count">
+        <item quantity="other">%1$d曲を削除しました</item>
+    </plurals>
+    <plurals name="replay_artist_count">
+        <item quantity="other">%1$s組のアーティスト</item>
+    </plurals>
+    <plurals name="replay_minutes_unit">
+        <item quantity="other">%1$s分</item>
+    </plurals>
+    <plurals name="replay_play_count">
+        <item quantity="other">%1$s回再生</item>
+    </plurals>
+    <plurals name="replay_song_count">
+        <item quantity="other">%1$s曲</item>
+    </plurals>
+    <plurals name="replay_year_albums_word">
+        <item quantity="other">枚のアルバム</item>
+    </plurals>
+    <plurals name="replay_year_artists_word">
+        <item quantity="other">人のアーティスト</item>
+    </plurals>
+    <plurals name="replay_year_minutes_word">
+        <item quantity="other">分</item>
+    </plurals>
+    <plurals name="replay_year_played_times">
+        <item quantity="other">%1$s回再生</item>
+    </plurals>
+    <plurals name="replay_year_songs_word">
+        <item quantity="other">曲</item>
+    </plurals>
+    <plurals name="song_count_plural">
+        <item quantity="other">%1$d曲</item>
+    </plurals>
+    <plurals name="songs_added_to_queue">
+        <item quantity="other">%1$d曲を再生キューに追加しました</item>
+    </plurals>
+    <plurals name="songs_will_play_next">
+        <item quantity="other">%1$d曲が次に再生されます</item>
+    </plurals>
+    <plurals name="track_count_plural">
+        <item quantity="other">%1$d 曲</item>
+    </plurals>
+    <plurals name="uploading_song_count">
+        <item quantity="other">%1$d曲をアップロード中</item>
+    </plurals>
+</resources>

@@ -1,0 +1,57 @@
+.class public final Lkotlin/CharCodeJVMKt;
+.super Ljava/lang/Object;
+.source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001e\n\u0000\n\u0002\u0010\u000c\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\u001a+\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u0003H\u0087\u0088\u0004b\u000c\u0008\u0006\u0012\u0008\u0008\u0007\u0012\u0004\u0008\u0008(\u0008b\u0002\u0008\t\u00a2\u0006\u0004\u0008\u0004\u0010\u0005\u00a8\u0006\n"
+    }
+    d2 = {
+        "Char",
+        "",
+        "code",
+        "Lkotlin/UShort;",
+        "Char-xj2QHRw",
+        "(S)C",
+        "Lkotlin/SinceKotlin;",
+        "version",
+        "1.5",
+        "Lkotlin/internal/InlineOnly;",
+        "kotlin-stdlib"
+    }
+    k = 0x2
+    mv = {
+        0x2,
+        0x4,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method private static final Char-xj2QHRw(S)C
+    .locals 1
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.5"
+    .end annotation
+
+    .annotation build Lkotlin/internal/InlineOnly;
+    .end annotation
+
+    .line 1
+    const v0, 0xffff
+
+    .line 2
+    .line 3
+    .line 4
+    and-int/2addr p0, v0
+
+    .line 5
+    int-to-char p0, p0
+
+    .line 6
+    return p0
+.end method

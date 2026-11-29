@@ -1,0 +1,113 @@
+.class final Lio/ktor/network/sockets/ServerSocketImpl$acceptSuspend$1;
+.super Lkotlin/coroutines/jvm/internal/ContinuationImpl;
+.source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lio/ktor/network/sockets/ServerSocketImpl;->acceptSuspend(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    k = 0x3
+    mv = {
+        0x2,
+        0x3,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation runtime Lkotlin/coroutines/jvm/internal/DebugMetadata;
+    c = "io.ktor.network.sockets.ServerSocketImpl"
+    f = "ServerSocketImpl.kt"
+    i = {}
+    l = {
+        0x29
+    }
+    m = "acceptSuspend"
+    n = {}
+    s = {}
+    v = 0x1
+.end annotation
+
+
+# instance fields
+.field label:I
+
+.field synthetic result:Ljava/lang/Object;
+
+.field final synthetic this$0:Lio/ktor/network/sockets/ServerSocketImpl;
+
+
+# direct methods
+.method public constructor <init>(Lio/ktor/network/sockets/ServerSocketImpl;Lkotlin/coroutines/Continuation;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lio/ktor/network/sockets/ServerSocketImpl;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lio/ktor/network/sockets/ServerSocketImpl$acceptSuspend$1;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lio/ktor/network/sockets/ServerSocketImpl$acceptSuspend$1;->this$0:Lio/ktor/network/sockets/ServerSocketImpl;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, Lkotlin/coroutines/jvm/internal/ContinuationImpl;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, Lio/ktor/network/sockets/ServerSocketImpl$acceptSuspend$1;->result:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, Lio/ktor/network/sockets/ServerSocketImpl$acceptSuspend$1;->label:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
+
+    .line 8
+    iput p1, p0, Lio/ktor/network/sockets/ServerSocketImpl$acceptSuspend$1;->label:I
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Lio/ktor/network/sockets/ServerSocketImpl$acceptSuspend$1;->this$0:Lio/ktor/network/sockets/ServerSocketImpl;
+
+    .line 11
+    .line 12
+    invoke-static {p1, p0}, Lio/ktor/network/sockets/ServerSocketImpl;->access$acceptSuspend(Lio/ktor/network/sockets/ServerSocketImpl;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    return-object p1
+.end method

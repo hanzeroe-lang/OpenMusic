@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_playlists_count">
+        <item quantity="other">เพิ่มลงใน %1$d เพลย์ลิสต์</item>
+    </plurals>
+    <plurals name="added_to_playlists_notice">
+        <item quantity="other">เพิ่มลงใน %1$d เพลย์ลิสต์แล้ว</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="other">%1$d อัลบั้ม</item>
+    </plurals>
+    <plurals name="all_songs_downloaded">
+        <item quantity="other">ดาวน์โหลดครบทั้ง %1$d เพลงแล้ว</item>
+    </plurals>
+    <plurals name="artist_count">
+        <item quantity="other">%1$d ศิลปิน</item>
+    </plurals>
+    <plurals name="download_done_count">
+        <item quantity="other">เสร็จสิ้น %1$d รายการ</item>
+    </plurals>
+    <plurals name="download_failed_count">
+        <item quantity="other">ล้มเหลว %1$d รายการ</item>
+    </plurals>
+    <plurals name="download_waiting_count">
+        <item quantity="other">รอดำเนินการ %1$d รายการ</item>
+    </plurals>
+    <plurals name="downloading_song_count">
+        <item quantity="other">กำลังดาวน์โหลด %1$d เพลง</item>
+    </plurals>
+    <plurals name="downloads_failed_count">
+        <item quantity="other">การดาวน์โหลด · ล้มเหลว %1$d รายการ</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d ชั่วโมง</item>
+    </plurals>
+    <plurals name="listening_month_count">
+        <item quantity="other">ฟังมาแล้ว %1$d เดือน</item>
+    </plurals>
+    <plurals name="log_copied_line_count">
+        <item quantity="other">คัดลอกล็อกแล้ว · %1$d บรรทัด</item>
+    </plurals>
+    <plurals name="minute_count">
+        <item quantity="other">%1$d นาที</item>
+    </plurals>
+    <plurals name="queue_removed_count">
+        <item quantity="other">นำออก %1$d เพลงแล้ว</item>
+    </plurals>
+    <plurals name="replay_artist_count">
+        <item quantity="other">%1$s ศิลปิน</item>
+    </plurals>
+    <plurals name="replay_minutes_unit">
+        <item quantity="other">%1$s นาที</item>
+    </plurals>
+    <plurals name="replay_play_count">
+        <item quantity="other">%1$s ครั้ง</item>
+    </plurals>
+    <plurals name="replay_song_count">
+        <item quantity="other">%1$s เพลง</item>
+    </plurals>
+    <plurals name="replay_year_albums_word">
+        <item quantity="other">อัลบั้ม</item>
+    </plurals>
+    <plurals name="replay_year_artists_word">
+        <item quantity="other">ศิลปิน</item>
+    </plurals>
+    <plurals name="replay_year_minutes_word">
+        <item quantity="other">นาที</item>
+    </plurals>
+    <plurals name="replay_year_played_times">
+        <item quantity="other">เล่น %1$s ครั้ง</item>
+    </plurals>
+    <plurals name="replay_year_songs_word">
+        <item quantity="other">เพลง</item>
+    </plurals>
+    <plurals name="song_count_plural">
+        <item quantity="other">%1$d เพลง</item>
+    </plurals>
+    <plurals name="songs_added_to_queue">
+        <item quantity="other">เพิ่ม %1$d เพลงลงในคิวแล้ว</item>
+    </plurals>
+    <plurals name="songs_will_play_next">
+        <item quantity="other">%1$d เพลงจะเล่นต่อไป</item>
+    </plurals>
+    <plurals name="track_count_plural">
+        <item quantity="other">%1$d แทร็ก</item>
+    </plurals>
+    <plurals name="uploading_song_count">
+        <item quantity="other">กำลังอัปโหลด %1$d เพลง</item>
+    </plurals>
+</resources>

@@ -1,0 +1,368 @@
+.class public final Lorg/bouncycastle/pqc/jcajce/provider/falcon/FalconKeyFactorySpi;
+.super Lorg/bouncycastle/pqc/jcajce/provider/util/BaseKeyFactorySpi;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/util/HashSet;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v1, Lorg/bouncycastle/asn1/bc/BCObjectIdentifiers;->falcon_512:Lorg/bouncycastle/asn1/ASN1ObjectIdentifier;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, v1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    .line 9
+    .line 10
+    .line 11
+    sget-object v1, Lorg/bouncycastle/asn1/bc/BCObjectIdentifiers;->falcon_1024:Lorg/bouncycastle/asn1/ASN1ObjectIdentifier;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final engineGetKeySpec(Ljava/security/Key;Ljava/lang/Class;)Ljava/security/spec/KeySpec;
+    .locals 3
+
+    .line 1
+    instance-of v0, p1, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPrivateKey;
+
+    .line 2
+    .line 3
+    const-string v1, "."
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    const-class v0, Ljava/security/spec/PKCS8EncodedKeySpec;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, p2}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    if-eqz v0, :cond_1
+
+    .line 14
+    .line 15
+    new-instance p2, Ljava/security/spec/PKCS8EncodedKeySpec;
+
+    .line 16
+    .line 17
+    check-cast p1, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPrivateKey;
+
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPrivateKey;->getEncoded()[B
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    invoke-direct {p2, p1}, Ljava/security/spec/PKCS8EncodedKeySpec;-><init>([B)V
+
+    .line 24
+    .line 25
+    .line 26
+    return-object p2
+
+    .line 27
+    :cond_0
+    instance-of v0, p1, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPublicKey;
+
+    .line 28
+    .line 29
+    if-eqz v0, :cond_2
+
+    .line 30
+    .line 31
+    const-class v0, Ljava/security/spec/X509EncodedKeySpec;
+
+    .line 32
+    .line 33
+    invoke-virtual {v0, p2}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v0
+
+    .line 37
+    if-eqz v0, :cond_1
+
+    .line 38
+    .line 39
+    new-instance p2, Ljava/security/spec/X509EncodedKeySpec;
+
+    .line 40
+    .line 41
+    check-cast p1, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPublicKey;
+
+    .line 42
+    .line 43
+    invoke-virtual {p1}, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPublicKey;->getEncoded()[B
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p1
+
+    .line 47
+    invoke-direct {p2, p1}, Ljava/security/spec/X509EncodedKeySpec;-><init>([B)V
+
+    .line 48
+    .line 49
+    .line 50
+    return-object p2
+
+    .line 51
+    :cond_1
+    new-instance p1, Ljava/security/spec/InvalidKeySpecException;
+
+    .line 52
+    .line 53
+    const-string v0, "Unknown key specification: "
+
+    .line 54
+    .line 55
+    invoke-static {v0, p2, v1}, Lai/onnxruntime/MapInfo$$ExternalSyntheticOutline0;->m(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p2
+
+    .line 59
+    invoke-direct {p1, p2}, Ljava/security/spec/InvalidKeySpecException;-><init>(Ljava/lang/String;)V
+
+    .line 60
+    .line 61
+    .line 62
+    throw p1
+
+    .line 63
+    :cond_2
+    new-instance p2, Ljava/security/spec/InvalidKeySpecException;
+
+    .line 64
+    .line 65
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 66
+    .line 67
+    const-string v2, "Unsupported key type: "
+
+    .line 68
+    .line 69
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 70
+    .line 71
+    .line 72
+    invoke-static {p1, v0, v1}, Lorg/slf4j/event/Level$EnumUnboxingLocalUtility;->m(Ljava/security/Key;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p1
+
+    .line 76
+    invoke-direct {p2, p1}, Ljava/security/spec/InvalidKeySpecException;-><init>(Ljava/lang/String;)V
+
+    .line 77
+    .line 78
+    .line 79
+    throw p2
+.end method
+
+.method public final engineTranslateKey(Ljava/security/Key;)Ljava/security/Key;
+    .locals 1
+
+    .line 1
+    instance-of v0, p1, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPrivateKey;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_1
+
+    .line 4
+    .line 5
+    instance-of v0, p1, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPublicKey;
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    return-object p1
+
+    .line 10
+    :cond_0
+    new-instance p1, Ljava/security/InvalidKeyException;
+
+    .line 11
+    .line 12
+    const-string v0, "Unsupported key type"
+
+    .line 13
+    .line 14
+    invoke-direct {p1, v0}, Ljava/security/InvalidKeyException;-><init>(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
+    throw p1
+
+    .line 18
+    :cond_1
+    return-object p1
+.end method
+
+.method public final generatePrivate(Lorg/bouncycastle/asn1/pkcs/PrivateKeyInfo;)Ljava/security/PrivateKey;
+    .locals 2
+
+    .line 1
+    new-instance v0, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPrivateKey;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {p1}, Lorg/bouncycastle/asn1/StreamUtil;->createKey(Lorg/bouncycastle/asn1/pkcs/PrivateKeyInfo;)Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v1
+
+    .line 10
+    check-cast v1, Lorg/bouncycastle/pqc/crypto/falcon/FalconPrivateKeyParameters;
+
+    .line 11
+    .line 12
+    iget-object p1, p1, Lorg/bouncycastle/asn1/pkcs/PrivateKeyInfo;->attributes:Lorg/bouncycastle/asn1/ASN1Set;
+
+    .line 13
+    .line 14
+    iput-object p1, v0, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPrivateKey;->attributes:Lorg/bouncycastle/asn1/ASN1Set;
+
+    .line 15
+    .line 16
+    iput-object v1, v0, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPrivateKey;->params:Lorg/bouncycastle/pqc/crypto/falcon/FalconPrivateKeyParameters;
+
+    .line 17
+    .line 18
+    iget-object p1, v1, Lorg/bouncycastle/pqc/crypto/hqc/HQCKeyParameters;->params:Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    check-cast p1, Lorg/bouncycastle/pqc/crypto/falcon/FalconParameters;
+
+    .line 21
+    .line 22
+    iget-object p1, p1, Lorg/bouncycastle/pqc/crypto/falcon/FalconParameters;->name:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    invoke-static {p1}, Lorg/bouncycastle/util/Strings;->toUpperCase(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p1
+
+    .line 28
+    iput-object p1, v0, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPrivateKey;->algorithm:Ljava/lang/String;
+
+    .line 29
+    .line 30
+    return-object v0
+.end method
+
+.method public final generatePublic(Lorg/bouncycastle/asn1/x509/SubjectPublicKeyInfo;)Ljava/security/PublicKey;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPublicKey;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {p1}, Lorg/bouncycastle/pqc/crypto/util/PublicKeyFactory;->createKey(Lorg/bouncycastle/asn1/x509/SubjectPublicKeyInfo;)Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    check-cast p1, Lorg/bouncycastle/pqc/crypto/falcon/FalconPublicKeyParameters;
+
+    .line 11
+    .line 12
+    iput-object p1, v0, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPublicKey;->params:Lorg/bouncycastle/pqc/crypto/falcon/FalconPublicKeyParameters;
+
+    .line 13
+    .line 14
+    iget-object p1, p1, Lorg/bouncycastle/pqc/crypto/hqc/HQCKeyParameters;->params:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    check-cast p1, Lorg/bouncycastle/pqc/crypto/falcon/FalconParameters;
+
+    .line 17
+    .line 18
+    iget-object p1, p1, Lorg/bouncycastle/pqc/crypto/falcon/FalconParameters;->name:Ljava/lang/String;
+
+    .line 19
+    .line 20
+    invoke-static {p1}, Lorg/bouncycastle/util/Strings;->toUpperCase(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p1
+
+    .line 24
+    iput-object p1, v0, Lorg/bouncycastle/pqc/jcajce/provider/falcon/BCFalconPublicKey;->algorithm:Ljava/lang/String;
+
+    .line 25
+    .line 26
+    return-object v0
+.end method

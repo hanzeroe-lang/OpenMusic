@@ -1,0 +1,94 @@
+.class public final synthetic Lcom/openmusic/app/data/dj/DjPicker$arrange$take$1;
+.super Lkotlin/jvm/internal/FunctionReferenceImpl;
+.source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# static fields
+.field public static final INSTANCE:Lcom/openmusic/app/data/dj/DjPicker$arrange$take$1;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 6
+
+    .line 1
+    new-instance v0, Lcom/openmusic/app/data/dj/DjPicker$arrange$take$1;
+
+    .line 2
+    .line 3
+    const-string v4, "plus(I)I"
+
+    .line 4
+    .line 5
+    const/4 v5, 0x0
+
+    .line 6
+    const/4 v1, 0x2
+
+    .line 7
+    sget-object v2, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    const-string v3, "plus"
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Lkotlin/jvm/internal/FunctionReferenceImpl;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lcom/openmusic/app/data/dj/DjPicker$arrange$take$1;->INSTANCE:Lcom/openmusic/app/data/dj/DjPicker$arrange$take$1;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Number;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    check-cast p2, Ljava/lang/Number;
+
+    .line 8
+    .line 9
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p2
+
+    .line 13
+    add-int/2addr p2, p1
+
+    .line 14
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+
+    .line 18
+    return-object p1
+.end method
