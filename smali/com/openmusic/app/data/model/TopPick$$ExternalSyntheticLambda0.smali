@@ -259,11 +259,11 @@
 
     .line 99
     :pswitch_f
-    sget-object v0, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v0, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 100
     .line 101
-    invoke-virtual {v0}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v0}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 102
     .line 103
@@ -319,11 +319,11 @@
 
     .line 128
     :pswitch_10
-    sget-object v0, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v0, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 129
     .line 130
-    invoke-virtual {v0}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v0}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 131
     .line 132
@@ -391,11 +391,11 @@
 
     .line 161
     :pswitch_13
-    sget-object v0, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v0, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 162
     .line 163
-    invoke-virtual {v0}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v0}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 164
     .line 165
@@ -463,11 +463,11 @@
 
     .line 196
     :pswitch_14
-    sget-object v0, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v0, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 197
     .line 198
-    invoke-virtual {v0}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v0}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 199
     .line 200

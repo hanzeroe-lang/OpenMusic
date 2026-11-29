@@ -1231,7 +1231,7 @@
     .line 132
     .line 133
     .line 134
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionUpdater;->INSTANCE:Lcom/openmusic/app/extension/ExtensionUpdater;
+    sget-object p1, Lcom/meth/music/extension/ExtensionUpdater;->INSTANCE:Lcom/meth/music/extension/ExtensionUpdater;
 
     .line 135
     .line 136
@@ -1264,7 +1264,7 @@
 
     .line 150
     .line 151
-    invoke-virtual {p1, v1, v6, p0}, Lcom/openmusic/app/extension/ExtensionUpdater;->check(Landroid/content/Context;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v1, v6, p0}, Lcom/meth/music/extension/ExtensionUpdater;->check(Landroid/content/Context;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 152
     .line 153

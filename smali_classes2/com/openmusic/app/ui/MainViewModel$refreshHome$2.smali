@@ -1549,7 +1549,7 @@
 
     .line 507
     :cond_15
-    sget-object v2, Lcom/openmusic/app/extension/ExtRef;->Companion:Lcom/openmusic/app/extension/ExtRef$Companion;
+    sget-object v2, Lcom/meth/music/extension/ExtRef;->Companion:Lcom/meth/music/extension/ExtRef$Companion;
 
     .line 508
     .line 509
@@ -1557,7 +1557,7 @@
 
     .line 510
     .line 511
-    invoke-virtual {v2, v6}, Lcom/openmusic/app/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/openmusic/app/extension/ExtRef;
+    invoke-virtual {v2, v6}, Lcom/meth/music/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/meth/music/extension/ExtRef;
 
     .line 512
     .line 513
@@ -1868,7 +1868,7 @@
 
     .line 652
     .line 653
-    sget-object v0, Lcom/openmusic/app/data/spotify/SpotifyLibrary;->INSTANCE:Lcom/openmusic/app/data/spotify/SpotifyLibrary;
+    sget-object v0, Lcom/meth/music/data/spotify/SpotifyLibrary;->INSTANCE:Lcom/meth/music/data/spotify/SpotifyLibrary;
 
     .line 654
     .line 655
@@ -1924,7 +1924,7 @@
 
     .line 680
     .line 681
-    invoke-virtual {v0, v4, v6, v1}, Lcom/openmusic/app/data/spotify/SpotifyLibrary;->tracks(Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v0, v4, v6, v1}, Lcom/meth/music/data/spotify/SpotifyLibrary;->tracks(Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 682
     .line 683
@@ -2352,15 +2352,15 @@
     .line 886
     .line 887
     .line 888
-    sget-object v9, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v9, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 889
     .line 890
-    sget-object v10, Lcom/openmusic/app/extension/ExtensionFeature;->MOODS:Lcom/openmusic/app/extension/ExtensionFeature;
+    sget-object v10, Lcom/meth/music/extension/ExtensionFeature;->MOODS:Lcom/meth/music/extension/ExtensionFeature;
 
     .line 891
     .line 892
-    invoke-virtual {v9, v10}, Lcom/openmusic/app/extension/ExtensionHost;->serving(Lcom/openmusic/app/extension/ExtensionFeature;)Ljava/util/List;
+    invoke-virtual {v9, v10}, Lcom/meth/music/extension/ExtensionHost;->serving(Lcom/meth/music/extension/ExtensionFeature;)Ljava/util/List;
 
     .line 893
     .line 894

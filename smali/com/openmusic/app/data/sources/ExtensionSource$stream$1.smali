@@ -10,7 +10,7 @@
 
 .field public L$2:Ljava/lang/Object;
 
-.field public L$3:Lcom/openmusic/app/extension/ExtAudio;
+.field public L$3:Lcom/meth/music/extension/ExtAudio;
 
 .field public L$4:Ljava/lang/String;
 

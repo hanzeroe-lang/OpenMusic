@@ -1,4 +1,4 @@
-.class public final synthetic Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+.class public final synthetic Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
 .super Ljava/lang/Object;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -23,15 +23,15 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
+    iput p1, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
 
-    iput-object p2, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
+    iput-object p2, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
 
-    iput-object p3, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
+    iput-object p3, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
 
-    iput-object p4, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
+    iput-object p4, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
 
-    iput-object p5, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
+    iput-object p5, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -44,17 +44,17 @@
     .line 2
     const/4 v0, 0x6
 
-    iput v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
+    iput v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
 
-    iput-object p2, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
+    iput-object p2, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
 
-    iput-object p3, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
+    iput-object p3, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
 
-    iput-object p4, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
+    iput-object p4, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
 
     return-void
 .end method
@@ -65,17 +65,17 @@
     .line 3
     const/16 v0, 0x17
 
-    iput v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
+    iput v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
 
-    iput-object p2, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
+    iput-object p2, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
 
-    iput-object p3, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
+    iput-object p3, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
 
-    iput-object p4, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
+    iput-object p4, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
 
     return-void
 .end method
@@ -86,17 +86,17 @@
     .line 4
     const/4 v0, 0x0
 
-    iput v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
+    iput v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
 
-    iput-object p2, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
+    iput-object p2, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
 
-    iput-object p3, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
+    iput-object p3, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
 
-    iput-object p4, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
+    iput-object p4, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
 
     return-void
 .end method
@@ -107,17 +107,17 @@
     .line 5
     const/4 p4, 0x4
 
-    iput p4, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
+    iput p4, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
 
-    iput-object p2, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
+    iput-object p2, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
 
-    iput-object p3, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
+    iput-object p3, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
 
-    iput-object p5, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
+    iput-object p5, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
 
     return-void
 .end method
@@ -128,37 +128,37 @@
     .line 6
     const/16 v0, 0x1a
 
-    iput v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
+    iput v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
 
-    iput-object p2, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
+    iput-object p2, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
 
-    iput-object p3, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
+    iput-object p3, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
 
-    iput-object p4, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
+    iput-object p4, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
 
     return-void
 .end method
 
-.method public static synthetic create(Landroid/content/Context;Landroidx/activity/compose/ManagedActivityResultLauncher;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;)Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+.method public static synthetic create(Landroid/content/Context;Landroidx/activity/compose/ManagedActivityResultLauncher;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;)Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
     .locals 1
 
     .line 1
-    new-instance v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+    new-instance v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(Landroid/content/Context;Landroidx/activity/compose/ManagedActivityResultLauncher;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(Landroid/content/Context;Landroidx/activity/compose/ManagedActivityResultLauncher;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;)V
 
     return-object v0
 .end method
 
-.method public static synthetic create(Lcom/openmusic/app/data/model/Song;Lcom/openmusic/app/ui/MainViewModel;Lkotlin/jvm/functions/Function1;Landroid/content/Context;)Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+.method public static synthetic create(Lcom/openmusic/app/data/model/Song;Lcom/openmusic/app/ui/MainViewModel;Lkotlin/jvm/functions/Function1;Landroid/content/Context;)Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
     .locals 6
 
     .line 2
-    new-instance v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+    new-instance v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
 
     const/4 v1, 0x7
 
@@ -170,16 +170,16 @@
 
     move-object v5, p3
 
-    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v0
 .end method
 
-.method public static synthetic create(Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/ui/components/BrowseTarget;Lkotlin/jvm/functions/Function1;Landroid/content/Context;)Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+.method public static synthetic create(Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/ui/components/BrowseTarget;Lkotlin/jvm/functions/Function1;Landroid/content/Context;)Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
     .locals 6
 
     .line 3
-    new-instance v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+    new-instance v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
 
     const/16 v1, 0x9
 
@@ -191,16 +191,16 @@
 
     move-object v5, p3
 
-    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v0
 .end method
 
-.method public static synthetic create(Lcom/openmusic/app/ui/navigation/AppNavigator;Lcom/openmusic/app/ui/MainViewModel;Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;Landroidx/compose/runtime/MutableState;)Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+.method public static synthetic create(Lcom/openmusic/app/ui/navigation/AppNavigator;Lcom/openmusic/app/ui/MainViewModel;Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;Landroidx/compose/runtime/MutableState;)Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
     .locals 6
 
     .line 4
-    new-instance v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+    new-instance v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
 
     const/16 v1, 0x8
 
@@ -212,7 +212,7 @@
 
     move-object v5, p3
 
-    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v0
 .end method
@@ -227,7 +227,7 @@
 
     .line 2
     .line 3
-    iget v1, v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
+    iget v1, v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->$r8$classId:I
 
     .line 4
     .line 5
@@ -277,19 +277,19 @@
     const/4 v11, 0x1
 
     .line 27
-    iget-object v12, v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
+    iget-object v12, v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$3:Ljava/lang/Object;
 
     .line 28
     .line 29
-    iget-object v6, v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
+    iget-object v6, v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Object;
 
     .line 30
     .line 31
-    iget-object v13, v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
+    iget-object v13, v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$2:Ljava/lang/Object;
 
     .line 32
     .line 33
-    iget-object v8, v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
+    iget-object v8, v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;->f$0:Ljava/lang/Object;
 
     .line 34
     .line 35
@@ -2770,7 +2770,7 @@
 
     .line 1252
     :pswitch_c
-    check-cast v8, Lcom/openmusic/app/extension/ExtProfile;
+    check-cast v8, Lcom/meth/music/extension/ExtProfile;
 
     .line 1253
     .line 1254
@@ -2782,7 +2782,7 @@
 
     .line 1257
     .line 1258
-    check-cast v12, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v12, Lcom/meth/music/extension/InstalledExtension;
 
     .line 1259
     .line 1260
@@ -2794,7 +2794,7 @@
 
     .line 1263
     .line 1264
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtProfile;->getName()Ljava/lang/String;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtProfile;->getName()Ljava/lang/String;
 
     .line 1265
     .line 1266
@@ -2802,7 +2802,7 @@
     move-result-object v15
 
     .line 1268
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtProfile;->getImageUrl()Ljava/lang/String;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtProfile;->getImageUrl()Ljava/lang/String;
 
     .line 1269
     .line 1270
@@ -2827,7 +2827,7 @@
     move-result-object v1
 
     .line 1281
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtProfile;->getTopArtists()Ljava/util/List;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtProfile;->getTopArtists()Ljava/util/List;
 
     .line 1282
     .line 1283
@@ -2840,7 +2840,7 @@
     .line 1286
     .line 1287
     .line 1288
-    invoke-static {v12, v3, v1, v2}, Lcom/openmusic/app/data/stats/Backup$exportTo$2;->invokeSuspend$shelf(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lcom/openmusic/app/data/model/HomeShelf;
+    invoke-static {v12, v3, v1, v2}, Lcom/openmusic/app/data/stats/Backup$exportTo$2;->invokeSuspend$shelf(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lcom/openmusic/app/data/model/HomeShelf;
 
     .line 1289
     .line 1290
@@ -2861,7 +2861,7 @@
     move-result-object v2
 
     .line 1299
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtProfile;->getPlaylists()Ljava/util/List;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtProfile;->getPlaylists()Ljava/util/List;
 
     .line 1300
     .line 1301
@@ -2869,7 +2869,7 @@
     move-result-object v3
 
     .line 1303
-    invoke-static {v12, v5, v2, v3}, Lcom/openmusic/app/data/stats/Backup$exportTo$2;->invokeSuspend$shelf(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lcom/openmusic/app/data/model/HomeShelf;
+    invoke-static {v12, v5, v2, v3}, Lcom/openmusic/app/data/stats/Backup$exportTo$2;->invokeSuspend$shelf(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lcom/openmusic/app/data/model/HomeShelf;
 
     .line 1304
     .line 1305
@@ -2906,7 +2906,7 @@
 
     .line 1321
     .line 1322
-    invoke-static {v12, v5, v3, v4}, Lcom/openmusic/app/data/stats/Backup$exportTo$2;->invokeSuspend$shelf(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lcom/openmusic/app/data/model/HomeShelf;
+    invoke-static {v12, v5, v3, v4}, Lcom/openmusic/app/data/stats/Backup$exportTo$2;->invokeSuspend$shelf(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lcom/openmusic/app/data/model/HomeShelf;
 
     .line 1323
     .line 1324
@@ -2943,7 +2943,7 @@
 
     .line 1340
     .line 1341
-    invoke-static {v12, v6, v4, v5}, Lcom/openmusic/app/data/stats/Backup$exportTo$2;->invokeSuspend$shelf(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lcom/openmusic/app/data/model/HomeShelf;
+    invoke-static {v12, v6, v4, v5}, Lcom/openmusic/app/data/stats/Backup$exportTo$2;->invokeSuspend$shelf(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lcom/openmusic/app/data/model/HomeShelf;
 
     .line 1342
     .line 1343
@@ -2971,7 +2971,7 @@
 
     .line 1354
     .line 1355
-    invoke-virtual {v12}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v12}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 1356
     .line 1357
@@ -2979,7 +2979,7 @@
     move-result-object v22
 
     .line 1359
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtProfile;->getId()Ljava/lang/String;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtProfile;->getId()Ljava/lang/String;
 
     .line 1360
     .line 1361
@@ -2987,7 +2987,7 @@
     move-result-object v23
 
     .line 1363
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtProfile;->getFollowers()Ljava/lang/Integer;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtProfile;->getFollowers()Ljava/lang/Integer;
 
     .line 1364
     .line 1365
@@ -2995,7 +2995,7 @@
     move-result-object v24
 
     .line 1367
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtProfile;->getFollowing()Ljava/lang/Integer;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtProfile;->getFollowing()Ljava/lang/Integer;
 
     .line 1368
     .line 1369
@@ -3003,7 +3003,7 @@
     move-result-object v25
 
     .line 1371
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtProfile;->getMe()Z
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtProfile;->getMe()Z
 
     .line 1372
     .line 1373
@@ -3011,7 +3011,7 @@
     move-result v26
 
     .line 1375
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtProfile;->getFollowed()Z
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtProfile;->getFollowed()Z
 
     .line 1376
     .line 1377
@@ -3019,7 +3019,7 @@
     move-result v27
 
     .line 1379
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtProfile;->getBlocked()Z
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtProfile;->getBlocked()Z
 
     .line 1380
     .line 1381
@@ -3036,7 +3036,7 @@
     .line 1386
     .line 1387
     .line 1388
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtProfile;->getTopSongs()Ljava/util/List;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtProfile;->getTopSongs()Ljava/util/List;
 
     .line 1389
     .line 1390
@@ -3163,11 +3163,11 @@
 
     .line 1449
     :pswitch_d
-    check-cast v8, Lcom/openmusic/app/extension/ExtArtist;
+    check-cast v8, Lcom/meth/music/extension/ExtArtist;
 
     .line 1450
     .line 1451
-    check-cast v13, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v13, Lcom/meth/music/extension/InstalledExtension;
 
     .line 1452
     .line 1453
@@ -3195,7 +3195,7 @@
 
     .line 1464
     .line 1465
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getName()Ljava/lang/String;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getName()Ljava/lang/String;
 
     .line 1466
     .line 1467
@@ -3203,7 +3203,7 @@
     move-result-object v26
 
     .line 1469
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getImageUrl()Ljava/lang/String;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getImageUrl()Ljava/lang/String;
 
     .line 1470
     .line 1471
@@ -3224,7 +3224,7 @@
 
     .line 1478
     .line 1479
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getAbout()Ljava/lang/String;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getAbout()Ljava/lang/String;
 
     .line 1480
     .line 1481
@@ -3236,7 +3236,7 @@
 
     .line 1484
     .line 1485
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getId()Ljava/lang/String;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getId()Ljava/lang/String;
 
     .line 1486
     .line 1487
@@ -3244,7 +3244,7 @@
     move-result-object v3
 
     .line 1489
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getFollowing()Z
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getFollowing()Z
 
     .line 1490
     .line 1491
@@ -3261,7 +3261,7 @@
 
     .line 1497
     .line 1498
-    invoke-virtual {v13}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v13}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 1499
     .line 1500
@@ -3269,7 +3269,7 @@
     move-result-object v19
 
     .line 1502
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getVerified()Z
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getVerified()Z
 
     .line 1503
     .line 1504
@@ -3277,7 +3277,7 @@
     move-result v20
 
     .line 1506
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getMonthlyListeners()Ljava/lang/Long;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getMonthlyListeners()Ljava/lang/Long;
 
     .line 1507
     .line 1508
@@ -3285,7 +3285,7 @@
     move-result-object v21
 
     .line 1510
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getRank()Ljava/lang/Integer;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getRank()Ljava/lang/Integer;
 
     .line 1511
     .line 1512
@@ -3293,7 +3293,7 @@
     move-result-object v22
 
     .line 1514
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getRankWindow()Ljava/lang/Integer;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getRankWindow()Ljava/lang/Integer;
 
     .line 1515
     .line 1516
@@ -3301,7 +3301,7 @@
     move-result-object v23
 
     .line 1518
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getId()Ljava/lang/String;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getId()Ljava/lang/String;
 
     .line 1519
     .line 1520
@@ -3314,7 +3314,7 @@
     .line 1523
     .line 1524
     .line 1525
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getTopSongs()Ljava/util/List;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getTopSongs()Ljava/util/List;
 
     .line 1526
     .line 1527
@@ -3372,11 +3372,11 @@
     move-result-object v5
 
     .line 1554
-    check-cast v5, Lcom/openmusic/app/extension/ExtSong;
+    check-cast v5, Lcom/meth/music/extension/ExtSong;
 
     .line 1555
     .line 1556
-    invoke-virtual {v5}, Lcom/openmusic/app/extension/ExtSong;->getId()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/meth/music/extension/ExtSong;->getId()Ljava/lang/String;
 
     .line 1557
     .line 1558
@@ -3393,7 +3393,7 @@
 
     .line 1564
     :cond_26
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtArtist;->getPlays()Ljava/util/List;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtArtist;->getPlays()Ljava/util/List;
 
     .line 1565
     .line 1566
@@ -5901,7 +5901,7 @@
     move-result-wide v6
 
     .line 2777
-    invoke-static/range {v2 .. v7}, Lcom/openmusic/app/data/Http;->$r8$lambda$Q2SOFXTfwY16M_9E_lb7Oxvzr54(Ljava/lang/String;Lokhttp3/Request;Ljava/lang/String;Lokhttp3/Response;J)Lkotlin/Unit;
+    invoke-static/range {v2 .. v7}, Lcom/meth/music/data/Http;->$r8$lambda$Q2SOFXTfwY16M_9E_lb7Oxvzr54(Ljava/lang/String;Lokhttp3/Request;Ljava/lang/String;Lokhttp3/Response;J)Lkotlin/Unit;
 
     .line 2778
     .line 2779

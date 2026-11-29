@@ -7,9 +7,9 @@
 
 
 # instance fields
-.field public final synthetic $extension:Lcom/openmusic/app/extension/InstalledExtension;
+.field public final synthetic $extension:Lcom/meth/music/extension/InstalledExtension;
 
-.field public final synthetic $link:Lcom/openmusic/app/data/spotify/SpotifyLink$Parsed;
+.field public final synthetic $link:Lcom/meth/music/data/spotify/SpotifyLink$Parsed;
 
 .field public label:I
 
@@ -17,15 +17,15 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/data/spotify/SpotifyLink$Parsed;Lcom/openmusic/app/ui/MainViewModel;Lkotlin/coroutines/Continuation;)V
+.method public constructor <init>(Lcom/meth/music/extension/InstalledExtension;Lcom/meth/music/data/spotify/SpotifyLink$Parsed;Lcom/openmusic/app/ui/MainViewModel;Lkotlin/coroutines/Continuation;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object p1, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 2
     .line 3
-    iput-object p2, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$link:Lcom/openmusic/app/data/spotify/SpotifyLink$Parsed;
+    iput-object p2, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$link:Lcom/meth/music/data/spotify/SpotifyLink$Parsed;
 
     .line 4
     .line 5
@@ -54,7 +54,7 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$link:Lcom/openmusic/app/data/spotify/SpotifyLink$Parsed;
+    iget-object v0, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$link:Lcom/meth/music/data/spotify/SpotifyLink$Parsed;
 
     .line 4
     .line 5
@@ -62,11 +62,11 @@
 
     .line 6
     .line 7
-    iget-object v2, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 8
     .line 9
-    invoke-direct {p1, v2, v0, v1, p2}, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/data/spotify/SpotifyLink$Parsed;Lcom/openmusic/app/ui/MainViewModel;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {p1, v2, v0, v1, p2}, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;-><init>(Lcom/meth/music/extension/InstalledExtension;Lcom/meth/music/data/spotify/SpotifyLink$Parsed;Lcom/openmusic/app/ui/MainViewModel;Lkotlin/coroutines/Continuation;)V
 
     .line 10
     .line 11
@@ -171,15 +171,15 @@
     .line 25
     .line 26
     .line 27
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object p1, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 28
     .line 29
-    iget-object v1, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$link:Lcom/openmusic/app/data/spotify/SpotifyLink$Parsed;
+    iget-object v1, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$link:Lcom/meth/music/data/spotify/SpotifyLink$Parsed;
 
     .line 30
     .line 31
-    invoke-virtual {v1}, Lcom/openmusic/app/data/spotify/SpotifyLink$Parsed;->getId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/data/spotify/SpotifyLink$Parsed;->getId()Ljava/lang/String;
 
     .line 32
     .line 33
@@ -191,11 +191,11 @@
 
     .line 36
     .line 37
-    iget-object v2, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, p0, Lcom/openmusic/app/ui/MainViewModel$openSpotifyLink$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 38
     .line 39
-    invoke-virtual {p1, v2, v1, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->song(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v2, v1, p0}, Lcom/meth/music/extension/ExtensionCalls;->song(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 40
     .line 41
@@ -212,7 +212,7 @@
     .line 46
     :cond_2
     :goto_0
-    check-cast p1, Lcom/openmusic/app/extension/ExtSong;
+    check-cast p1, Lcom/meth/music/extension/ExtSong;
 
     .line 47
     .line 48
@@ -228,7 +228,7 @@
 
     .line 53
     :cond_3
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/ExtSong;->getTitle()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/extension/ExtSong;->getTitle()Ljava/lang/String;
 
     .line 54
     .line 55
@@ -236,7 +236,7 @@
     move-result-object v0
 
     .line 57
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/ExtSong;->getArtist()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/extension/ExtSong;->getArtist()Ljava/lang/String;
 
     .line 58
     .line 59

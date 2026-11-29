@@ -977,7 +977,7 @@
     .line 450
     .line 451
     .line 452
-    sget-object v6, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v6, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 453
     .line 454
@@ -998,7 +998,7 @@
     const/4 v9, 0x0
 
     .line 461
-    invoke-static/range {v6 .. v11}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v6 .. v11}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 462
     .line 463
@@ -1088,7 +1088,7 @@
     const/4 v9, 0x0
 
     .line 506
-    invoke-static/range {v6 .. v11}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v6 .. v11}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 507
     .line 508
@@ -1155,7 +1155,7 @@
     const/4 v9, 0x0
 
     .line 539
-    invoke-static/range {v6 .. v11}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v6 .. v11}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 540
     .line 541
@@ -1212,7 +1212,7 @@
     move-exception v0
 
     .line 567
-    sget-object v3, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v3, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 568
     .line 569
@@ -1275,7 +1275,7 @@
     const/4 v6, 0x0
 
     .line 597
-    invoke-static/range {v3 .. v8}, Lcom/openmusic/app/data/TrackLog;->e$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v3 .. v8}, Lcom/meth/music/data/TrackLog;->e$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 598
     .line 599

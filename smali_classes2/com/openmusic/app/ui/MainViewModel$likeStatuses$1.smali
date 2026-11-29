@@ -364,11 +364,11 @@
 
     .line 129
     .line 130
-    sget-object v3, Lcom/openmusic/app/data/spotify/SpotifyMatchCache;->INSTANCE:Lcom/openmusic/app/data/spotify/SpotifyMatchCache;
+    sget-object v3, Lcom/meth/music/data/spotify/SpotifyMatchCache;->INSTANCE:Lcom/meth/music/data/spotify/SpotifyMatchCache;
 
     .line 131
     .line 132
-    invoke-virtual {v3, v2}, Lcom/openmusic/app/data/spotify/SpotifyMatchCache;->lookup(Ljava/lang/String;)Lcom/openmusic/app/data/spotify/SpotifyMatchCache$Lookup;
+    invoke-virtual {v3, v2}, Lcom/meth/music/data/spotify/SpotifyMatchCache;->lookup(Ljava/lang/String;)Lcom/meth/music/data/spotify/SpotifyMatchCache$Lookup;
 
     .line 133
     .line 134
@@ -376,7 +376,7 @@
     move-result-object v2
 
     .line 136
-    instance-of v3, v2, Lcom/openmusic/app/data/spotify/SpotifyMatchCache$Lookup$Found;
+    instance-of v3, v2, Lcom/meth/music/data/spotify/SpotifyMatchCache$Lookup$Found;
 
     .line 137
     .line 138
@@ -384,7 +384,7 @@
 
     .line 139
     .line 140
-    check-cast v2, Lcom/openmusic/app/data/spotify/SpotifyMatchCache$Lookup$Found;
+    check-cast v2, Lcom/meth/music/data/spotify/SpotifyMatchCache$Lookup$Found;
 
     .line 141
     .line 142
@@ -400,7 +400,7 @@
 
     .line 145
     .line 146
-    invoke-virtual {v2}, Lcom/openmusic/app/data/spotify/SpotifyMatchCache$Lookup$Found;->getSong()Lcom/openmusic/app/data/model/Song;
+    invoke-virtual {v2}, Lcom/meth/music/data/spotify/SpotifyMatchCache$Lookup$Found;->getSong()Lcom/openmusic/app/data/model/Song;
 
     .line 147
     .line 148

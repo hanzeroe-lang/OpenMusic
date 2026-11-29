@@ -267,7 +267,7 @@
 
     .line 45
     .line 46
-    check-cast v1, Lcom/openmusic/app/extension/KilexSpotify$Like;
+    check-cast v1, Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 47
     .line 48
@@ -322,7 +322,7 @@
 
     .line 72
     .line 73
-    check-cast v14, Lcom/openmusic/app/extension/KilexSpotify$Like;
+    check-cast v14, Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 74
     .line 75
@@ -378,7 +378,7 @@
 
     .line 99
     .line 100
-    check-cast v7, Lcom/openmusic/app/extension/KilexSpotify$Like;
+    check-cast v7, Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 101
     .line 102
@@ -453,7 +453,7 @@
 
     .line 134
     .line 135
-    sget-object v7, Lcom/openmusic/app/extension/KilexSpotify;->INSTANCE:Lcom/openmusic/app/extension/KilexSpotify;
+    sget-object v7, Lcom/meth/music/extension/KilexSpotify;->INSTANCE:Lcom/meth/music/extension/KilexSpotify;
 
     .line 136
     .line 137
@@ -474,7 +474,7 @@
 
     .line 145
     .line 146
-    invoke-virtual {v7, v14, v5, v0}, Lcom/openmusic/app/extension/KilexSpotify;->like(Lcom/openmusic/app/data/model/Song;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v7, v14, v5, v0}, Lcom/meth/music/extension/KilexSpotify;->like(Lcom/openmusic/app/data/model/Song;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 147
     .line 148
@@ -500,7 +500,7 @@
 
     .line 157
     :cond_7
-    sget-object v7, Lcom/openmusic/app/extension/KilexSpotify$Like;->NOT_THERE:Lcom/openmusic/app/extension/KilexSpotify$Like;
+    sget-object v7, Lcom/meth/music/extension/KilexSpotify$Like;->NOT_THERE:Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 158
     .line 159
@@ -521,7 +521,7 @@
     move-result-object v14
 
     .line 167
-    check-cast v14, Lcom/openmusic/app/extension/KilexSpotify$Like;
+    check-cast v14, Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 168
     .line 169
@@ -541,7 +541,7 @@
 
     .line 176
     .line 177
-    sget-object v7, Lcom/openmusic/app/extension/KilexSpotify$Like;->TOOK:Lcom/openmusic/app/extension/KilexSpotify$Like;
+    sget-object v7, Lcom/meth/music/extension/KilexSpotify$Like;->TOOK:Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 178
     .line 179
@@ -549,7 +549,7 @@
 
     .line 180
     .line 181
-    sget-object v7, Lcom/openmusic/app/extension/KilexSpotify$Like;->KEPT_FOR_LATER:Lcom/openmusic/app/extension/KilexSpotify$Like;
+    sget-object v7, Lcom/meth/music/extension/KilexSpotify$Like;->KEPT_FOR_LATER:Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 182
     .line 183
@@ -634,11 +634,11 @@
 
     .line 217
     .line 218
-    sget-object v8, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v8, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 219
     .line 220
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtensionCalls;->editor()Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtensionCalls;->editor()Lcom/meth/music/extension/InstalledExtension;
 
     .line 221
     .line 222
@@ -687,11 +687,11 @@
     .line 243
     .line 244
     :cond_b
-    new-instance v9, Lcom/openmusic/app/extension/ExtRef;
+    new-instance v9, Lcom/meth/music/extension/ExtRef;
 
     .line 245
     .line 246
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/InstalledExtension;->getId()Ljava/lang/String;
+    invoke-virtual {v8}, Lcom/meth/music/extension/InstalledExtension;->getId()Ljava/lang/String;
 
     .line 247
     .line 248
@@ -703,7 +703,7 @@
 
     .line 251
     .line 252
-    sget-object v3, Lcom/openmusic/app/extension/CardKind;->PLAYLIST:Lcom/openmusic/app/extension/CardKind;
+    sget-object v3, Lcom/meth/music/extension/CardKind;->PLAYLIST:Lcom/meth/music/extension/CardKind;
 
     .line 253
     .line 254
@@ -715,12 +715,12 @@
 
     .line 257
     .line 258
-    invoke-direct {v9, v6, v3, v5}, Lcom/openmusic/app/extension/ExtRef;-><init>(Ljava/lang/String;Lcom/openmusic/app/extension/CardKind;Ljava/lang/String;)V
+    invoke-direct {v9, v6, v3, v5}, Lcom/meth/music/extension/ExtRef;-><init>(Ljava/lang/String;Lcom/meth/music/extension/CardKind;Ljava/lang/String;)V
 
     .line 259
     .line 260
     .line 261
-    invoke-virtual {v9}, Lcom/openmusic/app/extension/ExtRef;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v9}, Lcom/meth/music/extension/ExtRef;->getBrowseId()Ljava/lang/String;
 
     .line 262
     .line 263
@@ -1482,7 +1482,7 @@
     .line 629
     .line 630
     .line 631
-    invoke-virtual {v1, v8, v5, v3, v0}, Lcom/openmusic/app/ui/MainViewModel;->editSavedExtensionPage(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {v1, v8, v5, v3, v0}, Lcom/openmusic/app/ui/MainViewModel;->editSavedExtensionPage(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 632
     .line 633
@@ -1590,7 +1590,7 @@
     .line 678
     .line 679
     :goto_11
-    sget-object v3, Lcom/openmusic/app/extension/KilexSpotify$Like;->KEPT_FOR_LATER:Lcom/openmusic/app/extension/KilexSpotify$Like;
+    sget-object v3, Lcom/meth/music/extension/KilexSpotify$Like;->KEPT_FOR_LATER:Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 680
     .line 681
@@ -1636,7 +1636,7 @@
 
     .line 700
     :goto_12
-    sget-object v6, Lcom/openmusic/app/extension/KilexSpotify$Like;->REFUSED:Lcom/openmusic/app/extension/KilexSpotify$Like;
+    sget-object v6, Lcom/meth/music/extension/KilexSpotify$Like;->REFUSED:Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 701
     .line 702
@@ -1761,7 +1761,7 @@
 
     .line 758
     .line 759
-    sget-object v7, Lcom/openmusic/app/extension/KilexSpotify$Like;->NOT_THERE:Lcom/openmusic/app/extension/KilexSpotify$Like;
+    sget-object v7, Lcom/meth/music/extension/KilexSpotify$Like;->NOT_THERE:Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 760
     .line 761

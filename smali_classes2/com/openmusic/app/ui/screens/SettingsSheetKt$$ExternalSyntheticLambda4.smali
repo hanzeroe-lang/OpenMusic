@@ -2369,7 +2369,7 @@
 
     .line 1136
     :pswitch_1b
-    check-cast p1, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast p1, Lcom/meth/music/extension/InstalledExtension;
 
     .line 1137
     .line 1138
@@ -2378,7 +2378,7 @@
     .line 1139
     .line 1140
     .line 1141
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 1142
     .line 1143
@@ -2386,7 +2386,7 @@
     move-result-object v0
 
     .line 1145
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/InstalledExtension;->getInfo()Lcom/openmusic/app/extension/ExtensionInfo;
+    invoke-virtual {p1}, Lcom/meth/music/extension/InstalledExtension;->getInfo()Lcom/meth/music/extension/ExtensionInfo;
 
     .line 1146
     .line 1147
@@ -2394,7 +2394,7 @@
     move-result-object p1
 
     .line 1149
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/ExtensionInfo;->getVersion()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/extension/ExtensionInfo;->getVersion()Ljava/lang/String;
 
     .line 1150
     .line 1151

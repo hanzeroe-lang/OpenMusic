@@ -105,11 +105,11 @@
     .line 5
     .line 6
     .line 7
-    sget-object p1, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object p1, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 8
     .line 9
-    invoke-virtual {p1}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {p1}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 10
     .line 11

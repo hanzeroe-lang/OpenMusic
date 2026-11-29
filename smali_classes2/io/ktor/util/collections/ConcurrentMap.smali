@@ -269,14 +269,14 @@
     .line 12
     .line 13
     .line 14
-    new-instance p2, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;
+    new-instance p2, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;
 
     .line 15
     .line 16
     const/4 v2, 0x6
 
     .line 17
-    invoke-direct {p2, v1, v2}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, v1, v2}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;-><init>(Ljava/lang/Object;I)V
 
     .line 18
     .line 19

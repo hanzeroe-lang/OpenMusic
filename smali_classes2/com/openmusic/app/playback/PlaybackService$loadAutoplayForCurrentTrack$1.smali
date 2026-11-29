@@ -1543,7 +1543,7 @@
 
     .line 668
     .line 669
-    sget-object v1, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v1, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 670
     .line 671
@@ -1593,7 +1593,7 @@
     move-result-object v3
 
     .line 695
-    invoke-virtual {v1, v10, v3, v2}, Lcom/openmusic/app/data/TrackLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v10, v3, v2}, Lcom/meth/music/data/TrackLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 696
     .line 697
@@ -1968,7 +1968,7 @@
 
     .line 874
     .line 875
-    sget-object v1, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v1, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 876
     .line 877
@@ -1977,7 +1977,7 @@
     .line 878
     .line 879
     .line 880
-    invoke-virtual {v1, v10, v4, v2}, Lcom/openmusic/app/data/TrackLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v10, v4, v2}, Lcom/meth/music/data/TrackLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 881
     .line 882

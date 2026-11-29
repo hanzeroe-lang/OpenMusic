@@ -7,9 +7,9 @@
 
 
 # instance fields
-.field public final synthetic $extension:Lcom/openmusic/app/extension/InstalledExtension;
+.field public final synthetic $extension:Lcom/meth/music/extension/InstalledExtension;
 
-.field public final synthetic $profile:Lcom/openmusic/app/extension/ExtProfile;
+.field public final synthetic $profile:Lcom/meth/music/extension/ExtProfile;
 
 .field public final synthetic $r8$classId:I
 
@@ -17,7 +17,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/extension/ExtProfile;Lkotlin/coroutines/Continuation;I)V
+.method public synthetic constructor <init>(Lcom/meth/music/extension/InstalledExtension;Lcom/meth/music/extension/ExtProfile;Lkotlin/coroutines/Continuation;I)V
     .locals 0
 
     .line 1
@@ -25,11 +25,11 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object p1, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$profile:Lcom/openmusic/app/extension/ExtProfile;
+    iput-object p2, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$profile:Lcom/meth/music/extension/ExtProfile;
 
     .line 6
     .line 7
@@ -63,18 +63,18 @@
 
     .line 7
     .line 8
-    iget-object v0, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$profile:Lcom/openmusic/app/extension/ExtProfile;
+    iget-object v0, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$profile:Lcom/meth/music/extension/ExtProfile;
 
     .line 9
     .line 10
     const/4 v1, 0x1
 
     .line 11
-    iget-object v2, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 12
     .line 13
-    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/extension/ExtProfile;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;-><init>(Lcom/meth/music/extension/InstalledExtension;Lcom/meth/music/extension/ExtProfile;Lkotlin/coroutines/Continuation;I)V
 
     .line 14
     .line 15
@@ -87,18 +87,18 @@
 
     .line 18
     .line 19
-    iget-object v0, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$profile:Lcom/openmusic/app/extension/ExtProfile;
+    iget-object v0, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$profile:Lcom/meth/music/extension/ExtProfile;
 
     .line 20
     .line 21
     const/4 v1, 0x0
 
     .line 22
-    iget-object v2, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 23
     .line 24
-    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/extension/ExtProfile;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;-><init>(Lcom/meth/music/extension/InstalledExtension;Lcom/meth/music/extension/ExtProfile;Lkotlin/coroutines/Continuation;I)V
 
     .line 25
     .line 26
@@ -267,15 +267,15 @@
     .line 30
     .line 31
     .line 32
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object p1, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 33
     .line 34
-    iget-object v1, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$profile:Lcom/openmusic/app/extension/ExtProfile;
+    iget-object v1, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$profile:Lcom/meth/music/extension/ExtProfile;
 
     .line 35
     .line 36
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/ExtProfile;->getId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/extension/ExtProfile;->getId()Ljava/lang/String;
 
     .line 37
     .line 38
@@ -287,14 +287,14 @@
 
     .line 41
     .line 42
-    iget-object v2, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 43
     .line 44
     const/4 v3, 0x0
 
     .line 45
-    invoke-virtual {p1, v2, v1, v3, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->people(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v2, v1, v3, p0}, Lcom/meth/music/extension/ExtensionCalls;->people(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 46
     .line 47
@@ -369,15 +369,15 @@
     .line 77
     .line 78
     .line 79
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object p1, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 80
     .line 81
-    iget-object v1, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$profile:Lcom/openmusic/app/extension/ExtProfile;
+    iget-object v1, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$profile:Lcom/meth/music/extension/ExtProfile;
 
     .line 82
     .line 83
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/ExtProfile;->getId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/extension/ExtProfile;->getId()Ljava/lang/String;
 
     .line 84
     .line 85
@@ -389,11 +389,11 @@
 
     .line 88
     .line 89
-    iget-object v3, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v3, p0, Lcom/openmusic/app/ui/MainViewModel$openExtensionProfile$1$people$1$followers$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 90
     .line 91
-    invoke-virtual {p1, v3, v1, v2, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->people(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v3, v1, v2, p0}, Lcom/meth/music/extension/ExtensionCalls;->people(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 92
     .line 93

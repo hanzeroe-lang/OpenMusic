@@ -141,7 +141,7 @@
 
     .line 45
     .line 46
-    invoke-static {}, Lcom/openmusic/app/data/spotify/SpotifyLink$Kind;->values()[Lcom/openmusic/app/data/spotify/SpotifyLink$Kind;
+    invoke-static {}, Lcom/meth/music/data/spotify/SpotifyLink$Kind;->values()[Lcom/meth/music/data/spotify/SpotifyLink$Kind;
 
     .line 47
     .line 48
@@ -157,7 +157,7 @@
     .line 52
     .line 53
     :try_start_7
-    sget-object v6, Lcom/openmusic/app/data/spotify/SpotifyLink$Kind;->PLAYLIST:Lcom/openmusic/app/data/spotify/SpotifyLink$Kind;
+    sget-object v6, Lcom/meth/music/data/spotify/SpotifyLink$Kind;->PLAYLIST:Lcom/meth/music/data/spotify/SpotifyLink$Kind;
 
     .line 54
     .line 55
@@ -177,7 +177,7 @@
     .line 61
     :catch_7
     :try_start_8
-    sget-object v6, Lcom/openmusic/app/data/spotify/SpotifyLink$Kind;->ALBUM:Lcom/openmusic/app/data/spotify/SpotifyLink$Kind;
+    sget-object v6, Lcom/meth/music/data/spotify/SpotifyLink$Kind;->ALBUM:Lcom/meth/music/data/spotify/SpotifyLink$Kind;
 
     .line 62
     .line 63
@@ -197,7 +197,7 @@
     .line 69
     :catch_8
     :try_start_9
-    sget-object v6, Lcom/openmusic/app/data/spotify/SpotifyLink$Kind;->TRACK:Lcom/openmusic/app/data/spotify/SpotifyLink$Kind;
+    sget-object v6, Lcom/meth/music/data/spotify/SpotifyLink$Kind;->TRACK:Lcom/meth/music/data/spotify/SpotifyLink$Kind;
 
     .line 70
     .line 71
@@ -217,7 +217,7 @@
     .line 77
     :catch_9
     :try_start_a
-    sget-object v6, Lcom/openmusic/app/data/spotify/SpotifyLink$Kind;->ARTIST:Lcom/openmusic/app/data/spotify/SpotifyLink$Kind;
+    sget-object v6, Lcom/meth/music/data/spotify/SpotifyLink$Kind;->ARTIST:Lcom/meth/music/data/spotify/SpotifyLink$Kind;
 
     .line 78
     .line 79
@@ -376,7 +376,7 @@
     .line 134
     .line 135
     :catch_13
-    invoke-static {}, Lcom/openmusic/app/extension/CardKind;->values()[Lcom/openmusic/app/extension/CardKind;
+    invoke-static {}, Lcom/meth/music/extension/CardKind;->values()[Lcom/meth/music/extension/CardKind;
 
     .line 136
     .line 137
@@ -392,7 +392,7 @@
     .line 141
     .line 142
     :try_start_14
-    sget-object v3, Lcom/openmusic/app/extension/CardKind;->ALBUM:Lcom/openmusic/app/extension/CardKind;
+    sget-object v3, Lcom/meth/music/extension/CardKind;->ALBUM:Lcom/meth/music/extension/CardKind;
 
     .line 143
     .line 144
@@ -412,7 +412,7 @@
     .line 150
     :catch_14
     :try_start_15
-    sget-object v1, Lcom/openmusic/app/extension/CardKind;->ARTIST:Lcom/openmusic/app/extension/CardKind;
+    sget-object v1, Lcom/meth/music/extension/CardKind;->ARTIST:Lcom/meth/music/extension/CardKind;
 
     .line 151
     .line 152
@@ -432,7 +432,7 @@
     .line 158
     :catch_15
     :try_start_16
-    sget-object v1, Lcom/openmusic/app/extension/CardKind;->PLAYLIST:Lcom/openmusic/app/extension/CardKind;
+    sget-object v1, Lcom/meth/music/extension/CardKind;->PLAYLIST:Lcom/meth/music/extension/CardKind;
 
     .line 159
     .line 160
@@ -452,7 +452,7 @@
     .line 166
     :catch_16
     :try_start_17
-    sget-object v1, Lcom/openmusic/app/extension/CardKind;->SONG:Lcom/openmusic/app/extension/CardKind;
+    sget-object v1, Lcom/meth/music/extension/CardKind;->SONG:Lcom/meth/music/extension/CardKind;
 
     .line 167
     .line 168
@@ -472,7 +472,7 @@
     .line 174
     :catch_17
     :try_start_18
-    sget-object v1, Lcom/openmusic/app/extension/CardKind;->SHOW:Lcom/openmusic/app/extension/CardKind;
+    sget-object v1, Lcom/meth/music/extension/CardKind;->SHOW:Lcom/meth/music/extension/CardKind;
 
     .line 175
     .line 176
@@ -492,7 +492,7 @@
     .line 182
     :catch_18
     :try_start_19
-    sget-object v1, Lcom/openmusic/app/extension/CardKind;->PROFILE:Lcom/openmusic/app/extension/CardKind;
+    sget-object v1, Lcom/meth/music/extension/CardKind;->PROFILE:Lcom/meth/music/extension/CardKind;
 
     .line 183
     .line 184

@@ -1950,7 +1950,7 @@
 
     .line 913
     :pswitch_a
-    check-cast v10, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v10, Lcom/meth/music/extension/InstalledExtension;
 
     .line 914
     .line 915
@@ -2049,7 +2049,7 @@
 
     .line 958
     .line 959
-    invoke-direct {v3, v10, v9, v8}, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda2;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Landroidx/compose/runtime/MutableState;I)V
+    invoke-direct {v3, v10, v9, v8}, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda2;-><init>(Lcom/meth/music/extension/InstalledExtension;Landroidx/compose/runtime/MutableState;I)V
 
     .line 960
     .line 961
@@ -2126,7 +2126,7 @@
 
     .line 994
     :pswitch_b
-    check-cast v10, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v10, Lcom/meth/music/extension/InstalledExtension;
 
     .line 995
     .line 996
@@ -2163,7 +2163,7 @@
     move-result v2
 
     .line 1013
-    invoke-static {v10, v9, v1, v2}, Lcom/openmusic/app/ui/screens/LosslessCardKt;->ExtensionBigCard(Lcom/openmusic/app/extension/InstalledExtension;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v10, v9, v1, v2}, Lcom/openmusic/app/ui/screens/LosslessCardKt;->ExtensionBigCard(Lcom/meth/music/extension/InstalledExtension;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V
 
     .line 1014
     .line 1015

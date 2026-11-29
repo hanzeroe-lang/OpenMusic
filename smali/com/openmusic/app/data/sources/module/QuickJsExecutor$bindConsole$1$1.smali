@@ -51,7 +51,7 @@
     .line 9
     .line 10
     .line 11
-    sget-object v1, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v1, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 12
     .line 13
@@ -114,7 +114,7 @@
 
     .line 39
     .line 40
-    invoke-static/range {v1 .. v6}, Lcom/openmusic/app/data/TrackLog;->i$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v1 .. v6}, Lcom/meth/music/data/TrackLog;->i$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 41
     .line 42
@@ -139,7 +139,7 @@
     .line 50
     .line 51
     .line 52
-    sget-object p1, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object p1, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 53
     .line 54
@@ -202,7 +202,7 @@
     move-object v0, p1
 
     .line 81
-    invoke-static/range {v0 .. v5}, Lcom/openmusic/app/data/TrackLog;->w$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v0 .. v5}, Lcom/meth/music/data/TrackLog;->w$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 82
     .line 83
@@ -227,7 +227,7 @@
     .line 91
     .line 92
     .line 93
-    sget-object p1, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object p1, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 94
     .line 95
@@ -290,7 +290,7 @@
     move-object v0, p1
 
     .line 122
-    invoke-static/range {v0 .. v5}, Lcom/openmusic/app/data/TrackLog;->e$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v0 .. v5}, Lcom/meth/music/data/TrackLog;->e$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 123
     .line 124
@@ -315,7 +315,7 @@
     .line 132
     .line 133
     .line 134
-    sget-object p1, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object p1, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 135
     .line 136
@@ -378,7 +378,7 @@
     move-object v0, p1
 
     .line 163
-    invoke-static/range {v0 .. v5}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v0 .. v5}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 164
     .line 165

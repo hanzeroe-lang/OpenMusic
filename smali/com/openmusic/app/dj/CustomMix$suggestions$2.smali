@@ -411,7 +411,7 @@
     move-object v5, p2
 
     .line 51
-    check-cast v5, Lcom/openmusic/app/extension/ExtSong;
+    check-cast v5, Lcom/meth/music/extension/ExtSong;
 
     .line 52
     .line 53
@@ -1210,7 +1210,7 @@
 
     .line 228
     .line 229
-    check-cast v3, Lcom/openmusic/app/extension/ExtSong;
+    check-cast v3, Lcom/meth/music/extension/ExtSong;
 
     .line 230
     .line 231
@@ -1266,7 +1266,7 @@
 
     .line 255
     .line 256
-    check-cast v3, Lcom/openmusic/app/extension/ExtSong;
+    check-cast v3, Lcom/meth/music/extension/ExtSong;
 
     .line 257
     .line 258
@@ -1316,7 +1316,7 @@
 
     .line 278
     .line 279
-    sget-object v6, Lcom/openmusic/app/data/spotify/SpotifyImporter;->INSTANCE:Lcom/openmusic/app/data/spotify/SpotifyImporter;
+    sget-object v6, Lcom/meth/music/data/spotify/SpotifyImporter;->INSTANCE:Lcom/meth/music/data/spotify/SpotifyImporter;
 
     .line 280
     .line 281
@@ -1329,7 +1329,7 @@
     .line 284
     .line 285
     .line 286
-    invoke-static {v3}, Lcom/openmusic/app/ui/MainViewModel;->asTrack(Lcom/openmusic/app/extension/ExtSong;)Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    invoke-static {v3}, Lcom/openmusic/app/ui/MainViewModel;->asTrack(Lcom/meth/music/extension/ExtSong;)Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 287
     .line 288
@@ -1377,7 +1377,7 @@
 
     .line 309
     .line 310
-    invoke-virtual {v6, v3, v1}, Lcom/openmusic/app/data/spotify/SpotifyImporter;->matchTrack(Lcom/openmusic/app/data/spotify/SpotifyTrack;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v6, v3, v1}, Lcom/meth/music/data/spotify/SpotifyImporter;->matchTrack(Lcom/meth/music/data/spotify/SpotifyTrack;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 311
     .line 312

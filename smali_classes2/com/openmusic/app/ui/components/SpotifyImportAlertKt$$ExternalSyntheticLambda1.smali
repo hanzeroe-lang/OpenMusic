@@ -1492,11 +1492,11 @@
     move-result-object v2
 
     .line 684
-    check-cast v2, Lcom/openmusic/app/data/spotify/SpotifyImportTrack;
+    check-cast v2, Lcom/meth/music/data/spotify/SpotifyImportTrack;
 
     .line 685
     .line 686
-    invoke-virtual {v2}, Lcom/openmusic/app/data/spotify/SpotifyImportTrack;->getArtist()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/data/spotify/SpotifyImportTrack;->getArtist()Ljava/lang/String;
 
     .line 687
     .line 688
@@ -1516,7 +1516,7 @@
 
     .line 695
     .line 696
-    invoke-virtual {v2}, Lcom/openmusic/app/data/spotify/SpotifyImportTrack;->getTitle()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/data/spotify/SpotifyImportTrack;->getTitle()Ljava/lang/String;
 
     .line 697
     .line 698
@@ -1532,7 +1532,7 @@
 
     .line 702
     :cond_3
-    invoke-virtual {v2}, Lcom/openmusic/app/data/spotify/SpotifyImportTrack;->getTitle()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/data/spotify/SpotifyImportTrack;->getTitle()Ljava/lang/String;
 
     .line 703
     .line 704
@@ -1540,7 +1540,7 @@
     move-result-object v3
 
     .line 706
-    invoke-virtual {v2}, Lcom/openmusic/app/data/spotify/SpotifyImportTrack;->getArtist()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/data/spotify/SpotifyImportTrack;->getArtist()Ljava/lang/String;
 
     .line 707
     .line 708

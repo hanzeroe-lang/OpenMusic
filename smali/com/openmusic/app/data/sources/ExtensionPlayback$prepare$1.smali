@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final synthetic $extension:Lcom/openmusic/app/extension/InstalledExtension;
+.field public final synthetic $extension:Lcom/meth/music/extension/InstalledExtension;
 
 .field public final synthetic $r8$classId:I
 
@@ -17,7 +17,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
+.method public synthetic constructor <init>(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
     .locals 0
 
     .line 1
@@ -25,7 +25,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object p1, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 4
     .line 5
@@ -70,11 +70,11 @@
     const/4 v1, 0x3
 
     .line 11
-    iget-object v2, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 12
     .line 13
-    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;-><init>(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
 
     .line 14
     .line 15
@@ -94,11 +94,11 @@
     const/4 v1, 0x2
 
     .line 22
-    iget-object v2, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 23
     .line 24
-    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;-><init>(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
 
     .line 25
     .line 26
@@ -118,11 +118,11 @@
     const/4 v1, 0x1
 
     .line 33
-    iget-object v2, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 34
     .line 35
-    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;-><init>(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
 
     .line 36
     .line 37
@@ -142,11 +142,11 @@
     const/4 v1, 0x0
 
     .line 44
-    iget-object v2, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 45
     .line 46
-    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v2, v0, p2, v1}, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;-><init>(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
 
     .line 47
     .line 48
@@ -375,7 +375,7 @@
     .line 30
     .line 31
     .line 32
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object p1, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 33
     .line 34
@@ -403,14 +403,14 @@
 
     .line 45
     .line 46
-    iget-object v2, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 47
     .line 48
     const/4 v3, 0x0
 
     .line 49
-    invoke-virtual {p1, v2, v1, v3, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->searchOne(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lcom/openmusic/app/extension/SearchKind;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v2, v1, v3, p0}, Lcom/meth/music/extension/ExtensionCalls;->searchOne(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lcom/meth/music/extension/SearchKind;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 50
     .line 51
@@ -495,7 +495,7 @@
     const/4 v3, 0x1
 
     .line 87
-    iget-object v4, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v4, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 88
     .line 89
@@ -503,7 +503,7 @@
 
     .line 90
     .line 91
-    invoke-direct {p1, v4, v5, v1, v3}, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v4, v5, v1, v3}, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;-><init>(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;I)V
 
     .line 92
     .line 93
@@ -592,7 +592,7 @@
     .line 131
     .line 132
     .line 133
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object p1, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 134
     .line 135
@@ -600,7 +600,7 @@
 
     .line 136
     .line 137
-    iget-object v1, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v1, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 138
     .line 139
@@ -608,7 +608,7 @@
 
     .line 140
     .line 141
-    invoke-virtual {p1, v1, v2, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->audioUrl(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v1, v2, p0}, Lcom/meth/music/extension/ExtensionCalls;->audioUrl(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 142
     .line 143
@@ -703,7 +703,7 @@
     .line 182
     .line 183
     .line 184
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object p1, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 185
     .line 186
@@ -711,11 +711,11 @@
 
     .line 187
     .line 188
-    iget-object v1, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v1, p0, Lcom/openmusic/app/data/sources/ExtensionPlayback$prepare$1;->$extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 189
     .line 190
-    invoke-virtual {p1, v1, v2, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->drmPrepare(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v1, v2, p0}, Lcom/meth/music/extension/ExtensionCalls;->drmPrepare(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 191
     .line 192

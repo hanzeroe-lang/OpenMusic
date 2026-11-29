@@ -159,7 +159,7 @@
 
     .line 39
     .line 40
-    check-cast p1, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast p1, Lcom/meth/music/extension/InstalledExtension;
 
     .line 41
     .line 42
@@ -214,11 +214,11 @@
 
     .line 66
     .line 67
-    sget-object p2, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object p2, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 68
     .line 69
-    invoke-virtual {p2, p1}, Lcom/openmusic/app/extension/ExtensionHost;->find(Ljava/lang/String;)Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {p2, p1}, Lcom/meth/music/extension/ExtensionHost;->find(Ljava/lang/String;)Lcom/meth/music/extension/InstalledExtension;
 
     .line 70
     .line 71
@@ -238,7 +238,7 @@
 
     .line 78
     :cond_3
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v2, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 79
     .line 80
@@ -270,7 +270,7 @@
 
     .line 93
     .line 94
-    invoke-virtual {v2, p2, v0}, Lcom/openmusic/app/extension/ExtensionCalls;->drmCertificate(Lcom/openmusic/app/extension/InstalledExtension;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v2, p2, v0}, Lcom/meth/music/extension/ExtensionCalls;->drmCertificate(Lcom/meth/music/extension/InstalledExtension;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 95
     .line 96

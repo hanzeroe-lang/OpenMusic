@@ -4091,11 +4091,11 @@
 
     .line 130
     .line 131
-    sget-object v7, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v7, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 132
     .line 133
-    invoke-virtual {v7}, Lcom/openmusic/app/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
+    invoke-virtual {v7}, Lcom/meth/music/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
 
     .line 134
     .line 135
@@ -4135,7 +4135,7 @@
 
     .line 152
     .line 153
-    check-cast v16, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v16, Lcom/meth/music/extension/InstalledExtension;
 
     .line 154
     .line 155
@@ -4143,7 +4143,7 @@
 
     .line 156
     .line 157
-    invoke-virtual/range {v16 .. v16}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual/range {v16 .. v16}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 158
     .line 159
@@ -4687,7 +4687,7 @@
 
     .line 406
     .line 407
-    invoke-direct/range {v0 .. v13}, Lcom/openmusic/app/ui/library/MethNewButtonKt$$ExternalSyntheticLambda2;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/activity/compose/ManagedActivityResultLauncher;Lcom/openmusic/app/ui/MainViewModel;Landroid/content/Context;Ljava/lang/String;Lkotlinx/coroutines/CoroutineScope;)V
+    invoke-direct/range {v0 .. v13}, Lcom/openmusic/app/ui/library/MethNewButtonKt$$ExternalSyntheticLambda2;-><init>(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/activity/compose/ManagedActivityResultLauncher;Lcom/openmusic/app/ui/MainViewModel;Landroid/content/Context;Ljava/lang/String;Lkotlinx/coroutines/CoroutineScope;)V
 
     .line 408
     .line 409

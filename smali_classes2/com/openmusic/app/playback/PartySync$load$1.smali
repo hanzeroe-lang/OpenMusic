@@ -1998,7 +1998,7 @@
 
     .line 584
     .line 585
-    check-cast v2, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v2, Lcom/meth/music/extension/InstalledExtension;
 
     .line 586
     .line 587
@@ -2032,11 +2032,11 @@
 
     .line 601
     .line 602
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v2, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 603
     .line 604
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/ExtensionCalls;->editor()Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {v2}, Lcom/meth/music/extension/ExtensionCalls;->editor()Lcom/meth/music/extension/InstalledExtension;
 
     .line 605
     .line 606
@@ -2062,7 +2062,7 @@
     .line 616
     .line 617
     :cond_18
-    sget-object v4, Lcom/openmusic/app/extension/InviteKind;->EXISTING_PLAYLIST:Lcom/openmusic/app/extension/InviteKind;
+    sget-object v4, Lcom/meth/music/extension/InviteKind;->EXISTING_PLAYLIST:Lcom/meth/music/extension/InviteKind;
 
     .line 618
     .line 619
@@ -2094,7 +2094,7 @@
 
     .line 632
     .line 633
-    invoke-virtual {v2, v3, v4, v9, v5}, Lcom/openmusic/app/extension/ExtensionCalls;->invite(Lcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/extension/InviteKind;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v2, v3, v4, v9, v5}, Lcom/meth/music/extension/ExtensionCalls;->invite(Lcom/meth/music/extension/InstalledExtension;Lcom/meth/music/extension/InviteKind;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 634
     .line 635
@@ -5039,7 +5039,7 @@
 
     .line 2001
     :cond_62
-    sget-object v10, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v10, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 2002
     .line 2003
@@ -5088,7 +5088,7 @@
     const/4 v13, 0x0
 
     .line 2024
-    invoke-static/range {v10 .. v15}, Lcom/openmusic/app/data/TrackLog;->w$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v10 .. v15}, Lcom/meth/music/data/TrackLog;->w$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 2025
     .line 2026

@@ -375,7 +375,7 @@
 
     .line 103
     .line 104
-    sget-object v2, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v2, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 105
     .line 106
@@ -407,7 +407,7 @@
 
     .line 119
     .line 120
-    invoke-virtual {v2, v3, v0, v1}, Lcom/openmusic/app/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v2, v3, v0, v1}, Lcom/meth/music/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 121
     .line 122

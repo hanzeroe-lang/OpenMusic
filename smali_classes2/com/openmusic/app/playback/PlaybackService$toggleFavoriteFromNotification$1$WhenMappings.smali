@@ -12,7 +12,7 @@
     .locals 3
 
     .line 1
-    invoke-static {}, Lcom/openmusic/app/extension/KilexSpotify$Like;->values()[Lcom/openmusic/app/extension/KilexSpotify$Like;
+    invoke-static {}, Lcom/meth/music/extension/KilexSpotify$Like;->values()[Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 2
     .line 3
@@ -28,7 +28,7 @@
     .line 7
     .line 8
     :try_start_0
-    sget-object v1, Lcom/openmusic/app/extension/KilexSpotify$Like;->TOOK:Lcom/openmusic/app/extension/KilexSpotify$Like;
+    sget-object v1, Lcom/meth/music/extension/KilexSpotify$Like;->TOOK:Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 9
     .line 10
@@ -51,7 +51,7 @@
     .line 17
     :catch_0
     :try_start_1
-    sget-object v1, Lcom/openmusic/app/extension/KilexSpotify$Like;->KEPT_FOR_LATER:Lcom/openmusic/app/extension/KilexSpotify$Like;
+    sget-object v1, Lcom/meth/music/extension/KilexSpotify$Like;->KEPT_FOR_LATER:Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 18
     .line 19
@@ -74,7 +74,7 @@
     .line 26
     :catch_1
     :try_start_2
-    sget-object v1, Lcom/openmusic/app/extension/KilexSpotify$Like;->REFUSED:Lcom/openmusic/app/extension/KilexSpotify$Like;
+    sget-object v1, Lcom/meth/music/extension/KilexSpotify$Like;->REFUSED:Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 27
     .line 28
@@ -97,7 +97,7 @@
     .line 35
     :catch_2
     :try_start_3
-    sget-object v1, Lcom/openmusic/app/extension/KilexSpotify$Like;->NOT_THERE:Lcom/openmusic/app/extension/KilexSpotify$Like;
+    sget-object v1, Lcom/meth/music/extension/KilexSpotify$Like;->NOT_THERE:Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 36
     .line 37

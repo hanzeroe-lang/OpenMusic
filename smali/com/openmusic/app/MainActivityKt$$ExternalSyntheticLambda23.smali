@@ -1317,7 +1317,7 @@
 
     .line 574
     :pswitch_e
-    check-cast v14, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v14, Lcom/meth/music/extension/InstalledExtension;
 
     .line 575
     .line 576
@@ -1391,7 +1391,7 @@
 
     .line 607
     .line 608
-    invoke-virtual {v14}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v14}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 609
     .line 610

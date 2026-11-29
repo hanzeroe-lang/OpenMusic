@@ -12114,7 +12114,7 @@
     .line 1447
     .line 1448
     .line 1449
-    sget-object v4, Lcom/openmusic/app/extension/ExtRef;->Companion:Lcom/openmusic/app/extension/ExtRef$Companion;
+    sget-object v4, Lcom/meth/music/extension/ExtRef;->Companion:Lcom/meth/music/extension/ExtRef$Companion;
 
     .line 1450
     .line 1451
@@ -12126,7 +12126,7 @@
     move-result-object v5
 
     .line 1455
-    invoke-virtual {v4, v5}, Lcom/openmusic/app/extension/ExtRef$Companion;->isArtist(Ljava/lang/String;)Z
+    invoke-virtual {v4, v5}, Lcom/meth/music/extension/ExtRef$Companion;->isArtist(Ljava/lang/String;)Z
 
     .line 1456
     .line 1457

@@ -267,7 +267,7 @@
     .line 36
     .line 37
     .line 38
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object p1, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 39
     .line 40
@@ -279,7 +279,7 @@
 
     .line 43
     .line 44
-    invoke-virtual {p1, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->moods(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, p0}, Lcom/meth/music/extension/ExtensionCalls;->moods(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 45
     .line 46
@@ -444,7 +444,7 @@
     .line 120
     .line 121
     .line 122
-    sget-object v3, Lcom/openmusic/app/extension/ExtensionUpdater;->INSTANCE:Lcom/openmusic/app/extension/ExtensionUpdater;
+    sget-object v3, Lcom/meth/music/extension/ExtensionUpdater;->INSTANCE:Lcom/meth/music/extension/ExtensionUpdater;
 
     .line 123
     .line 124
@@ -480,7 +480,7 @@
     move-object v6, p0
 
     .line 138
-    invoke-static/range {v3 .. v8}, Lcom/openmusic/app/extension/ExtensionUpdater;->check$default(Lcom/openmusic/app/extension/ExtensionUpdater;Landroid/content/Context;ZLkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+    invoke-static/range {v3 .. v8}, Lcom/meth/music/extension/ExtensionUpdater;->check$default(Lcom/meth/music/extension/ExtensionUpdater;Landroid/content/Context;ZLkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
 
     .line 139
     .line 140

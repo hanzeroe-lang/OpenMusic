@@ -3060,11 +3060,11 @@
     move-result-object v15
 
     .line 1273
-    check-cast v15, Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    check-cast v15, Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 1274
     .line 1275
-    invoke-virtual {v15}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v15}, Lcom/meth/music/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
 
     .line 1276
     .line 1277

@@ -17,7 +17,7 @@
 
 .field public final synthetic f$3:Lcom/openmusic/app/ui/MainViewModel;
 
-.field public final synthetic f$4:Lcom/openmusic/app/extension/ExtRef;
+.field public final synthetic f$4:Lcom/meth/music/extension/ExtRef;
 
 .field public final synthetic f$5:Lkotlinx/coroutines/CoroutineScope;
 
@@ -31,7 +31,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(ZLcom/openmusic/app/data/model/ServiceProfileInfo;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/extension/ExtRef;Lkotlinx/coroutines/CoroutineScope;Landroid/content/Context;Ljava/lang/String;ZLandroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;)V
+.method public synthetic constructor <init>(ZLcom/openmusic/app/data/model/ServiceProfileInfo;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/extension/ExtRef;Lkotlinx/coroutines/CoroutineScope;Landroid/content/Context;Ljava/lang/String;ZLandroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;)V
     .locals 0
 
     .line 1
@@ -56,7 +56,7 @@
 
     .line 11
     .line 12
-    iput-object p5, p0, Lcom/openmusic/app/ui/components/ArtistMoreButtonKt$$ExternalSyntheticLambda4;->f$4:Lcom/openmusic/app/extension/ExtRef;
+    iput-object p5, p0, Lcom/openmusic/app/ui/components/ArtistMoreButtonKt$$ExternalSyntheticLambda4;->f$4:Lcom/meth/music/extension/ExtRef;
 
     .line 13
     .line 14
@@ -978,7 +978,7 @@
     .line 448
     .line 449
     :goto_6
-    iget-object v7, v0, Lcom/openmusic/app/ui/components/ArtistMoreButtonKt$$ExternalSyntheticLambda4;->f$4:Lcom/openmusic/app/extension/ExtRef;
+    iget-object v7, v0, Lcom/openmusic/app/ui/components/ArtistMoreButtonKt$$ExternalSyntheticLambda4;->f$4:Lcom/meth/music/extension/ExtRef;
 
     .line 450
     .line 451
@@ -986,7 +986,7 @@
 
     .line 452
     .line 453
-    invoke-virtual {v7}, Lcom/openmusic/app/extension/ExtRef;->getKind()Lcom/openmusic/app/extension/CardKind;
+    invoke-virtual {v7}, Lcom/meth/music/extension/ExtRef;->getKind()Lcom/meth/music/extension/CardKind;
 
     .line 454
     .line 455
@@ -994,7 +994,7 @@
     move-result-object v8
 
     .line 457
-    sget-object v9, Lcom/openmusic/app/extension/CardKind;->ARTIST:Lcom/openmusic/app/extension/CardKind;
+    sget-object v9, Lcom/meth/music/extension/CardKind;->ARTIST:Lcom/meth/music/extension/CardKind;
 
     .line 458
     .line 459

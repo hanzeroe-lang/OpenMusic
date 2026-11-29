@@ -889,11 +889,11 @@
     move-result-object v0
 
     .line 368
-    sget-object v1, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v1, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 369
     .line 370
-    invoke-virtual {v1}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v1}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 371
     .line 372

@@ -176,7 +176,7 @@
 
     .line 61
     .line 62
-    check-cast v1, Lcom/openmusic/app/extension/ExtensionFeature;
+    check-cast v1, Lcom/meth/music/extension/ExtensionFeature;
 
     .line 63
     .line 64

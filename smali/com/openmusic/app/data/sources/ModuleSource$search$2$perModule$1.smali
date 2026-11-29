@@ -709,7 +709,7 @@
     .line 182
     .line 183
     :cond_5
-    sget-object v4, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v4, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 184
     .line 185
@@ -779,7 +779,7 @@
 
     .line 220
     .line 221
-    invoke-virtual {v4, v3, v1, v2}, Lcom/openmusic/app/data/TrackLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v4, v3, v1, v2}, Lcom/meth/music/data/TrackLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 222
     .line 223
@@ -1317,14 +1317,14 @@
 
     .line 476
     :cond_e
-    new-instance v1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    new-instance v1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 477
     .line 478
     const/4 v4, 0x2
 
     .line 479
-    invoke-direct {v1, v14, v12, v4}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v1, v14, v12, v4}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
 
     .line 480
     .line 481

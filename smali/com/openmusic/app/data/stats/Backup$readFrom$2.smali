@@ -3256,11 +3256,11 @@
     move-result-object v2
 
     .line 323
-    sget-object v3, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v3, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 324
     .line 325
-    invoke-virtual {v3}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v3}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 326
     .line 327
@@ -4049,7 +4049,7 @@
 
     .line 685
     :cond_16
-    sget-object v3, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v3, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 686
     .line 687
@@ -4086,7 +4086,7 @@
     const/4 v6, 0x0
 
     .line 702
-    invoke-static/range {v3 .. v8}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v3 .. v8}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 703
     .line 704

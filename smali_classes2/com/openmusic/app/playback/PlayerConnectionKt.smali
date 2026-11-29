@@ -5725,11 +5725,11 @@
     .line 124
     .line 125
     :cond_3
-    sget-object v13, Lcom/openmusic/app/extension/ExtensionAudio;->INSTANCE:Lcom/openmusic/app/extension/ExtensionAudio;
+    sget-object v13, Lcom/meth/music/extension/ExtensionAudio;->INSTANCE:Lcom/meth/music/extension/ExtensionAudio;
 
     .line 126
     .line 127
-    invoke-virtual {v13, v3}, Lcom/openmusic/app/extension/ExtensionAudio;->isOne(Ljava/lang/String;)Z
+    invoke-virtual {v13, v3}, Lcom/meth/music/extension/ExtensionAudio;->isOne(Ljava/lang/String;)Z
 
     .line 128
     .line 129

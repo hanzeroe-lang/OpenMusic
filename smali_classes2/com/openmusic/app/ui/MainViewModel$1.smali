@@ -188,7 +188,7 @@
 
     .line 43
     .line 44
-    sget-object v3, Lcom/openmusic/app/extension/ExtensionFeature;->HOME:Lcom/openmusic/app/extension/ExtensionFeature;
+    sget-object v3, Lcom/meth/music/extension/ExtensionFeature;->HOME:Lcom/meth/music/extension/ExtensionFeature;
 
     .line 45
     .line 46
@@ -196,7 +196,7 @@
 
     .line 47
     .line 48
-    invoke-static {v4, v3}, Lcom/openmusic/app/ui/MainViewModel;->access$extensionsServing(Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/extension/ExtensionFeature;)Lkotlinx/coroutines/flow/Flow;
+    invoke-static {v4, v3}, Lcom/openmusic/app/ui/MainViewModel;->access$extensionsServing(Lcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/extension/ExtensionFeature;)Lkotlinx/coroutines/flow/Flow;
 
     .line 49
     .line 50

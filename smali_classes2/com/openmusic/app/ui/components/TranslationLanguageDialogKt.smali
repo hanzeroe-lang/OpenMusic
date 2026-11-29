@@ -4423,7 +4423,7 @@
 
     .line 967
     .line 968
-    new-instance v2, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+    new-instance v2, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
 
     .line 969
     .line 970
@@ -4442,7 +4442,7 @@
 
     .line 976
     .line 977
-    invoke-direct/range {v2 .. v7}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v2 .. v7}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 978
     .line 979

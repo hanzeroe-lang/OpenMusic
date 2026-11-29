@@ -3363,11 +3363,11 @@
     .line 1178
     .line 1179
     .line 1180
-    new-instance v6, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    new-instance v6, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 1181
     .line 1182
-    invoke-direct {v6, v0, v2, v10}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {v6, v0, v2, v10}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
 
     .line 1183
     .line 1184

@@ -518,11 +518,11 @@
 
     .line 75
     .line 76
-    sget-object v3, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v3, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 77
     .line 78
-    invoke-virtual {v3, v2}, Lcom/openmusic/app/extension/ExtensionHost;->find(Ljava/lang/String;)Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {v3, v2}, Lcom/meth/music/extension/ExtensionHost;->find(Ljava/lang/String;)Lcom/meth/music/extension/InstalledExtension;
 
     .line 79
     .line 80
@@ -587,7 +587,7 @@
     move-object v5, v0
 
     .line 106
-    invoke-direct/range {v2 .. v9}, Lcom/openmusic/app/ui/MainViewModel$fetchMoodHome$2$2;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/data/model/HomeMood;Lkotlin/jvm/internal/Ref$IntRef;Lkotlin/jvm/internal/Ref$ObjectRef;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v2 .. v9}, Lcom/openmusic/app/ui/MainViewModel$fetchMoodHome$2$2;-><init>(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/data/model/HomeMood;Lkotlin/jvm/internal/Ref$IntRef;Lkotlin/jvm/internal/Ref$ObjectRef;Lkotlin/coroutines/Continuation;)V
 
     .line 107
     .line 108

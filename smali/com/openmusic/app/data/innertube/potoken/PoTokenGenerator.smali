@@ -270,7 +270,7 @@
 
     .line 83
     :try_start_1
-    sget-object v6, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v6, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 84
     .line 85
@@ -329,7 +329,7 @@
     const/4 v9, 0x0
 
     .line 111
-    invoke-static/range {v6 .. v11}, Lcom/openmusic/app/data/TrackLog;->e$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v6 .. v11}, Lcom/meth/music/data/TrackLog;->e$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 112
     .line 113
@@ -514,7 +514,7 @@
     move-result v10
 
     .line 3
-    sget-object v11, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v11, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     iget-boolean v0, v1, Lcom/openmusic/app/data/innertube/potoken/PoTokenGenerator;->webViewBadImpl:Z
 
@@ -544,7 +544,7 @@
 
     const/4 v14, 0x0
 
-    invoke-static/range {v11 .. v16}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v11 .. v16}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     if-eqz v10, :cond_8
 
@@ -630,7 +630,7 @@
 
     .line 6
     :goto_3
-    sget-object v2, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v2, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -663,14 +663,14 @@
 
     const/4 v5, 0x0
 
-    invoke-static/range {v2 .. v7}, Lcom/openmusic/app/data/TrackLog;->e$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v2 .. v7}, Lcom/meth/music/data/TrackLog;->e$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 7
     throw v0
 
     .line 8
     :catch_4
-    sget-object v10, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v10, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     const/4 v14, 0x4
 
@@ -682,7 +682,7 @@
 
     const/4 v13, 0x0
 
-    invoke-static/range {v10 .. v15}, Lcom/openmusic/app/data/TrackLog;->e$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v10 .. v15}, Lcom/meth/music/data/TrackLog;->e$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 9
     iput-boolean v9, v1, Lcom/openmusic/app/data/innertube/potoken/PoTokenGenerator;->webViewBadImpl:Z
@@ -695,7 +695,7 @@
 
     .line 11
     :goto_5
-    sget-object v9, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v9, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     const/4 v13, 0x4
 
@@ -707,7 +707,7 @@
 
     const/4 v12, 0x0
 
-    invoke-static/range {v9 .. v14}, Lcom/openmusic/app/data/TrackLog;->w$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v9 .. v14}, Lcom/meth/music/data/TrackLog;->w$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 12
     invoke-static {v5}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
@@ -774,7 +774,7 @@
 
     const/4 v14, 0x0
 
-    invoke-static/range {v11 .. v16}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v11 .. v16}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     return-object v4
 .end method
@@ -1140,7 +1140,7 @@
     if-eqz v0, :cond_e
 
     .line 22
-    sget-object v16, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v16, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     const-string v17, "PoTokenGenerator"
 
@@ -1164,7 +1164,7 @@
 
     const/16 v19, 0x0
 
-    invoke-static/range {v16 .. v21}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v16 .. v21}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 23
     iget-object v2, v1, Lcom/openmusic/app/data/innertube/potoken/PoTokenGenerator;->webPoTokenGenerator:Lcom/openmusic/app/data/innertube/potoken/PoTokenWebView;
@@ -1290,7 +1290,7 @@
     iput-object v13, v1, Lcom/openmusic/app/data/innertube/potoken/PoTokenGenerator;->webPoTokenSessionId:Ljava/lang/String;
 
     .line 33
-    sget-object v16, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v16, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     const-string v17, "PoTokenGenerator"
 
@@ -1302,7 +1302,7 @@
 
     const/16 v19, 0x0
 
-    invoke-static/range {v16 .. v21}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v16 .. v21}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_4
 
@@ -1466,7 +1466,7 @@
     .catchall {:try_start_c .. :try_end_c} :catchall_0
 
     .line 40
-    sget-object v16, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v16, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     const/16 v20, 0x4
 
@@ -1478,7 +1478,7 @@
 
     const/16 v19, 0x0
 
-    invoke-static/range {v16 .. v21}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v16 .. v21}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 41
     new-instance v2, Lcom/openmusic/app/data/innertube/potoken/PoTokenResult;
@@ -1498,7 +1498,7 @@
     if-nez v2, :cond_12
 
     .line 42
-    sget-object v16, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v16, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     const/16 v20, 0x4
 
@@ -1510,7 +1510,7 @@
 
     const/16 v19, 0x0
 
-    invoke-static/range {v16 .. v21}, Lcom/openmusic/app/data/TrackLog;->e$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v16 .. v21}, Lcom/meth/music/data/TrackLog;->e$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 43
     invoke-static {v10}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;

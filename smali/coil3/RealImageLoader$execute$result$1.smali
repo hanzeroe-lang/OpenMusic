@@ -1230,7 +1230,7 @@
 
     .line 232
     .line 233
-    sget-object v11, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v11, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 234
     .line 235
@@ -1262,7 +1262,7 @@
 
     .line 248
     .line 249
-    invoke-virtual {v11, v12, v5, v2}, Lcom/openmusic/app/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v11, v12, v5, v2}, Lcom/meth/music/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 250
     .line 251
@@ -3238,7 +3238,7 @@
 
     .line 378
     :cond_f
-    sget-object v3, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v3, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 379
     .line 380
@@ -3270,7 +3270,7 @@
 
     .line 393
     .line 394
-    invoke-virtual {v3, v4, v1, v2}, Lcom/openmusic/app/data/TrackLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v3, v4, v1, v2}, Lcom/meth/music/data/TrackLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 395
     .line 396
@@ -3360,7 +3360,7 @@
 
     .line 36
     .line 37
-    check-cast v4, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v4, Lcom/meth/music/extension/InstalledExtension;
 
     .line 38
     .line 39
@@ -3398,7 +3398,7 @@
 
     .line 54
     .line 55
-    check-cast v5, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v5, Lcom/meth/music/extension/InstalledExtension;
 
     .line 56
     .line 57
@@ -3420,11 +3420,11 @@
     .line 64
     .line 65
     .line 66
-    sget-object v5, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v5, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 67
     .line 68
-    invoke-virtual {v5}, Lcom/openmusic/app/extension/ExtensionCalls;->editor()Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {v5}, Lcom/meth/music/extension/ExtensionCalls;->editor()Lcom/meth/music/extension/InstalledExtension;
 
     .line 69
     .line 70
@@ -3493,7 +3493,7 @@
 
     .line 100
     .line 101
-    sget-object v9, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v9, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 102
     .line 103
@@ -3517,7 +3517,7 @@
 
     .line 112
     .line 113
-    invoke-virtual {v9, v5, v1, v8, v0}, Lcom/openmusic/app/extension/ExtensionCalls;->setPlaylistCover(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v9, v5, v1, v8, v0}, Lcom/meth/music/extension/ExtensionCalls;->setPlaylistCover(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 114
     .line 115
@@ -3590,7 +3590,7 @@
     .line 142
     .line 143
     .line 144
-    new-instance v4, Lcom/openmusic/app/extension/ExtRef;
+    new-instance v4, Lcom/meth/music/extension/ExtRef;
 
     .line 145
     .line 146
@@ -3599,7 +3599,7 @@
     .line 147
     .line 148
     .line 149
-    invoke-virtual {v5}, Lcom/openmusic/app/extension/InstalledExtension;->getId()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/meth/music/extension/InstalledExtension;->getId()Ljava/lang/String;
 
     .line 150
     .line 151
@@ -3607,16 +3607,16 @@
     move-result-object v5
 
     .line 153
-    sget-object v6, Lcom/openmusic/app/extension/CardKind;->PLAYLIST:Lcom/openmusic/app/extension/CardKind;
+    sget-object v6, Lcom/meth/music/extension/CardKind;->PLAYLIST:Lcom/meth/music/extension/CardKind;
 
     .line 154
     .line 155
-    invoke-direct {v4, v5, v6, v1}, Lcom/openmusic/app/extension/ExtRef;-><init>(Ljava/lang/String;Lcom/openmusic/app/extension/CardKind;Ljava/lang/String;)V
+    invoke-direct {v4, v5, v6, v1}, Lcom/meth/music/extension/ExtRef;-><init>(Ljava/lang/String;Lcom/meth/music/extension/CardKind;Ljava/lang/String;)V
 
     .line 156
     .line 157
     .line 158
-    invoke-virtual {v4}, Lcom/openmusic/app/extension/ExtRef;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/meth/music/extension/ExtRef;->getBrowseId()Ljava/lang/String;
 
     .line 159
     .line 160
@@ -4024,7 +4024,7 @@
     .line 37
     .line 38
     .line 39
-    sget-object p1, Lcom/openmusic/app/extension/KilexSpotify;->INSTANCE:Lcom/openmusic/app/extension/KilexSpotify;
+    sget-object p1, Lcom/meth/music/extension/KilexSpotify;->INSTANCE:Lcom/meth/music/extension/KilexSpotify;
 
     .line 40
     .line 41
@@ -4048,7 +4048,7 @@
 
     .line 50
     .line 51
-    invoke-virtual {p1, v4, v1, v6, p0}, Lcom/openmusic/app/extension/KilexSpotify;->createPlaylist(Landroid/content/Context;Ljava/lang/String;Ljava/util/List;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v4, v1, v6, p0}, Lcom/meth/music/extension/KilexSpotify;->createPlaylist(Landroid/content/Context;Ljava/lang/String;Ljava/util/List;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 52
     .line 53
@@ -4065,7 +4065,7 @@
     .line 58
     :cond_2
     :goto_0
-    check-cast p1, Lcom/openmusic/app/extension/ExtCard;
+    check-cast p1, Lcom/meth/music/extension/ExtCard;
 
     .line 59
     .line 60
@@ -4115,7 +4115,7 @@
 
     .line 82
     .line 83
-    check-cast v4, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v4, Lcom/meth/music/extension/InstalledExtension;
 
     .line 84
     .line 85
@@ -4128,11 +4128,11 @@
     .line 88
     .line 89
     .line 90
-    sget-object v6, Lcom/openmusic/app/extension/ExtensionContent;->INSTANCE:Lcom/openmusic/app/extension/ExtensionContent;
+    sget-object v6, Lcom/meth/music/extension/ExtensionContent;->INSTANCE:Lcom/meth/music/extension/ExtensionContent;
 
     .line 91
     .line 92
-    invoke-virtual {v4}, Lcom/openmusic/app/extension/InstalledExtension;->getId()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/meth/music/extension/InstalledExtension;->getId()Ljava/lang/String;
 
     .line 93
     .line 94
@@ -4140,7 +4140,7 @@
     move-result-object v7
 
     .line 96
-    invoke-virtual {v4}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 97
     .line 98
@@ -4148,7 +4148,7 @@
     move-result-object v4
 
     .line 100
-    invoke-virtual {v6, v7, v4, p1}, Lcom/openmusic/app/extension/ExtensionContent;->card(Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/extension/ExtCard;)Lcom/openmusic/app/data/model/ShelfItem;
+    invoke-virtual {v6, v7, v4, p1}, Lcom/meth/music/extension/ExtensionContent;->card(Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/extension/ExtCard;)Lcom/openmusic/app/data/model/ShelfItem;
 
     .line 101
     .line 102
@@ -4279,7 +4279,7 @@
 
     .line 17
     .line 18
-    check-cast v1, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v1, Lcom/meth/music/extension/InstalledExtension;
 
     .line 19
     .line 20
@@ -4326,11 +4326,11 @@
 
     .line 40
     .line 41
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v2, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 42
     .line 43
-    invoke-virtual {v2, p1}, Lcom/openmusic/app/extension/ExtensionHost;->find(Ljava/lang/String;)Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {v2, p1}, Lcom/meth/music/extension/ExtensionHost;->find(Ljava/lang/String;)Lcom/meth/music/extension/InstalledExtension;
 
     .line 44
     .line 45
@@ -4343,15 +4343,15 @@
     .line 48
     .line 49
     :cond_2
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object p1, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 50
     .line 51
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionFeature;->RADIO:Lcom/openmusic/app/extension/ExtensionFeature;
+    sget-object v2, Lcom/meth/music/extension/ExtensionFeature;->RADIO:Lcom/meth/music/extension/ExtensionFeature;
 
     .line 52
     .line 53
-    invoke-virtual {p1, v2}, Lcom/openmusic/app/extension/ExtensionHost;->serving(Lcom/openmusic/app/extension/ExtensionFeature;)Ljava/util/List;
+    invoke-virtual {p1, v2}, Lcom/meth/music/extension/ExtensionHost;->serving(Lcom/meth/music/extension/ExtensionFeature;)Ljava/util/List;
 
     .line 54
     .line 55
@@ -4391,11 +4391,11 @@
     move-object v4, v2
 
     .line 72
-    check-cast v4, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v4, Lcom/meth/music/extension/InstalledExtension;
 
     .line 73
     .line 74
-    invoke-virtual {v4}, Lcom/openmusic/app/extension/InstalledExtension;->getConnected()Z
+    invoke-virtual {v4}, Lcom/meth/music/extension/InstalledExtension;->getConnected()Z
 
     .line 75
     .line 76
@@ -4415,7 +4415,7 @@
 
     .line 82
     :goto_0
-    check-cast v2, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v2, Lcom/meth/music/extension/InstalledExtension;
 
     .line 83
     .line 84
@@ -4435,7 +4435,7 @@
 
     .line 90
     :cond_6
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v2, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 91
     .line 92
@@ -4443,7 +4443,7 @@
 
     .line 93
     .line 94
-    check-cast v4, Lcom/openmusic/app/extension/CardKind;
+    check-cast v4, Lcom/meth/music/extension/CardKind;
 
     .line 95
     .line 96
@@ -4463,7 +4463,7 @@
 
     .line 103
     .line 104
-    invoke-virtual {v2, p1, v4, v5, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->radioCard(Lcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/extension/CardKind;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v2, p1, v4, v5, p0}, Lcom/meth/music/extension/ExtensionCalls;->radioCard(Lcom/meth/music/extension/InstalledExtension;Lcom/meth/music/extension/CardKind;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 105
     .line 106
@@ -4486,7 +4486,7 @@
 
     .line 113
     :goto_1
-    check-cast p1, Lcom/openmusic/app/extension/ExtCard;
+    check-cast p1, Lcom/meth/music/extension/ExtCard;
 
     .line 114
     .line 115
@@ -4510,7 +4510,7 @@
     move-result-object v0
 
     .line 125
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 126
     .line 127
@@ -4563,11 +4563,11 @@
 
     .line 151
     :cond_8
-    new-instance v2, Lcom/openmusic/app/extension/ExtRef;
+    new-instance v2, Lcom/meth/music/extension/ExtRef;
 
     .line 152
     .line 153
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/InstalledExtension;->getId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/extension/InstalledExtension;->getId()Ljava/lang/String;
 
     .line 154
     .line 155
@@ -4575,11 +4575,11 @@
     move-result-object v1
 
     .line 157
-    sget-object v3, Lcom/openmusic/app/extension/CardKind;->PLAYLIST:Lcom/openmusic/app/extension/CardKind;
+    sget-object v3, Lcom/meth/music/extension/CardKind;->PLAYLIST:Lcom/meth/music/extension/CardKind;
 
     .line 158
     .line 159
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/ExtCard;->getId()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/extension/ExtCard;->getId()Ljava/lang/String;
 
     .line 160
     .line 161
@@ -4587,12 +4587,12 @@
     move-result-object v4
 
     .line 163
-    invoke-direct {v2, v1, v3, v4}, Lcom/openmusic/app/extension/ExtRef;-><init>(Ljava/lang/String;Lcom/openmusic/app/extension/CardKind;Ljava/lang/String;)V
+    invoke-direct {v2, v1, v3, v4}, Lcom/meth/music/extension/ExtRef;-><init>(Ljava/lang/String;Lcom/meth/music/extension/CardKind;Ljava/lang/String;)V
 
     .line 164
     .line 165
     .line 166
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/ExtCard;->getTitle()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/extension/ExtCard;->getTitle()Ljava/lang/String;
 
     .line 167
     .line 168
@@ -4600,7 +4600,7 @@
     move-result-object v1
 
     .line 170
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/ExtCard;->getSubtitle()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/extension/ExtCard;->getSubtitle()Ljava/lang/String;
 
     .line 171
     .line 172
@@ -4608,7 +4608,7 @@
     move-result-object v3
 
     .line 174
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/ExtCard;->getImageUrl()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/extension/ExtCard;->getImageUrl()Ljava/lang/String;
 
     .line 175
     .line 176
@@ -4620,7 +4620,7 @@
 
     .line 179
     .line 180
-    invoke-virtual {v0, v2, v1, v3, p1}, Lcom/openmusic/app/ui/MainViewModel;->openExtensionPage(Lcom/openmusic/app/extension/ExtRef;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v1, v3, p1}, Lcom/openmusic/app/ui/MainViewModel;->openExtensionPage(Lcom/meth/music/extension/ExtRef;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 181
     .line 182
@@ -5066,7 +5066,7 @@
 
     .line 17
     .line 18
-    check-cast v1, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v1, Lcom/meth/music/extension/InstalledExtension;
 
     .line 19
     .line 20
@@ -5074,7 +5074,7 @@
 
     .line 21
     .line 22
-    check-cast v1, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v1, Lcom/meth/music/extension/InstalledExtension;
 
     .line 23
     .line 24
@@ -5109,7 +5109,7 @@
     .line 37
     .line 38
     .line 39
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object p1, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 40
     .line 41
@@ -5121,7 +5121,7 @@
 
     .line 44
     .line 45
-    invoke-virtual {p1, v2}, Lcom/openmusic/app/extension/ExtensionHost;->find(Ljava/lang/String;)Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {p1, v2}, Lcom/meth/music/extension/ExtensionHost;->find(Ljava/lang/String;)Lcom/meth/music/extension/InstalledExtension;
 
     .line 46
     .line 47
@@ -5141,7 +5141,7 @@
 
     .line 54
     .line 55
-    sget-object v4, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v4, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 56
     .line 57
@@ -5165,7 +5165,7 @@
 
     .line 66
     .line 67
-    invoke-virtual {v4, p1, v2, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->mood(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v4, p1, v2, p0}, Lcom/meth/music/extension/ExtensionCalls;->mood(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 68
     .line 69
@@ -5296,15 +5296,15 @@
     move-result-object v3
 
     .line 125
-    check-cast v3, Lcom/openmusic/app/extension/ExtRow;
+    check-cast v3, Lcom/meth/music/extension/ExtRow;
 
     .line 126
     .line 127
-    sget-object v4, Lcom/openmusic/app/extension/ExtensionContent;->INSTANCE:Lcom/openmusic/app/extension/ExtensionContent;
+    sget-object v4, Lcom/meth/music/extension/ExtensionContent;->INSTANCE:Lcom/meth/music/extension/ExtensionContent;
 
     .line 128
     .line 129
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/InstalledExtension;->getId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/extension/InstalledExtension;->getId()Ljava/lang/String;
 
     .line 130
     .line 131
@@ -5312,7 +5312,7 @@
     move-result-object v5
 
     .line 133
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 134
     .line 135
@@ -5320,7 +5320,7 @@
     move-result-object v6
 
     .line 137
-    invoke-virtual {v4, v5, v6, v3}, Lcom/openmusic/app/extension/ExtensionContent;->row(Ljava/lang/String;Ljava/lang/String;Lcom/openmusic/app/extension/ExtRow;)Lcom/openmusic/app/data/model/HomeShelf;
+    invoke-virtual {v4, v5, v6, v3}, Lcom/meth/music/extension/ExtensionContent;->row(Ljava/lang/String;Ljava/lang/String;Lcom/meth/music/extension/ExtRow;)Lcom/openmusic/app/data/model/HomeShelf;
 
     .line 138
     .line 139
@@ -5491,7 +5491,7 @@
 
     .line 46
     .line 47
-    sget-object v5, Lcom/openmusic/app/data/spotify/SpotifyLibrary;->INSTANCE:Lcom/openmusic/app/data/spotify/SpotifyLibrary;
+    sget-object v5, Lcom/meth/music/data/spotify/SpotifyLibrary;->INSTANCE:Lcom/meth/music/data/spotify/SpotifyLibrary;
 
     .line 48
     .line 49
@@ -5523,7 +5523,7 @@
 
     .line 62
     .line 63
-    invoke-virtual {v5, v3, v1}, Lcom/openmusic/app/data/spotify/SpotifyLibrary;->cover(Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v5, v3, v1}, Lcom/meth/music/data/spotify/SpotifyLibrary;->cover(Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 64
     .line 65
@@ -6975,7 +6975,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/openmusic/app/extension/SearchKind;
+    check-cast v0, Lcom/meth/music/extension/SearchKind;
 
     .line 4
     .line 5
@@ -6983,7 +6983,7 @@
 
     .line 6
     .line 7
-    check-cast v1, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v1, Lcom/meth/music/extension/InstalledExtension;
 
     .line 8
     .line 9
@@ -7053,7 +7053,7 @@
     .line 39
     .line 40
     .line 41
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object p1, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 42
     .line 43
@@ -7069,7 +7069,7 @@
 
     .line 48
     .line 49
-    invoke-virtual {p1, v1, v5, v0, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->searchOne(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lcom/openmusic/app/extension/SearchKind;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v1, v5, v0, p0}, Lcom/meth/music/extension/ExtensionCalls;->searchOne(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lcom/meth/music/extension/SearchKind;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 50
     .line 51
@@ -7086,7 +7086,7 @@
     .line 56
     :cond_2
     :goto_0
-    check-cast p1, Lcom/openmusic/app/extension/ExtSearch;
+    check-cast p1, Lcom/meth/music/extension/ExtSearch;
 
     .line 57
     .line 58
@@ -7106,7 +7106,7 @@
     move-result-object v0
 
     .line 66
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 67
     .line 68
@@ -7162,7 +7162,7 @@
 
     .line 95
     :cond_3
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/InstalledExtension;->getId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/extension/InstalledExtension;->getId()Ljava/lang/String;
 
     .line 96
     .line 97
@@ -7182,7 +7182,7 @@
 
     .line 103
     :goto_1
-    invoke-static {v2, v1, p1, v6}, Lcom/openmusic/app/ui/MainViewModel;->access$extensionRows(Lcom/openmusic/app/ui/MainViewModel;Ljava/lang/String;Lcom/openmusic/app/extension/ExtSearch;Z)Ljava/util/List;
+    invoke-static {v2, v1, p1, v6}, Lcom/openmusic/app/ui/MainViewModel;->access$extensionRows(Lcom/openmusic/app/ui/MainViewModel;Ljava/lang/String;Lcom/meth/music/extension/ExtSearch;Z)Ljava/util/List;
 
     .line 104
     .line 105
@@ -7259,7 +7259,7 @@
 
     .line 13
     .line 14
-    check-cast v2, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v2, Lcom/meth/music/extension/InstalledExtension;
 
     .line 15
     .line 16
@@ -7291,7 +7291,7 @@
     move-object v5, p1
 
     .line 29
-    check-cast v5, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v5, Lcom/meth/music/extension/InstalledExtension;
 
     .line 30
     .line 31
@@ -7313,7 +7313,7 @@
     move-object v7, p1
 
     .line 39
-    check-cast v7, Lcom/openmusic/app/extension/SearchKind;
+    check-cast v7, Lcom/meth/music/extension/SearchKind;
 
     .line 40
     .line 41
@@ -7678,7 +7678,7 @@
     move-object v7, p1
 
     .line 204
-    check-cast v7, Lcom/openmusic/app/extension/CardKind;
+    check-cast v7, Lcom/meth/music/extension/CardKind;
 
     .line 205
     .line 206
@@ -7778,7 +7778,7 @@
     move-object v10, p1
 
     .line 249
-    check-cast v10, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v10, Lcom/meth/music/extension/InstalledExtension;
 
     .line 250
     .line 251
@@ -10521,7 +10521,7 @@
     move-object v10, v6
 
     .line 141
-    check-cast v10, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v10, Lcom/meth/music/extension/InstalledExtension;
 
     .line 142
     .line 143
@@ -12108,7 +12108,7 @@
 
     .line 863
     .line 864
-    sget-object v2, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v2, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 865
     .line 866
@@ -12198,7 +12198,7 @@
     const/4 v5, 0x0
 
     .line 906
-    invoke-static/range {v2 .. v7}, Lcom/openmusic/app/data/TrackLog;->d$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v2 .. v7}, Lcom/meth/music/data/TrackLog;->d$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 907
     .line 908
@@ -13144,7 +13144,7 @@
 
     .line 1332
     .line 1333
-    sget-object v2, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v2, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 1334
     .line 1335
@@ -13185,7 +13185,7 @@
     const/4 v5, 0x0
 
     .line 1352
-    invoke-static/range {v2 .. v7}, Lcom/openmusic/app/data/TrackLog;->w$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v2 .. v7}, Lcom/meth/music/data/TrackLog;->w$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 1353
     .line 1354

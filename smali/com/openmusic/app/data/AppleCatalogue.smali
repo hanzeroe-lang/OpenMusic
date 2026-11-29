@@ -27,7 +27,7 @@
 
     .line 7
     .line 8
-    new-instance v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;
+    new-instance v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;
 
     .line 9
     .line 10
@@ -35,7 +35,7 @@
 
     .line 11
     .line 12
-    invoke-direct {v0, v1}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
 
     .line 13
     .line 14
@@ -393,11 +393,11 @@
     move-result-object p0
 
     .line 54
-    sget-object p1, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object p1, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 55
     .line 56
-    invoke-virtual {p1}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {p1}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 57
     .line 58

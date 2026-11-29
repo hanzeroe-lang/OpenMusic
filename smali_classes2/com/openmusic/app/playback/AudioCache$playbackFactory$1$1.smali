@@ -648,11 +648,11 @@
     .line 187
     :cond_6
     :try_start_0
-    sget-object v0, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v0, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 188
     .line 189
-    invoke-virtual {v0, v3}, Lcom/openmusic/app/data/TrackLog;->about(Ljava/lang/String;)Lkotlin/coroutines/CoroutineContext;
+    invoke-virtual {v0, v3}, Lcom/meth/music/data/TrackLog;->about(Ljava/lang/String;)Lkotlin/coroutines/CoroutineContext;
 
     .line 190
     .line 191

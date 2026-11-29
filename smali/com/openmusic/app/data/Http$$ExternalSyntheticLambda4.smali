@@ -1,4 +1,4 @@
-.class public final synthetic Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;
+.class public final synthetic Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;
 .super Ljava/lang/Object;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -17,11 +17,11 @@
     .locals 0
 
     .line 1
-    iput p2, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->$r8$classId:I
+    iput p2, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->$r8$classId:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -39,7 +39,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->$r8$classId:I
+    iget v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->$r8$classId:I
 
     .line 2
     .line 3
@@ -48,7 +48,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -72,7 +72,7 @@
 
     .line 17
     :pswitch_0
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -92,7 +92,7 @@
 
     .line 26
     :pswitch_1
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
 
     .line 27
     .line 28
@@ -112,7 +112,7 @@
 
     .line 35
     :pswitch_2
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
 
     .line 36
     .line 37
@@ -136,15 +136,15 @@
 
     .line 46
     :pswitch_3
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
 
     .line 47
     .line 48
-    check-cast v0, Lcom/openmusic/app/extension/ExtensionHost$$ExternalSyntheticLambda0;
+    check-cast v0, Lcom/meth/music/extension/ExtensionHost$$ExternalSyntheticLambda0;
 
     .line 49
     .line 50
-    invoke-static {v0, p1}, Lcom/openmusic/app/extension/ExtensionHost;->$r8$lambda$YD0bESOMxAtXU0wiWW85aZ9kR_I(Lcom/openmusic/app/extension/ExtensionHost$$ExternalSyntheticLambda0;Ljava/lang/Object;)Lkotlinx/coroutines/CompletableDeferred;
+    invoke-static {v0, p1}, Lcom/meth/music/extension/ExtensionHost;->$r8$lambda$YD0bESOMxAtXU0wiWW85aZ9kR_I(Lcom/meth/music/extension/ExtensionHost$$ExternalSyntheticLambda0;Ljava/lang/Object;)Lkotlinx/coroutines/CompletableDeferred;
 
     .line 51
     .line 52
@@ -156,7 +156,7 @@
 
     .line 55
     :pswitch_4
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
 
     .line 56
     .line 57
@@ -164,7 +164,7 @@
 
     .line 58
     .line 59
-    invoke-static {v0, p1}, Lcom/openmusic/app/data/spotify/SpotifyImporter;->$r8$lambda$Yjof-xaiafhd-e9EJMRJ8RzJyFg(Lcom/openmusic/app/data/hub/Hub$$ExternalSyntheticLambda3;Ljava/lang/Object;)Lkotlinx/coroutines/Deferred;
+    invoke-static {v0, p1}, Lcom/meth/music/data/spotify/SpotifyImporter;->$r8$lambda$Yjof-xaiafhd-e9EJMRJ8RzJyFg(Lcom/openmusic/app/data/hub/Hub$$ExternalSyntheticLambda3;Ljava/lang/Object;)Lkotlinx/coroutines/Deferred;
 
     .line 60
     .line 61
@@ -176,7 +176,7 @@
 
     .line 64
     :pswitch_5
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
 
     .line 65
     .line 66
@@ -200,7 +200,7 @@
 
     .line 75
     :pswitch_6
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
 
     .line 76
     .line 77
@@ -224,15 +224,15 @@
 
     .line 86
     :pswitch_7
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;->f$0:Ljava/lang/Object;
 
     .line 87
     .line 88
-    check-cast v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;
+    check-cast v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;
 
     .line 89
     .line 90
-    invoke-static {v0, p1}, Lcom/openmusic/app/data/Http;->$r8$lambda$U9vtylHseZJvd1e8C12eIl0K6ao(Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;Ljava/lang/Object;)Ljava/util/concurrent/atomic/AtomicLong;
+    invoke-static {v0, p1}, Lcom/meth/music/data/Http;->$r8$lambda$U9vtylHseZJvd1e8C12eIl0K6ao(Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;Ljava/lang/Object;)Ljava/util/concurrent/atomic/AtomicLong;
 
     .line 91
     .line 92

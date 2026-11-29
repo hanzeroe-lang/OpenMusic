@@ -297,7 +297,7 @@
     .line 95
     .line 96
     :goto_1
-    sget-object p1, Lcom/openmusic/app/extension/ListenMirror;->INSTANCE:Lcom/openmusic/app/extension/ListenMirror;
+    sget-object p1, Lcom/meth/music/extension/ListenMirror;->INSTANCE:Lcom/meth/music/extension/ListenMirror;
 
     .line 97
     .line 98
@@ -308,7 +308,7 @@
 
     .line 100
     .line 101
-    invoke-virtual {p1, v0, v1}, Lcom/openmusic/app/extension/ListenMirror;->onPlayer(Landroid/content/Context;Landroidx/media3/common/Player;)V
+    invoke-virtual {p1, v0, v1}, Lcom/meth/music/extension/ListenMirror;->onPlayer(Landroid/content/Context;Landroidx/media3/common/Player;)V
 
     .line 102
     .line 103
@@ -543,11 +543,11 @@
     .line 217
     .line 218
     .line 219
-    new-instance v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;
+    new-instance v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;
 
     .line 220
     .line 221
-    invoke-direct {v0, v4, v2}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, v4, v2}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;-><init>(Ljava/lang/Object;I)V
 
     .line 222
     .line 223

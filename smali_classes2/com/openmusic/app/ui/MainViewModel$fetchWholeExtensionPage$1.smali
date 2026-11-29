@@ -6,9 +6,9 @@
 # instance fields
 .field public I$0:I
 
-.field public L$0:Lcom/openmusic/app/extension/InstalledExtension;
+.field public L$0:Lcom/meth/music/extension/InstalledExtension;
 
-.field public L$1:Lcom/openmusic/app/extension/ExtCard;
+.field public L$1:Lcom/meth/music/extension/ExtCard;
 
 .field public L$2:Ljava/util/List;
 
@@ -76,7 +76,7 @@
     const/4 v0, 0x0
 
     .line 15
-    invoke-virtual {p1, v0, v0, p0}, Lcom/openmusic/app/ui/MainViewModel;->fetchWholeExtensionPage(Lcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/extension/ExtCard;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, v0, p0}, Lcom/openmusic/app/ui/MainViewModel;->fetchWholeExtensionPage(Lcom/meth/music/extension/InstalledExtension;Lcom/meth/music/extension/ExtCard;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 16
     .line 17

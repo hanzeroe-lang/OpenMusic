@@ -242,7 +242,7 @@
     move-result-object p1
 
     .line 87
-    check-cast p1, Lcom/openmusic/app/data/spotify/SpotifyPlaylist;
+    check-cast p1, Lcom/meth/music/data/spotify/SpotifyPlaylist;
 
     .line 88
     .line 89
@@ -256,7 +256,7 @@
     .line 93
     .line 94
     .line 95
-    invoke-virtual {p1}, Lcom/openmusic/app/data/spotify/SpotifyPlaylist;->getName()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/data/spotify/SpotifyPlaylist;->getName()Ljava/lang/String;
 
     .line 96
     .line 97
@@ -264,7 +264,7 @@
     move-result-object v2
 
     .line 99
-    invoke-virtual {p1}, Lcom/openmusic/app/data/spotify/SpotifyPlaylist;->getOwner()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/data/spotify/SpotifyPlaylist;->getOwner()Ljava/lang/String;
 
     .line 100
     .line 101
@@ -284,7 +284,7 @@
     move-object v3, p2
 
     .line 108
-    invoke-virtual {p1}, Lcom/openmusic/app/data/spotify/SpotifyPlaylist;->getImageUrl()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/data/spotify/SpotifyPlaylist;->getImageUrl()Ljava/lang/String;
 
     .line 109
     .line 110

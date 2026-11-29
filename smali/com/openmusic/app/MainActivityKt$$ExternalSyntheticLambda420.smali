@@ -188,11 +188,11 @@
     .line 69
     .line 70
     .line 71
-    sget-object v2, Lcom/openmusic/app/extension/ExtRef;->Companion:Lcom/openmusic/app/extension/ExtRef$Companion;
+    sget-object v2, Lcom/meth/music/extension/ExtRef;->Companion:Lcom/meth/music/extension/ExtRef$Companion;
 
     .line 72
     .line 73
-    invoke-virtual {v2, v6}, Lcom/openmusic/app/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/openmusic/app/extension/ExtRef;
+    invoke-virtual {v2, v6}, Lcom/meth/music/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/meth/music/extension/ExtRef;
 
     .line 74
     .line 75
@@ -204,7 +204,7 @@
 
     .line 78
     .line 79
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/ExtRef;->getKind()Lcom/openmusic/app/extension/CardKind;
+    invoke-virtual {v2}, Lcom/meth/music/extension/ExtRef;->getKind()Lcom/meth/music/extension/CardKind;
 
     .line 80
     .line 81
@@ -212,7 +212,7 @@
     move-result-object v3
 
     .line 83
-    sget-object v7, Lcom/openmusic/app/extension/CardKind;->ARTIST:Lcom/openmusic/app/extension/CardKind;
+    sget-object v7, Lcom/meth/music/extension/CardKind;->ARTIST:Lcom/meth/music/extension/CardKind;
 
     .line 84
     .line 85
@@ -349,7 +349,7 @@
     const/4 v7, 0x0
 
     .line 147
-    invoke-direct/range {v1 .. v7}, Lcom/openmusic/app/ui/MainViewModel$toggleSubscription$2$1;-><init>(Lcom/openmusic/app/extension/ExtRef;Lcom/openmusic/app/data/model/SubscriptionState;ZLcom/openmusic/app/ui/MainViewModel;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v1 .. v7}, Lcom/openmusic/app/ui/MainViewModel$toggleSubscription$2$1;-><init>(Lcom/meth/music/extension/ExtRef;Lcom/openmusic/app/data/model/SubscriptionState;ZLcom/openmusic/app/ui/MainViewModel;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
 
     .line 148
     .line 149
@@ -673,11 +673,11 @@
 
     .line 292
     .line 293
-    sget-object v0, Lcom/openmusic/app/extension/ExtRef;->Companion:Lcom/openmusic/app/extension/ExtRef$Companion;
+    sget-object v0, Lcom/meth/music/extension/ExtRef;->Companion:Lcom/meth/music/extension/ExtRef$Companion;
 
     .line 294
     .line 295
-    invoke-virtual {v0, v5}, Lcom/openmusic/app/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/openmusic/app/extension/ExtRef;
+    invoke-virtual {v0, v5}, Lcom/meth/music/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/meth/music/extension/ExtRef;
 
     .line 296
     .line 297
@@ -707,11 +707,11 @@
     .line 308
     .line 309
     :cond_d
-    sget-object v0, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v0, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 310
     .line 311
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/ExtRef;->getExtensionId()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/extension/ExtRef;->getExtensionId()Ljava/lang/String;
 
     .line 312
     .line 313
@@ -719,7 +719,7 @@
     move-result-object v4
 
     .line 315
-    invoke-virtual {v0, v4}, Lcom/openmusic/app/extension/ExtensionHost;->find(Ljava/lang/String;)Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {v0, v4}, Lcom/meth/music/extension/ExtensionHost;->find(Ljava/lang/String;)Lcom/meth/music/extension/InstalledExtension;
 
     .line 316
     .line 317
@@ -769,7 +769,7 @@
     move v5, v0
 
     .line 338
-    invoke-direct/range {v1 .. v9}, Lcom/openmusic/app/ui/MainViewModel$toggleLibrary$1;-><init>(Lcom/openmusic/app/extension/ExtRef;Lcom/openmusic/app/data/model/DetailPage;Lcom/openmusic/app/extension/InstalledExtension;ZLcom/openmusic/app/ui/MainViewModel;Ljava/lang/String;Lcom/openmusic/app/data/model/LibraryState;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v1 .. v9}, Lcom/openmusic/app/ui/MainViewModel$toggleLibrary$1;-><init>(Lcom/meth/music/extension/ExtRef;Lcom/openmusic/app/data/model/DetailPage;Lcom/meth/music/extension/InstalledExtension;ZLcom/openmusic/app/ui/MainViewModel;Ljava/lang/String;Lcom/openmusic/app/data/model/LibraryState;Lkotlin/coroutines/Continuation;)V
 
     .line 339
     .line 340

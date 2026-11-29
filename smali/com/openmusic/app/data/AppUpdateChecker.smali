@@ -35,14 +35,14 @@
 
     .line 7
     .line 8
-    new-instance v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;
+    new-instance v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;
 
     .line 9
     .line 10
     const/4 v1, 0x4
 
     .line 11
-    invoke-direct {v0, v1}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
 
     .line 12
     .line 13

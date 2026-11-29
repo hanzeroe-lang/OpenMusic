@@ -1,4 +1,4 @@
-.class public final Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+.class public final Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 .super Lkotlin/coroutines/jvm/internal/SuspendLambda;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -19,11 +19,11 @@
     .locals 0
 
     .line 1
-    iput p3, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$r8$classId:I
+    iput p3, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$r8$classId:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iput-object p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 4
     .line 5
@@ -44,7 +44,7 @@
     .locals 2
 
     .line 1
-    iget p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$r8$classId:I
+    iget p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$r8$classId:I
 
     .line 2
     .line 3
@@ -53,18 +53,18 @@
     .line 4
     .line 5
     .line 6
-    new-instance p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    new-instance p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 7
     .line 8
-    iget-object v0, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object v0, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 9
     .line 10
     const/4 v1, 0x4
 
     .line 11
-    invoke-direct {p1, v0, p2, v1}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v0, p2, v1}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
 
     .line 12
     .line 13
@@ -73,18 +73,18 @@
 
     .line 15
     :pswitch_0
-    new-instance p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    new-instance p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 16
     .line 17
-    iget-object v0, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object v0, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 18
     .line 19
     const/4 v1, 0x3
 
     .line 20
-    invoke-direct {p1, v0, p2, v1}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v0, p2, v1}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
 
     .line 21
     .line 22
@@ -93,18 +93,18 @@
 
     .line 24
     :pswitch_1
-    new-instance p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    new-instance p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 25
     .line 26
-    iget-object v0, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object v0, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 27
     .line 28
     const/4 v1, 0x2
 
     .line 29
-    invoke-direct {p1, v0, p2, v1}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v0, p2, v1}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
 
     .line 30
     .line 31
@@ -113,18 +113,18 @@
 
     .line 33
     :pswitch_2
-    new-instance p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    new-instance p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 34
     .line 35
-    iget-object v0, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object v0, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 36
     .line 37
     const/4 v1, 0x1
 
     .line 38
-    invoke-direct {p1, v0, p2, v1}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v0, p2, v1}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
 
     .line 39
     .line 40
@@ -133,18 +133,18 @@
 
     .line 42
     :pswitch_3
-    new-instance p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    new-instance p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 43
     .line 44
-    iget-object v0, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object v0, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 45
     .line 46
     const/4 v1, 0x0
 
     .line 47
-    invoke-direct {p1, v0, p2, v1}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v0, p2, v1}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
 
     .line 48
     .line 49
@@ -165,7 +165,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$r8$classId:I
+    iget v0, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$r8$classId:I
 
     .line 2
     .line 3
@@ -182,7 +182,7 @@
     .line 8
     .line 9
     .line 10
-    invoke-virtual {p0, p1, p2}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    invoke-virtual {p0, p1, p2}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
 
     .line 11
     .line 12
@@ -190,7 +190,7 @@
     move-result-object p1
 
     .line 14
-    check-cast p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    check-cast p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 15
     .line 16
@@ -198,7 +198,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {p1, p2}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -210,7 +210,7 @@
 
     .line 23
     :pswitch_0
-    invoke-virtual {p0, p1, p2}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    invoke-virtual {p0, p1, p2}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
 
     .line 24
     .line 25
@@ -218,7 +218,7 @@
     move-result-object p1
 
     .line 27
-    check-cast p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    check-cast p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 28
     .line 29
@@ -226,7 +226,7 @@
 
     .line 30
     .line 31
-    invoke-virtual {p1, p2}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 32
     .line 33
@@ -238,7 +238,7 @@
 
     .line 36
     :pswitch_1
-    invoke-virtual {p0, p1, p2}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    invoke-virtual {p0, p1, p2}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
 
     .line 37
     .line 38
@@ -246,7 +246,7 @@
     move-result-object p1
 
     .line 40
-    check-cast p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    check-cast p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 41
     .line 42
@@ -254,7 +254,7 @@
 
     .line 43
     .line 44
-    invoke-virtual {p1, p2}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 45
     .line 46
@@ -266,7 +266,7 @@
 
     .line 49
     :pswitch_2
-    invoke-virtual {p0, p1, p2}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    invoke-virtual {p0, p1, p2}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
 
     .line 50
     .line 51
@@ -274,7 +274,7 @@
     move-result-object p1
 
     .line 53
-    check-cast p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    check-cast p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 54
     .line 55
@@ -282,7 +282,7 @@
 
     .line 56
     .line 57
-    invoke-virtual {p1, p2}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 58
     .line 59
@@ -294,7 +294,7 @@
 
     .line 62
     :pswitch_3
-    invoke-virtual {p0, p1, p2}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    invoke-virtual {p0, p1, p2}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
 
     .line 63
     .line 64
@@ -302,7 +302,7 @@
     move-result-object p1
 
     .line 66
-    check-cast p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    check-cast p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 67
     .line 68
@@ -310,7 +310,7 @@
 
     .line 69
     .line 70
-    invoke-virtual {p1, p2}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 71
     .line 72
@@ -334,7 +334,7 @@
     .locals 3
 
     .line 1
-    iget v0, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$r8$classId:I
+    iget v0, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$r8$classId:I
 
     .line 2
     .line 3
@@ -351,7 +351,7 @@
     move-result-object v0
 
     .line 10
-    iget v1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
+    iget v1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
 
     .line 11
     .line 12
@@ -397,11 +397,11 @@
     .line 30
     .line 31
     .line 32
-    iput v2, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
+    iput v2, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
 
     .line 33
     .line 34
-    iget-object p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 35
     .line 36
@@ -434,7 +434,7 @@
     move-result-object v0
 
     .line 48
-    iget v1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
+    iget v1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
 
     .line 49
     .line 50
@@ -480,11 +480,11 @@
     .line 68
     .line 69
     .line 70
-    iput v2, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
+    iput v2, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
 
     .line 71
     .line 72
-    iget-object p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 73
     .line 74
@@ -526,7 +526,7 @@
     move-result-object v0
 
     .line 90
-    iget v1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
+    iget v1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
 
     .line 91
     .line 92
@@ -572,11 +572,11 @@
     .line 110
     .line 111
     .line 112
-    iput v2, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
+    iput v2, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
 
     .line 113
     .line 114
-    iget-object p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 115
     .line 116
@@ -614,7 +614,7 @@
     move-result-object v0
 
     .line 130
-    iget v1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
+    iget v1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
 
     .line 131
     .line 132
@@ -660,11 +660,11 @@
     .line 150
     .line 151
     .line 152
-    iput v2, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
+    iput v2, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
 
     .line 153
     .line 154
-    iget-object p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 155
     .line 156
@@ -702,7 +702,7 @@
     move-result-object v0
 
     .line 170
-    iget v1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
+    iget v1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
 
     .line 171
     .line 172
@@ -748,11 +748,11 @@
     .line 190
     .line 191
     .line 192
-    iput v2, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
+    iput v2, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->label:I
 
     .line 193
     .line 194
-    iget-object p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;->$deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 195
     .line 196

@@ -21740,9 +21740,9 @@
     if-ne v8, v2, :cond_26
 
     .line 7
-    sget-object v8, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v8, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
-    invoke-virtual {v8}, Lcom/openmusic/app/extension/ExtensionCalls;->editor()Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {v8}, Lcom/meth/music/extension/ExtensionCalls;->editor()Lcom/meth/music/extension/InstalledExtension;
 
     move-result-object v8
 
@@ -21751,7 +21751,7 @@
 
     .line 9
     :cond_26
-    check-cast v8, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v8, Lcom/meth/music/extension/InstalledExtension;
 
     .line 10
     invoke-virtual {v6, v4}, Landroidx/compose/runtime/ComposerImpl;->end(Z)V
@@ -21860,9 +21860,9 @@
 
     invoke-virtual {v6, v0}, Landroidx/compose/runtime/ComposerImpl;->startReplaceGroup(I)V
 
-    sget-object v0, Lcom/openmusic/app/extension/KilexSpotify;->INSTANCE:Lcom/openmusic/app/extension/KilexSpotify;
+    sget-object v0, Lcom/meth/music/extension/KilexSpotify;->INSTANCE:Lcom/meth/music/extension/KilexSpotify;
 
-    invoke-virtual {v0, v6, v4}, Lcom/openmusic/app/extension/KilexSpotify;->rememberPickerPlaylists(Landroidx/compose/runtime/Composer;I)Ljava/util/List;
+    invoke-virtual {v0, v6, v4}, Lcom/meth/music/extension/KilexSpotify;->rememberPickerPlaylists(Landroidx/compose/runtime/Composer;I)Ljava/util/List;
 
     move-result-object v0
 
@@ -22139,7 +22139,7 @@
     .line 64
     :cond_35
     :goto_28
-    new-instance v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+    new-instance v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
 
     const/16 v1, 0x14
 
@@ -22153,7 +22153,7 @@
 
     move-object/from16 p9, v4
 
-    invoke-direct/range {p5 .. p10}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {p5 .. p10}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     move-object/from16 v1, p5
 
@@ -22227,7 +22227,7 @@
 
     move-object/from16 v5, p11
 
-    invoke-direct/range {v2 .. v22}, Lcom/openmusic/app/ui/components/PlaylistPickerSheetKt$$ExternalSyntheticLambda2;-><init>(ZLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/MutableState;Lkotlin/jvm/functions/Function2;ZLcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/ui/MainViewModel;Ljava/util/List;Lcom/openmusic/app/data/model/Song;Ljava/util/List;ZLjava/lang/Boolean;Landroid/content/Context;Lkotlin/jvm/functions/Function1;Ljava/util/List;Ljava/lang/String;ZLandroidx/compose/foundation/lazy/LazyListState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;)V
+    invoke-direct/range {v2 .. v22}, Lcom/openmusic/app/ui/components/PlaylistPickerSheetKt$$ExternalSyntheticLambda2;-><init>(ZLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/MutableState;Lkotlin/jvm/functions/Function2;ZLcom/meth/music/extension/InstalledExtension;Lcom/openmusic/app/ui/MainViewModel;Ljava/util/List;Lcom/openmusic/app/data/model/Song;Ljava/util/List;ZLjava/lang/Boolean;Landroid/content/Context;Lkotlin/jvm/functions/Function1;Ljava/util/List;Ljava/lang/String;ZLandroidx/compose/foundation/lazy/LazyListState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;)V
 
     move/from16 v27, v3
 

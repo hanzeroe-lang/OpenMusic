@@ -26,14 +26,14 @@
 
     .line 6
     .line 7
-    new-instance v0, Lcom/openmusic/app/data/TrackLog$$ExternalSyntheticLambda1;
+    new-instance v0, Lcom/meth/music/data/TrackLog$$ExternalSyntheticLambda1;
 
     .line 8
     .line 9
     const/4 v1, 0x2
 
     .line 10
-    invoke-direct {v0, v1}, Lcom/openmusic/app/data/TrackLog$$ExternalSyntheticLambda1;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/meth/music/data/TrackLog$$ExternalSyntheticLambda1;-><init>(I)V
 
     .line 11
     .line 12

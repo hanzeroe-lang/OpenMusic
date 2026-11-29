@@ -7430,7 +7430,7 @@
     .line 756
     :cond_26
     :goto_1e
-    new-instance v22, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+    new-instance v22, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
 
     .line 757
     .line 758
@@ -7454,7 +7454,7 @@
 
     .line 767
     .line 768
-    invoke-direct/range {v22 .. v27}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v22 .. v27}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 769
     .line 770

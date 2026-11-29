@@ -1,4 +1,4 @@
-.class final Lcom/openmusic/app/data/TrackLog$forTrack$2;
+.class final Lcom/meth/music/data/TrackLog$forTrack$2;
 .super Lkotlin/coroutines/jvm/internal/SuspendLambda;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/openmusic/app/data/TrackLog;->forTrack(Lcom/openmusic/app/data/model/Song;Lcom/openmusic/app/data/NerdStats$Snapshot;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    value = Lcom/meth/music/data/TrackLog;->forTrack(Lcom/openmusic/app/data/model/Song;Lcom/openmusic/app/data/NerdStats$Snapshot;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -62,7 +62,7 @@
 
 .annotation build Lkotlin/jvm/internal/SourceDebugExtension;
     value = {
-        "SMAP\nTrackLog.kt\nKotlin\n*S Kotlin\n*F\n+ 1 TrackLog.kt\ncom/openmusic/app/data/TrackLog$forTrack$2\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,318:1\n1#2:319\n296#3,2:320\n777#3:322\n873#3,2:323\n777#3:325\n873#3,2:326\n*S KotlinDebug\n*F\n+ 1 TrackLog.kt\ncom/openmusic/app/data/TrackLog$forTrack$2\n*L\n207#1:320,2\n210#1:322\n210#1:323,2\n211#1:325\n211#1:326,2\n*E\n"
+        "SMAP\nTrackLog.kt\nKotlin\n*S Kotlin\n*F\n+ 1 TrackLog.kt\ncom/meth/music/data/TrackLog$forTrack$2\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,318:1\n1#2:319\n296#3,2:320\n777#3:322\n873#3,2:323\n777#3:325\n873#3,2:326\n*S KotlinDebug\n*F\n+ 1 TrackLog.kt\ncom/meth/music/data/TrackLog$forTrack$2\n*L\n207#1:320,2\n210#1:322\n210#1:323,2\n211#1:325\n211#1:326,2\n*E\n"
     }
 .end annotation
 
@@ -76,11 +76,11 @@
 
 
 # direct methods
-.method public static synthetic $r8$lambda$jeLdm4scYyTQpt8YyiuACBqDEXU(Lcom/openmusic/app/data/TrackLog$Line;)Ljava/lang/CharSequence;
+.method public static synthetic $r8$lambda$jeLdm4scYyTQpt8YyiuACBqDEXU(Lcom/meth/music/data/TrackLog$Line;)Ljava/lang/CharSequence;
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lcom/openmusic/app/data/TrackLog$forTrack$2;->invokeSuspend$lambda$4(Lcom/openmusic/app/data/TrackLog$Line;)Ljava/lang/CharSequence;
+    invoke-static {p0}, Lcom/meth/music/data/TrackLog$forTrack$2;->invokeSuspend$lambda$4(Lcom/meth/music/data/TrackLog$Line;)Ljava/lang/CharSequence;
 
     .line 2
     .line 3
@@ -100,17 +100,17 @@
             "Lcom/openmusic/app/data/NerdStats$Snapshot;",
             "Lkotlin/coroutines/Continuation<",
             "-",
-            "Lcom/openmusic/app/data/TrackLog$forTrack$2;",
+            "Lcom/meth/music/data/TrackLog$forTrack$2;",
             ">;)V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/openmusic/app/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
+    iput-object p1, p0, Lcom/meth/music/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
 
     .line 2
     .line 3
-    iput-object p2, p0, Lcom/openmusic/app/data/TrackLog$forTrack$2;->$stats:Lcom/openmusic/app/data/NerdStats$Snapshot;
+    iput-object p2, p0, Lcom/meth/music/data/TrackLog$forTrack$2;->$stats:Lcom/openmusic/app/data/NerdStats$Snapshot;
 
     .line 4
     .line 5
@@ -125,11 +125,11 @@
     return-void
 .end method
 
-.method private static final invokeSuspend$lambda$4(Lcom/openmusic/app/data/TrackLog$Line;)Ljava/lang/CharSequence;
+.method private static final invokeSuspend$lambda$4(Lcom/meth/music/data/TrackLog$Line;)Ljava/lang/CharSequence;
     .locals 4
 
     .line 1
-    invoke-static {}, Lcom/openmusic/app/data/TrackLog;->access$getCLOCK$p()Ljava/text/SimpleDateFormat;
+    invoke-static {}, Lcom/meth/music/data/TrackLog;->access$getCLOCK$p()Ljava/text/SimpleDateFormat;
 
     .line 2
     .line 3
@@ -141,7 +141,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Lcom/openmusic/app/data/TrackLog$Line;->getAt()J
+    invoke-virtual {p0}, Lcom/meth/music/data/TrackLog$Line;->getAt()J
 
     .line 8
     .line 9
@@ -162,7 +162,7 @@
     move-result-object v0
 
     .line 18
-    invoke-virtual {p0}, Lcom/openmusic/app/data/TrackLog$Line;->getLevel()C
+    invoke-virtual {p0}, Lcom/meth/music/data/TrackLog$Line;->getLevel()C
 
     .line 19
     .line 20
@@ -170,7 +170,7 @@
     move-result v1
 
     .line 22
-    invoke-virtual {p0}, Lcom/openmusic/app/data/TrackLog$Line;->getText()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/meth/music/data/TrackLog$Line;->getText()Ljava/lang/String;
 
     .line 23
     .line 24
@@ -244,19 +244,19 @@
     .end annotation
 
     .line 1
-    new-instance p1, Lcom/openmusic/app/data/TrackLog$forTrack$2;
+    new-instance p1, Lcom/meth/music/data/TrackLog$forTrack$2;
 
     .line 2
     .line 3
-    iget-object v0, p0, Lcom/openmusic/app/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
+    iget-object v0, p0, Lcom/meth/music/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
 
     .line 4
     .line 5
-    iget-object v1, p0, Lcom/openmusic/app/data/TrackLog$forTrack$2;->$stats:Lcom/openmusic/app/data/NerdStats$Snapshot;
+    iget-object v1, p0, Lcom/meth/music/data/TrackLog$forTrack$2;->$stats:Lcom/openmusic/app/data/NerdStats$Snapshot;
 
     .line 6
     .line 7
-    invoke-direct {p1, v0, v1, p2}, Lcom/openmusic/app/data/TrackLog$forTrack$2;-><init>(Lcom/openmusic/app/data/model/Song;Lcom/openmusic/app/data/NerdStats$Snapshot;Lkotlin/coroutines/Continuation;)V
+    invoke-direct {p1, v0, v1, p2}, Lcom/meth/music/data/TrackLog$forTrack$2;-><init>(Lcom/openmusic/app/data/model/Song;Lcom/openmusic/app/data/NerdStats$Snapshot;Lkotlin/coroutines/Continuation;)V
 
     .line 8
     .line 9
@@ -272,7 +272,7 @@
 
     check-cast p2, Lkotlin/coroutines/Continuation;
 
-    invoke-virtual {p0, p1, p2}, Lcom/openmusic/app/data/TrackLog$forTrack$2;->invoke(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Lcom/meth/music/data/TrackLog$forTrack$2;->invoke(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -294,15 +294,15 @@
     .end annotation
 
     .line 2
-    invoke-virtual {p0, p1, p2}, Lcom/openmusic/app/data/TrackLog$forTrack$2;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    invoke-virtual {p0, p1, p2}, Lcom/meth/music/data/TrackLog$forTrack$2;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
 
     move-result-object p1
 
-    check-cast p1, Lcom/openmusic/app/data/TrackLog$forTrack$2;
+    check-cast p1, Lcom/meth/music/data/TrackLog$forTrack$2;
 
     sget-object p2, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
 
-    invoke-virtual {p1, p2}, Lcom/openmusic/app/data/TrackLog$forTrack$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lcom/meth/music/data/TrackLog$forTrack$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -318,7 +318,7 @@
     .line 2
     .line 3
     .line 4
-    iget v0, p0, Lcom/openmusic/app/data/TrackLog$forTrack$2;->label:I
+    iget v0, p0, Lcom/meth/music/data/TrackLog$forTrack$2;->label:I
 
     .line 5
     .line 6
@@ -331,7 +331,7 @@
     .line 9
     .line 10
     .line 11
-    invoke-static {}, Lcom/openmusic/app/data/TrackLog;->access$getLines$p()Lkotlin/collections/ArrayDeque;
+    invoke-static {}, Lcom/meth/music/data/TrackLog;->access$getLines$p()Lkotlin/collections/ArrayDeque;
 
     .line 12
     .line 13
@@ -343,7 +343,7 @@
 
     .line 16
     :try_start_0
-    invoke-static {}, Lcom/openmusic/app/data/TrackLog;->access$getLines$p()Lkotlin/collections/ArrayDeque;
+    invoke-static {}, Lcom/meth/music/data/TrackLog;->access$getLines$p()Lkotlin/collections/ArrayDeque;
 
     .line 17
     .line 18
@@ -364,7 +364,7 @@
     monitor-exit p1
 
     .line 25
-    iget-object p1, p0, Lcom/openmusic/app/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
+    iget-object p1, p0, Lcom/meth/music/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
 
     .line 26
     .line 27
@@ -403,11 +403,11 @@
     move-object v4, v2
 
     .line 43
-    check-cast v4, Lcom/openmusic/app/data/TrackLog$Line;
+    check-cast v4, Lcom/meth/music/data/TrackLog$Line;
 
     .line 44
     .line 45
-    invoke-virtual {v4}, Lcom/openmusic/app/data/TrackLog$Line;->getTrack()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/meth/music/data/TrackLog$Line;->getTrack()Ljava/lang/String;
 
     .line 46
     .line 47
@@ -439,7 +439,7 @@
 
     .line 59
     :goto_0
-    check-cast v2, Lcom/openmusic/app/data/TrackLog$Line;
+    check-cast v2, Lcom/meth/music/data/TrackLog$Line;
 
     .line 60
     .line 61
@@ -447,7 +447,7 @@
 
     .line 62
     .line 63
-    invoke-virtual {v2}, Lcom/openmusic/app/data/TrackLog$Line;->getAt()J
+    invoke-virtual {v2}, Lcom/meth/music/data/TrackLog$Line;->getAt()J
 
     .line 64
     .line 65
@@ -471,7 +471,7 @@
 
     .line 73
     :goto_1
-    invoke-static {}, Lcom/openmusic/app/data/TrackLog;->access$getStartedAt$p()Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {}, Lcom/meth/music/data/TrackLog;->access$getStartedAt$p()Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 74
     .line 75
@@ -479,7 +479,7 @@
     move-result-object v1
 
     .line 77
-    iget-object v2, p0, Lcom/openmusic/app/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
+    iget-object v2, p0, Lcom/meth/music/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
 
     .line 78
     .line 79
@@ -600,7 +600,7 @@
     move-object v3, v2
 
     .line 135
-    check-cast v3, Lcom/openmusic/app/data/TrackLog$Line;
+    check-cast v3, Lcom/meth/music/data/TrackLog$Line;
 
     .line 136
     .line 137
@@ -608,7 +608,7 @@
 
     .line 138
     .line 139
-    invoke-virtual {v3}, Lcom/openmusic/app/data/TrackLog$Line;->getAt()J
+    invoke-virtual {v3}, Lcom/meth/music/data/TrackLog$Line;->getAt()J
 
     .line 140
     .line 141
@@ -642,7 +642,7 @@
 
     .line 155
     :cond_6
-    iget-object v1, p0, Lcom/openmusic/app/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
+    iget-object v1, p0, Lcom/meth/music/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
 
     .line 156
     .line 157
@@ -688,11 +688,11 @@
     move-object v5, v3
 
     .line 177
-    check-cast v5, Lcom/openmusic/app/data/TrackLog$Line;
+    check-cast v5, Lcom/meth/music/data/TrackLog$Line;
 
     .line 178
     .line 179
-    invoke-virtual {v5}, Lcom/openmusic/app/data/TrackLog$Line;->getTrack()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/meth/music/data/TrackLog$Line;->getTrack()Ljava/lang/String;
 
     .line 180
     .line 181
@@ -704,7 +704,7 @@
 
     .line 184
     .line 185
-    invoke-virtual {v5}, Lcom/openmusic/app/data/TrackLog$Line;->getTrack()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/meth/music/data/TrackLog$Line;->getTrack()Ljava/lang/String;
 
     .line 186
     .line 187
@@ -738,15 +738,15 @@
 
     .line 201
     :cond_9
-    sget-object v1, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v1, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 202
     .line 203
-    iget-object v2, p0, Lcom/openmusic/app/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
+    iget-object v2, p0, Lcom/meth/music/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
 
     .line 204
     .line 205
-    iget-object v3, p0, Lcom/openmusic/app/data/TrackLog$forTrack$2;->$stats:Lcom/openmusic/app/data/NerdStats$Snapshot;
+    iget-object v3, p0, Lcom/meth/music/data/TrackLog$forTrack$2;->$stats:Lcom/openmusic/app/data/NerdStats$Snapshot;
 
     .line 206
     .line 207
@@ -778,7 +778,7 @@
 
     .line 220
     .line 221
-    invoke-static/range {v1 .. v6}, Lcom/openmusic/app/data/TrackLog;->access$header(Lcom/openmusic/app/data/TrackLog;Lcom/openmusic/app/data/model/Song;Lcom/openmusic/app/data/NerdStats$Snapshot;Ljava/lang/Long;II)Ljava/lang/String;
+    invoke-static/range {v1 .. v6}, Lcom/meth/music/data/TrackLog;->access$header(Lcom/meth/music/data/TrackLog;Lcom/openmusic/app/data/model/Song;Lcom/openmusic/app/data/NerdStats$Snapshot;Ljava/lang/Long;II)Ljava/lang/String;
 
     .line 222
     .line 223
@@ -790,14 +790,14 @@
 
     .line 226
     .line 227
-    new-instance v9, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;
+    new-instance v9, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;
 
     .line 228
     .line 229
     const/4 v2, 0x3
 
     .line 230
-    invoke-direct {v9, v2}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
+    invoke-direct {v9, v2}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
 
     .line 231
     .line 232
@@ -823,7 +823,7 @@
     move-result-object v2
 
     .line 242
-    iget-object v3, p0, Lcom/openmusic/app/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
+    iget-object v3, p0, Lcom/meth/music/data/TrackLog$forTrack$2;->$song:Lcom/openmusic/app/data/model/Song;
 
     .line 243
     .line 244
@@ -831,7 +831,7 @@
 
     .line 245
     .line 246
-    invoke-static {v1, v3, v0}, Lcom/openmusic/app/data/TrackLog;->access$previousTrack(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/util/List;)Ljava/lang/String;
+    invoke-static {v1, v3, v0}, Lcom/meth/music/data/TrackLog;->access$previousTrack(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/util/List;)Ljava/lang/String;
 
     .line 247
     .line 248
@@ -839,7 +839,7 @@
     move-result-object v3
 
     .line 250
-    invoke-static {v1, v5, v0}, Lcom/openmusic/app/data/TrackLog;->access$recentOthers(Lcom/openmusic/app/data/TrackLog;Ljava/util/List;Ljava/util/List;)Ljava/lang/String;
+    invoke-static {v1, v5, v0}, Lcom/meth/music/data/TrackLog;->access$recentOthers(Lcom/meth/music/data/TrackLog;Ljava/util/List;Ljava/util/List;)Ljava/lang/String;
 
     .line 251
     .line 252

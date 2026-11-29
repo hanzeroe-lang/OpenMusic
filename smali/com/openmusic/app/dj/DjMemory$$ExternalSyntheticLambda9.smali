@@ -2851,7 +2851,7 @@
 
     .line 1356
     .line 1357
-    check-cast v0, Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    check-cast v0, Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 1358
     .line 1359
@@ -2871,7 +2871,7 @@
 
     .line 1366
     .line 1367
-    invoke-static {v0, v2, v3}, Lcom/openmusic/app/data/spotify/SpotifyImporter;->$r8$lambda$3zaBuxAb12tXfnYksZRlvPtizAw(Lcom/openmusic/app/data/spotify/SpotifyTrack;Lkotlinx/coroutines/Deferred;Ljava/lang/Throwable;)Lkotlin/Unit;
+    invoke-static {v0, v2, v3}, Lcom/meth/music/data/spotify/SpotifyImporter;->$r8$lambda$3zaBuxAb12tXfnYksZRlvPtizAw(Lcom/meth/music/data/spotify/SpotifyTrack;Lkotlinx/coroutines/Deferred;Ljava/lang/Throwable;)Lkotlin/Unit;
 
     .line 1368
     .line 1369

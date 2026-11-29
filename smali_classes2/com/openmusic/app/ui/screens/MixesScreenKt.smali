@@ -4202,9 +4202,9 @@
     check-cast v16, Ljava/util/Map;
 
     .line 156
-    sget-object v0, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v0, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
-    invoke-virtual {v0}, Lcom/openmusic/app/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
+    invoke-virtual {v0}, Lcom/meth/music/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
 
     move-result-object v0
 
@@ -4218,11 +4218,11 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v0, Lcom/meth/music/extension/InstalledExtension;
 
     if-eqz v0, :cond_45
 
-    invoke-virtual {v0}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     move-result-object v0
 

@@ -2079,7 +2079,7 @@
     .line 288
     .line 289
     .line 290
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionLikes;->INSTANCE:Lcom/openmusic/app/extension/ExtensionLikes;
+    sget-object v2, Lcom/meth/music/extension/ExtensionLikes;->INSTANCE:Lcom/meth/music/extension/ExtensionLikes;
 
     .line 291
     .line 292
@@ -2087,7 +2087,7 @@
 
     .line 293
     .line 294
-    invoke-virtual {v2, v0}, Lcom/openmusic/app/extension/ExtensionLikes;->refresh(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v2, v0}, Lcom/meth/music/extension/ExtensionLikes;->refresh(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 295
     .line 296
@@ -2249,11 +2249,11 @@
     .line 367
     .line 368
     .line 369
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v2, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 370
     .line 371
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
+    invoke-virtual {v2}, Lcom/meth/music/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
 
     .line 372
     .line 373

@@ -37,7 +37,7 @@
 
 .field public final synthetic f$4:Z
 
-.field public final synthetic f$5:Lcom/openmusic/app/extension/InstalledExtension;
+.field public final synthetic f$5:Lcom/meth/music/extension/InstalledExtension;
 
 .field public final synthetic f$6:Lcom/openmusic/app/ui/MainViewModel;
 
@@ -49,7 +49,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(ZLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/MutableState;Lkotlin/jvm/functions/Function2;ZLcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/ui/MainViewModel;Ljava/util/List;Lcom/openmusic/app/data/model/Song;Ljava/util/List;ZLjava/lang/Boolean;Landroid/content/Context;Lkotlin/jvm/functions/Function1;Ljava/util/List;Ljava/lang/String;ZLandroidx/compose/foundation/lazy/LazyListState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;)V
+.method public synthetic constructor <init>(ZLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/MutableState;Lkotlin/jvm/functions/Function2;ZLcom/meth/music/extension/InstalledExtension;Lcom/openmusic/app/ui/MainViewModel;Ljava/util/List;Lcom/openmusic/app/data/model/Song;Ljava/util/List;ZLjava/lang/Boolean;Landroid/content/Context;Lkotlin/jvm/functions/Function1;Ljava/util/List;Ljava/lang/String;ZLandroidx/compose/foundation/lazy/LazyListState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;)V
     .locals 0
 
     .line 1
@@ -78,7 +78,7 @@
 
     .line 13
     .line 14
-    iput-object p6, p0, Lcom/openmusic/app/ui/components/PlaylistPickerSheetKt$$ExternalSyntheticLambda2;->f$5:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object p6, p0, Lcom/openmusic/app/ui/components/PlaylistPickerSheetKt$$ExternalSyntheticLambda2;->f$5:Lcom/meth/music/extension/InstalledExtension;
 
     .line 15
     .line 16
@@ -750,7 +750,7 @@
 
     .line 290
     .line 291
-    iget-object v1, v0, Lcom/openmusic/app/ui/components/PlaylistPickerSheetKt$$ExternalSyntheticLambda2;->f$5:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v1, v0, Lcom/openmusic/app/ui/components/PlaylistPickerSheetKt$$ExternalSyntheticLambda2;->f$5:Lcom/meth/music/extension/InstalledExtension;
 
     .line 292
     .line 293
@@ -758,7 +758,7 @@
 
     .line 294
     .line 295
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 296
     .line 297

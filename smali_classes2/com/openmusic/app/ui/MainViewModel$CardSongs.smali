@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final extension:Lcom/openmusic/app/extension/InstalledExtension;
+.field public final extension:Lcom/meth/music/extension/InstalledExtension;
 
 .field public final songs:Ljava/util/List;
 
@@ -12,7 +12,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/List;Ljava/util/List;Lcom/openmusic/app/extension/InstalledExtension;)V
+.method public constructor <init>(Ljava/util/List;Ljava/util/List;Lcom/meth/music/extension/InstalledExtension;)V
     .locals 1
 
     .line 1
@@ -49,7 +49,7 @@
 
     .line 19
     .line 20
-    iput-object p3, p0, Lcom/openmusic/app/ui/MainViewModel$CardSongs;->extension:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object p3, p0, Lcom/openmusic/app/ui/MainViewModel$CardSongs;->extension:Lcom/meth/music/extension/InstalledExtension;
 
     .line 21
     .line 22

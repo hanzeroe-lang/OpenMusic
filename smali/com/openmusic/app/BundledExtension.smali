@@ -6,9 +6,9 @@
     .locals 4
 
     :try_start_0
-    sget-object v0, Lcom/openmusic/app/extension/ExtensionFiles;->INSTANCE:Lcom/openmusic/app/extension/ExtensionFiles;
+    sget-object v0, Lcom/meth/music/extension/ExtensionFiles;->INSTANCE:Lcom/meth/music/extension/ExtensionFiles;
 
-    invoke-virtual {v0, p0}, Lcom/openmusic/app/extension/ExtensionFiles;->dir(Landroid/content/Context;)Ljava/io/File;
+    invoke-virtual {v0, p0}, Lcom/meth/music/extension/ExtensionFiles;->dir(Landroid/content/Context;)Ljava/io/File;
 
     move-result-object v0
 
@@ -41,6 +41,28 @@
     invoke-static {v1, v2}, Lkotlin/io/FilesKt;->writeBytes(Ljava/io/File;[B)V
 
     :cond_skip
+    const-string v0, "kilex_extensions"
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-string v1, "known"
+
+    const-string v2, "[{\"info\":{\"id\":\"app.kilex.extension.spotify\",\"name\":\"Spotify\",\"version\":\"1.13\",\"apiVersion\":1,\"features\":[]},\"status\":{\"connected\":false,\"account\":\"\",\"hint\":\"\"}}]"
+
+    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
     :try_end_0
     .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
 

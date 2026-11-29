@@ -3456,11 +3456,11 @@
 
     .line 52
     .line 53
-    sget-object v0, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v0, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 54
     .line 55
-    invoke-virtual {v0}, Lcom/openmusic/app/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
+    invoke-virtual {v0}, Lcom/meth/music/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
 
     .line 56
     .line 57
@@ -4580,11 +4580,11 @@
     move-result-object v2
 
     .line 607
-    check-cast v2, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v2, Lcom/meth/music/extension/InstalledExtension;
 
     .line 608
     .line 609
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/InstalledExtension;->getConnected()Z
+    invoke-virtual {v2}, Lcom/meth/music/extension/InstalledExtension;->getConnected()Z
 
     .line 610
     .line 611

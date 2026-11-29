@@ -926,15 +926,15 @@
     move-result-object v12
 
     .line 382
-    sget-object v4, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v4, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 383
     .line 384
-    sget-object v5, Lcom/openmusic/app/extension/ExtensionFeature;->RADIO:Lcom/openmusic/app/extension/ExtensionFeature;
+    sget-object v5, Lcom/meth/music/extension/ExtensionFeature;->RADIO:Lcom/meth/music/extension/ExtensionFeature;
 
     .line 385
     .line 386
-    invoke-virtual {v4, v5}, Lcom/openmusic/app/extension/ExtensionHost;->serving(Lcom/openmusic/app/extension/ExtensionFeature;)Ljava/util/List;
+    invoke-virtual {v4, v5}, Lcom/meth/music/extension/ExtensionHost;->serving(Lcom/meth/music/extension/ExtensionFeature;)Ljava/util/List;
 
     .line 387
     .line 388

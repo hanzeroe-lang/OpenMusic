@@ -74,7 +74,7 @@
     const/4 v0, 0x0
 
     .line 15
-    invoke-virtual {p1, v0, v0, v0, p0}, Lcom/openmusic/app/ui/MainViewModel;->editSavedExtensionPage(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, v0, v0, p0}, Lcom/openmusic/app/ui/MainViewModel;->editSavedExtensionPage(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 16
     .line 17

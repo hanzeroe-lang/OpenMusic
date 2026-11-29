@@ -1316,7 +1316,7 @@
     move-object v3, p1
 
     .line 164
-    check-cast v3, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v3, Lcom/meth/music/extension/InstalledExtension;
 
     .line 165
     .line 166
@@ -4161,7 +4161,7 @@
 
     .line 486
     .line 487
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v2, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 488
     .line 489
@@ -4169,7 +4169,7 @@
 
     .line 490
     .line 491
-    check-cast v3, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v3, Lcom/meth/music/extension/InstalledExtension;
 
     .line 492
     .line 493
@@ -4181,7 +4181,7 @@
 
     .line 496
     .line 497
-    invoke-virtual {v2, v3, v4}, Lcom/openmusic/app/extension/ExtensionCalls;->listenStatus(Lcom/openmusic/app/extension/InstalledExtension;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v2, v3, v4}, Lcom/meth/music/extension/ExtensionCalls;->listenStatus(Lcom/meth/music/extension/InstalledExtension;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 498
     .line 499
@@ -4323,7 +4323,7 @@
     .line 562
     .line 563
     .line 564
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v2, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 565
     .line 566
@@ -4339,7 +4339,7 @@
 
     .line 571
     .line 572
-    invoke-virtual {v2, v3, v4}, Lcom/openmusic/app/extension/ExtensionHost;->add-gIAlu-s(Landroid/net/Uri;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v2, v3, v4}, Lcom/meth/music/extension/ExtensionHost;->add-gIAlu-s(Landroid/net/Uri;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 573
     .line 574

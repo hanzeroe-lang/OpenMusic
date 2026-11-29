@@ -114,11 +114,11 @@
 
     .line 27
     :pswitch_2
-    sget-object v0, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v0, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 28
     .line 29
-    invoke-virtual {v0}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v0}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 30
     .line 31
@@ -229,7 +229,7 @@
 
     .line 81
     :pswitch_4
-    invoke-static {}, Lcom/openmusic/app/data/canvas/SpotifyToken;->$r8$lambda$iaspUTGURwo7ilhfHu2oEnKG_UQ()Ljava/lang/String;
+    invoke-static {}, Lcom/meth/music/data/canvas/SpotifyToken;->$r8$lambda$iaspUTGURwo7ilhfHu2oEnKG_UQ()Ljava/lang/String;
 
     .line 82
     .line 83
@@ -309,11 +309,11 @@
 
     .line 118
     :pswitch_6
-    sget-object v0, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v0, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 119
     .line 120
-    invoke-virtual {v0}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v0}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 121
     .line 122

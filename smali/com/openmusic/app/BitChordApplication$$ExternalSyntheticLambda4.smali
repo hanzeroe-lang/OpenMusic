@@ -457,7 +457,7 @@
 
     .line 200
     .line 201
-    sget-object v13, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v13, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 202
     .line 203
@@ -497,7 +497,7 @@
 
     .line 220
     .line 221
-    invoke-static/range {v13 .. v18}, Lcom/openmusic/app/data/TrackLog;->w$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v13 .. v18}, Lcom/meth/music/data/TrackLog;->w$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 222
     .line 223
@@ -1579,7 +1579,7 @@
 
     .line 753
     .line 754
-    sget-object v0, Lcom/openmusic/app/data/spotify/SpotifyMatchCache;->INSTANCE:Lcom/openmusic/app/data/spotify/SpotifyMatchCache;
+    sget-object v0, Lcom/meth/music/data/spotify/SpotifyMatchCache;->INSTANCE:Lcom/meth/music/data/spotify/SpotifyMatchCache;
 
     .line 755
     .line 756
@@ -1605,7 +1605,7 @@
     .line 766
     .line 767
     .line 768
-    invoke-virtual {v0, v2}, Lcom/openmusic/app/data/spotify/SpotifyMatchCache;->load(Ljava/io/File;)V
+    invoke-virtual {v0, v2}, Lcom/meth/music/data/spotify/SpotifyMatchCache;->load(Ljava/io/File;)V
 
     .line 769
     .line 770

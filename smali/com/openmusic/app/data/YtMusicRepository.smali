@@ -8992,7 +8992,7 @@
     move-result-object p1
 
     .line 100
-    new-instance p2, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;
+    new-instance p2, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;
 
     .line 101
     .line 102
@@ -9000,7 +9000,7 @@
 
     .line 103
     .line 104
-    invoke-direct {p2, p3}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
+    invoke-direct {p2, p3}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
 
     .line 105
     .line 106

@@ -174,14 +174,14 @@
 
     .line 9
     .line 10
-    new-instance v1, Lcom/openmusic/app/data/TrackLog$$ExternalSyntheticLambda1;
+    new-instance v1, Lcom/meth/music/data/TrackLog$$ExternalSyntheticLambda1;
 
     .line 11
     .line 12
     const/4 v2, 0x3
 
     .line 13
-    invoke-direct {v1, v2}, Lcom/openmusic/app/data/TrackLog$$ExternalSyntheticLambda1;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/meth/music/data/TrackLog$$ExternalSyntheticLambda1;-><init>(I)V
 
     .line 14
     .line 15
@@ -194,14 +194,14 @@
     move-result-object v1
 
     .line 20
-    new-instance v3, Lcom/openmusic/app/data/TrackLog$$ExternalSyntheticLambda1;
+    new-instance v3, Lcom/meth/music/data/TrackLog$$ExternalSyntheticLambda1;
 
     .line 21
     .line 22
     const/4 v4, 0x4
 
     .line 23
-    invoke-direct {v3, v4}, Lcom/openmusic/app/data/TrackLog$$ExternalSyntheticLambda1;-><init>(I)V
+    invoke-direct {v3, v4}, Lcom/meth/music/data/TrackLog$$ExternalSyntheticLambda1;-><init>(I)V
 
     .line 24
     .line 25

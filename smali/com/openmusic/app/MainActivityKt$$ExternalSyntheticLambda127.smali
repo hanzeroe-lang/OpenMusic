@@ -1359,7 +1359,7 @@
     .line 593
     .line 594
     .line 595
-    sget-object v2, Lcom/openmusic/app/extension/ExtRef;->Companion:Lcom/openmusic/app/extension/ExtRef$Companion;
+    sget-object v2, Lcom/meth/music/extension/ExtRef;->Companion:Lcom/meth/music/extension/ExtRef$Companion;
 
     .line 596
     .line 597
@@ -1367,7 +1367,7 @@
 
     .line 598
     .line 599
-    invoke-virtual {v2, v3}, Lcom/openmusic/app/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/openmusic/app/extension/ExtRef;
+    invoke-virtual {v2, v3}, Lcom/meth/music/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/meth/music/extension/ExtRef;
 
     .line 600
     .line 601

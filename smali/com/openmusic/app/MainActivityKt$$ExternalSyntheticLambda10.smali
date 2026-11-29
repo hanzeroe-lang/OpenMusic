@@ -2698,11 +2698,11 @@
 
     .line 321
     .line 322
-    sget-object v0, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v0, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 323
     .line 324
-    invoke-virtual {v0}, Lcom/openmusic/app/extension/ExtensionCalls;->editor()Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {v0}, Lcom/meth/music/extension/ExtensionCalls;->editor()Lcom/meth/music/extension/InstalledExtension;
 
     .line 325
     .line 326
@@ -2718,11 +2718,11 @@
 
     .line 331
     :cond_6
-    new-instance v0, Lcom/openmusic/app/extension/ExtRef;
+    new-instance v0, Lcom/meth/music/extension/ExtRef;
 
     .line 332
     .line 333
-    invoke-virtual {v6}, Lcom/openmusic/app/extension/InstalledExtension;->getId()Ljava/lang/String;
+    invoke-virtual {v6}, Lcom/meth/music/extension/InstalledExtension;->getId()Ljava/lang/String;
 
     .line 334
     .line 335
@@ -2730,7 +2730,7 @@
     move-result-object v2
 
     .line 337
-    sget-object v7, Lcom/openmusic/app/extension/CardKind;->PLAYLIST:Lcom/openmusic/app/extension/CardKind;
+    sget-object v7, Lcom/meth/music/extension/CardKind;->PLAYLIST:Lcom/meth/music/extension/CardKind;
 
     .line 338
     .line 339
@@ -2738,12 +2738,12 @@
 
     .line 340
     .line 341
-    invoke-direct {v0, v2, v7, v8}, Lcom/openmusic/app/extension/ExtRef;-><init>(Ljava/lang/String;Lcom/openmusic/app/extension/CardKind;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v7, v8}, Lcom/meth/music/extension/ExtRef;-><init>(Ljava/lang/String;Lcom/meth/music/extension/CardKind;Ljava/lang/String;)V
 
     .line 342
     .line 343
     .line 344
-    invoke-virtual {v0}, Lcom/openmusic/app/extension/ExtRef;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/meth/music/extension/ExtRef;->getBrowseId()Ljava/lang/String;
 
     .line 345
     .line 346
@@ -2793,7 +2793,7 @@
     const/4 v9, 0x0
 
     .line 370
-    invoke-direct/range {v2 .. v9}, Lcom/openmusic/app/ui/MainViewModel$fetchLibrary$2;-><init>(Lcom/openmusic/app/data/model/UserPlaylist;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v2 .. v9}, Lcom/openmusic/app/ui/MainViewModel$fetchLibrary$2;-><init>(Lcom/openmusic/app/data/model/UserPlaylist;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
 
     .line 371
     .line 372
@@ -2901,7 +2901,7 @@
 
     .line 418
     .line 419
-    check-cast v0, Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    check-cast v0, Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 420
     .line 421
@@ -2943,11 +2943,11 @@
     .line 439
     .line 440
     .line 441
-    sget-object v3, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/openmusic/app/data/spotify/LocalPlaylistStore;
+    sget-object v3, Lcom/meth/music/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/meth/music/data/spotify/LocalPlaylistStore;
 
     .line 442
     .line 443
-    invoke-virtual {v0}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/meth/music/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
 
     .line 444
     .line 445
@@ -2971,12 +2971,12 @@
     move-result-object v6
 
     .line 455
-    invoke-virtual {v3, v5, v6}, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->renamePlaylist(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v3, v5, v6}, Lcom/meth/music/data/spotify/LocalPlaylistStore;->renamePlaylist(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 456
     .line 457
     .line 458
-    invoke-virtual {v0}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/meth/music/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
 
     .line 459
     .line 460

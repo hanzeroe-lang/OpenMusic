@@ -6,9 +6,9 @@
 # instance fields
 .field public I$0:I
 
-.field public L$0:Lcom/openmusic/app/extension/InstalledExtension;
+.field public L$0:Lcom/meth/music/extension/InstalledExtension;
 
-.field public L$1:Lcom/openmusic/app/extension/ExtCard;
+.field public L$1:Lcom/meth/music/extension/ExtCard;
 
 .field public L$2:Lkotlin/jvm/functions/Function0;
 
@@ -86,7 +86,7 @@
     move-object v5, p0
 
     .line 17
-    invoke-static/range {v0 .. v5}, Lcom/openmusic/app/ui/MainViewModel;->access$loadShowEpisodes(Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/extension/ExtCard;Lcom/openmusic/app/ui/MainViewModel$openExtensionPage$2$1;Lcom/openmusic/app/ui/MainViewModel$openExtensionPage$2$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static/range {v0 .. v5}, Lcom/openmusic/app/ui/MainViewModel;->access$loadShowEpisodes(Lcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/extension/InstalledExtension;Lcom/meth/music/extension/ExtCard;Lcom/openmusic/app/ui/MainViewModel$openExtensionPage$2$1;Lcom/openmusic/app/ui/MainViewModel$openExtensionPage$2$2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 18
     .line 19

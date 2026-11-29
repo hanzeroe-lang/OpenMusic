@@ -510,7 +510,7 @@
     .line 70
     .line 71
     .line 72
-    sget-object p1, Lcom/openmusic/app/data/canvas/SpotifyToken;->INSTANCE:Lcom/openmusic/app/data/canvas/SpotifyToken;
+    sget-object p1, Lcom/meth/music/data/canvas/SpotifyToken;->INSTANCE:Lcom/meth/music/data/canvas/SpotifyToken;
 
     .line 73
     .line 74
@@ -526,7 +526,7 @@
 
     .line 79
     .line 80
-    invoke-static {p1, v1, v2, p0}, Lcom/openmusic/app/data/canvas/SpotifyToken;->access$harvestViaWebView(Lcom/openmusic/app/data/canvas/SpotifyToken;Landroid/content/Context;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-static {p1, v1, v2, p0}, Lcom/meth/music/data/canvas/SpotifyToken;->access$harvestViaWebView(Lcom/meth/music/data/canvas/SpotifyToken;Landroid/content/Context;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 81
     .line 82

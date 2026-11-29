@@ -7415,7 +7415,7 @@
 
     .line 199
     .line 200
-    check-cast v0, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v0, Lcom/meth/music/extension/InstalledExtension;
 
     .line 201
     .line 202
@@ -9471,11 +9471,11 @@
     .line 169
     .line 170
     :cond_a
-    sget-object v1, Lcom/openmusic/app/extension/ListenMirror;->INSTANCE:Lcom/openmusic/app/extension/ListenMirror;
+    sget-object v1, Lcom/meth/music/extension/ListenMirror;->INSTANCE:Lcom/meth/music/extension/ListenMirror;
 
     .line 171
     .line 172
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/ListenMirror;->getCurrent()Lkotlinx/coroutines/flow/MutableStateFlow;
+    invoke-virtual {v1}, Lcom/meth/music/extension/ListenMirror;->getCurrent()Lkotlinx/coroutines/flow/MutableStateFlow;
 
     .line 173
     .line 174
@@ -10845,7 +10845,7 @@
     .line 814
     .line 815
     .line 816
-    new-instance p1, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;
+    new-instance p1, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;
 
     .line 817
     .line 818
@@ -10857,7 +10857,7 @@
 
     .line 821
     .line 822
-    invoke-direct {p1, v1, v5, v6}, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
+    invoke-direct {p1, v1, v5, v6}, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$4;-><init>(Lkotlinx/coroutines/CompletableDeferred;Lkotlin/coroutines/Continuation;I)V
 
     .line 823
     .line 824
@@ -10981,7 +10981,7 @@
     .line 878
     .line 879
     .line 880
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object p1, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 881
     .line 882
@@ -10989,7 +10989,7 @@
 
     .line 883
     .line 884
-    check-cast v1, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v1, Lcom/meth/music/extension/InstalledExtension;
 
     .line 885
     .line 886
@@ -11018,7 +11018,7 @@
 
     .line 898
     .line 899
-    invoke-virtual {p1, v1, v2, p0}, Lcom/openmusic/app/extension/ExtensionCalls;->drmLicence(Lcom/openmusic/app/extension/InstalledExtension;[BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v1, v2, p0}, Lcom/meth/music/extension/ExtensionCalls;->drmLicence(Lcom/meth/music/extension/InstalledExtension;[BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 900
     .line 901

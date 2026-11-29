@@ -72,7 +72,7 @@
     move-object v6, p0
 
     .line 17
-    invoke-static/range {v0 .. v6}, Lcom/openmusic/app/ui/player/NowPlayingScreenKt;->access$dragQueueIn(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;Landroidx/compose/ui/input/pointer/PointerInputChange;FLandroidx/compose/runtime/ParcelableSnapshotMutableFloatState;Lcom/openmusic/app/ui/replay/ReplayModelKt$$ExternalSyntheticLambda1;Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
+    invoke-static/range {v0 .. v6}, Lcom/openmusic/app/ui/player/NowPlayingScreenKt;->access$dragQueueIn(Landroidx/compose/ui/input/pointer/SuspendingPointerInputModifierNodeImpl$PointerEventHandlerCoroutine;Landroidx/compose/ui/input/pointer/PointerInputChange;FLandroidx/compose/runtime/ParcelableSnapshotMutableFloatState;Lcom/openmusic/app/ui/replay/ReplayModelKt$$ExternalSyntheticLambda1;Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;Lkotlin/coroutines/jvm/internal/BaseContinuationImpl;)Ljava/lang/Object;
 
     .line 18
     .line 19

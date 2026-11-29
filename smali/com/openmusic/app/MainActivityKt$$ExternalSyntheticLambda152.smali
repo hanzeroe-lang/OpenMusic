@@ -3641,7 +3641,7 @@
 
     .line 1660
     .line 1661
-    invoke-static {v8}, Lcom/openmusic/app/ui/MainViewModel;->serviceOf(Lcom/openmusic/app/data/model/Song;)Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-static {v8}, Lcom/openmusic/app/ui/MainViewModel;->serviceOf(Lcom/openmusic/app/data/model/Song;)Lcom/meth/music/extension/InstalledExtension;
 
     .line 1662
     .line 1663
@@ -3869,7 +3869,7 @@
 
     .line 1774
     .line 1775
-    invoke-static {v14}, Lcom/openmusic/app/ui/MainViewModel;->serviceOf(Lcom/openmusic/app/data/model/Song;)Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-static {v14}, Lcom/openmusic/app/ui/MainViewModel;->serviceOf(Lcom/openmusic/app/data/model/Song;)Lcom/meth/music/extension/InstalledExtension;
 
     .line 1776
     .line 1777

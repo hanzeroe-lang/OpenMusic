@@ -480,11 +480,11 @@
     .line 217
     .line 218
     :cond_b
-    sget-object v4, Lcom/openmusic/app/extension/ExtRef;->Companion:Lcom/openmusic/app/extension/ExtRef$Companion;
+    sget-object v4, Lcom/meth/music/extension/ExtRef;->Companion:Lcom/meth/music/extension/ExtRef$Companion;
 
     .line 219
     .line 220
-    invoke-virtual {v4, v2}, Lcom/openmusic/app/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/openmusic/app/extension/ExtRef;
+    invoke-virtual {v4, v2}, Lcom/meth/music/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/meth/music/extension/ExtRef;
 
     .line 221
     .line 222
@@ -502,7 +502,7 @@
 
     .line 228
     .line 229
-    check-cast v17, Lcom/openmusic/app/extension/ExtRef;
+    check-cast v17, Lcom/meth/music/extension/ExtRef;
 
     .line 230
     .line 231
@@ -510,7 +510,7 @@
 
     .line 232
     .line 233
-    invoke-virtual/range {v17 .. v17}, Lcom/openmusic/app/extension/ExtRef;->getKind()Lcom/openmusic/app/extension/CardKind;
+    invoke-virtual/range {v17 .. v17}, Lcom/meth/music/extension/ExtRef;->getKind()Lcom/meth/music/extension/CardKind;
 
     .line 234
     .line 235
@@ -526,7 +526,7 @@
 
     .line 239
     :goto_7
-    sget-object v6, Lcom/openmusic/app/extension/CardKind;->PROFILE:Lcom/openmusic/app/extension/CardKind;
+    sget-object v6, Lcom/meth/music/extension/CardKind;->PROFILE:Lcom/meth/music/extension/CardKind;
 
     .line 240
     .line 241
@@ -1312,7 +1312,7 @@
 
     .line 615
     .line 616
-    invoke-direct/range {v0 .. v11}, Lcom/openmusic/app/ui/components/ArtistMoreButtonKt$$ExternalSyntheticLambda4;-><init>(ZLcom/openmusic/app/data/model/ServiceProfileInfo;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/extension/ExtRef;Lkotlinx/coroutines/CoroutineScope;Landroid/content/Context;Ljava/lang/String;ZLandroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;)V
+    invoke-direct/range {v0 .. v11}, Lcom/openmusic/app/ui/components/ArtistMoreButtonKt$$ExternalSyntheticLambda4;-><init>(ZLcom/openmusic/app/data/model/ServiceProfileInfo;Ljava/lang/String;Lcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/extension/ExtRef;Lkotlinx/coroutines/CoroutineScope;Landroid/content/Context;Ljava/lang/String;ZLandroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;)V
 
     .line 617
     .line 618

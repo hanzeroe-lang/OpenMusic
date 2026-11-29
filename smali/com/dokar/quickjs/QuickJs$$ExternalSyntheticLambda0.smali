@@ -302,7 +302,7 @@
 
     .line 34
     .line 35
-    check-cast v2, Lcom/openmusic/app/data/canvas/SpotifyToken$SessionInfo;
+    check-cast v2, Lcom/meth/music/data/canvas/SpotifyToken$SessionInfo;
 
     .line 36
     .line 37
@@ -318,7 +318,7 @@
 
     .line 42
     .line 43
-    invoke-static {v2, v3, v0}, Lcom/openmusic/app/data/canvas/SpotifyToken;->$r8$lambda$atk6d_FssWLV0mUwf4N0YSQkDfA(Lcom/openmusic/app/data/canvas/SpotifyToken$SessionInfo;Ljava/lang/String;Lkotlinx/serialization/json/JsonObjectBuilder;)Lkotlin/Unit;
+    invoke-static {v2, v3, v0}, Lcom/meth/music/data/canvas/SpotifyToken;->$r8$lambda$atk6d_FssWLV0mUwf4N0YSQkDfA(Lcom/meth/music/data/canvas/SpotifyToken$SessionInfo;Ljava/lang/String;Lkotlinx/serialization/json/JsonObjectBuilder;)Lkotlin/Unit;
 
     .line 44
     .line 45

@@ -495,7 +495,7 @@
 
     .line 157
     .line 158
-    check-cast v1, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v1, Lcom/meth/music/extension/InstalledExtension;
 
     .line 159
     .line 160
@@ -525,11 +525,11 @@
 
     .line 172
     .line 173
-    sget-object v3, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v3, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 174
     .line 175
-    invoke-virtual {v3}, Lcom/openmusic/app/extension/ExtensionCalls;->editor()Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {v3}, Lcom/meth/music/extension/ExtensionCalls;->editor()Lcom/meth/music/extension/InstalledExtension;
 
     .line 176
     .line 177
@@ -554,7 +554,7 @@
 
     .line 187
     :cond_7
-    sget-object v6, Lcom/openmusic/app/extension/InviteKind;->SHARED_PLAYLIST:Lcom/openmusic/app/extension/InviteKind;
+    sget-object v6, Lcom/meth/music/extension/InviteKind;->SHARED_PLAYLIST:Lcom/meth/music/extension/InviteKind;
 
     .line 188
     .line 189
@@ -586,7 +586,7 @@
 
     .line 202
     .line 203
-    invoke-virtual {v3, v5, v6, v10, v0}, Lcom/openmusic/app/extension/ExtensionCalls;->invite(Lcom/openmusic/app/extension/InstalledExtension;Lcom/openmusic/app/extension/InviteKind;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v3, v5, v6, v10, v0}, Lcom/meth/music/extension/ExtensionCalls;->invite(Lcom/meth/music/extension/InstalledExtension;Lcom/meth/music/extension/InviteKind;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 204
     .line 205

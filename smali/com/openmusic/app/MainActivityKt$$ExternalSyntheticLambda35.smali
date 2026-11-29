@@ -1856,11 +1856,11 @@
     .line 791
     .line 792
     .line 793
-    sget-object v4, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/openmusic/app/data/spotify/LocalPlaylistStore;
+    sget-object v4, Lcom/meth/music/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/meth/music/data/spotify/LocalPlaylistStore;
 
     .line 794
     .line 795
-    invoke-virtual {v4, v0, v2}, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->removeSong(Ljava/lang/String;Lcom/openmusic/app/data/model/Song;)V
+    invoke-virtual {v4, v0, v2}, Lcom/meth/music/data/spotify/LocalPlaylistStore;->removeSong(Ljava/lang/String;Lcom/openmusic/app/data/model/Song;)V
 
     .line 796
     .line 797
@@ -2838,7 +2838,7 @@
 
     .line 1268
     .line 1269
-    check-cast v2, Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    check-cast v2, Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 1270
     .line 1271
@@ -2872,7 +2872,7 @@
     .line 1285
     .line 1286
     :cond_1c
-    invoke-virtual {v2}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
 
     .line 1287
     .line 1288
@@ -2898,11 +2898,11 @@
     .line 1298
     .line 1299
     :cond_1d
-    sget-object v0, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/openmusic/app/data/spotify/LocalPlaylistStore;
+    sget-object v0, Lcom/meth/music/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/meth/music/data/spotify/LocalPlaylistStore;
 
     .line 1300
     .line 1301
-    invoke-virtual {v2}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
 
     .line 1302
     .line 1303
@@ -2910,7 +2910,7 @@
     move-result-object v2
 
     .line 1305
-    invoke-virtual {v0, v2}, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->deletePlaylist(Ljava/lang/String;)V
+    invoke-virtual {v0, v2}, Lcom/meth/music/data/spotify/LocalPlaylistStore;->deletePlaylist(Ljava/lang/String;)V
 
     .line 1306
     .line 1307

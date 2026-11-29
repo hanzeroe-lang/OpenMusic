@@ -1,4 +1,4 @@
-.class public final Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$1;
+.class public final Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$1;
 .super Lkotlin/coroutines/jvm/internal/ContinuationImpl;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -18,15 +18,15 @@
 
 .field public synthetic result:Ljava/lang/Object;
 
-.field public final synthetic this$0:Lcom/openmusic/app/data/canvas/SpotifyToken;
+.field public final synthetic this$0:Lcom/meth/music/data/canvas/SpotifyToken;
 
 
 # direct methods
-.method public constructor <init>(Lcom/openmusic/app/data/canvas/SpotifyToken;Lkotlin/coroutines/Continuation;)V
+.method public constructor <init>(Lcom/meth/music/data/canvas/SpotifyToken;Lkotlin/coroutines/Continuation;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$1;->this$0:Lcom/openmusic/app/data/canvas/SpotifyToken;
+    iput-object p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$1;->this$0:Lcom/meth/music/data/canvas/SpotifyToken;
 
     .line 2
     .line 3
@@ -44,11 +44,11 @@
     .locals 1
 
     .line 1
-    iput-object p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$1;->result:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$1;->result:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$1;->label:I
+    iget p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$1;->label:I
 
     .line 4
     .line 5
@@ -59,18 +59,18 @@
     or-int/2addr p1, v0
 
     .line 8
-    iput p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$1;->label:I
+    iput p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$1;->label:I
 
     .line 9
     .line 10
-    iget-object p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$1;->this$0:Lcom/openmusic/app/data/canvas/SpotifyToken;
+    iget-object p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$1;->this$0:Lcom/meth/music/data/canvas/SpotifyToken;
 
     .line 11
     .line 12
     const/4 v0, 0x0
 
     .line 13
-    invoke-static {p1, v0, v0, p0}, Lcom/openmusic/app/data/canvas/SpotifyToken;->access$harvestViaWebView(Lcom/openmusic/app/data/canvas/SpotifyToken;Landroid/content/Context;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-static {p1, v0, v0, p0}, Lcom/meth/music/data/canvas/SpotifyToken;->access$harvestViaWebView(Lcom/meth/music/data/canvas/SpotifyToken;Landroid/content/Context;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 14
     .line 15

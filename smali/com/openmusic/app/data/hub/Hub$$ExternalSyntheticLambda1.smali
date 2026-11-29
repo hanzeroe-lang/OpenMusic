@@ -234,11 +234,11 @@
     .line 99
     .line 100
     .line 101
-    sget-object v2, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v2, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 102
     .line 103
-    invoke-virtual {v2}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v2}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 104
     .line 105
@@ -415,11 +415,11 @@
     .line 192
     .line 193
     .line 194
-    sget-object v2, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v2, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 195
     .line 196
-    invoke-virtual {v2}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v2}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 197
     .line 198
@@ -927,7 +927,7 @@
 
     .line 451
     .line 452
-    invoke-static {v0}, Lcom/openmusic/app/data/canvas/SpotifyToken;->$r8$lambda$9wGQcct-al0NcxPTyBmpitOvDIY(Lkotlinx/serialization/json/JsonBuilder;)Lkotlin/Unit;
+    invoke-static {v0}, Lcom/meth/music/data/canvas/SpotifyToken;->$r8$lambda$9wGQcct-al0NcxPTyBmpitOvDIY(Lkotlinx/serialization/json/JsonBuilder;)Lkotlin/Unit;
 
     .line 453
     .line 454

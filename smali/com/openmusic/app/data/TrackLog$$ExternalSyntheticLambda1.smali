@@ -1,4 +1,4 @@
-.class public final synthetic Lcom/openmusic/app/data/TrackLog$$ExternalSyntheticLambda1;
+.class public final synthetic Lcom/meth/music/data/TrackLog$$ExternalSyntheticLambda1;
 .super Ljava/lang/Object;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -15,7 +15,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lcom/openmusic/app/data/TrackLog$$ExternalSyntheticLambda1;->$r8$classId:I
+    iput p1, p0, Lcom/meth/music/data/TrackLog$$ExternalSyntheticLambda1;->$r8$classId:I
 
     .line 2
     .line 3
@@ -33,7 +33,7 @@
     .locals 4
 
     .line 1
-    iget v0, p0, Lcom/openmusic/app/data/TrackLog$$ExternalSyntheticLambda1;->$r8$classId:I
+    iget v0, p0, Lcom/meth/music/data/TrackLog$$ExternalSyntheticLambda1;->$r8$classId:I
 
     .line 2
     .line 3
@@ -42,7 +42,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-static {}, Lcom/openmusic/app/data/TrackLog;->$r8$lambda$JUaQ5BDHy8qUSkFkiUWsFvi1EFs()Ljava/util/List;
+    invoke-static {}, Lcom/meth/music/data/TrackLog;->$r8$lambda$JUaQ5BDHy8qUSkFkiUWsFvi1EFs()Ljava/util/List;
 
     .line 7
     .line 8
@@ -113,11 +113,11 @@
 
     .line 37
     :pswitch_3
-    sget-object v0, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v0, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 38
     .line 39
-    invoke-virtual {v0}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v0}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 40
     .line 41
@@ -173,7 +173,7 @@
 
     .line 66
     :pswitch_4
-    invoke-static {}, Lcom/openmusic/app/data/TrackLog;->$r8$lambda$9tisIffj-j8cPy0IZ3ckXRslWWA()Ljava/lang/String;
+    invoke-static {}, Lcom/meth/music/data/TrackLog;->$r8$lambda$9tisIffj-j8cPy0IZ3ckXRslWWA()Ljava/lang/String;
 
     .line 67
     .line 68

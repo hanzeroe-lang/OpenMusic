@@ -881,11 +881,11 @@
     .line 28
     .line 29
     .line 30
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object p1, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 31
     .line 32
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/ExtensionHost;->refreshStatus()V
+    invoke-virtual {p1}, Lcom/meth/music/extension/ExtensionHost;->refreshStatus()V
 
     .line 33
     .line 34
@@ -2008,11 +2008,11 @@
     .line 569
     .line 570
     .line 571
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object p1, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 572
     .line 573
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/ExtensionHost;->refreshStatus()V
+    invoke-virtual {p1}, Lcom/meth/music/extension/ExtensionHost;->refreshStatus()V
 
     .line 574
     .line 575

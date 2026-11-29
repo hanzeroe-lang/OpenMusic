@@ -674,11 +674,11 @@
     .line 19
     .line 20
     .line 21
-    sget-object v0, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v0, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 22
     .line 23
-    invoke-virtual {v0}, Lcom/openmusic/app/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
+    invoke-virtual {v0}, Lcom/meth/music/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
 
     .line 24
     .line 25
@@ -829,11 +829,11 @@
     move-object v1, v0
 
     .line 97
-    check-cast v1, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v1, Lcom/meth/music/extension/InstalledExtension;
 
     .line 98
     .line 99
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/InstalledExtension;->getConnected()Z
+    invoke-virtual {v1}, Lcom/meth/music/extension/InstalledExtension;->getConnected()Z
 
     .line 100
     .line 101
@@ -845,11 +845,11 @@
 
     .line 104
     .line 105
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionFeature;->LIBRARY:Lcom/openmusic/app/extension/ExtensionFeature;
+    sget-object v2, Lcom/meth/music/extension/ExtensionFeature;->LIBRARY:Lcom/meth/music/extension/ExtensionFeature;
 
     .line 106
     .line 107
-    invoke-virtual {v1, v2}, Lcom/openmusic/app/extension/InstalledExtension;->has(Lcom/openmusic/app/extension/ExtensionFeature;)Z
+    invoke-virtual {v1, v2}, Lcom/meth/music/extension/InstalledExtension;->has(Lcom/meth/music/extension/ExtensionFeature;)Z
 
     .line 108
     .line 109
@@ -869,7 +869,7 @@
 
     .line 115
     :goto_0
-    check-cast v0, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v0, Lcom/meth/music/extension/InstalledExtension;
 
     .line 116
     .line 117

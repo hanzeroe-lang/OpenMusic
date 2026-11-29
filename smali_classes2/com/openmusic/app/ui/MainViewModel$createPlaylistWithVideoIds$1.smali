@@ -932,11 +932,11 @@
 
     .line 362
     :cond_9
-    sget-object v1, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/openmusic/app/data/spotify/LocalPlaylistStore;
+    sget-object v1, Lcom/meth/music/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/meth/music/data/spotify/LocalPlaylistStore;
 
     .line 363
     .line 364
-    invoke-virtual {v1, v8, v3}, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->savePlaylist(Ljava/lang/String;Ljava/util/List;)Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    invoke-virtual {v1, v8, v3}, Lcom/meth/music/data/spotify/LocalPlaylistStore;->savePlaylist(Ljava/lang/String;Ljava/util/List;)Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 365
     .line 366
@@ -948,7 +948,7 @@
 
     .line 369
     .line 370
-    invoke-virtual {v1}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
 
     .line 371
     .line 372
@@ -956,7 +956,7 @@
     move-result-object v2
 
     .line 374
-    invoke-virtual {v1}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getTitle()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/data/spotify/LocalPlaylist;->getTitle()Ljava/lang/String;
 
     .line 375
     .line 376
@@ -989,11 +989,11 @@
 
     .line 389
     .line 390
-    sget-object v1, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/openmusic/app/data/spotify/LocalPlaylistStore;
+    sget-object v1, Lcom/meth/music/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/meth/music/data/spotify/LocalPlaylistStore;
 
     .line 391
     .line 392
-    invoke-virtual {v1, v8, v3}, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->savePlaylist(Ljava/lang/String;Ljava/util/List;)Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    invoke-virtual {v1, v8, v3}, Lcom/meth/music/data/spotify/LocalPlaylistStore;->savePlaylist(Ljava/lang/String;Ljava/util/List;)Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 393
     .line 394
@@ -1005,7 +1005,7 @@
 
     .line 397
     .line 398
-    invoke-virtual {v1}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
 
     .line 399
     .line 400
@@ -1013,7 +1013,7 @@
     move-result-object v2
 
     .line 402
-    invoke-virtual {v1}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getTitle()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/data/spotify/LocalPlaylist;->getTitle()Ljava/lang/String;
 
     .line 403
     .line 404

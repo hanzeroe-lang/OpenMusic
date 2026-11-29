@@ -31,7 +31,7 @@
 
     .line 9
     .line 10
-    new-instance v1, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;
+    new-instance v1, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;
 
     .line 11
     .line 12
@@ -39,7 +39,7 @@
 
     .line 13
     .line 14
-    invoke-direct {v1, v2}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
 
     .line 15
     .line 16
@@ -3417,7 +3417,7 @@
 
     .line 22
     .line 23
-    new-instance v5, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;
+    new-instance v5, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;
 
     .line 24
     .line 25
@@ -3425,7 +3425,7 @@
 
     .line 26
     .line 27
-    invoke-direct {v5, p0}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
+    invoke-direct {v5, p0}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
 
     .line 28
     .line 29
@@ -3567,7 +3567,7 @@
 
     .line 88
     .line 89
-    new-instance v7, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;
+    new-instance v7, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;
 
     .line 90
     .line 91
@@ -3575,7 +3575,7 @@
 
     .line 92
     .line 93
-    invoke-direct {v7, p0}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
+    invoke-direct {v7, p0}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
 
     .line 94
     .line 95

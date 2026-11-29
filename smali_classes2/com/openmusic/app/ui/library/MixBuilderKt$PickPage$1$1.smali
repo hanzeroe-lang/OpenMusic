@@ -1982,7 +1982,7 @@
 
     .line 299
     .line 300
-    sget-object v5, Lcom/openmusic/app/data/spotify/SpotifyLibrary;->INSTANCE:Lcom/openmusic/app/data/spotify/SpotifyLibrary;
+    sget-object v5, Lcom/meth/music/data/spotify/SpotifyLibrary;->INSTANCE:Lcom/meth/music/data/spotify/SpotifyLibrary;
 
     .line 301
     .line 302
@@ -2014,7 +2014,7 @@
 
     .line 315
     .line 316
-    invoke-virtual {v5, v1}, Lcom/openmusic/app/data/spotify/SpotifyLibrary;->playlists(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v5, v1}, Lcom/meth/music/data/spotify/SpotifyLibrary;->playlists(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 317
     .line 318

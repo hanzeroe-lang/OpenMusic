@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final synthetic f$0:Lcom/openmusic/app/extension/InstalledExtension;
+.field public final synthetic f$0:Lcom/meth/music/extension/InstalledExtension;
 
 .field public final synthetic f$1:Landroidx/compose/runtime/MutableState;
 
@@ -33,7 +33,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/openmusic/app/extension/InstalledExtension;Landroidx/compose/runtime/MutableState;JLkotlin/jvm/functions/Function0;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lcom/openmusic/app/ui/MainViewModel;Lkotlin/jvm/functions/Function0;)V
+.method public synthetic constructor <init>(Lcom/meth/music/extension/InstalledExtension;Landroidx/compose/runtime/MutableState;JLkotlin/jvm/functions/Function0;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lcom/openmusic/app/ui/MainViewModel;Lkotlin/jvm/functions/Function0;)V
     .locals 0
 
     .line 1
@@ -42,7 +42,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/openmusic/app/ui/components/AccountProfileSelectorKt$$ExternalSyntheticLambda6;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object p1, p0, Lcom/openmusic/app/ui/components/AccountProfileSelectorKt$$ExternalSyntheticLambda6;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     .line 5
     .line 6
@@ -256,7 +256,7 @@
     .line 82
     .line 83
     .line 84
-    iget-object v6, p0, Lcom/openmusic/app/ui/components/AccountProfileSelectorKt$$ExternalSyntheticLambda6;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v6, p0, Lcom/openmusic/app/ui/components/AccountProfileSelectorKt$$ExternalSyntheticLambda6;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     .line 85
     .line 86
@@ -303,7 +303,7 @@
 
     .line 108
     .line 109
-    invoke-direct/range {v2 .. v7}, Lcom/openmusic/app/ui/components/SongTextKt$$ExternalSyntheticLambda0;-><init>(JLcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/extension/InstalledExtension;Lkotlin/jvm/functions/Function0;)V
+    invoke-direct/range {v2 .. v7}, Lcom/openmusic/app/ui/components/SongTextKt$$ExternalSyntheticLambda0;-><init>(JLcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/extension/InstalledExtension;Lkotlin/jvm/functions/Function0;)V
 
     .line 110
     .line 111

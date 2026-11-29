@@ -233,11 +233,11 @@
 
     .line 98
     :pswitch_3
-    check-cast p2, Lcom/openmusic/app/extension/ExtCard;
+    check-cast p2, Lcom/meth/music/extension/ExtCard;
 
     .line 99
     .line 100
-    invoke-virtual {p2}, Lcom/openmusic/app/extension/ExtCard;->getId()Ljava/lang/String;
+    invoke-virtual {p2}, Lcom/meth/music/extension/ExtCard;->getId()Ljava/lang/String;
 
     .line 101
     .line 102
@@ -265,11 +265,11 @@
     move-result-object p2
 
     .line 114
-    check-cast p1, Lcom/openmusic/app/extension/ExtCard;
+    check-cast p1, Lcom/meth/music/extension/ExtCard;
 
     .line 115
     .line 116
-    invoke-virtual {p1}, Lcom/openmusic/app/extension/ExtCard;->getId()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/meth/music/extension/ExtCard;->getId()Ljava/lang/String;
 
     .line 117
     .line 118

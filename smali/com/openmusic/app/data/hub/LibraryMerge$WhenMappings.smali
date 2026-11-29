@@ -12,7 +12,7 @@
     .locals 3
 
     .line 1
-    invoke-static {}, Lcom/openmusic/app/extension/CardKind;->values()[Lcom/openmusic/app/extension/CardKind;
+    invoke-static {}, Lcom/meth/music/extension/CardKind;->values()[Lcom/meth/music/extension/CardKind;
 
     .line 2
     .line 3
@@ -28,7 +28,7 @@
     .line 7
     .line 8
     :try_start_0
-    sget-object v1, Lcom/openmusic/app/extension/CardKind;->ALBUM:Lcom/openmusic/app/extension/CardKind;
+    sget-object v1, Lcom/meth/music/extension/CardKind;->ALBUM:Lcom/meth/music/extension/CardKind;
 
     .line 9
     .line 10
@@ -51,7 +51,7 @@
     .line 17
     :catch_0
     :try_start_1
-    sget-object v1, Lcom/openmusic/app/extension/CardKind;->ARTIST:Lcom/openmusic/app/extension/CardKind;
+    sget-object v1, Lcom/meth/music/extension/CardKind;->ARTIST:Lcom/meth/music/extension/CardKind;
 
     .line 18
     .line 19
@@ -74,7 +74,7 @@
     .line 26
     :catch_1
     :try_start_2
-    sget-object v1, Lcom/openmusic/app/extension/CardKind;->SHOW:Lcom/openmusic/app/extension/CardKind;
+    sget-object v1, Lcom/meth/music/extension/CardKind;->SHOW:Lcom/meth/music/extension/CardKind;
 
     .line 27
     .line 28

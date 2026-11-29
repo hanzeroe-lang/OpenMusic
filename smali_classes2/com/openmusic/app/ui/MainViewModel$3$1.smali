@@ -420,15 +420,15 @@
 
     .line 183
     .line 184
-    sget-object p1, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object p1, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 185
     .line 186
-    sget-object p2, Lcom/openmusic/app/extension/ExtensionFeature;->LIBRARY:Lcom/openmusic/app/extension/ExtensionFeature;
+    sget-object p2, Lcom/meth/music/extension/ExtensionFeature;->LIBRARY:Lcom/meth/music/extension/ExtensionFeature;
 
     .line 187
     .line 188
-    invoke-virtual {p1, p2}, Lcom/openmusic/app/extension/ExtensionHost;->serving(Lcom/openmusic/app/extension/ExtensionFeature;)Ljava/util/List;
+    invoke-virtual {p1, p2}, Lcom/meth/music/extension/ExtensionHost;->serving(Lcom/meth/music/extension/ExtensionFeature;)Ljava/util/List;
 
     .line 189
     .line 190

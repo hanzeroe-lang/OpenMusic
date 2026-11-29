@@ -2028,7 +2028,7 @@
 
     .line 318
     :cond_c
-    sget-object v5, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v5, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 319
     .line 320
@@ -2108,7 +2108,7 @@
 
     .line 357
     .line 358
-    invoke-virtual {v5, v4, v1, v13}, Lcom/openmusic/app/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v5, v4, v1, v13}, Lcom/meth/music/data/TrackLog;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 359
     .line 360

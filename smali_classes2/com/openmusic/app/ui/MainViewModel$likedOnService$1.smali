@@ -64,7 +64,7 @@
     const/4 v0, 0x0
 
     .line 13
-    invoke-static {p1, v0, v0, p0}, Lcom/openmusic/app/ui/MainViewModel;->access$likedOnService(Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-static {p1, v0, v0, p0}, Lcom/openmusic/app/ui/MainViewModel;->access$likedOnService(Lcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 14
     .line 15

@@ -69,7 +69,7 @@
 
     .line 12
     .line 13
-    check-cast v2, Lcom/openmusic/app/data/spotify/SpotifyPlaylist;
+    check-cast v2, Lcom/meth/music/data/spotify/SpotifyPlaylist;
 
     .line 14
     .line 15

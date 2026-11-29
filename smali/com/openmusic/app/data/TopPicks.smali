@@ -65,7 +65,7 @@
 
     .line 25
     .line 26
-    new-instance v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;
+    new-instance v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;
 
     .line 27
     .line 28
@@ -73,7 +73,7 @@
 
     .line 29
     .line 30
-    invoke-direct {v0, v1}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda3;-><init>(I)V
 
     .line 31
     .line 32

@@ -19,7 +19,7 @@
 
 .field public final synthetic $rows:Ljava/util/List;
 
-.field public final synthetic $track:Lcom/openmusic/app/data/spotify/SpotifyTrack;
+.field public final synthetic $track:Lcom/meth/music/data/spotify/SpotifyTrack;
 
 .field public I$0:I
 
@@ -35,7 +35,7 @@
 
 .field public L$4:Lcom/openmusic/app/ui/MainViewModel;
 
-.field public L$5:Lcom/openmusic/app/data/spotify/SpotifyTrack;
+.field public L$5:Lcom/meth/music/data/spotify/SpotifyTrack;
 
 .field public L$6:Lkotlin/jvm/internal/Ref$BooleanRef;
 
@@ -49,7 +49,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lkotlinx/coroutines/sync/Semaphore;Lkotlin/jvm/functions/Function0;Ljava/util/List;ILcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/data/spotify/SpotifyTrack;Lkotlin/jvm/internal/Ref$BooleanRef;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
+.method public constructor <init>(Lkotlinx/coroutines/sync/Semaphore;Lkotlin/jvm/functions/Function0;Ljava/util/List;ILcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/data/spotify/SpotifyTrack;Lkotlin/jvm/internal/Ref$BooleanRef;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
     .locals 0
 
     .line 1
@@ -73,7 +73,7 @@
 
     .line 10
     .line 11
-    iput-object p6, p0, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->$track:Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    iput-object p6, p0, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->$track:Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 12
     .line 13
@@ -134,14 +134,14 @@
 
     .line 16
     .line 17
-    iget-object v6, p0, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->$track:Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    iget-object v6, p0, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->$track:Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 18
     .line 19
     move-object v9, p2
 
     .line 20
-    invoke-direct/range {v0 .. v9}, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;-><init>(Lkotlinx/coroutines/sync/Semaphore;Lkotlin/jvm/functions/Function0;Ljava/util/List;ILcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/data/spotify/SpotifyTrack;Lkotlin/jvm/internal/Ref$BooleanRef;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v0 .. v9}, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;-><init>(Lkotlinx/coroutines/sync/Semaphore;Lkotlin/jvm/functions/Function0;Ljava/util/List;ILcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/data/spotify/SpotifyTrack;Lkotlin/jvm/internal/Ref$BooleanRef;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
 
     .line 21
     .line 22
@@ -258,7 +258,7 @@
 
     .line 30
     .line 31
-    iget-object v6, v1, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->L$5:Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    iget-object v6, v1, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->L$5:Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 32
     .line 33
@@ -336,7 +336,7 @@
 
     .line 66
     .line 67
-    iget-object v9, v1, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->L$5:Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    iget-object v9, v1, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->L$5:Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 68
     .line 69
@@ -423,11 +423,11 @@
 
     .line 108
     .line 109
-    iget-object v9, v1, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->$track:Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    iget-object v9, v1, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->$track:Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 110
     .line 111
-    iput-object v9, v1, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->L$5:Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    iput-object v9, v1, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->L$5:Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 112
     .line 113
@@ -546,7 +546,7 @@
 
     .line 163
     .line 164
-    sget-object v14, Lcom/openmusic/app/data/spotify/SpotifyImporter;->INSTANCE:Lcom/openmusic/app/data/spotify/SpotifyImporter;
+    sget-object v14, Lcom/meth/music/data/spotify/SpotifyImporter;->INSTANCE:Lcom/meth/music/data/spotify/SpotifyImporter;
 
     .line 165
     .line 166
@@ -578,7 +578,7 @@
 
     .line 179
     .line 180
-    iput-object v9, v1, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->L$5:Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    iput-object v9, v1, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;->L$5:Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 181
     .line 182
@@ -614,7 +614,7 @@
 
     .line 197
     .line 198
-    invoke-virtual {v14, v9, v1}, Lcom/openmusic/app/data/spotify/SpotifyImporter;->matchTrack(Lcom/openmusic/app/data/spotify/SpotifyTrack;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v14, v9, v1}, Lcom/meth/music/data/spotify/SpotifyImporter;->matchTrack(Lcom/meth/music/data/spotify/SpotifyTrack;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 199
     .line 200
@@ -772,7 +772,7 @@
     .line 257
     .line 258
     .line 259
-    invoke-static {v0, v6}, Lcom/openmusic/app/ui/MainViewModel;->forSpotifyRow(Lcom/openmusic/app/data/model/Song;Lcom/openmusic/app/data/spotify/SpotifyTrack;)Lcom/openmusic/app/data/model/Song;
+    invoke-static {v0, v6}, Lcom/openmusic/app/ui/MainViewModel;->forSpotifyRow(Lcom/openmusic/app/data/model/Song;Lcom/meth/music/data/spotify/SpotifyTrack;)Lcom/openmusic/app/data/model/Song;
 
     .line 260
     .line 261
@@ -800,7 +800,7 @@
     .line 269
     .line 270
     .line 271
-    invoke-static {v6}, Lcom/openmusic/app/ui/MainViewModel;->asMissingSong(Lcom/openmusic/app/data/spotify/SpotifyTrack;)Lcom/openmusic/app/data/model/Song;
+    invoke-static {v6}, Lcom/openmusic/app/ui/MainViewModel;->asMissingSong(Lcom/meth/music/data/spotify/SpotifyTrack;)Lcom/openmusic/app/data/model/Song;
 
     .line 272
     .line 273

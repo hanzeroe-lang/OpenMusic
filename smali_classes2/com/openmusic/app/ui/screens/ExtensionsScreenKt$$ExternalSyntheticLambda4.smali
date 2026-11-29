@@ -9,11 +9,11 @@
 # instance fields
 .field public final synthetic $r8$classId:I
 
-.field public final synthetic f$0:Lcom/openmusic/app/extension/InstalledExtension;
+.field public final synthetic f$0:Lcom/meth/music/extension/InstalledExtension;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/openmusic/app/extension/InstalledExtension;I)V
+.method public synthetic constructor <init>(Lcom/meth/music/extension/InstalledExtension;I)V
     .locals 0
 
     .line 1
@@ -23,18 +23,18 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object p1, p0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lcom/openmusic/app/extension/InstalledExtension;IB)V
+.method public synthetic constructor <init>(Lcom/meth/music/extension/InstalledExtension;IB)V
     .locals 0
 
     .line 2
     iput p2, p0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->$r8$classId:I
 
-    iput-object p1, p0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object p1, p0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -128,11 +128,11 @@
 
     .line 37
     .line 38
-    iget-object v2, v0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, v0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     .line 39
     .line 40
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 41
     .line 42
@@ -296,11 +296,11 @@
     move-result v2
 
     .line 119
-    iget-object v3, v0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v3, v0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     .line 120
     .line 121
-    invoke-static {v3, v1, v2}, Lcom/openmusic/app/ui/screens/LosslessCardKt;->SendListensRows(Lcom/openmusic/app/extension/InstalledExtension;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v3, v1, v2}, Lcom/openmusic/app/ui/screens/LosslessCardKt;->SendListensRows(Lcom/meth/music/extension/InstalledExtension;Landroidx/compose/runtime/Composer;I)V
 
     .line 122
     .line 123
@@ -381,11 +381,11 @@
 
     .line 156
     .line 157
-    iget-object v2, v0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, v0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     .line 158
     .line 159
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 160
     .line 161
@@ -588,11 +588,11 @@
 
     .line 252
     .line 253
-    iget-object v2, v0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v2, v0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda4;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     .line 254
     .line 255
-    invoke-static {v2, v1, v5}, Lcom/openmusic/app/ui/screens/LosslessCardKt;->SendListensRows(Lcom/openmusic/app/extension/InstalledExtension;Landroidx/compose/runtime/Composer;I)V
+    invoke-static {v2, v1, v5}, Lcom/openmusic/app/ui/screens/LosslessCardKt;->SendListensRows(Lcom/meth/music/extension/InstalledExtension;Landroidx/compose/runtime/Composer;I)V
 
     .line 256
     .line 257

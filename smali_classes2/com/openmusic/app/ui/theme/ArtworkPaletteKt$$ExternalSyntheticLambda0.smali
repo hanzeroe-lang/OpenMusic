@@ -1820,7 +1820,7 @@
 
     .line 890
     .line 891
-    check-cast v1, Lcom/openmusic/app/data/spotify/SpotifyPlaylist;
+    check-cast v1, Lcom/meth/music/data/spotify/SpotifyPlaylist;
 
     .line 892
     .line 893
@@ -1829,7 +1829,7 @@
     .line 894
     .line 895
     .line 896
-    invoke-virtual {v1}, Lcom/openmusic/app/data/spotify/SpotifyPlaylist;->getId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/data/spotify/SpotifyPlaylist;->getId()Ljava/lang/String;
 
     .line 897
     .line 898

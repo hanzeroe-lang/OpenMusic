@@ -4720,11 +4720,11 @@
     move-result-object v9
 
     .line 2157
-    sget-object v4, Lcom/openmusic/app/extension/ExtRef;->Companion:Lcom/openmusic/app/extension/ExtRef$Companion;
+    sget-object v4, Lcom/meth/music/extension/ExtRef;->Companion:Lcom/meth/music/extension/ExtRef$Companion;
 
     .line 2158
     .line 2159
-    invoke-virtual {v4, v9}, Lcom/openmusic/app/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/openmusic/app/extension/ExtRef;
+    invoke-virtual {v4, v9}, Lcom/meth/music/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/meth/music/extension/ExtRef;
 
     .line 2160
     .line 2161
@@ -4739,7 +4739,7 @@
 
     .line 2165
     .line 2166
-    invoke-virtual {v4}, Lcom/openmusic/app/extension/ExtRef;->getKind()Lcom/openmusic/app/extension/CardKind;
+    invoke-virtual {v4}, Lcom/meth/music/extension/ExtRef;->getKind()Lcom/meth/music/extension/CardKind;
 
     .line 2167
     .line 2168
@@ -4755,7 +4755,7 @@
 
     .line 2172
     :goto_18
-    sget-object v12, Lcom/openmusic/app/extension/CardKind;->SONG:Lcom/openmusic/app/extension/CardKind;
+    sget-object v12, Lcom/meth/music/extension/CardKind;->SONG:Lcom/meth/music/extension/CardKind;
 
     .line 2173
     .line 2174

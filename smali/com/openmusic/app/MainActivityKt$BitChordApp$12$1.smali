@@ -749,11 +749,11 @@
 
     .line 186
     .line 187
-    sget-object v0, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/openmusic/app/data/spotify/LocalPlaylistStore;
+    sget-object v0, Lcom/meth/music/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/meth/music/data/spotify/LocalPlaylistStore;
 
     .line 188
     .line 189
-    invoke-virtual {v0, p1}, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->getPlaylist(Ljava/lang/String;)Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    invoke-virtual {v0, p1}, Lcom/meth/music/data/spotify/LocalPlaylistStore;->getPlaylist(Ljava/lang/String;)Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 190
     .line 191

@@ -288,7 +288,7 @@
 
     .line 71
     .line 72
-    sget-object p1, Lcom/openmusic/app/extension/KilexSpotify;->INSTANCE:Lcom/openmusic/app/extension/KilexSpotify;
+    sget-object p1, Lcom/meth/music/extension/KilexSpotify;->INSTANCE:Lcom/meth/music/extension/KilexSpotify;
 
     .line 73
     .line 74
@@ -323,7 +323,7 @@
 
     .line 86
     .line 87
-    invoke-virtual {p1, v10, v9, p0}, Lcom/openmusic/app/extension/KilexSpotify;->like(Lcom/openmusic/app/data/model/Song;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v10, v9, p0}, Lcom/meth/music/extension/KilexSpotify;->like(Lcom/openmusic/app/data/model/Song;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 88
     .line 89
@@ -352,7 +352,7 @@
     move-result-object p1
 
     .line 100
-    check-cast p1, Lcom/openmusic/app/extension/KilexSpotify$Like;
+    check-cast p1, Lcom/meth/music/extension/KilexSpotify$Like;
 
     .line 101
     .line 102
@@ -526,7 +526,7 @@
     .line 179
     .line 180
     .line 181
-    sget-object v0, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v0, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 182
     .line 183
@@ -568,7 +568,7 @@
 
     .line 202
     .line 203
-    invoke-virtual {v0, v1, p1, v6}, Lcom/openmusic/app/data/TrackLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v1, p1, v6}, Lcom/meth/music/data/TrackLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 204
     .line 205

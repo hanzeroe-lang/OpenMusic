@@ -1059,7 +1059,7 @@
 
     .line 131
     .line 132
-    sget-object v0, Lcom/openmusic/app/extension/ListenMirror;->INSTANCE:Lcom/openmusic/app/extension/ListenMirror;
+    sget-object v0, Lcom/meth/music/extension/ListenMirror;->INSTANCE:Lcom/meth/music/extension/ListenMirror;
 
     .line 133
     .line 134
@@ -1067,7 +1067,7 @@
 
     .line 135
     .line 136
-    invoke-virtual {v0, v3, p1}, Lcom/openmusic/app/extension/ListenMirror;->onPlayer(Landroid/content/Context;Landroidx/media3/common/Player;)V
+    invoke-virtual {v0, v3, p1}, Lcom/meth/music/extension/ListenMirror;->onPlayer(Landroid/content/Context;Landroidx/media3/common/Player;)V
 
     .line 137
     .line 138

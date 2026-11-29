@@ -232,19 +232,19 @@
     return-object v0
 .end method
 
-.method public static audioExtension()Lcom/openmusic/app/extension/InstalledExtension;
+.method public static audioExtension()Lcom/meth/music/extension/InstalledExtension;
     .locals 3
 
     .line 1
-    sget-object v0, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v0, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 2
     .line 3
-    sget-object v1, Lcom/openmusic/app/extension/ExtensionFeature;->AUDIO:Lcom/openmusic/app/extension/ExtensionFeature;
+    sget-object v1, Lcom/meth/music/extension/ExtensionFeature;->AUDIO:Lcom/meth/music/extension/ExtensionFeature;
 
     .line 4
     .line 5
-    invoke-virtual {v0, v1}, Lcom/openmusic/app/extension/ExtensionHost;->serving(Lcom/openmusic/app/extension/ExtensionFeature;)Ljava/util/List;
+    invoke-virtual {v0, v1}, Lcom/meth/music/extension/ExtensionHost;->serving(Lcom/meth/music/extension/ExtensionFeature;)Ljava/util/List;
 
     .line 6
     .line 7
@@ -284,11 +284,11 @@
     move-object v2, v1
 
     .line 24
-    check-cast v2, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v2, Lcom/meth/music/extension/InstalledExtension;
 
     .line 25
     .line 26
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/InstalledExtension;->getConnected()Z
+    invoke-virtual {v2}, Lcom/meth/music/extension/InstalledExtension;->getConnected()Z
 
     .line 27
     .line 28
@@ -308,7 +308,7 @@
 
     .line 34
     :goto_0
-    check-cast v1, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v1, Lcom/meth/music/extension/InstalledExtension;
 
     .line 35
     .line 36

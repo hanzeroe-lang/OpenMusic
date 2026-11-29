@@ -3489,11 +3489,11 @@
     .line 1042
     .line 1043
     .line 1044
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionFeature;->LIBRARY:Lcom/openmusic/app/extension/ExtensionFeature;
+    sget-object v2, Lcom/meth/music/extension/ExtensionFeature;->LIBRARY:Lcom/meth/music/extension/ExtensionFeature;
 
     .line 1045
     .line 1046
-    invoke-static {v13, v2}, Lcom/openmusic/app/ui/MainViewModel;->access$extensionsServing(Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/extension/ExtensionFeature;)Lkotlinx/coroutines/flow/Flow;
+    invoke-static {v13, v2}, Lcom/openmusic/app/ui/MainViewModel;->access$extensionsServing(Lcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/extension/ExtensionFeature;)Lkotlinx/coroutines/flow/Flow;
 
     .line 1047
     .line 1048
@@ -3787,11 +3787,11 @@
     .line 1181
     .line 1182
     .line 1183
-    sget-object v3, Lcom/openmusic/app/extension/ExtensionFeature;->MOODS:Lcom/openmusic/app/extension/ExtensionFeature;
+    sget-object v3, Lcom/meth/music/extension/ExtensionFeature;->MOODS:Lcom/meth/music/extension/ExtensionFeature;
 
     .line 1184
     .line 1185
-    invoke-static {v13, v3}, Lcom/openmusic/app/ui/MainViewModel;->access$extensionsServing(Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/extension/ExtensionFeature;)Lkotlinx/coroutines/flow/Flow;
+    invoke-static {v13, v3}, Lcom/openmusic/app/ui/MainViewModel;->access$extensionsServing(Lcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/extension/ExtensionFeature;)Lkotlinx/coroutines/flow/Flow;
 
     .line 1186
     .line 1187
@@ -4418,11 +4418,11 @@
     .line 1477
     .line 1478
     .line 1479
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionFeature;->LIBRARY:Lcom/openmusic/app/extension/ExtensionFeature;
+    sget-object v2, Lcom/meth/music/extension/ExtensionFeature;->LIBRARY:Lcom/meth/music/extension/ExtensionFeature;
 
     .line 1480
     .line 1481
-    invoke-static {v13, v2}, Lcom/openmusic/app/ui/MainViewModel;->access$extensionsServing(Lcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/extension/ExtensionFeature;)Lkotlinx/coroutines/flow/Flow;
+    invoke-static {v13, v2}, Lcom/openmusic/app/ui/MainViewModel;->access$extensionsServing(Lcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/extension/ExtensionFeature;)Lkotlinx/coroutines/flow/Flow;
 
     .line 1482
     .line 1483

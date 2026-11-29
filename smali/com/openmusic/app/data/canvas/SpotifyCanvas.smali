@@ -178,11 +178,11 @@
 
     .line 34
     .line 35
-    sget-object v0, Lcom/openmusic/app/data/canvas/SpotifyToken;->INSTANCE:Lcom/openmusic/app/data/canvas/SpotifyToken;
+    sget-object v0, Lcom/meth/music/data/canvas/SpotifyToken;->INSTANCE:Lcom/meth/music/data/canvas/SpotifyToken;
 
     .line 36
     .line 37
-    invoke-virtual {v0}, Lcom/openmusic/app/data/canvas/SpotifyToken;->clientToken()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/meth/music/data/canvas/SpotifyToken;->clientToken()Ljava/lang/String;
 
     .line 38
     .line 39
@@ -1072,11 +1072,11 @@
 
     .line 191
     .line 192
-    sget-object v6, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v6, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 193
     .line 194
-    invoke-virtual {v6}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v6}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 195
     .line 196
@@ -2366,11 +2366,11 @@
 
     .line 282
     .line 283
-    sget-object v3, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v3, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 284
     .line 285
-    invoke-virtual {v3}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v3}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 286
     .line 287
@@ -3975,7 +3975,7 @@
     .line 75
     .line 76
     :cond_3
-    sget-object v0, Lcom/openmusic/app/data/canvas/SpotifyToken;->INSTANCE:Lcom/openmusic/app/data/canvas/SpotifyToken;
+    sget-object v0, Lcom/meth/music/data/canvas/SpotifyToken;->INSTANCE:Lcom/meth/music/data/canvas/SpotifyToken;
 
     .line 77
     .line 78
@@ -4007,7 +4007,7 @@
 
     .line 91
     .line 92
-    invoke-virtual {v0, v1}, Lcom/openmusic/app/data/canvas/SpotifyToken;->accessToken(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lcom/meth/music/data/canvas/SpotifyToken;->accessToken(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 93
     .line 94
@@ -4149,11 +4149,11 @@
     .line 157
     .line 158
     :cond_7
-    sget-object v0, Lcom/openmusic/app/data/canvas/SpotifyToken;->INSTANCE:Lcom/openmusic/app/data/canvas/SpotifyToken;
+    sget-object v0, Lcom/meth/music/data/canvas/SpotifyToken;->INSTANCE:Lcom/meth/music/data/canvas/SpotifyToken;
 
     .line 159
     .line 160
-    invoke-virtual {v0}, Lcom/openmusic/app/data/canvas/SpotifyToken;->clientToken()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/meth/music/data/canvas/SpotifyToken;->clientToken()Ljava/lang/String;
 
     .line 161
     .line 162
@@ -6611,7 +6611,7 @@
     .line 73
     .line 74
     :cond_3
-    sget-object v0, Lcom/openmusic/app/data/canvas/SpotifyToken;->INSTANCE:Lcom/openmusic/app/data/canvas/SpotifyToken;
+    sget-object v0, Lcom/meth/music/data/canvas/SpotifyToken;->INSTANCE:Lcom/meth/music/data/canvas/SpotifyToken;
 
     .line 75
     .line 76
@@ -6635,7 +6635,7 @@
 
     .line 85
     .line 86
-    invoke-virtual {v0, v2}, Lcom/openmusic/app/data/canvas/SpotifyToken;->accessToken(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v0, v2}, Lcom/meth/music/data/canvas/SpotifyToken;->accessToken(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 87
     .line 88

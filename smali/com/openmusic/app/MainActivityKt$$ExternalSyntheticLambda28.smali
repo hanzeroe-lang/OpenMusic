@@ -911,7 +911,7 @@
 
     .line 305
     .line 306
-    check-cast v21, Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    check-cast v21, Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 307
     .line 308
@@ -919,7 +919,7 @@
 
     .line 309
     .line 310
-    invoke-virtual/range {v21 .. v21}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
+    invoke-virtual/range {v21 .. v21}, Lcom/meth/music/data/spotify/LocalPlaylist;->getBrowseId()Ljava/lang/String;
 
     .line 311
     .line 312
@@ -960,7 +960,7 @@
     .line 327
     .line 328
     :goto_a
-    check-cast v20, Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    check-cast v20, Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 329
     .line 330
@@ -1043,7 +1043,7 @@
 
     .line 366
     .line 367
-    invoke-virtual/range {v20 .. v20}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getId()Ljava/lang/String;
+    invoke-virtual/range {v20 .. v20}, Lcom/meth/music/data/spotify/LocalPlaylist;->getId()Ljava/lang/String;
 
     .line 368
     .line 369
@@ -1051,7 +1051,7 @@
     move-result-object v5
 
     .line 371
-    invoke-virtual/range {v20 .. v20}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getTitle()Ljava/lang/String;
+    invoke-virtual/range {v20 .. v20}, Lcom/meth/music/data/spotify/LocalPlaylist;->getTitle()Ljava/lang/String;
 
     .line 372
     .line 373
@@ -2771,7 +2771,7 @@
 
     .line 1190
     .line 1191
-    sget-object v9, Lcom/openmusic/app/extension/KilexSpotify;->INSTANCE:Lcom/openmusic/app/extension/KilexSpotify;
+    sget-object v9, Lcom/meth/music/extension/KilexSpotify;->INSTANCE:Lcom/meth/music/extension/KilexSpotify;
 
     .line 1192
     .line 1193
@@ -2779,7 +2779,7 @@
 
     .line 1194
     .line 1195
-    invoke-virtual {v9, v11}, Lcom/openmusic/app/extension/KilexSpotify;->ownsPlaylist(Ljava/lang/String;)Z
+    invoke-virtual {v9, v11}, Lcom/meth/music/extension/KilexSpotify;->ownsPlaylist(Ljava/lang/String;)Z
 
     .line 1196
     .line 1197

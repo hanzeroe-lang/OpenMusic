@@ -4027,11 +4027,11 @@
     .line 1421
     .line 1422
     :cond_1f
-    new-instance v6, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+    new-instance v6, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
 
     .line 1423
     .line 1424
-    invoke-direct {v6, v13, v7, v14, v5}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(Lcom/openmusic/app/data/model/QueueEntryIdentity;Ljava/lang/String;Lcom/openmusic/app/ui/player/DisplayedMiniCovers;Lkotlinx/coroutines/flow/StateFlow;)V
+    invoke-direct {v6, v13, v7, v14, v5}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(Lcom/openmusic/app/data/model/QueueEntryIdentity;Ljava/lang/String;Lcom/openmusic/app/ui/player/DisplayedMiniCovers;Lkotlinx/coroutines/flow/StateFlow;)V
 
     .line 1425
     .line 1426

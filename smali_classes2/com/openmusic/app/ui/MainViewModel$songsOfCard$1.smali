@@ -12,7 +12,7 @@
 
 .field public L$3:Ljava/lang/Object;
 
-.field public L$4:Lcom/openmusic/app/extension/ExtPage;
+.field public L$4:Lcom/meth/music/extension/ExtPage;
 
 .field public L$5:Ljava/lang/Object;
 

@@ -661,7 +661,7 @@
 
     .line 242
     .line 243
-    sget-object v5, Lcom/openmusic/app/extension/ExtRef;->Companion:Lcom/openmusic/app/extension/ExtRef$Companion;
+    sget-object v5, Lcom/meth/music/extension/ExtRef;->Companion:Lcom/meth/music/extension/ExtRef$Companion;
 
     .line 244
     .line 245
@@ -673,7 +673,7 @@
     move-result-object v6
 
     .line 249
-    invoke-virtual {v5, v6}, Lcom/openmusic/app/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/openmusic/app/extension/ExtRef;
+    invoke-virtual {v5, v6}, Lcom/meth/music/extension/ExtRef$Companion;->parse(Ljava/lang/String;)Lcom/meth/music/extension/ExtRef;
 
     .line 250
     .line 251
@@ -685,7 +685,7 @@
 
     .line 254
     .line 255
-    invoke-virtual {v5}, Lcom/openmusic/app/extension/ExtRef;->getKind()Lcom/openmusic/app/extension/CardKind;
+    invoke-virtual {v5}, Lcom/meth/music/extension/ExtRef;->getKind()Lcom/meth/music/extension/CardKind;
 
     .line 256
     .line 257
@@ -702,7 +702,7 @@
     .line 261
     .line 262
     :goto_5
-    sget-object v6, Lcom/openmusic/app/extension/CardKind;->ALBUM:Lcom/openmusic/app/extension/CardKind;
+    sget-object v6, Lcom/meth/music/extension/CardKind;->ALBUM:Lcom/meth/music/extension/CardKind;
 
     .line 263
     .line 264

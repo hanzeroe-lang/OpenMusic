@@ -19,7 +19,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(JLcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/extension/InstalledExtension;Lkotlin/jvm/functions/Function0;)V
+.method public synthetic constructor <init>(JLcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/extension/InstalledExtension;Lkotlin/jvm/functions/Function0;)V
     .locals 1
 
     .line 1
@@ -92,7 +92,7 @@
 
     .line 13
     .line 14
-    check-cast v2, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v2, Lcom/meth/music/extension/InstalledExtension;
 
     .line 15
     .line 16
@@ -525,7 +525,7 @@
     move-object v13, v11
 
     .line 227
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 228
     .line 229
@@ -875,7 +875,7 @@
 
     .line 401
     .line 402
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/InstalledExtension;->getName()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/extension/InstalledExtension;->getName()Ljava/lang/String;
 
     .line 403
     .line 404

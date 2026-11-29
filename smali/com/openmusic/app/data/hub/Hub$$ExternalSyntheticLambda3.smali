@@ -2199,7 +2199,7 @@
 
     .line 1018
     .line 1019
-    invoke-static {v0, v2}, Lcom/openmusic/app/extension/ExtensionFiles;->$r8$lambda$EoA1AHTNyE0BXMepCB3Or7sazXo(Ljava/security/MessageDigest;Ljava/util/Map$Entry;)Ljava/lang/CharSequence;
+    invoke-static {v0, v2}, Lcom/meth/music/extension/ExtensionFiles;->$r8$lambda$EoA1AHTNyE0BXMepCB3Or7sazXo(Ljava/security/MessageDigest;Ljava/util/Map$Entry;)Ljava/lang/CharSequence;
 
     .line 1020
     .line 1021
@@ -2215,7 +2215,7 @@
 
     .line 1025
     .line 1026
-    check-cast v0, Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    check-cast v0, Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 1027
     .line 1028
@@ -2227,7 +2227,7 @@
 
     .line 1031
     .line 1032
-    invoke-static {v0, v2}, Lcom/openmusic/app/data/spotify/SpotifyImporter;->$r8$lambda$hayKIiqDB_l35sYoCU1yrrCAe4Y(Lcom/openmusic/app/data/spotify/SpotifyTrack;Ljava/lang/String;)Lkotlinx/coroutines/Deferred;
+    invoke-static {v0, v2}, Lcom/meth/music/data/spotify/SpotifyImporter;->$r8$lambda$hayKIiqDB_l35sYoCU1yrrCAe4Y(Lcom/meth/music/data/spotify/SpotifyTrack;Ljava/lang/String;)Lkotlinx/coroutines/Deferred;
 
     .line 1033
     .line 1034
@@ -2923,7 +2923,7 @@
 
     .line 1374
     .line 1375
-    check-cast v0, Lcom/openmusic/app/data/canvas/SpotifyToken$SessionInfo;
+    check-cast v0, Lcom/meth/music/data/canvas/SpotifyToken$SessionInfo;
 
     .line 1376
     .line 1377
@@ -2935,7 +2935,7 @@
 
     .line 1380
     .line 1381
-    invoke-static {v0, v2}, Lcom/openmusic/app/data/canvas/SpotifyToken;->$r8$lambda$fiSNYwEkE9YEZkMG9e7oMnX6h_g(Lcom/openmusic/app/data/canvas/SpotifyToken$SessionInfo;Lkotlinx/serialization/json/JsonObjectBuilder;)Lkotlin/Unit;
+    invoke-static {v0, v2}, Lcom/meth/music/data/canvas/SpotifyToken;->$r8$lambda$fiSNYwEkE9YEZkMG9e7oMnX6h_g(Lcom/meth/music/data/canvas/SpotifyToken$SessionInfo;Lkotlinx/serialization/json/JsonObjectBuilder;)Lkotlin/Unit;
 
     .line 1382
     .line 1383
@@ -3739,11 +3739,11 @@
 
     .line 1746
     :cond_1e
-    sget-object v0, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v0, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 1747
     .line 1748
-    invoke-virtual {v0}, Lcom/openmusic/app/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
+    invoke-virtual {v0}, Lcom/meth/music/extension/ExtensionHost;->getExtensions()Lkotlinx/coroutines/flow/StateFlow;
 
     .line 1749
     .line 1750
@@ -3823,11 +3823,11 @@
     move-result-object v2
 
     .line 1786
-    check-cast v2, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v2, Lcom/meth/music/extension/InstalledExtension;
 
     .line 1787
     .line 1788
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/InstalledExtension;->getConnected()Z
+    invoke-virtual {v2}, Lcom/meth/music/extension/InstalledExtension;->getConnected()Z
 
     .line 1789
     .line 1790

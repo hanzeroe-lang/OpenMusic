@@ -309,7 +309,7 @@
     .line 49
     .line 50
     :try_start_2
-    sget-object p1, Lcom/openmusic/app/data/spotify/SpotifyImporter;->INSTANCE:Lcom/openmusic/app/data/spotify/SpotifyImporter;
+    sget-object p1, Lcom/meth/music/data/spotify/SpotifyImporter;->INSTANCE:Lcom/meth/music/data/spotify/SpotifyImporter;
 
     .line 51
     .line 52
@@ -321,7 +321,7 @@
 
     .line 55
     .line 56
-    invoke-virtual {p1, v1, p0}, Lcom/openmusic/app/data/spotify/SpotifyImporter;->fetchPlaylistTracks(Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v1, p0}, Lcom/meth/music/data/spotify/SpotifyImporter;->fetchPlaylistTracks(Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 57
     .line 58
@@ -366,7 +366,7 @@
 
     .line 76
     .line 77
-    sget-object v6, Lcom/openmusic/app/data/spotify/SpotifyImporter;->INSTANCE:Lcom/openmusic/app/data/spotify/SpotifyImporter;
+    sget-object v6, Lcom/meth/music/data/spotify/SpotifyImporter;->INSTANCE:Lcom/meth/music/data/spotify/SpotifyImporter;
 
     .line 78
     .line 79
@@ -403,7 +403,7 @@
 
     .line 95
     .line 96
-    invoke-virtual {v6, p1, v7, v8, p0}, Lcom/openmusic/app/data/spotify/SpotifyImporter;->resolveToSongs(Ljava/util/List;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v6, p1, v7, v8, p0}, Lcom/meth/music/data/spotify/SpotifyImporter;->resolveToSongs(Ljava/util/List;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 97
     .line 98

@@ -255,7 +255,7 @@
     move-object v8, v0
 
     .line 41
-    check-cast v8, Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    check-cast v8, Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 42
     .line 43
@@ -290,7 +290,7 @@
 
     .line 57
     .line 58
-    invoke-direct/range {v2 .. v11}, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;-><init>(Lkotlinx/coroutines/sync/Semaphore;Lkotlin/jvm/functions/Function0;Ljava/util/List;ILcom/openmusic/app/ui/MainViewModel;Lcom/openmusic/app/data/spotify/SpotifyTrack;Lkotlin/jvm/internal/Ref$BooleanRef;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
+    invoke-direct/range {v2 .. v11}, Lcom/openmusic/app/ui/MainViewModel$matchSpotifyRows$2$1$1;-><init>(Lkotlinx/coroutines/sync/Semaphore;Lkotlin/jvm/functions/Function0;Ljava/util/List;ILcom/openmusic/app/ui/MainViewModel;Lcom/meth/music/data/spotify/SpotifyTrack;Lkotlin/jvm/internal/Ref$BooleanRef;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
 
     .line 59
     .line 60

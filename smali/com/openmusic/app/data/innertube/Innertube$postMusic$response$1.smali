@@ -730,7 +730,7 @@
     .line 277
     .line 278
     .line 279
-    new-instance v8, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+    new-instance v8, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
 
     .line 280
     .line 281
@@ -738,7 +738,7 @@
 
     .line 282
     .line 283
-    invoke-direct/range {v8 .. v13}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v8 .. v13}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 284
     .line 285

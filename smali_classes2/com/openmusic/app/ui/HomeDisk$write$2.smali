@@ -344,7 +344,7 @@
     move-object v3, p2
 
     .line 119
-    check-cast v3, Lcom/openmusic/app/extension/ExtPage;
+    check-cast v3, Lcom/meth/music/extension/ExtPage;
 
     .line 120
     .line 121
@@ -2781,11 +2781,11 @@
 
     .line 639
     .line 640
-    check-cast v0, Lcom/openmusic/app/extension/ExtPage;
+    check-cast v0, Lcom/meth/music/extension/ExtPage;
 
     .line 641
     .line 642
-    invoke-virtual {v0}, Lcom/openmusic/app/extension/ExtPage;->getSongs()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/meth/music/extension/ExtPage;->getSongs()Ljava/util/List;
 
     .line 643
     .line 644
@@ -2859,7 +2859,7 @@
     move-object v7, v3
 
     .line 677
-    check-cast v7, Lcom/openmusic/app/extension/ExtSong;
+    check-cast v7, Lcom/meth/music/extension/ExtSong;
 
     .line 678
     .line 679
@@ -5071,11 +5071,11 @@
     move-result-object v2
 
     .line 1738
-    sget-object v3, Lcom/openmusic/app/data/Http;->INSTANCE:Lcom/openmusic/app/data/Http;
+    sget-object v3, Lcom/meth/music/data/Http;->INSTANCE:Lcom/meth/music/data/Http;
 
     .line 1739
     .line 1740
-    invoke-virtual {v3}, Lcom/openmusic/app/data/Http;->getClient()Lokhttp3/OkHttpClient;
+    invoke-virtual {v3}, Lcom/meth/music/data/Http;->getClient()Lokhttp3/OkHttpClient;
 
     .line 1741
     .line 1742

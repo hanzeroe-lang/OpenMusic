@@ -1003,11 +1003,11 @@
     move-result-object v2
 
     .line 461
-    check-cast v2, Lcom/openmusic/app/extension/ExtSong;
+    check-cast v2, Lcom/meth/music/extension/ExtSong;
 
     .line 462
     .line 463
-    invoke-virtual {v2}, Lcom/openmusic/app/extension/ExtSong;->getId()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/meth/music/extension/ExtSong;->getId()Ljava/lang/String;
 
     .line 464
     .line 465
@@ -1032,7 +1032,7 @@
     .line 474
     :cond_f
     :goto_4
-    new-instance v0, Lcom/openmusic/app/extension/ExtSong;
+    new-instance v0, Lcom/meth/music/extension/ExtSong;
 
     .line 475
     .line 476
@@ -1063,7 +1063,7 @@
 
     .line 488
     .line 489
-    invoke-direct/range {v0 .. v6}, Lcom/openmusic/app/extension/ExtSong;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct/range {v0 .. v6}, Lcom/meth/music/extension/ExtSong;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 490
     .line 491
@@ -1130,11 +1130,11 @@
     move-object v3, v2
 
     .line 521
-    check-cast v3, Lcom/openmusic/app/extension/ExtSong;
+    check-cast v3, Lcom/meth/music/extension/ExtSong;
 
     .line 522
     .line 523
-    invoke-virtual {v3}, Lcom/openmusic/app/extension/ExtSong;->getId()Ljava/lang/String;
+    invoke-virtual {v3}, Lcom/meth/music/extension/ExtSong;->getId()Ljava/lang/String;
 
     .line 524
     .line 525

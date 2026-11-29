@@ -561,7 +561,7 @@
 
     .line 16
     .line 17
-    sget-object v0, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v0, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 18
     .line 19
@@ -578,7 +578,7 @@
     .line 24
     .line 25
     .line 26
-    invoke-virtual {v0, v3}, Lcom/openmusic/app/data/TrackLog;->setSourcesLine(Lkotlin/jvm/functions/Function0;)V
+    invoke-virtual {v0, v3}, Lcom/meth/music/data/TrackLog;->setSourcesLine(Lkotlin/jvm/functions/Function0;)V
 
     .line 27
     .line 28
@@ -596,7 +596,7 @@
     .line 34
     .line 35
     .line 36
-    invoke-virtual {v0, v3}, Lcom/openmusic/app/data/TrackLog;->setHeaderLines(Lkotlin/jvm/functions/Function0;)V
+    invoke-virtual {v0, v3}, Lcom/meth/music/data/TrackLog;->setHeaderLines(Lkotlin/jvm/functions/Function0;)V
 
     .line 37
     .line 38
@@ -768,7 +768,7 @@
 
     .line 124
     .line 125
-    sget-object v0, Lcom/openmusic/app/data/spotify/SpotifyLibrary;->INSTANCE:Lcom/openmusic/app/data/spotify/SpotifyLibrary;
+    sget-object v0, Lcom/meth/music/data/spotify/SpotifyLibrary;->INSTANCE:Lcom/meth/music/data/spotify/SpotifyLibrary;
 
     .line 126
     .line 127
@@ -776,7 +776,7 @@
 
     .line 128
     .line 129
-    invoke-virtual {v0, v5}, Lcom/openmusic/app/data/spotify/SpotifyLibrary;->setAuth(Lcom/openmusic/app/data/spotify/SpotifyLibrary$Auth;)V
+    invoke-virtual {v0, v5}, Lcom/meth/music/data/spotify/SpotifyLibrary;->setAuth(Lcom/meth/music/data/spotify/SpotifyLibrary$Auth;)V
 
     .line 130
     .line 131
@@ -1714,11 +1714,11 @@
     .line 579
     .line 580
     :goto_a
-    sget-object v3, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/openmusic/app/data/spotify/LocalPlaylistStore;
+    sget-object v3, Lcom/meth/music/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/meth/music/data/spotify/LocalPlaylistStore;
 
     .line 581
     .line 582
-    invoke-virtual {v3, v1}, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->init(Landroid/content/Context;)V
+    invoke-virtual {v3, v1}, Lcom/meth/music/data/spotify/LocalPlaylistStore;->init(Landroid/content/Context;)V
 
     .line 583
     .line 584
@@ -2399,20 +2399,20 @@
     :goto_12
     invoke-static {v1}, Lcom/openmusic/app/BundledExtension;->install(Landroid/content/Context;)V
 
-    sget-object v0, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v0, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 918
     .line 919
-    invoke-virtual {v0, v1}, Lcom/openmusic/app/extension/ExtensionHost;->init(Landroid/app/Application;)V
+    invoke-virtual {v0, v1}, Lcom/meth/music/extension/ExtensionHost;->init(Landroid/app/Application;)V
 
     .line 920
     .line 921
     .line 922
-    sget-object v0, Lcom/openmusic/app/extension/ExtensionLikes;->INSTANCE:Lcom/openmusic/app/extension/ExtensionLikes;
+    sget-object v0, Lcom/meth/music/extension/ExtensionLikes;->INSTANCE:Lcom/meth/music/extension/ExtensionLikes;
 
     .line 923
     .line 924
-    invoke-virtual {v0, v1}, Lcom/openmusic/app/extension/ExtensionLikes;->init(Landroid/content/Context;)V
+    invoke-virtual {v0, v1}, Lcom/meth/music/extension/ExtensionLikes;->init(Landroid/content/Context;)V
 
     .line 925
     .line 926
@@ -5455,7 +5455,7 @@
     .line 2402
     .line 2403
     .line 2404
-    sget-object v0, Lcom/openmusic/app/data/canvas/SpotifyToken;->INSTANCE:Lcom/openmusic/app/data/canvas/SpotifyToken;
+    sget-object v0, Lcom/meth/music/data/canvas/SpotifyToken;->INSTANCE:Lcom/meth/music/data/canvas/SpotifyToken;
 
     .line 2405
     .line 2406
@@ -5472,7 +5472,7 @@
     .line 2411
     .line 2412
     .line 2413
-    invoke-virtual {v0, v1, v2}, Lcom/openmusic/app/data/canvas/SpotifyToken;->init(Landroid/content/Context;Lkotlin/jvm/functions/Function0;)V
+    invoke-virtual {v0, v1, v2}, Lcom/meth/music/data/canvas/SpotifyToken;->init(Landroid/content/Context;Lkotlin/jvm/functions/Function0;)V
 
     .line 2414
     .line 2415

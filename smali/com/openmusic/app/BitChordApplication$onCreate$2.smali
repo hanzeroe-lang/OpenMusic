@@ -3,7 +3,7 @@
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
 # interfaces
-.implements Lcom/openmusic/app/data/spotify/SpotifyLibrary$Auth;
+.implements Lcom/meth/music/data/spotify/SpotifyLibrary$Auth;
 
 
 # static fields
@@ -147,7 +147,7 @@
     .line 51
     .line 52
     .line 53
-    sget-object p1, Lcom/openmusic/app/data/canvas/SpotifyToken;->INSTANCE:Lcom/openmusic/app/data/canvas/SpotifyToken;
+    sget-object p1, Lcom/meth/music/data/canvas/SpotifyToken;->INSTANCE:Lcom/meth/music/data/canvas/SpotifyToken;
 
     .line 54
     .line 55
@@ -155,7 +155,7 @@
 
     .line 56
     .line 57
-    invoke-virtual {p1, v0}, Lcom/openmusic/app/data/canvas/SpotifyToken;->accessToken(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lcom/meth/music/data/canvas/SpotifyToken;->accessToken(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 58
     .line 59
@@ -180,15 +180,15 @@
 
     .line 67
     .line 68
-    new-instance v0, Lcom/openmusic/app/data/spotify/SpotifyLibrary$Tokens;
+    new-instance v0, Lcom/meth/music/data/spotify/SpotifyLibrary$Tokens;
 
     .line 69
     .line 70
-    sget-object v1, Lcom/openmusic/app/data/canvas/SpotifyToken;->INSTANCE:Lcom/openmusic/app/data/canvas/SpotifyToken;
+    sget-object v1, Lcom/meth/music/data/canvas/SpotifyToken;->INSTANCE:Lcom/meth/music/data/canvas/SpotifyToken;
 
     .line 71
     .line 72
-    invoke-virtual {v1}, Lcom/openmusic/app/data/canvas/SpotifyToken;->clientToken()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/data/canvas/SpotifyToken;->clientToken()Ljava/lang/String;
 
     .line 73
     .line 74
@@ -196,7 +196,7 @@
     move-result-object v1
 
     .line 76
-    invoke-direct {v0, p1, v1}, Lcom/openmusic/app/data/spotify/SpotifyLibrary$Tokens;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, p1, v1}, Lcom/meth/music/data/spotify/SpotifyLibrary$Tokens;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 77
     .line 78

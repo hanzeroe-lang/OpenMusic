@@ -1773,7 +1773,7 @@
     .line 482
     .line 483
     :goto_9
-    sget-object v17, Lcom/openmusic/app/data/TrackLog;->INSTANCE:Lcom/openmusic/app/data/TrackLog;
+    sget-object v17, Lcom/meth/music/data/TrackLog;->INSTANCE:Lcom/meth/music/data/TrackLog;
 
     .line 484
     .line 485
@@ -1895,7 +1895,7 @@
 
     .line 544
     .line 545
-    invoke-static/range {v17 .. v22}, Lcom/openmusic/app/data/TrackLog;->i$default(Lcom/openmusic/app/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-static/range {v17 .. v22}, Lcom/meth/music/data/TrackLog;->i$default(Lcom/meth/music/data/TrackLog;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 546
     .line 547

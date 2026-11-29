@@ -6,7 +6,7 @@
 # instance fields
 .field public L$0:Ljava/lang/Object;
 
-.field public L$1:Lcom/openmusic/app/extension/ExtRef;
+.field public L$1:Lcom/meth/music/extension/ExtRef;
 
 .field public L$2:Ljava/lang/Object;
 

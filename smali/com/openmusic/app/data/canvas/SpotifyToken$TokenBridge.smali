@@ -1,4 +1,4 @@
-.class public final Lcom/openmusic/app/data/canvas/SpotifyToken$TokenBridge;
+.class public final Lcom/meth/music/data/canvas/SpotifyToken$TokenBridge;
 .super Ljava/lang/Object;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -26,7 +26,7 @@
     .line 7
     .line 8
     .line 9
-    iput-object p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$TokenBridge;->deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iput-object p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$TokenBridge;->deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 10
     .line 11
@@ -62,7 +62,7 @@
     .line 10
     .line 11
     :cond_0
-    iget-object v0, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$TokenBridge;->deferred:Lkotlinx/coroutines/CompletableDeferred;
+    iget-object v0, p0, Lcom/meth/music/data/canvas/SpotifyToken$TokenBridge;->deferred:Lkotlinx/coroutines/CompletableDeferred;
 
     .line 12
     .line 13
@@ -88,7 +88,7 @@
 
     .line 22
     .line 23
-    invoke-static {}, Lcom/openmusic/app/data/canvas/SpotifyToken;->access$getJson$p()Lkotlinx/serialization/json/Json;
+    invoke-static {}, Lcom/meth/music/data/canvas/SpotifyToken;->access$getJson$p()Lkotlinx/serialization/json/Json;
 
     .line 24
     .line 25
@@ -433,11 +433,11 @@
 
     .line 184
     :cond_8
-    new-instance p1, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;
+    new-instance p1, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;
 
     .line 185
     .line 186
-    invoke-direct {p1, v3, v4, v1, v2}, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;-><init>(JLjava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p1, v3, v4, v1, v2}, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;-><init>(JLjava/lang/String;Ljava/lang/String;)V
 
     .line 187
     .line 188

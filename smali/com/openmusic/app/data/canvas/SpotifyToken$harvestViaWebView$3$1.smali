@@ -1,4 +1,4 @@
-.class public final Lcom/openmusic/app/data/canvas/SpotifyToken$harvestViaWebView$3$1;
+.class public final Lcom/meth/music/data/canvas/SpotifyToken$harvestViaWebView$3$1;
 .super Landroid/webkit/WebViewClient;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -23,7 +23,7 @@
     .line 8
     .line 9
     .line 10
-    invoke-static {}, Lcom/openmusic/app/data/canvas/SpotifyToken;->access$getHOOK_SCRIPT$p()Ljava/lang/String;
+    invoke-static {}, Lcom/meth/music/data/canvas/SpotifyToken;->access$getHOOK_SCRIPT$p()Ljava/lang/String;
 
     .line 11
     .line 12
@@ -61,7 +61,7 @@
     .line 8
     .line 9
     .line 10
-    invoke-static {}, Lcom/openmusic/app/data/canvas/SpotifyToken;->access$getHOOK_SCRIPT$p()Ljava/lang/String;
+    invoke-static {}, Lcom/meth/music/data/canvas/SpotifyToken;->access$getHOOK_SCRIPT$p()Ljava/lang/String;
 
     .line 11
     .line 12

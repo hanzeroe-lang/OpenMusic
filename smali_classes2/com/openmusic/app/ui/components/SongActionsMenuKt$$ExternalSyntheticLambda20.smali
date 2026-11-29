@@ -133,11 +133,11 @@
 
     .line 42
     :cond_1
-    sget-object v5, Lcom/openmusic/app/extension/CardKind;->SONG:Lcom/openmusic/app/extension/CardKind;
+    sget-object v5, Lcom/meth/music/extension/CardKind;->SONG:Lcom/meth/music/extension/CardKind;
 
     .line 43
     .line 44
-    invoke-static {v3}, Lcom/openmusic/app/ui/MainViewModel;->serviceOf(Lcom/openmusic/app/data/model/Song;)Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-static {v3}, Lcom/openmusic/app/ui/MainViewModel;->serviceOf(Lcom/openmusic/app/data/model/Song;)Lcom/meth/music/extension/InstalledExtension;
 
     .line 45
     .line 46
@@ -149,7 +149,7 @@
 
     .line 49
     .line 50
-    invoke-virtual {v0}, Lcom/openmusic/app/extension/InstalledExtension;->getId()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/meth/music/extension/InstalledExtension;->getId()Ljava/lang/String;
 
     .line 51
     .line 52

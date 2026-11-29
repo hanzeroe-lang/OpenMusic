@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final synthetic f$0:Lcom/openmusic/app/extension/InstalledExtension;
+.field public final synthetic f$0:Lcom/meth/music/extension/InstalledExtension;
 
 .field public final synthetic f$1:Ljava/lang/String;
 
@@ -35,7 +35,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/activity/compose/ManagedActivityResultLauncher;Lcom/openmusic/app/ui/MainViewModel;Landroid/content/Context;Ljava/lang/String;Lkotlinx/coroutines/CoroutineScope;)V
+.method public synthetic constructor <init>(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/activity/compose/ManagedActivityResultLauncher;Lcom/openmusic/app/ui/MainViewModel;Landroid/content/Context;Ljava/lang/String;Lkotlinx/coroutines/CoroutineScope;)V
     .locals 0
 
     .line 1
@@ -44,7 +44,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/openmusic/app/ui/library/MethNewButtonKt$$ExternalSyntheticLambda2;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object p1, p0, Lcom/openmusic/app/ui/library/MethNewButtonKt$$ExternalSyntheticLambda2;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     .line 5
     .line 6
@@ -884,7 +884,7 @@
     .line 386
     .line 387
     .line 388
-    iget-object v7, v0, Lcom/openmusic/app/ui/library/MethNewButtonKt$$ExternalSyntheticLambda2;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v7, v0, Lcom/openmusic/app/ui/library/MethNewButtonKt$$ExternalSyntheticLambda2;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     .line 389
     .line 390

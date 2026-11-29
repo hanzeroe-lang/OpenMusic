@@ -233,7 +233,7 @@
 
     .line 6
     .line 7
-    sget-object v0, Lcom/openmusic/app/extension/ExtRef;->Companion:Lcom/openmusic/app/extension/ExtRef$Companion;
+    sget-object v0, Lcom/meth/music/extension/ExtRef;->Companion:Lcom/meth/music/extension/ExtRef$Companion;
 
     .line 8
     .line 9
@@ -249,7 +249,7 @@
     move-result-object v1
 
     .line 15
-    invoke-virtual {v0, v1}, Lcom/openmusic/app/extension/ExtRef$Companion;->isArtist(Ljava/lang/String;)Z
+    invoke-virtual {v0, v1}, Lcom/meth/music/extension/ExtRef$Companion;->isArtist(Ljava/lang/String;)Z
 
     .line 16
     .line 17

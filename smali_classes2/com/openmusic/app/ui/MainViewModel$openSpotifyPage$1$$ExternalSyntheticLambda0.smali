@@ -513,7 +513,7 @@
     move-result-object v2
 
     .line 230
-    check-cast v2, Lcom/openmusic/app/data/spotify/SpotifyTrack;
+    check-cast v2, Lcom/meth/music/data/spotify/SpotifyTrack;
 
     .line 231
     .line 232
@@ -526,7 +526,7 @@
     .line 235
     .line 236
     .line 237
-    invoke-static {v2}, Lcom/openmusic/app/ui/MainViewModel;->asCachedOrPendingSong(Lcom/openmusic/app/data/spotify/SpotifyTrack;)Lcom/openmusic/app/data/model/Song;
+    invoke-static {v2}, Lcom/openmusic/app/ui/MainViewModel;->asCachedOrPendingSong(Lcom/meth/music/data/spotify/SpotifyTrack;)Lcom/openmusic/app/data/model/Song;
 
     .line 238
     .line 239

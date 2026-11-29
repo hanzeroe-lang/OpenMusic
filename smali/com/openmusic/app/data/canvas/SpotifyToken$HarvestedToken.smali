@@ -1,4 +1,4 @@
-.class public final Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;
+.class public final Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;
 .super Ljava/lang/Object;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -31,15 +31,15 @@
     .line 8
     .line 9
     .line 10
-    iput-object p3, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->token:Ljava/lang/String;
+    iput-object p3, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->token:Ljava/lang/String;
 
     .line 11
     .line 12
-    iput-wide p1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->expiresAt:J
+    iput-wide p1, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->expiresAt:J
 
     .line 13
     .line 14
-    iput-object p4, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->clientId:Ljava/lang/String;
+    iput-object p4, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->clientId:Ljava/lang/String;
 
     .line 15
     .line 16
@@ -63,7 +63,7 @@
 
     .line 5
     :cond_0
-    instance-of v1, p1, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;
+    instance-of v1, p1, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;
 
     .line 6
     .line 7
@@ -78,15 +78,15 @@
 
     .line 11
     :cond_1
-    check-cast p1, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;
+    check-cast p1, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;
 
     .line 12
     .line 13
-    iget-object v1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->token:Ljava/lang/String;
+    iget-object v1, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->token:Ljava/lang/String;
 
     .line 14
     .line 15
-    iget-object v3, p1, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->token:Ljava/lang/String;
+    iget-object v3, p1, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->token:Ljava/lang/String;
 
     .line 16
     .line 17
@@ -106,11 +106,11 @@
 
     .line 24
     :cond_2
-    iget-wide v3, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->expiresAt:J
+    iget-wide v3, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->expiresAt:J
 
     .line 25
     .line 26
-    iget-wide v5, p1, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->expiresAt:J
+    iget-wide v5, p1, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->expiresAt:J
 
     .line 27
     .line 28
@@ -126,11 +126,11 @@
 
     .line 33
     :cond_3
-    iget-object v1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->clientId:Ljava/lang/String;
+    iget-object v1, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->clientId:Ljava/lang/String;
 
     .line 34
     .line 35
-    iget-object p1, p1, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->clientId:Ljava/lang/String;
+    iget-object p1, p1, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->clientId:Ljava/lang/String;
 
     .line 36
     .line 37
@@ -157,7 +157,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->token:Ljava/lang/String;
+    iget-object v0, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->token:Ljava/lang/String;
 
     .line 2
     .line 3
@@ -176,7 +176,7 @@
     mul-int/2addr v0, v1
 
     .line 10
-    iget-wide v2, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->expiresAt:J
+    iget-wide v2, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->expiresAt:J
 
     .line 11
     .line 12
@@ -188,7 +188,7 @@
     move-result v0
 
     .line 16
-    iget-object v1, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->clientId:Ljava/lang/String;
+    iget-object v1, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->clientId:Ljava/lang/String;
 
     .line 17
     .line 18
@@ -230,11 +230,11 @@
 
     .line 4
     .line 5
-    iget-object v2, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->token:Ljava/lang/String;
+    iget-object v2, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->token:Ljava/lang/String;
 
     .line 6
     .line 7
-    iget-wide v3, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->expiresAt:J
+    iget-wide v3, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->expiresAt:J
 
     .line 8
     .line 9
@@ -254,7 +254,7 @@
 
     .line 16
     .line 17
-    iget-object v3, p0, Lcom/openmusic/app/data/canvas/SpotifyToken$HarvestedToken;->clientId:Ljava/lang/String;
+    iget-object v3, p0, Lcom/meth/music/data/canvas/SpotifyToken$HarvestedToken;->clientId:Ljava/lang/String;
 
     .line 18
     .line 19

@@ -4151,7 +4151,7 @@
     .line 182
     :cond_65
     :goto_44
-    new-instance v0, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;
+    new-instance v0, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;
 
     move-object v3, v1
 
@@ -4171,7 +4171,7 @@
 
     move-object/from16 v3, p5
 
-    invoke-direct/range {v0 .. v5}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 183
     invoke-virtual {v12, v0}, Landroidx/compose/runtime/ComposerImpl;->updateRememberedValue(Ljava/lang/Object;)V

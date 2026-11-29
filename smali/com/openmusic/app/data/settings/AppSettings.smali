@@ -22523,11 +22523,11 @@
     .line 23
     .line 24
     .line 25
-    sget-object p0, Lcom/openmusic/app/extension/ListenMirror;->INSTANCE:Lcom/openmusic/app/extension/ListenMirror;
+    sget-object p0, Lcom/meth/music/extension/ListenMirror;->INSTANCE:Lcom/meth/music/extension/ListenMirror;
 
     .line 26
     .line 27
-    invoke-virtual {p0}, Lcom/openmusic/app/extension/ListenMirror;->publish()V
+    invoke-virtual {p0}, Lcom/meth/music/extension/ListenMirror;->publish()V
 
     .line 28
     .line 29
@@ -22586,11 +22586,11 @@
     .line 23
     .line 24
     .line 25
-    sget-object p0, Lcom/openmusic/app/extension/ListenMirror;->INSTANCE:Lcom/openmusic/app/extension/ListenMirror;
+    sget-object p0, Lcom/meth/music/extension/ListenMirror;->INSTANCE:Lcom/meth/music/extension/ListenMirror;
 
     .line 26
     .line 27
-    invoke-virtual {p0}, Lcom/openmusic/app/extension/ListenMirror;->publish()V
+    invoke-virtual {p0}, Lcom/meth/music/extension/ListenMirror;->publish()V
 
     .line 28
     .line 29
@@ -24731,11 +24731,11 @@
     .line 16
     .line 17
     .line 18
-    sget-object p0, Lcom/openmusic/app/data/canvas/SpotifyToken;->INSTANCE:Lcom/openmusic/app/data/canvas/SpotifyToken;
+    sget-object p0, Lcom/meth/music/data/canvas/SpotifyToken;->INSTANCE:Lcom/meth/music/data/canvas/SpotifyToken;
 
     .line 19
     .line 20
-    invoke-virtual {p0}, Lcom/openmusic/app/data/canvas/SpotifyToken;->invalidate()V
+    invoke-virtual {p0}, Lcom/meth/music/data/canvas/SpotifyToken;->invalidate()V
 
     .line 21
     .line 22

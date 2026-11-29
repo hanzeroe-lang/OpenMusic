@@ -282,7 +282,7 @@
 
     .line 44
     .line 45
-    check-cast v2, Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    check-cast v2, Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 46
     .line 47
@@ -433,7 +433,7 @@
 
     .line 119
     .line 120
-    check-cast v2, Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    check-cast v2, Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 121
     .line 122
@@ -531,7 +531,7 @@
 
     .line 168
     .line 169
-    check-cast v6, Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    check-cast v6, Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 170
     .line 171
@@ -680,7 +680,7 @@
 
     .line 240
     .line 241
-    check-cast v3, Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    check-cast v3, Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 242
     .line 243
@@ -941,11 +941,11 @@
 
     .line 374
     .line 375
-    sget-object v4, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/openmusic/app/data/spotify/LocalPlaylistStore;
+    sget-object v4, Lcom/meth/music/data/spotify/LocalPlaylistStore;->INSTANCE:Lcom/meth/music/data/spotify/LocalPlaylistStore;
 
     .line 376
     .line 377
-    invoke-virtual {v4, v14}, Lcom/openmusic/app/data/spotify/LocalPlaylistStore;->getPlaylist(Ljava/lang/String;)Lcom/openmusic/app/data/spotify/LocalPlaylist;
+    invoke-virtual {v4, v14}, Lcom/meth/music/data/spotify/LocalPlaylistStore;->getPlaylist(Ljava/lang/String;)Lcom/meth/music/data/spotify/LocalPlaylist;
 
     .line 378
     .line 379
@@ -1721,7 +1721,7 @@
 
     .line 747
     .line 748
-    invoke-virtual/range {v28 .. v28}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getTitle()Ljava/lang/String;
+    invoke-virtual/range {v28 .. v28}, Lcom/meth/music/data/spotify/LocalPlaylist;->getTitle()Ljava/lang/String;
 
     .line 749
     .line 750
@@ -1741,7 +1741,7 @@
     move-result-object v1
 
     .line 758
-    invoke-virtual/range {v28 .. v28}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getSongs()Ljava/util/List;
+    invoke-virtual/range {v28 .. v28}, Lcom/meth/music/data/spotify/LocalPlaylist;->getSongs()Ljava/util/List;
 
     .line 759
     .line 760
@@ -1790,7 +1790,7 @@
 
     .line 782
     .line 783
-    invoke-virtual/range {v28 .. v28}, Lcom/openmusic/app/data/spotify/LocalPlaylist;->getSongs()Ljava/util/List;
+    invoke-virtual/range {v28 .. v28}, Lcom/meth/music/data/spotify/LocalPlaylist;->getSongs()Ljava/util/List;
 
     .line 784
     .line 785

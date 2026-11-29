@@ -9,13 +9,13 @@
 # instance fields
 .field public final synthetic $r8$classId:I
 
-.field public final synthetic f$0:Lcom/openmusic/app/extension/InstalledExtension;
+.field public final synthetic f$0:Lcom/meth/music/extension/InstalledExtension;
 
 .field public final synthetic f$1:Landroidx/compose/runtime/MutableState;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/openmusic/app/extension/InstalledExtension;Landroidx/compose/runtime/MutableState;I)V
+.method public synthetic constructor <init>(Lcom/meth/music/extension/InstalledExtension;Landroidx/compose/runtime/MutableState;I)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda2;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object p1, p0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda2;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     .line 4
     .line 5
@@ -54,15 +54,15 @@
     .line 4
     .line 5
     .line 6
-    sget-object v0, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v0, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 7
     .line 8
-    iget-object v1, p0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda2;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v1, p0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda2;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     .line 9
     .line 10
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/InstalledExtension;->getId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/meth/music/extension/InstalledExtension;->getId()Ljava/lang/String;
 
     .line 11
     .line 12
@@ -70,7 +70,7 @@
     move-result-object v1
 
     .line 14
-    invoke-virtual {v0, v1}, Lcom/openmusic/app/extension/ExtensionHost;->remove(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Lcom/meth/music/extension/ExtensionHost;->remove(Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -95,7 +95,7 @@
 
     .line 26
     :pswitch_0
-    iget-object v0, p0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda2;->f$0:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v0, p0, Lcom/openmusic/app/ui/screens/ExtensionsScreenKt$$ExternalSyntheticLambda2;->f$0:Lcom/meth/music/extension/InstalledExtension;
 
     .line 27
     .line 28

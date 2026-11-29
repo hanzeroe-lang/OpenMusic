@@ -549,11 +549,11 @@
     move-object v4, v3
 
     .line 154
-    check-cast v4, Lcom/openmusic/app/data/spotify/SpotifyPlaylist;
+    check-cast v4, Lcom/meth/music/data/spotify/SpotifyPlaylist;
 
     .line 155
     .line 156
-    invoke-virtual {v4}, Lcom/openmusic/app/data/spotify/SpotifyPlaylist;->getId()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/meth/music/data/spotify/SpotifyPlaylist;->getId()Ljava/lang/String;
 
     .line 157
     .line 158

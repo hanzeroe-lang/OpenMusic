@@ -23,7 +23,7 @@
 
 .field public L$10:Ljava/lang/Object;
 
-.field public L$2:Lcom/openmusic/app/extension/InstalledExtension;
+.field public L$2:Lcom/meth/music/extension/InstalledExtension;
 
 .field public L$3:Ljava/lang/Object;
 
@@ -245,7 +245,7 @@
 
     .line 43
     .line 44
-    iget-object v12, v0, Lcom/openmusic/app/ui/MainViewModel$addToExtensionPlaylists$1;->L$2:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v12, v0, Lcom/openmusic/app/ui/MainViewModel$addToExtensionPlaylists$1;->L$2:Lcom/meth/music/extension/InstalledExtension;
 
     .line 45
     .line 46
@@ -331,7 +331,7 @@
 
     .line 85
     .line 86
-    iget-object v15, v0, Lcom/openmusic/app/ui/MainViewModel$addToExtensionPlaylists$1;->L$2:Lcom/openmusic/app/extension/InstalledExtension;
+    iget-object v15, v0, Lcom/openmusic/app/ui/MainViewModel$addToExtensionPlaylists$1;->L$2:Lcom/meth/music/extension/InstalledExtension;
 
     .line 87
     .line 88
@@ -418,11 +418,11 @@
     .line 122
     .line 123
     .line 124
-    sget-object v7, Lcom/openmusic/app/extension/ExtensionCalls;->INSTANCE:Lcom/openmusic/app/extension/ExtensionCalls;
+    sget-object v7, Lcom/meth/music/extension/ExtensionCalls;->INSTANCE:Lcom/meth/music/extension/ExtensionCalls;
 
     .line 125
     .line 126
-    invoke-virtual {v7}, Lcom/openmusic/app/extension/ExtensionCalls;->editor()Lcom/openmusic/app/extension/InstalledExtension;
+    invoke-virtual {v7}, Lcom/meth/music/extension/ExtensionCalls;->editor()Lcom/meth/music/extension/InstalledExtension;
 
     .line 127
     .line 128
@@ -480,7 +480,7 @@
 
     .line 152
     .line 153
-    sget-object v15, Lcom/openmusic/app/extension/KilexSpotify;->INSTANCE:Lcom/openmusic/app/extension/KilexSpotify;
+    sget-object v15, Lcom/meth/music/extension/KilexSpotify;->INSTANCE:Lcom/meth/music/extension/KilexSpotify;
 
     .line 154
     .line 155
@@ -492,7 +492,7 @@
 
     .line 158
     .line 159
-    iput-object v7, v0, Lcom/openmusic/app/ui/MainViewModel$addToExtensionPlaylists$1;->L$2:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object v7, v0, Lcom/openmusic/app/ui/MainViewModel$addToExtensionPlaylists$1;->L$2:Lcom/meth/music/extension/InstalledExtension;
 
     .line 160
     .line 161
@@ -562,7 +562,7 @@
 
     .line 192
     .line 193
-    invoke-virtual {v15, v14, v10, v0}, Lcom/openmusic/app/extension/KilexSpotify;->addToPlaylist(Lcom/openmusic/app/data/model/UserPlaylist;Ljava/util/List;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v15, v14, v10, v0}, Lcom/meth/music/extension/KilexSpotify;->addToPlaylist(Lcom/openmusic/app/data/model/UserPlaylist;Ljava/util/List;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 194
     .line 195
@@ -699,7 +699,7 @@
 
     .line 255
     .line 256
-    new-instance v6, Lcom/openmusic/app/extension/ExtRef;
+    new-instance v6, Lcom/meth/music/extension/ExtRef;
 
     .line 257
     .line 258
@@ -707,7 +707,7 @@
 
     .line 259
     .line 260
-    invoke-virtual {v12}, Lcom/openmusic/app/extension/InstalledExtension;->getId()Ljava/lang/String;
+    invoke-virtual {v12}, Lcom/meth/music/extension/InstalledExtension;->getId()Ljava/lang/String;
 
     .line 261
     .line 262
@@ -719,7 +719,7 @@
 
     .line 265
     .line 266
-    sget-object v13, Lcom/openmusic/app/extension/CardKind;->PLAYLIST:Lcom/openmusic/app/extension/CardKind;
+    sget-object v13, Lcom/meth/music/extension/CardKind;->PLAYLIST:Lcom/meth/music/extension/CardKind;
 
     .line 267
     .line 268
@@ -731,12 +731,12 @@
 
     .line 271
     .line 272
-    invoke-direct {v6, v11, v13, v3}, Lcom/openmusic/app/extension/ExtRef;-><init>(Ljava/lang/String;Lcom/openmusic/app/extension/CardKind;Ljava/lang/String;)V
+    invoke-direct {v6, v11, v13, v3}, Lcom/meth/music/extension/ExtRef;-><init>(Ljava/lang/String;Lcom/meth/music/extension/CardKind;Ljava/lang/String;)V
 
     .line 273
     .line 274
     .line 275
-    invoke-virtual {v6}, Lcom/openmusic/app/extension/ExtRef;->getBrowseId()Ljava/lang/String;
+    invoke-virtual {v6}, Lcom/meth/music/extension/ExtRef;->getBrowseId()Ljava/lang/String;
 
     .line 276
     .line 277
@@ -933,7 +933,7 @@
 
     .line 371
     .line 372
-    iput-object v12, v0, Lcom/openmusic/app/ui/MainViewModel$addToExtensionPlaylists$1;->L$2:Lcom/openmusic/app/extension/InstalledExtension;
+    iput-object v12, v0, Lcom/openmusic/app/ui/MainViewModel$addToExtensionPlaylists$1;->L$2:Lcom/meth/music/extension/InstalledExtension;
 
     .line 373
     .line 374
@@ -1028,7 +1028,7 @@
 
     .line 418
     .line 419
-    invoke-virtual {v9, v12, v6, v11, v0}, Lcom/openmusic/app/ui/MainViewModel;->editSavedExtensionPage(Lcom/openmusic/app/extension/InstalledExtension;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    invoke-virtual {v9, v12, v6, v11, v0}, Lcom/openmusic/app/ui/MainViewModel;->editSavedExtensionPage(Lcom/meth/music/extension/InstalledExtension;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
 
     .line 420
     .line 421

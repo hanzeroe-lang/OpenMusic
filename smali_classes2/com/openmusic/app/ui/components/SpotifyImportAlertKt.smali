@@ -782,7 +782,7 @@
     .locals 12
 
     .line 1
-    sget-object v0, Lcom/openmusic/app/data/spotify/SpotifyImporter;->INSTANCE:Lcom/openmusic/app/data/spotify/SpotifyImporter;
+    sget-object v0, Lcom/meth/music/data/spotify/SpotifyImporter;->INSTANCE:Lcom/meth/music/data/spotify/SpotifyImporter;
 
     .line 2
     .line 3
@@ -798,7 +798,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {v0, v1}, Lcom/openmusic/app/data/spotify/SpotifyImporter;->extractPlaylistId(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Lcom/meth/music/data/spotify/SpotifyImporter;->extractPlaylistId(Ljava/lang/String;)Ljava/lang/String;
 
     .line 10
     .line 11

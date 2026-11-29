@@ -288,15 +288,15 @@
 
     .line 85
     .line 86
-    sget-object v2, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v2, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 87
     .line 88
-    sget-object v3, Lcom/openmusic/app/extension/ExtensionFeature;->RADIO:Lcom/openmusic/app/extension/ExtensionFeature;
+    sget-object v3, Lcom/meth/music/extension/ExtensionFeature;->RADIO:Lcom/meth/music/extension/ExtensionFeature;
 
     .line 89
     .line 90
-    invoke-virtual {v2, v3}, Lcom/openmusic/app/extension/ExtensionHost;->serving(Lcom/openmusic/app/extension/ExtensionFeature;)Ljava/util/List;
+    invoke-virtual {v2, v3}, Lcom/meth/music/extension/ExtensionHost;->serving(Lcom/meth/music/extension/ExtensionFeature;)Ljava/util/List;
 
     .line 91
     .line 92
@@ -336,11 +336,11 @@
     move-object v5, v3
 
     .line 109
-    check-cast v5, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v5, Lcom/meth/music/extension/InstalledExtension;
 
     .line 110
     .line 111
-    invoke-virtual {v5}, Lcom/openmusic/app/extension/InstalledExtension;->getConnected()Z
+    invoke-virtual {v5}, Lcom/meth/music/extension/InstalledExtension;->getConnected()Z
 
     .line 112
     .line 113
@@ -360,7 +360,7 @@
 
     .line 119
     :goto_2
-    check-cast v3, Lcom/openmusic/app/extension/InstalledExtension;
+    check-cast v3, Lcom/meth/music/extension/InstalledExtension;
 
     .line 120
     .line 121
@@ -622,7 +622,7 @@
 
     .line 241
     .line 242
-    invoke-direct/range {v2 .. v15}, Lcom/openmusic/app/ui/components/AccountProfileSelectorKt$$ExternalSyntheticLambda6;-><init>(Lcom/openmusic/app/extension/InstalledExtension;Landroidx/compose/runtime/MutableState;JLkotlin/jvm/functions/Function0;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lcom/openmusic/app/ui/MainViewModel;Lkotlin/jvm/functions/Function0;)V
+    invoke-direct/range {v2 .. v15}, Lcom/openmusic/app/ui/components/AccountProfileSelectorKt$$ExternalSyntheticLambda6;-><init>(Lcom/meth/music/extension/InstalledExtension;Landroidx/compose/runtime/MutableState;JLkotlin/jvm/functions/Function0;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lcom/openmusic/app/ui/MainViewModel;Lkotlin/jvm/functions/Function0;)V
 
     .line 243
     .line 244

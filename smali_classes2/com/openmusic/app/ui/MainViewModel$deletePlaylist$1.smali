@@ -5533,11 +5533,11 @@
 
     .line 1585
     .line 1586
-    sget-object v1, Lcom/openmusic/app/extension/ExtensionHost;->INSTANCE:Lcom/openmusic/app/extension/ExtensionHost;
+    sget-object v1, Lcom/meth/music/extension/ExtensionHost;->INSTANCE:Lcom/meth/music/extension/ExtensionHost;
 
     .line 1587
     .line 1588
-    invoke-virtual {v1}, Lcom/openmusic/app/extension/ExtensionHost;->refreshStatus()V
+    invoke-virtual {v1}, Lcom/meth/music/extension/ExtensionHost;->refreshStatus()V
 
     .line 1589
     .line 1590

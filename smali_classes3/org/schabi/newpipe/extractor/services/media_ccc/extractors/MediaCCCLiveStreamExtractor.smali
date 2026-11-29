@@ -853,7 +853,7 @@
     move-result-object v0
 
     .line 25
-    new-instance v1, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;
+    new-instance v1, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;
 
     .line 26
     .line 27
@@ -861,7 +861,7 @@
 
     .line 28
     .line 29
-    invoke-direct {v1, p0, v2}, Lcom/openmusic/app/data/Http$$ExternalSyntheticLambda4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcom/meth/music/data/Http$$ExternalSyntheticLambda4;-><init>(Ljava/lang/Object;I)V
 
     .line 30
     .line 31

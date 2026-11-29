@@ -1,4 +1,4 @@
-.class public final Lcom/openmusic/app/data/Http$CountedBody;
+.class public final Lcom/meth/music/data/Http$CountedBody;
 .super Lokhttp3/ResponseBody;
 .source "r8-map-id-a8effecaca162f07b19b7cad76d5b7523b44f8bd334f58fabd4da5377657e1ab"
 
@@ -37,11 +37,11 @@
     .line 12
     .line 13
     .line 14
-    iput-object p1, p0, Lcom/openmusic/app/data/Http$CountedBody;->delegate:Lokhttp3/ResponseBody;
+    iput-object p1, p0, Lcom/meth/music/data/Http$CountedBody;->delegate:Lokhttp3/ResponseBody;
 
     .line 15
     .line 16
-    iput-object p2, p0, Lcom/openmusic/app/data/Http$CountedBody;->counted:Lokio/BufferedSource;
+    iput-object p2, p0, Lcom/meth/music/data/Http$CountedBody;->counted:Lokio/BufferedSource;
 
     .line 17
     .line 18
@@ -54,7 +54,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$CountedBody;->delegate:Lokhttp3/ResponseBody;
+    iget-object v0, p0, Lcom/meth/music/data/Http$CountedBody;->delegate:Lokhttp3/ResponseBody;
 
     .line 2
     .line 3
@@ -73,7 +73,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$CountedBody;->delegate:Lokhttp3/ResponseBody;
+    iget-object v0, p0, Lcom/meth/music/data/Http$CountedBody;->delegate:Lokhttp3/ResponseBody;
 
     .line 2
     .line 3
@@ -92,7 +92,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/openmusic/app/data/Http$CountedBody;->counted:Lokio/BufferedSource;
+    iget-object v0, p0, Lcom/meth/music/data/Http$CountedBody;->counted:Lokio/BufferedSource;
 
     .line 2
     .line 3
